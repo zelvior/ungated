@@ -22,7 +22,11 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23faf9f5'/%3E%3Ctext%20x='32'%20y='46'%20font-family='Arial,sans-serif'%20font-size='38'%20font-weight='900'%20fill='%23cc785c'%20text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E" />
   <!-- GridLine: used for every text (display + UI/body) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" />
-  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="stylesheet" href="style.css?v=5" />
+  <!-- SEO/GEO: machine-readable description of the public JSON API -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Dataset","name":"Ungated Public API","url":"https://freelyungated.vercel.app/api","description":"Free JSON API for the full Ungated catalog of gatekept tools.","license":"https://github.com/zelvior/ungated/blob/master/LICENSE","creator":{"@type":"Organization","name":"Zelvior-Labs","url":"https://github.com/zelvior"},"distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://freelyungated.vercel.app/api/tools.json"}}
+  </script>
 </head>
 <body>
   <header class="nav">
@@ -131,6 +135,7 @@ agentic-skills         341</code></div>
           <ul class="footer-links">
             <li><a class="footer-link" href="index.html">Catalog</a></li>
             <li><a class="footer-link" href="search.html">Search</a></li>
+            <li><a class="footer-link" href="compare.html">Compare</a></li>
             <li><a class="footer-link" href="about.html">About &amp; Links</a></li>
             <li><a class="footer-link" href="api.html">API</a></li>
           </ul>

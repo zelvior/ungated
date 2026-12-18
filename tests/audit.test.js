@@ -1,0 +1,149 @@
+// Lifetime audit as tests: SEO/AI-engine files, structured data, sitemap,
+// and the GitHub automation (CI, daily audit, triage, dependabot, templates).
+// If any of these break, `npm test` fails — locally and in every workflow run.
+const { test } = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("fs");
+const path = require("path");
+const { ROOT, read, loadDataJs } = require("./helpers.js");
+
+const SITE = "https://freelyungated.vercel.app";
+const SITES = loadDataJs();
+
+// ----- llms.txt / llms-full.txt (AI engines) --------------------------------
+
+test("llms.txt exists and reflects the live catalog totals", () => {
+  const llms = read("llms.txt");
+  assert.ok(llms.startsWith("# Ungated"), "llms.txt must start with the site heading");
+  const total = SITES.length.toLocaleString("en-US");
+  assert.ok(llms.includes(total), `llms.txt should state the live total (${total})`);
+  assert.ok(llms.includes("tools.json"), "llms.txt must point at the JSON API");
+  assert.ok(llms.includes("/compare"), "llms.txt should mention the compare page");
+});
+
+test("llms.txt lists every category with its exact count", () => {
+  const llms = read("llms.txt");
+  const counts = new Map();
+  for (const s of SITES) counts.set(s.category, (counts.get(s.category) || 0) + 1);
+  assert.ok(counts.size >= 9, `expected ≥9 categories, got ${counts.size}`);
+  for (const [cat, n] of counts) {
+    assert.ok(llms.includes(`- [${cat}]`), `llms.txt missing category section: ${cat}`);
+    assert.ok(llms.includes(`: ${n.toLocaleString("en-US")} tools`), `llms.txt wrong count for ${cat} (want ${n})`);
+  }
+});
+
+test("llms-full.txt carries a deep extract of top entries", () => {
+  const full = read("llms-full.txt");
+  const lines = full.split("\n").filter((l) => /^\d+\.\s+\*\*/.test(l));
+  assert.ok(lines.length >= 100, `llms-full.txt should feature ≥100 entries, got ${lines.length}`);
+  assert.ok(full.includes(SITE + "/api/tools.json"), "llms-full.txt must link the full JSON catalog");
+});
+
+// ----- sitemap / robots -----------------------------------------------------
+
+test("sitemap covers every public page", () => {
+  const sm = read("sitemap.xml");
+  for (const p of ["/", "/about", "/api", "/compare", "/search"]) {
+    assert.ok(sm.includes(`${SITE}${p}`), `sitemap missing ${p}`);
+  }
+  assert.ok(sm.includes("<lastmod>"), "sitemap should carry lastmod");
+});
+
+test("robots.txt points engines at the sitemap and llms files", () => {
+  const rb = read("robots.txt");
+  assert.ok(rb.includes(`Sitemap: ${SITE}/sitemap.xml`));
+  assert.ok(rb.includes("llms.txt"));
+});
+
+// ----- structured data ------------------------------------------------------
+
+function jsonLdBlocks(file) {
+  const html = read(file);
+  return [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+}
+
+test("index.html ships parseable WebSite + SearchAction JSON-LD", () => {
+  const blocks = jsonLdBlocks("index.html");
+  const site = blocks.find((b) => b["@type"] === "WebSite");
+  assert.ok(site, "WebSite JSON-LD missing");
+  assert.ok(site.potentialAction && site.potentialAction["@type"] === "SearchAction");
+  assert.ok(site.potentialAction.target.urlTemplate.includes("{search_term_string}"));
+});
+
+test("about.html ships parseable FAQPage JSON-LD matching a visible FAQ", () => {
+  const blocks = jsonLdBlocks("about.html");
+  const faq = blocks.find((b) => b["@type"] === "FAQPage");
+  assert.ok(faq, "FAQPage JSON-LD missing");
+  assert.ok(faq.mainEntity.length >= 4, "FAQ should have ≥4 questions");
+  const html = read("about.html");
+  for (const q of faq.mainEntity) {
+    assert.ok(html.includes(q.name), `visible FAQ missing question: ${q.name}`);
+  }
+});
+
+test("api.html ships Dataset JSON-LD for the public API", () => {
+  const blocks = jsonLdBlocks("api.html");
+  assert.ok(blocks.some((b) => b["@type"] === "Dataset"), "Dataset JSON-LD missing on api.html");
+});
+
+// ----- social meta on every page -------------------------------------------
+
+for (const page of ["index.html", "search.html", "about.html", "api.html", "compare.html", "404.html"]) {
+  test(`${page} has OG + Twitter meta`, () => {
+    const html = read(page);
+    assert.ok(html.includes('property="og:image"'), `${page}: og:image missing`);
+    assert.ok(html.includes('name="twitter:card"'), `${page}: twitter:card missing`);
+    assert.ok(html.includes('property="og:title"'), `${page}: og:title missing`);
+  });
+}
+
+// ----- GitHub automation (the lifetime watchdog) ----------------------------
+
+test("CI workflow runs tests, syntax checks, and a build-drift gate", () => {
+  const ci = read(path.posix.join(".github", "workflows", "ci.yml"));
+  assert.ok(ci.includes("npm ci"));
+  assert.ok(ci.includes("npm test"));
+  assert.ok(ci.includes("npm run build"));
+  assert.ok(ci.includes("git diff --exit-code"), "CI must fail when generated files drift");
+  assert.ok(ci.includes("node --check"));
+});
+
+test("daily audit workflow exists with a schedule and auto-issue handling", () => {
+  const audit = read(path.posix.join(".github", "workflows", "audit.yml"));
+  assert.ok(/schedule:\s*\n\s*- cron:/.test(audit), "audit must run on a cron schedule");
+  assert.ok(audit.includes("npm test"));
+  assert.ok(audit.includes("issues.create"), "audit must open/update an issue on failure");
+  assert.ok(audit.includes("state: \"closed\"") || audit.includes("state: 'closed'"), "audit must auto-close its issue when green");
+});
+
+test("issue triage workflow auto-labels and welcomes new issues", () => {
+  const triage = read(path.posix.join(".github", "workflows", "triage.yml"));
+  assert.ok(triage.includes("issues:"));
+  assert.ok(triage.includes("types: [opened]"));
+  assert.ok(triage.includes("issues.addLabels"));
+  assert.ok(triage.includes("issues.createComment"));
+});
+
+test("dependabot keeps actions and npm deps updated", () => {
+  const dep = read(path.posix.join(".github", "dependabot.yml"));
+  assert.ok(dep.includes("package-ecosystem: npm"));
+  assert.ok(dep.includes("package-ecosystem: github-actions"));
+});
+
+test("issue templates cover bugs and tool requests", () => {
+  const dir = path.join(ROOT, ".github", "ISSUE_TEMPLATE");
+  const files = fs.readdirSync(dir);
+  assert.ok(files.includes("bug.yml"), "bug template missing");
+  assert.ok(files.includes("tool-request.yml"), "tool request template missing");
+  assert.ok(files.includes("config.yml"), "template config missing");
+});
+
+// ----- the new pages exist --------------------------------------------------
+
+test("compare page ships with its renderer", () => {
+  assert.ok(fs.existsSync(path.join(ROOT, "compare.html")));
+  assert.ok(fs.existsSync(path.join(ROOT, "compare.js")));
+  const js = read("compare.js");
+  assert.ok(js.includes("URLSearchParams"), "compare.js must read ?a=/?b=");
+  assert.ok(js.includes("replaceState"), "compare.js must keep the URL shareable");
+});

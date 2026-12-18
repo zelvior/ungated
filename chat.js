@@ -293,6 +293,7 @@ whenSitesReady(function (sites) {
       limit: null, free: false, more: false, back: false, saved: false, research: false, vs: [],
       random: false, stats: false, categories: false, help: false, clear: false,
       action: null, target: null, subject: null,
+      trending: false, brief: false, coin: false, export: false, filter: null, facts: null, count: null,
     };
     const m = n.match(/top\s*(\d{1,2})|show\s*(\d{1,2})\b/);
     if (m) mods.limit = Math.max(1, Math.min(parseInt(m[1] || m[2], 10), 10));
@@ -306,9 +307,22 @@ whenSitesReady(function (sites) {
     if (/\bcategories\b/.test(n)) mods.categories = true;
     if (/^\/?help\b|what can you do|how do you (work|use)|what do you (know|do)/.test(n)) mods.help = true;
     if (/\bclear (my )?saved\b|\bunsave all\b|\bremove all\b/.test(n)) mods.clear = true;
+    if (/^(trending|popular|most popular|top starred|sort by stars|by stars|most starred)$/.test(n)) mods.trending = true;
+    if (/^(brief me|briefing|daily digest|digest|morning brief|give me the briefing)$/.test(n)) mods.brief = true;
+    if (/\bflip a coin\b|\bcoin flip\b|\bheads or tails\b/.test(n)) mods.coin = true;
+    if (/^(?:export|download|save)\s+(?:my\s+)?(?:saved|bookmarks|bookmarks\s+list)\b/.test(n)) mods.export = true;
+    const filt = n.match(/^(?:filter|show)\s+(?:the\s+)?grid\s+(?:to\s+|by\s+|:\s*)?(.+)$/);
+    if (filt) mods.filter = filt[1].trim();
+    // "how many tools in Design" / "count of APIs" — resolves to a category or entry
+    const cnt = n.match(/^(?:how many|what(?:s|'s)?\s+(?:the\s+)?(?:count|total)(?:\s+of|\s+for)?)\s+(.+?)(?:\s+(?:are|is|do)\s+there)?$/);
+    if (cnt) mods.count = cnt[1].trim();
+    if (!mods.count) {
+      const fm = n.match(/^(?:what is|what's|whats|tell me about|info on|details on|describe|price of)\s+(.+)$/);
+      if (fm) mods.facts = fm[1].trim();
+    }
 
-    // explicit actions on the current result list: save/open/research N | all | it
-    const act = n.match(/^\s*(save|unsave|remove|delete|bookmark|open|show details|details for|research|study)\s*(all|these|them|it|that|this|the\s+(first|second|third|fourth|fifth)|\d{1,2}(?:st|nd|rd|th)?)?\b/);
+    // explicit actions on the current result list: save/open/research/visit/copy N | all | it
+    const act = n.match(/^\s*(save|unsave|remove|delete|bookmark|open|visit|go to|head to|copy|link|show details|details for|research|study)\s*(all|these|them|it|that|this|the\s+(first|second|third|fourth|fifth)|\d{1,2}(?:st|nd|rd|th)?)?\b/);
     const about = n.match(/^(?:tell\s+me\s+)?(?:more\s+about|info(?:rmation)?\s+on)\s+(?:#|no\.?\s*)?(\d{1,2}|the\s+(?:first|second|third)|it|that|this)\b/);
     if (act) {
       const verb = act[1];
@@ -318,6 +332,8 @@ whenSitesReady(function (sites) {
       if (/^(save|bookmark)$/.test(verb)) mods.action = "save";
       else if (/^(unsave|remove|delete)$/.test(verb)) mods.action = "unsave";
       else if (/^(research|study)$/.test(verb)) mods.action = "research";
+      else if (/^(visit|go to|head to)$/.test(verb)) mods.action = "visit";
+      else if (/^(copy|link)$/.test(verb)) mods.action = "copy";
       else mods.action = "open";
     } else if (about) {
       mods.action = "open";
@@ -379,7 +395,58 @@ whenSitesReady(function (sites) {
   }
 
   function helpText() {
-    return `I search all ${N.toLocaleString()} catalog entries locally — typos are fine. Try: “free hosting no credit card”, “GitHub vs GitLab”, “alternatives to Figma”, “save 2”, “more” / “back”, “what did I save”, “surprise me”, “/stats”, “/categories”, or paste a URL. The chips below are one-tap follow-ups.`;
+    return `I search all ${N.toLocaleString()} catalog entries locally — typos are fine. Try: “free hosting no credit card”, “GitHub vs GitLab”, “alternatives to Figma”, “what is Figma”, “how many tools in Design”, “save 2”, “visit 1”, “copy 2”, “export my saved”, “trending”, “brief me”, “filter grid to APIs”, “more” / “back”, “surprise me”, “/stats”, “/categories”, or paste a URL. The chips below are one-tap follow-ups.`;
+  }
+
+  function findCategory(frag) {
+    // loose compare: lowercase + drop symbols so "cloud hosting" finds "Cloud & Hosting"
+    const loose = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const f = loose(frag);
+    if (!f) return null;
+    const cats = catalogStats().cats.map(([c]) => c);
+    return cats.find((c) => loose(c) === f) || cats.find((c) => loose(c).includes(f)) || cats.find((c) => f.includes(loose(c))) || null;
+  }
+
+  function countText(cat) {
+    const inCat = SITES.filter((s) => s.category === cat);
+    const prices = new Map();
+    for (const s of inCat) prices.set(s.price || "Freemium", (prices.get(s.price || "Freemium") || 0) + 1);
+    const parts = [...prices].sort((a, b) => b[1] - a[1]).map(([p, n]) => `${n.toLocaleString()} ${p}`).join(", ");
+    return `${cat} has ${inCat.length.toLocaleString()} tools in the catalog — ${parts || "no price data"}.`;
+  }
+
+  function briefText(saved) {
+    const st = catalogStats();
+    const free = SITES.filter((s) => s.price === "Free");
+    const topFree = sampleN(free, Math.min(3, free.length)).map((s) => s.title).join(", ") || "—";
+    const starred = SITES.slice()
+      .sort((a, b) => (b.stars || 0) - (a.stars || 0) || a.title.localeCompare(b.title))
+      .slice(0, 3)
+      .map((s) => s.title)
+      .join(", ");
+    const biggest = st.cats[0];
+    return `Your ungated briefing: ${st.total.toLocaleString()} tools live across ${st.cats.length} categories (biggest: ${biggest[0]} with ${biggest[1].toLocaleString()}). You've bookmarked ${saved.size}. Random free picks right now: ${topFree}. Most starred overall: ${starred}.`;
+  }
+
+  function factsAnswer(site, saved) {
+    lastPicks = [site];
+    lastResults = [site];
+    lastOffset = 1;
+    const isSaved = saved.has(site.id);
+    const tags = (Array.isArray(site.tags) ? site.tags : String(site.tags || "").split(/[,\s]+/)).slice(0, 6).join(", ") || "—";
+    return say(
+      `${site.title} — ${site.category}, ${site.price || "Freemium"}${site.stars ? `, ★${site.stars}` : ""}. ${site.description || ""} Tags: ${tags}. URL: ${site.url}`,
+      [site],
+      {
+        meta: `catalog entry · ${isSaved ? "in your Saved list" : "not saved yet"}`,
+        chips: [
+          { label: "open it", q: "open 1" },
+          { label: isSaved ? "unsave it" : "save it", q: isSaved ? "unsave 1" : "save 1" },
+          { label: `alternatives to ${site.title}`, q: `alternatives to ${site.title}` },
+          { label: "visit it", q: "visit 1" },
+        ],
+      },
+    );
   }
 
   function statsText() {
@@ -407,6 +474,8 @@ whenSitesReady(function (sites) {
     if (pick.length) {
       chips.push("more", "save all", `alternatives to ${pick[0].title}`);
       if (lastQuery) chips.push("free only");
+      const sameCat = pick.filter((s) => s.category === pick[0].category).length;
+      if (pick[0].category && sameCat >= Math.min(3, pick.length)) chips.push(`filter grid to ${pick[0].category}`);
     }
     chips.push("surprise me", "what did I save");
     return [...new Set(chips)].slice(0, CFG.maxChips).map((label) => ({
@@ -456,6 +525,15 @@ whenSitesReady(function (sites) {
 
     // ----- info commands -----
     if (mods.help) return say(helpText(), [], { chips: helpChips() });
+    // category counts resolve BEFORE generic stats ("how many tools in Design")
+    if (mods.count && !/^(tools?|sites?|entries|websites?)$/.test(mods.count)) {
+      const cat = findCategory(mods.count);
+      if (cat) {
+        return say(countText(cat), [], {
+          chips: [{ label: `filter grid to ${cat}`, q: `filter grid to ${cat}` }, { label: "/stats", q: "/stats" }],
+        });
+      }
+    }
     if (mods.stats) return say(statsText(), [], { chips: helpChips() });
     if (mods.categories) return say(categoriesText(), [], { chips: [{ label: "/stats", q: "/stats" }, { label: "surprise me", q: "surprise me" }] });
     if (mods.random) return randomAnswer(mods);
@@ -465,6 +543,65 @@ whenSitesReady(function (sites) {
       return say(`Cleared ${n} saved site${n > 1 ? "s" : ""}.`, [], { clearSaved: true, chips: [{ label: "surprise me", q: "surprise me" }] });
     }
 
+    // ----- coin flip (for the important decisions) -----
+    if (mods.coin) {
+      const flip = Math.random() < 0.5 ? "Heads" : "Tails";
+      return say(`🪙 Coin flip: ${flip}.`, [], {
+        chips: [{ label: "flip again", q: "flip a coin" }, { label: "brief me", q: "brief me" }, { label: "surprise me", q: "surprise me" }],
+      });
+    }
+
+    // ----- export bookmarks as JSON -----
+    if (mods.export) {
+      if (!saved.size) return say("Nothing to export yet — bookmark a few tools first, then say “export my saved”.", [], { chips: [{ label: "surprise me", q: "surprise me" }] });
+      return say(`Exporting ${saved.size} bookmark${saved.size > 1 ? "s" : ""} as a JSON file — it downloads instantly and nothing leaves your browser.`, [], {
+        export: true,
+        chips: [{ label: "what did I save", q: "what did I save" }, { label: "clear saved", q: "clear saved" }],
+      });
+    }
+
+    // ----- briefing -----
+    if (mods.brief) {
+      return say(briefText(saved), [], {
+        chips: [{ label: "surprise me", q: "surprise me" }, { label: "export my saved", q: "export my saved" }, { label: "/stats", q: "/stats" }],
+      });
+    }
+
+    // ----- trending / most starred -----
+    if (mods.trending) {
+      const pool = (lastResults.length ? lastResults.slice() : SITES.slice()).sort(
+        (a, b) => (b.stars || 0) - (a.stars || 0) || a.title.localeCompare(b.title),
+      );
+      const pick = pool.slice(0, CFG.page);
+      lastResults = pool;
+      lastOffset = pick.length;
+      lastPicks = pick;
+      return say("Trending now — the most-starred picks in the catalog:", pick, {
+        meta: `sorted by ★ stars · ${N.toLocaleString()} entries scanned`,
+        chips: searchChips(pick, mods),
+      });
+    }
+
+    // ----- filter the catalog grid -----
+    if (mods.filter) {
+      const cat = findCategory(mods.filter);
+      if (!cat) {
+        const list = catalogStats().cats.slice(0, 9).map(([c]) => c).join(", ");
+        return say(`No category called “${mods.filter}”. I know: ${list}.`, [], { chips: [{ label: "/categories", q: "/categories" }] });
+      }
+      return say(`Filtering the catalog grid to ${cat} — scroll up to see it update.`, [], {
+        filter: cat,
+        chips: [{ label: `surprise me in ${cat}`, q: cat }, { label: "show everything", q: "/stats" }],
+      });
+    }
+
+    // ----- facts about one entry: "what is X" -----
+    if (mods.facts) {
+      const site = titleFind(mods.facts);
+      if (site) return factsAnswer(site, saved);
+      return say(`I don't have “${mods.facts}” in the catalog. Try the exact card title, or ask “/categories” to browse.`, [], { chips: helpChips() });
+    }
+
     // ----- actions on the visible results (save 2 / open it / research 1 …) -----
     if (mods.action) {
       if (mods.target === "all" || mods.target === "these" || mods.target === "them") {
@@ -472,6 +609,8 @@ whenSitesReady(function (sites) {
         const ids = lastPicks.map((s) => s.id);
         if (mods.action === "save") return say(`Saved ${ids.length} site${ids.length > 1 ? "s" : ""} — they'll show up under the Saved filter.`, lastPicks, { save: ids, chips: [{ label: "what did I save", q: "what did I save" }] });
         if (mods.action === "unsave") return say(`Removed ${ids.length} site${ids.length > 1 ? "s" : ""} from Saved.`, lastPicks, { unsave: ids });
+        if (mods.action === "visit") return say(`Opening ${ids.length} site${ids.length > 1 ? "s" : ""} in new tabs…`, lastPicks, { visit: ids });
+        if (mods.action === "copy") return say(`Copying ${ids.length} link${ids.length > 1 ? "s" : ""} — check your clipboard.`, lastPicks, { copy: ids });
         return say(`Researching ${ids.length} sites…`, lastPicks, { research: true, autoResearch: true });
       }
       const site = resolvePick(mods.target);
@@ -486,6 +625,8 @@ whenSitesReady(function (sites) {
         return say(`Removed “${site.title}” from Saved.`, [site], { unsave: [site.id] });
       }
       if (mods.action === "research") return say(`Researching “${site.title}” — fetching its live description…`, [site], { research: true, autoResearch: true });
+      if (mods.action === "visit") return say(`Opening “${site.title}” in a new tab…`, [site], { visit: [site.id] });
+      if (mods.action === "copy") return say(`Copying “${site.title}”'s link — check your clipboard.`, [site], { copy: [site.id] });
       return say(`Opening “${site.title}”…`, [site], { detail: site.id });
     }
 
@@ -502,6 +643,7 @@ whenSitesReady(function (sites) {
         lastOffset = 2;
         return say(`Comparing ${a.title} and ${b.title} — the essentials side by side:`, [a, b], {
           compare: { a, b },
+          comparePage: { a: a.id, b: b.id },
           autoResearch: true,
           research: true,
           chips: [{ label: `alternatives to ${a.title}`, q: `alternatives to ${a.title}` }, { label: "surprise me", q: "surprise me" }],
@@ -633,7 +775,7 @@ whenSitesReady(function (sites) {
     lastResults = mine;
     lastOffset = lastPicks.length;
     return say(`You've saved ${mine.length} site${mine.length > 1 ? "s" : ""} so far:`, lastPicks, {
-      chips: [{ label: "clear saved", q: "clear saved" }, { label: "/stats", q: "/stats" }],
+      chips: [{ label: "clear saved", q: "clear saved" }, { label: "export my saved", q: "export my saved" }, { label: "/stats", q: "/stats" }],
       meta: `${mine.length} saved`,
     });
   }
@@ -827,6 +969,10 @@ whenSitesReady(function (sites) {
       if (Array.isArray(res.save) && window.saveSiteFromChat) res.save.forEach((id) => window.saveSiteFromChat(id));
       if (Array.isArray(res.unsave) && window.unsaveSiteFromChat) res.unsave.forEach((id) => window.unsaveSiteFromChat(id));
       if (res.clearSaved && window.clearSavedFromChat) window.clearSavedFromChat();
+      if (Array.isArray(res.visit) && window.visitSiteFromChat) res.visit.forEach((id) => window.visitSiteFromChat(id));
+      if (Array.isArray(res.copy) && window.copySiteFromChat) res.copy.forEach((id) => window.copySiteFromChat(id));
+      if (res.export && window.exportSavedFromChat) window.exportSavedFromChat();
+      if (res.filter && window.applyCategoryFromChat) window.applyCategoryFromChat(res.filter);
 
       const m = msgEl("bot", "");
       log.appendChild(m);
@@ -842,6 +988,12 @@ whenSitesReady(function (sites) {
         m.appendChild(n);
       }
       if (res.compare) m.insertAdjacentHTML("beforeend", compareHtml(res.compare));
+      if (res.comparePage) {
+        m.insertAdjacentHTML(
+          "beforeend",
+          `<a class="chat-compare-link" href="compare.html?a=${encodeURIComponent(res.comparePage.a)}&amp;b=${encodeURIComponent(res.comparePage.b)}" target="_blank" rel="noopener">Open full comparison page →</a>`,
+        );
+      }
       if (res.sites.length) m.insertAdjacentHTML("beforeend", res.sites.map((s, i) => siteCard(s, i * 70, i + 1)).join(""));
       if (res.meta) {
         const meta = document.createElement("div");

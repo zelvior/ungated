@@ -313,3 +313,120 @@ test("chat assistant opens, answers, links back to the detail modal, and wires t
 
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
 });
+
+// ---------------------------------------------------------------------------
+// v4 features: deep links, random, copy-link, chat grid filter, SEO injection,
+// and the standalone compare page
+// ---------------------------------------------------------------------------
+
+test("deep link #tool-… opens that entry on boot and Copy link shares it", async () => {
+  const { window, errors } = await bootPage("index.html", { url: "https://freelyungated.vercel.app/#tool-tool-0" });
+  const doc = window.document;
+  await new Promise((r) => setTimeout(r, 80)); // deep link opens on setTimeout(0)
+  assert.equal(doc.querySelector("#detail-modal").hidden, false, "deep link did not open the modal");
+  assert.equal(doc.querySelector("#detail-title").textContent, "Tool 0");
+  assert.equal(window.location.hash, "#tool-tool-0", "hash should mirror the open entry");
+
+  doc.querySelector("#detail-copy").click();
+  await new Promise((r) => setTimeout(r, 60));
+  const toast = doc.querySelector("#toasts").textContent;
+  assert.ok(/Link copied|Copy failed/.test(toast), `copy-link toast missing: ${toast}`);
+  assert.ok(toast.includes("#tool-tool-0"), `toast should carry the shareable hash: ${toast}`);
+
+  doc.querySelector("#detail-close").click();
+  assert.equal(doc.querySelector("#detail-modal").hidden, true);
+  assert.ok(!window.location.hash.startsWith("#tool-"), "closing should clear the deep-link hash");
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("random button opens a random catalog entry", async () => {
+  const { window, errors } = await bootPage("index.html");
+  const doc = window.document;
+  const btn = doc.querySelector("#random-btn");
+  assert.ok(btn, "random button missing");
+  btn.click();
+  await new Promise((r) => setTimeout(r, 60));
+  assert.equal(doc.querySelector("#detail-modal").hidden, false, "random did not open a detail");
+  assert.match(doc.querySelector("#detail-title").textContent, /^Tool \d+$/);
+  assert.ok(window.location.hash.startsWith("#tool-"), "random entry should get a shareable hash");
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("chat 'filter grid to …' actually filters the catalog grid", async () => {
+  const { window, errors } = await bootPage("index.html");
+  const doc = window.document;
+  window.toggleUngatedChat();
+  doc.querySelector("#chat-input").value = "filter grid to Design";
+  doc.querySelector("#chat-send").click();
+
+  const deadline = Date.now() + 4000;
+  while (Date.now() < deadline) {
+    await new Promise((r) => setTimeout(r, 40));
+    const active = doc.querySelector("#pills .pill.active");
+    if (active && active.dataset.cat === "Design") break;
+  }
+  const active = doc.querySelector("#pills .pill.active");
+  assert.equal(active && active.dataset.cat, "Design", "grid filter never switched to Design");
+  const rows = [...doc.querySelectorAll(".app-row")];
+  assert.ok(rows.length > 0, "filtered grid should still render rows");
+  assert.ok(doc.querySelector("#toasts").textContent.includes("Filtered the catalog to Design"));
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("app injects ItemList JSON-LD of top-starred entries", async () => {
+  const { window, errors } = await bootPage("index.html");
+  const deadline = Date.now() + 3000;
+  let ld = null;
+  while (Date.now() < deadline) {
+    ld = window.document.querySelector('script[data-seo="itemlist"]');
+    if (ld) break;
+    await new Promise((r) => setTimeout(r, 50));
+  }
+  assert.ok(ld, "ItemList JSON-LD was not injected");
+  const data = JSON.parse(ld.textContent);
+  assert.equal(data["@type"], "ItemList");
+  assert.equal(data.itemListElement.length, 30);
+  assert.ok(data.itemListElement[0].url.startsWith("http"));
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("compare.html renders a matchup and keeps the URL shareable", async () => {
+  const { JSDOM, VirtualConsole } = require("jsdom");
+  const { read } = require("./helpers.js");
+  const errors = [];
+  const vc = new VirtualConsole();
+  vc.on("jsdomError", (e) => errors.push(String(e && e.message ? e : e)));
+  vc.on("error", (...a) => errors.push(a.map(String).join(" ")));
+  const dom = new JSDOM(read("compare.html"), {
+    url: "https://freelyungated.vercel.app/compare?a=tool-0&b=tool-1",
+    runScripts: "outside-only",
+    virtualConsole: vc,
+  });
+  const { window } = dom;
+  window.fetch = () => Promise.reject(new Error("offline in tests"));
+  window.SITES = fixtureSites(); // load-data would do this in the browser
+  window.eval(read("compare.js"));
+  await new Promise((r) => setTimeout(r, 60));
+
+  const doc = window.document;
+  assert.equal(doc.querySelector("#cmp-a .detail-title").textContent, "Tool 0");
+  assert.equal(doc.querySelector("#cmp-b .detail-title").textContent, "Tool 1");
+  assert.ok(doc.querySelectorAll("#cmp-table tbody tr").length >= 6, "diff table should compare ≥6 attributes");
+  assert.equal(doc.querySelectorAll("#cmp-pick-a option").length, 60, "picker should list the whole catalog");
+
+  // swap flips both sides and the URL
+  doc.querySelector("#cmp-swap").click();
+  await new Promise((r) => setTimeout(r, 40));
+  assert.equal(doc.querySelector("#cmp-a .detail-title").textContent, "Tool 1");
+  assert.equal(doc.querySelector("#cmp-b .detail-title").textContent, "Tool 0");
+  assert.ok(window.location.search.includes("a=tool-1"), `URL should track the swap: ${window.location.search}`);
+
+  // picking from the select rewrites the param
+  const sel = doc.querySelector("#cmp-pick-a");
+  sel.value = "tool-5";
+  sel.dispatchEvent(new window.Event("change"));
+  await new Promise((r) => setTimeout(r, 40));
+  assert.ok(window.location.search.includes("a=tool-5"), `URL should track the picker: ${window.location.search}`);
+  assert.equal(doc.querySelector("#cmp-a .detail-title").textContent, "Tool 5");
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});

@@ -238,3 +238,95 @@ test("free-tier refinement ranks only Free entries on top", () => {
   assert.ok(res.sites.length > 0);
   assert.equal(res.sites[0].price, "Free", "a free query must lead with Free entries");
 });
+
+// ---------------------------------------------------------------------------
+// v4: the chatbot PERFORMS actions — visit, copy, export, filter, plus the
+// briefing, trending, counts, facts, and coin-flip tools
+// ---------------------------------------------------------------------------
+
+test("visit and copy actions target the last result picks", () => {
+  const first = api.answer("hosting");
+  assert.ok(first.sites.length >= 1);
+  const visit = api.answer("visit 1");
+  assert.deepEqual(visit.visit, [first.sites[0].id], "visit 1 should target the first pick");
+  const copy = api.answer("copy 2");
+  if (first.sites[1]) assert.deepEqual(copy.copy, [first.sites[1].id]);
+  const visitAll = api.answer("visit all");
+  assert.equal(visitAll.visit.length, first.sites.length, "visit all should cover every pick");
+});
+
+test("export my saved requests a JSON download (and guards empties)", () => {
+  global.window.SavedSet = new Set(["repogit"]);
+  const res = api.answer("export my saved");
+  assert.equal(res.export, true);
+  assert.ok(/1 bookmark/.test(res.text));
+  global.window.SavedSet = new Set();
+  const empty = api.answer("export my saved");
+  assert.notEqual(empty.export, true);
+  assert.ok(/nothing to export|haven't/i.test(empty.text), `expected graceful empty message, got: ${empty.text}`);
+});
+
+test("trending returns a star-sorted page", () => {
+  const res = api.answer("trending");
+  assert.ok(res.sites.length > 0, "trending should return picks");
+  assert.ok(res.meta && res.meta.includes("★"), `meta should mention star sort: ${res.meta}`);
+  for (let i = 1; i < res.sites.length; i++) {
+    assert.ok((res.sites[i - 1].stars || 0) >= (res.sites[i].stars || 0), "trending must be star-descending");
+  }
+});
+
+test("filter grid to <category> resolves real categories only", () => {
+  const res = api.answer("filter grid to Cloud & Hosting");
+  assert.equal(res.filter, "Cloud & Hosting");
+  const fuzzy = api.answer("filter grid to github repos");
+  assert.equal(fuzzy.filter, "GitHub Repos", "category match should be case-insensitive");
+  const bad = api.answer("filter grid to Bananas");
+  assert.notEqual(bad.filter, "Bananas");
+  assert.ok(/I know/i.test(bad.text), "unknown category should list real ones");
+});
+
+test("category counts answer 'how many tools in X'", () => {
+  const res = api.answer("how many tools in Cloud & Hosting");
+  const expected = FIXTURE.filter((s) => s.category === "Cloud & Hosting").length;
+  assert.ok(res.text.includes(String(expected)), `count text should include ${expected}: ${res.text}`);
+  assert.ok(res.text.includes("Cloud & Hosting"));
+  assert.ok(!res.filter, "a count must not filter the grid");
+  // global phrasing still falls through to catalog stats
+  const global = api.answer("how many tools are there");
+  assert.ok(global.text.includes(String(FIXTURE.length)));
+});
+
+test("'what is X' returns structured facts with follow-up chips", () => {
+  const res = api.answer("what is RepoGit");
+  assert.ok(res.text.includes("RepoGit"));
+  assert.ok(res.text.includes("GitHub Repos"));
+  assert.ok(res.text.includes("https://github.com/example/repogit"));
+  assert.equal(res.sites.length, 1);
+  const labels = (res.chips || []).map((c) => c.label);
+  assert.ok(labels.includes("open it"), `chips missing "open it": ${labels.join(", ")}`);
+  assert.ok(labels.some((l) => /save|unsave/.test(l)), "facts chips should offer bookmarking");
+  // follow-up action works against the facts context
+  const saved = api.answer("save it");
+  assert.deepEqual(saved.save, ["repogit"]);
+});
+
+test("'brief me' produces a digest with live totals", () => {
+  const res = api.answer("brief me");
+  assert.ok(/briefing/i.test(res.text));
+  assert.ok(res.text.includes(String(FIXTURE.length)), "briefing should include the catalog total");
+  assert.ok(/starred/i.test(res.text), "briefing should surface most-starred picks");
+  assert.ok((res.chips || []).some((c) => c.q === "export my saved"));
+});
+
+test("flip a coin answers without touching the catalog", () => {
+  const res = api.answer("flip a coin");
+  assert.ok(/Heads|Tails/.test(res.text), `expected a flip result: ${res.text}`);
+  assert.equal(res.sites.length, 0);
+});
+
+test("X vs Y also offers a shareable comparison page", () => {
+  const res = api.answer("RepoGit vs PaidHost");
+  assert.ok(res.comparePage, "comparePage payload missing");
+  assert.equal(res.comparePage.a, "repogit");
+  assert.equal(res.comparePage.b, "paidhost");
+});

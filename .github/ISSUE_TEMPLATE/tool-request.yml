@@ -1,0 +1,44 @@
+name: Tool request
+description: Suggest a tool that should be added to the catalog
+title: "[tool] "
+labels: [enhancement]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Tool URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: price
+    attributes:
+      label: Pricing
+      options:
+        - Free
+        - Freemium
+        - Paid
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong in Ungated?
+      description: What does it un-gate? Free tier, no sign-up, generous limits, etc.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: It's not already in the catalog (checked the search)
+          required: true
+        - label: I searched existing issues for duplicates
+          required: true

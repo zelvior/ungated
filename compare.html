@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Compare Tools Side by Side — Ungated</title>
+  <meta name="description" content="Compare any two tools from the Ungated catalog side by side: category, price, stars, tags, and description. Shareable URLs — send anyone a direct comparison." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#faf9f5" />
+  <link rel="canonical" href="https://freelyungated.vercel.app/compare" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ungated" />
+  <meta property="og:title" content="Compare Tools Side by Side" />
+  <meta property="og:description" content="Any two tools from the catalog, side by side — price, stars, tags, and more. Shareable." />
+  <meta property="og:url" content="https://freelyungated.vercel.app/compare" />
+  <meta property="og:image" content="https://freelyungated.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Compare Tools Side by Side" />
+  <meta name="twitter:description" content="Any two tools from the catalog, side by side — price, stars, tags, and more." />
+  <meta name="twitter:image" content="https://freelyungated.vercel.app/og-image.png" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23faf9f5'/%3E%3Ctext%20x='32'%20y='46'%20font-family='Arial,sans-serif'%20font-size='38'%20font-weight='900'%20fill='%23cc785c'%20text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" />
+  <link rel="stylesheet" href="style.css?v=5" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">ungated<span class="brand-dot">.</span></a>
+    <div class="nav-right">
+      <a class="nav-link" href="index.html">Catalog</a>
+      <a class="nav-link" href="search.html">Search</a>
+      <a class="nav-link" href="api.html">API</a>
+      <a class="nav-link" href="about.html">About</a>
+    </div>
+  </header>
+
+  <main class="cmp-main">
+    <h1 class="cmp-title">Compare<span class="brand-dot">.</span></h1>
+    <p class="cmp-sub">Two tools, side by side. This URL is shareable — anyone who opens it sees the same matchup.</p>
+
+    <div class="cmp-pickers">
+      <select id="cmp-pick-a" class="cmp-select" aria-label="First tool"></select>
+      <button id="cmp-swap" class="btn btn-ghost" type="button" title="Swap sides">&#8644; Swap</button>
+      <select id="cmp-pick-b" class="cmp-select" aria-label="Second tool"></select>
+      <button id="cmp-copy" class="btn btn-ghost" type="button">Copy share link</button>
+    </div>
+
+    <p id="cmp-error" class="cmp-error" hidden></p>
+
+    <div class="cmp-grid">
+      <section id="cmp-a" class="cmp-card" aria-label="First tool"></section>
+      <section id="cmp-b" class="cmp-card" aria-label="Second tool"></section>
+    </div>
+
+    <div class="cmp-table-wrap">
+      <table id="cmp-table" class="cmp-table"></table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand">ungated<span class="brand-dot">.</span></span>
+        <p class="footer-tag">Stop gatekeeping. Open source — no sign-up, no paywall.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-group">
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="index.html">Catalog</a></li>
+            <li><a class="footer-link" href="search.html">Search</a></li>
+            <li><a class="footer-link" href="api.html">API</a></li>
+            <li><a class="footer-link" href="about.html">About &amp; Links</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="load-data.js?v=6"></script>
+  <script src="compare.js?v=1"></script>
+</body>
+</html>

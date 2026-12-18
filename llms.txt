@@ -1,0 +1,30 @@
+# Ungated
+
+> Ungated is a free, open-source, fully static directory of 5,054 gatekept and hidden tools — free tiers, AI platforms, dev tools, APIs, design assets, GitHub repos, and agentic skills. No sign-up, no paywall, no backend, no tracking.
+
+Machine-readable catalog: [tools.json](https://freelyungated.vercel.app/api/tools.json) (all 5,054 entries) · [categories.json](https://freelyungated.vercel.app/api/categories.json) · [API docs](https://freelyungated.vercel.app/api)
+
+## Pages
+
+- [Home](https://freelyungated.vercel.app/): searchable catalog with category/price filters and a local chat assistant
+- [Search](https://freelyungated.vercel.app/search): standalone search (accepts ?q=)
+- [Compare](https://freelyungated.vercel.app/compare): side-by-side comparison of any two tools, shareable URLs
+- [API reference](https://freelyungated.vercel.app/api): public JSON API for the whole catalog
+- [About](https://freelyungated.vercel.app/about): project background and links
+- [Chat assistant](https://freelyungated.vercel.app/): answers "X vs Y", "alternatives to Figma", "save 2", typo-tolerant search — runs entirely in the browser
+
+## Categories
+
+- [APIs](https://freelyungated.vercel.app/api/tools/category/apis.json): 2,409 tools
+- [GitHub Repos](https://freelyungated.vercel.app/api/tools/category/github-repos.json): 818 tools
+- [Freebies](https://freelyungated.vercel.app/api/tools/category/freebies.json): 398 tools
+- [Agentic Skills](https://freelyungated.vercel.app/api/tools/category/agentic-skills.json): 341 tools
+- [Productivity](https://freelyungated.vercel.app/api/tools/category/productivity.json): 333 tools
+- [Developer Tools](https://freelyungated.vercel.app/api/tools/category/developer-tools.json): 302 tools
+- [Cloud & Hosting](https://freelyungated.vercel.app/api/tools/category/cloud-and-hosting.json): 249 tools
+- [AI Tools](https://freelyungated.vercel.app/api/tools/category/ai-tools.json): 187 tools
+- [Design](https://freelyungated.vercel.app/api/tools/category/design.json): 17 tools
+
+## Optional
+
+- [llms-full.txt](https://freelyungated.vercel.app/llms-full.txt): top 150 entries with descriptions
