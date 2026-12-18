@@ -1,6 +1,6 @@
 /*
  * UNGATED — static database
- * Complete free-for.dev catalog (1,400+ free-tier services) plus key
+ * Complete free-for.dev catalog (5,000+ free-tier services) plus key
  * it-tools.tech utilities, curated from their open-source repositories.
  *   - `id` is the unique IndexedDB bookmark key
  *   - `category` = topic (drives filter pills); `price` = Free | Freemium | Paid (drives price pills)
@@ -56176,7 +56176,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "impeccable",
+  "id": "impeccable-2",
   "title": "Impeccable",
   "url": "https://agenticskills.io/skills/impeccable",
   "category": "Agentic Skills",
@@ -56212,7 +56212,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "ui-ux-pro-max",
+  "id": "ui-ux-pro-max-2",
   "title": "UI/UX Pro Max",
   "url": "https://agenticskills.io/skills/ui-ux-pro-max",
   "category": "Agentic Skills",
@@ -56380,7 +56380,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "graphify",
+  "id": "graphify-2",
   "title": "Graphify",
   "url": "https://agenticskills.io/skills/graphify",
   "category": "Agentic Skills",
@@ -56440,7 +56440,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "ponytail",
+  "id": "ponytail-2",
   "title": "Ponytail",
   "url": "https://agenticskills.io/skills/ponytail",
   "category": "Agentic Skills",
@@ -56560,7 +56560,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "rea",
+  "id": "rea-2",
   "title": "REA",
   "url": "https://agenticskills.io/skills/rea",
   "category": "Agentic Skills",
@@ -56620,7 +56620,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "web-design-engineer",
+  "id": "web-design-engineer-2",
   "title": "Web Design Engineer",
   "url": "https://agenticskills.io/skills/web-design-engineer",
   "category": "Agentic Skills",
@@ -57628,7 +57628,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "marketing-ideas",
+  "id": "marketing-ideas-2",
   "title": "Marketing Ideas",
   "url": "https://agenticskills.io/skills/marketing-ideas",
   "category": "Agentic Skills",
@@ -57976,7 +57976,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "linear",
+  "id": "linear-2",
   "title": "Linear",
   "url": "https://agenticskills.io/skills/linear",
   "category": "Agentic Skills",
@@ -58432,7 +58432,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-core-skills",
+  "id": "net-core-skills",
   "title": ".NET Core Skills",
   "url": "https://agenticskills.io/skills/dotnet",
   "category": "Agentic Skills",
@@ -58444,7 +58444,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-ai",
+  "id": "net-ai",
   "title": ".NET AI",
   "url": "https://agenticskills.io/skills/dotnet-ai",
   "category": "Agentic Skills",
@@ -58468,7 +58468,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-data",
+  "id": "net-data",
   "title": ".NET Data",
   "url": "https://agenticskills.io/skills/dotnet-data",
   "category": "Agentic Skills",
@@ -58480,7 +58480,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-diagnostics",
+  "id": "net-diagnostics",
   "title": ".NET Diagnostics",
   "url": "https://agenticskills.io/skills/dotnet-diag",
   "category": "Agentic Skills",
@@ -58492,7 +58492,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-maui",
+  "id": "net-maui",
   "title": ".NET MAUI",
   "url": "https://agenticskills.io/skills/dotnet-maui",
   "category": "Agentic Skills",
@@ -58504,7 +58504,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-msbuild",
+  "id": "net-msbuild",
   "title": ".NET MSBuild",
   "url": "https://agenticskills.io/skills/dotnet-msbuild",
   "category": "Agentic Skills",
@@ -58516,7 +58516,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-nuget",
+  "id": "net-nuget",
   "title": ".NET NuGet",
   "url": "https://agenticskills.io/skills/dotnet-nuget",
   "category": "Agentic Skills",
@@ -58528,7 +58528,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-template-engine",
+  "id": "net-template-engine",
   "title": ".NET Template Engine",
   "url": "https://agenticskills.io/skills/dotnet-template-engine",
   "category": "Agentic Skills",
@@ -58540,7 +58540,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-test",
+  "id": "net-test",
   "title": ".NET Test",
   "url": "https://agenticskills.io/skills/dotnet-test",
   "category": "Agentic Skills",
@@ -58552,7 +58552,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "-net-upgrade",
+  "id": "net-upgrade",
   "title": ".NET Upgrade",
   "url": "https://agenticskills.io/skills/dotnet-upgrade",
   "category": "Agentic Skills",
@@ -58576,7 +58576,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "find-skills",
+  "id": "find-skills-2",
   "title": "Find Skills",
   "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
   "category": "Agentic Skills",
@@ -58648,7 +58648,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "react-best-practices",
+  "id": "react-best-practices-2",
   "title": "React Best Practices",
   "url": "https://www.skills.sh/anthropics/skills/frontend-design",
   "category": "Agentic Skills",
@@ -58660,7 +58660,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "web-design-guidelines",
+  "id": "web-design-guidelines-2",
   "title": "Web Design Guidelines",
   "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
   "category": "Agentic Skills",
@@ -58672,7 +58672,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "remotion-best-practices",
+  "id": "remotion-best-practices-2",
   "title": "Remotion Best Practices",
   "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
   "category": "Agentic Skills",
@@ -58696,7 +58696,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "impeccable",
+  "id": "impeccable-3",
   "title": "Impeccable",
   "url": "https://www.skills.sh/pbakaus/impeccable/impeccable",
   "category": "Agentic Skills",
@@ -58720,7 +58720,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "graphify",
+  "id": "graphify-3",
   "title": "Graphify",
   "url": "https://www.skills.sh/howell5/willhong-skills/graphify",
   "category": "Agentic Skills",
@@ -58732,7 +58732,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "ponytail",
+  "id": "ponytail-3",
   "title": "Ponytail",
   "url": "https://www.skills.sh/skills/ponytail",
   "category": "Agentic Skills",
@@ -58840,7 +58840,7 @@ var SITES = [
   "price": "Free"
  },
  {
-  "id": "mcp-server-skills",
+  "id": "mcp-server-skills-2",
   "title": "MCP Server Skills",
   "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=mcp-server-skills",
   "category": "Agentic Skills",

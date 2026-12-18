@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  test:
+    name: Data integrity + site checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # Only devDependency is jsdom (page boot smoke tests); the site itself has zero deps
+      - run: npm ci
+      # Data integrity, API sync, links, placeholders, chat logic, page boot smoke tests
+      - run: npm test

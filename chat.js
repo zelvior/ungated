@@ -9,10 +9,17 @@
  *   http/https-only URL validation.
  */
 
-// Wait for SITES to be loaded from load-data.js
+// Wait for SITES to be loaded from load-data.js. Returns a promise so init
+// failures land in the .catch below instead of vanishing silently.
 function whenSitesReady(cb) {
-  if (typeof SITES !== "undefined" && Array.isArray(SITES)) cb(SITES);
-  else if (window.onSitesLoaded) window.onSitesLoaded.push(cb);
+  if (typeof SITES !== "undefined" && Array.isArray(SITES)) return Promise.resolve(cb(SITES));
+  return new Promise((resolve, reject) => {
+    (window.onSitesLoaded = window.onSitesLoaded || []).push((sites) =>
+      Promise.resolve()
+        .then(() => cb(sites))
+        .then(resolve, reject)
+    );
+  });
 }
 
 whenSitesReady(function (sites) {
@@ -143,7 +150,9 @@ whenSitesReady(function (sites) {
   function scoreSite(site, words, intents, freeWanted) {
     let sc = 0;
     const t = norm(site.title);
-    const hay = norm(site._hay || "");
+    // _hay is precomputed by app.js's buildIndex; fall back to composing it here
+    // so the assistant still ranks correctly if chat.js runs first.
+    const hay = norm(site._hay || `${site.title} ${site.category} ${site.description} ${(site.tags || []).join(" ")}`);
     for (const w of words) {
       if (t.includes(w)) sc += 6;
       else if (hay.includes(w)) sc += 2;
@@ -184,7 +193,7 @@ whenSitesReady(function (sites) {
     const saved = savedSet();
 
     if (/^(hi|hello|hey|yo|sup)\b/.test(nq)) {
-      return say("Hi! Tell me what you're after — “hosting without credit card”, “free AI image generator”, “fonts I can use commercially”, “X vs Y”, or “what did I save”. If I'm not sure, type it in the search bar to scan all 1,437 titles, descriptions and tags.");
+      return say(`Hi! Tell me what you're after — “hosting without credit card”, “free AI image generator”, “fonts I can use commercially”, “X vs Y”, or “what did I save”. If I'm not sure, type it in the search bar to scan all ${SITES.length.toLocaleString()} titles, descriptions and tags.`);
     }
     if (/\b(thank|thanks|ty)\b/.test(nq)) {
       return say("You're welcome! “Details” opens a site's full card, “Research live details” fetches its real description from the web, and the bookmark icon saves anything for later.");
@@ -201,7 +210,8 @@ whenSitesReady(function (sites) {
       const a = find(mods.vs[0]);
       const b = find(mods.vs[1]);
       if (a && b) return say(`Comparing ${a.title} and ${b.title} — here's both with live details:`, [a, b], { autoResearch: true });
-      return say(`I couldn't match “${esc(mods.vs[0])}” and “${esc(mods.vs[1])}” to sites in the catalog. Name them like they appear on their cards, e.g. “GitHub vs GitLab”.`, []);
+      // note: say() text is HTML-escaped once at render time — don't double-escape here
+      return say(`I couldn't match “${mods.vs[0]}” and “${mods.vs[1]}” to sites in the catalog. Name them like they appear on their cards, e.g. “GitHub vs GitLab”.`, []);
     }
 
     const words = tokenize(q);
@@ -231,7 +241,7 @@ whenSitesReady(function (sites) {
       return say(
         mods.more
           ? "That's everything I have for that."
-          : `No strong matches for “${esc(q)}”. Try looser words, name a category directly (${tagList}…), or ask me to “research” a specific site.`,
+          : `No strong matches for “${q}”. Try looser words, name a category directly (${tagList}…), or ask me to “research” a specific site.`,
         [],
       );
     }
@@ -400,4 +410,4 @@ whenSitesReady(function (sites) {
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
-});
+}).catch((e) => console.error("[Ungated] chat init failed:", e));

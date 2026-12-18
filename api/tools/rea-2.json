@@ -1,0 +1,12 @@
+{
+  "id": "rea-2",
+  "title": "REA",
+  "url": "https://agenticskills.io/skills/rea",
+  "category": "Agentic Skills",
+  "description": "Reverse engineers shipped software with an agent: native binaries, Electron and JavaScript apps, packaged Python.",
+  "tags": [
+    "agentic-skills",
+    "reverse-engineering"
+  ],
+  "price": "Free"
+}

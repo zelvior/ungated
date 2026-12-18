@@ -1,0 +1,12 @@
+{
+  "id": "ponytail-2",
+  "title": "Ponytail",
+  "url": "https://agenticskills.io/skills/ponytail",
+  "category": "Agentic Skills",
+  "description": "Makes your agent write the smallest change that fully solves the task: reuse what the codebase, platform or standard provides.",
+  "tags": [
+    "agentic-skills",
+    "coding"
+  ],
+  "price": "Free"
+}

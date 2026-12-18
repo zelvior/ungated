@@ -17,9 +17,18 @@ const $ = (sel) => document.querySelector(sel);
 
 // load-data.js loads SITES asynchronously from multiple source files.
 // Uses window.onSitesLoaded so multiple consumers can register callbacks.
+// Returns a promise in both paths — the boot code ends in `.catch(...)`, and
+// a bare `undefined` return made THAT line throw whenever SITES was already
+// defined (and swallowed async boot errors otherwise).
 function whenSitesReady(cb) {
-  if (typeof SITES !== "undefined" && Array.isArray(SITES)) cb(SITES);
-  else if (window.onSitesLoaded) window.onSitesLoaded.push(cb);
+  if (typeof SITES !== "undefined" && Array.isArray(SITES)) return Promise.resolve(cb(SITES));
+  return new Promise((resolve, reject) => {
+    (window.onSitesLoaded = window.onSitesLoaded || []).push((sites) =>
+      Promise.resolve()
+        .then(() => cb(sites))
+        .then(resolve, reject)
+    );
+  });
 }
 
 // Pre-compute: O(1) site lookup + lowercase search haystack (built once, not per keystroke)
@@ -202,9 +211,12 @@ function render() {
   visible = computeVisible();
   rowDepth = 1;
   const doRender = () => {
-    const { html } = storeMarkup(visible, rowDepth);
+    const { html, shownTotal } = storeMarkup(visible, rowDepth);
     grid.innerHTML = html;
-    $("#empty").hidden = visible.length > 0;
+    const empty = $("#empty");
+    if (empty) empty.hidden = visible.length > 0;
+    // Show "Load more…" whenever sections still have rows beyond the current depth
+    if (loadMoreBtn) loadMoreBtn.hidden = shownTotal >= visible.length;
     markScrollable();
     if (typeof wireDrag === "function") wireDrag();
     // Horizontal lazy-load: each row appends its own next batch when scrolled near the end.
@@ -240,6 +252,7 @@ function loadMore() {
   rowDepth++;
   const { html, shownTotal } = storeMarkup(visible, rowDepth);
   grid.innerHTML = html;
+  if (loadMoreBtn) loadMoreBtn.hidden = shownTotal >= visible.length;
   markScrollable();
   if (typeof wireDrag === "function") wireDrag();
   // Re-bind horizontal lazy-load listeners for the new depth
@@ -264,7 +277,7 @@ function loadMore() {
       wrap.classList.toggle("at-end", atEnd);
     }, { passive: true });
   });
-  loadMoreBtn.hidden = shownTotal >= visible.length;
+  if (loadMoreBtn) loadMoreBtn.hidden = shownTotal >= visible.length;
 }
 
 // ---------- category pills (computed after SITES loads) ----------
@@ -307,10 +320,13 @@ function buildPricePills() {
     .join("");
 }
 
-// Sync both pills and sidebar to current category
+// Sync both pills and sidebar to current category.
+// Guarded: search.html has no sidebar/toggle — only index.html does.
 function syncCategoryUI() {
   const on = state.category === "Saved";
-  $("#saved-toggle").setAttribute("aria-pressed", on);
+  const toggle = $("#saved-toggle");
+  if (toggle) toggle.setAttribute("aria-pressed", on);
+  if (!pillsEl) return;
   pillsEl.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p.dataset.cat === state.category));
   // Refresh "Saved" pill count
   const savedPill = pillsEl.querySelector('[data-cat="Saved"] .pill-count');
@@ -321,10 +337,24 @@ function syncCategoryUI() {
 whenSitesReady(async () => {
   console.log("[Ungated] boot: SITES=", typeof SITES, SITES?.length);
   grid = $("#grid");
+  if (!grid) return;
   loadMoreBtn = $("#load-more");
-  pillsEl = $("#pills");
-  pricePillsEl = $("#price-pills");
+  pillsEl = $("#pills"); // index.html only
+  pricePillsEl = $("#price-pills"); // index.html only
   toastsEl = $("#toasts");
+
+  // Catalog failed to load entirely (all data files 404/offline): show a real
+  // error instead of an eternal skeleton.
+  if (!Array.isArray(SITES) || SITES.length === 0) {
+    grid.innerHTML = "";
+    const empty = $("#empty");
+    if (empty) {
+      empty.textContent = "Couldn't load the catalog — check your connection and reload the page.";
+      empty.hidden = false;
+    }
+    return;
+  }
+
   // Pre-render shimmer placeholders so the grid isn't blank while IndexedDB resolves
   grid.innerHTML = skelRow().repeat(3);
 
@@ -332,55 +362,69 @@ whenSitesReady(async () => {
   const q = new URLSearchParams(location.search).get("q");
   if (q) {
     state.query = q;
-    $("#search").value = q;
+    const searchInput = $("#search");
+    if (searchInput) searchInput.value = q;
   }
   computeCounts();
   buildIndex();
-  buildPills();
-  buildPricePills();
-  console.log("[Ungated] pills built");
+
+  // Load bookmarks BEFORE building pills so the "Saved" count is correct on first paint
   const bookmarks = await BookmarkDB.getAll();
   console.log("[Ungated] bookmarks loaded:", bookmarks.length);
   state.saved = new Set(bookmarks.map((b) => b.id));
   window.SavedSet = state.saved; // exposed for chat.js result cards
-  $("#saved-count").textContent = state.saved.size;
+  setSavedCount();
+  if (pillsEl) buildPills();
+  if (pricePillsEl) buildPricePills();
   render();
 
-  // Sidebar toggle (mobile/desktop collapse)
+  // Sidebar toggle (mobile/desktop collapse) — index.html only
   const sidebarToggle = $("#sidebar-toggle");
   const sidebarBody = $("#sidebar-body");
-  // Mobile starts collapsed: sync the toggle's aria state to the hidden body
-  if (matchMedia("(max-width: 1023px)").matches) sidebarToggle.setAttribute("aria-expanded", "false");
-  sidebarToggle.addEventListener("click", () => {
-    const open = sidebarToggle.getAttribute("aria-expanded") === "false";
-    sidebarToggle.setAttribute("aria-expanded", open);
-    sidebarBody.setAttribute("aria-hidden", !open);
-    sidebarBody.classList.toggle("collapsed", !open);
-  });
+  if (sidebarToggle && sidebarBody) {
+    // Mobile starts collapsed: sync the toggle's aria state to the hidden body
+    if (matchMedia("(max-width: 1023px)").matches) sidebarToggle.setAttribute("aria-expanded", "false");
+    sidebarToggle.addEventListener("click", () => {
+      const open = sidebarToggle.getAttribute("aria-expanded") === "false";
+      sidebarToggle.setAttribute("aria-expanded", open);
+      sidebarBody.setAttribute("aria-hidden", !open);
+      sidebarBody.classList.toggle("collapsed", !open);
+    });
+  }
 
   // Pills are now in sidebar — single click handler for both desktop and mobile
-  pillsEl.addEventListener("click", (e) => {
-    const pill = e.target.closest(".pill");
-    if (!pill) return;
-    state.category = pill.dataset.cat;
-    pillsEl.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p === pill));
-    syncCategoryUI();
-    render();
-    // Mobile: collapse the filter sidebar so the results are visible
-    if (matchMedia("(max-width: 1023px)").matches) {
-      sidebarToggle.setAttribute("aria-expanded", "false");
-      sidebarBody.setAttribute("aria-hidden", "true");
-      sidebarBody.classList.add("collapsed");
-    }
-  });
+  if (pillsEl) {
+    pillsEl.addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      state.category = pill.dataset.cat;
+      pillsEl.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p === pill));
+      syncCategoryUI();
+      render();
+      // Mobile: collapse the filter sidebar so the results are visible
+      if (sidebarToggle && sidebarBody && matchMedia("(max-width: 1023px)").matches) {
+        sidebarToggle.setAttribute("aria-expanded", "false");
+        sidebarBody.setAttribute("aria-hidden", "true");
+        sidebarBody.classList.add("collapsed");
+      }
+    });
+  }
 
-  pricePillsEl.addEventListener("click", (e) => {
-    const pill = e.target.closest(".pill-price");
-    if (!pill) return;
-    state.price = pill.dataset.price;
-    pricePillsEl.querySelectorAll(".pill-price").forEach((p) => p.classList.toggle("active", p === pill));
-    render();
-  });
+  if (pricePillsEl) {
+    pricePillsEl.addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill-price");
+      if (!pill) return;
+      state.price = pill.dataset.price;
+      pricePillsEl.querySelectorAll(".pill-price").forEach((p) => p.classList.toggle("active", p === pill));
+      render();
+    });
+  }
+
+  // Header "Saved" badge (index.html only — search.html has no header badge)
+  function setSavedCount() {
+    const el = $("#saved-count");
+    if (el) el.textContent = state.saved.size;
+  }
 
   // Central bookmark toggle — OPTIMISTIC: update UI + in-memory set first, persist to
   // IndexedDB in the background; roll back + toast on failure. Unsave shows an Undo toast.
@@ -395,7 +439,7 @@ whenSitesReady(async () => {
       cardBtn.querySelector(".save-label").textContent = saving ? "Saved" : "Save";
     }
     syncDetailSaveBtn(site.id);
-    $("#saved-count").textContent = state.saved.size;
+    setSavedCount();
     syncCategoryUI();
     if (state.category === "Saved") render();
 
@@ -416,7 +460,7 @@ whenSitesReady(async () => {
         cardBtn.querySelector(".save-label").textContent = !saving ? "Saved" : "Save";
       }
       syncDetailSaveBtn(site.id);
-      $("#saved-count").textContent = state.saved.size;
+      setSavedCount();
       syncCategoryUI();
       if (state.category === "Saved") render();
       toast(`Couldn't ${saving ? "save" : "remove"} “${site.title}” — change rolled back`, null);
@@ -430,7 +474,7 @@ whenSitesReady(async () => {
       state.category = seeAll.dataset.cat;
       state.price = "All";
       syncCategoryUI();
-      pricePillsEl.querySelectorAll(".pill-price").forEach((p) => p.classList.toggle("active", p.dataset.price === "All"));
+      pricePillsEl?.querySelectorAll(".pill-price").forEach((p) => p.classList.toggle("active", p.dataset.price === "All"));
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
       return;
@@ -453,15 +497,15 @@ whenSitesReady(async () => {
     }
   });
 
-  $("#saved-toggle").addEventListener("click", () => {
+  $("#saved-toggle")?.addEventListener("click", () => {
     state.category = state.category === "Saved" ? "All" : "Saved";
     syncCategoryUI();
     render();
   });
 
-  // Debounce: 1,400+ sites × full-grid re-render per keystroke was the main source of jank
+  // Debounce: 5,000+ sites × full-grid re-render per keystroke was the main source of jank
   let searchTimer;
-  $("#search").addEventListener("input", (e) => {
+  $("#search")?.addEventListener("input", (e) => {
     state.query = e.target.value;
     clearTimeout(searchTimer);
     searchTimer = setTimeout(render, 120);
@@ -594,11 +638,11 @@ whenSitesReady(async () => {
     if (detailSite) await toggleBookmark(detailSite, null);
   });
 
-  // Submit modal
+  // Submit modal (index.html + search.html both have #submit-btn)
   const modal = $("#modal");
   function openModal() { withVT(() => { modal.hidden = false; $("#modal-close").focus(); }); }
   function closeModal() { withVT(() => { modal.hidden = true; }); }
-  $("#submit-btn").addEventListener("click", openModal);
+  $("#submit-btn")?.addEventListener("click", openModal);
   $("#modal-close").addEventListener("click", closeModal);
   modal.addEventListener("click", (e) => e.target === modal && closeModal());
   document.addEventListener("keydown", (e) => e.key === "Escape" && !modal.hidden && closeModal());
@@ -611,14 +655,16 @@ whenSitesReady(async () => {
 
   function cmdkCommands() {
     const cmds = [
-      { label: "Search", sub: "focus search", run: () => { state.query = ""; $("#search").value = ""; $("#search").focus(); } },
+      { label: "Search", sub: "focus search", run: () => { state.query = ""; const si = $("#search"); if (si) { si.value = ""; si.focus(); } } },
       { label: "Saved", sub: "filter saved sites", run: () => { state.category = "Saved"; syncCategoryUI(); render(); } },
       { label: "All", sub: "show all sites", run: () => { state.category = "All"; state.price = "All"; syncCategoryUI(); render(); } },
       { label: "Free only", sub: "filter by price", run: () => { state.price = "Free"; render(); } },
       { label: "Submit a site", sub: "open form", run: openModal },
-      { label: "Ask the assistant", sub: "open chat", run: () => { $("#chat-toggle").click(); } },
+      { label: "Ask the assistant", sub: "open chat", run: () => { $("#chat-toggle")?.click(); } },
     ];
-    for (const s of SITES.slice(0, 200)) {
+    // Index the WHOLE catalog (5,000+), not just the first page — cmdk is the
+    // fastest way to reach a deep entry.
+    for (const s of SITES) {
       cmds.push({ label: s.title, sub: "open " + s.category, run: () => openDetail(s.id), site: s });
     }
     return cmds;
@@ -675,7 +721,7 @@ whenSitesReady(async () => {
     const inField = /INPUT|TEXTAREA/.test(e.target.tagName);
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); cmdk.hidden ? openCmdk() : closeCmdk(); return; }
     if (inField) return;
-    if (e.key === "/") { e.preventDefault(); $("#search").focus(); }
+    if (e.key === "/") { e.preventDefault(); $("#search")?.focus(); }
     else if (e.key === "Escape") { if (!cmdk.hidden) closeCmdk(); }
   });
 
@@ -752,8 +798,12 @@ whenSitesReady(async () => {
   }
   wireDrag();
 
-  // Auto-load the next batch when the button nears the viewport
-  new IntersectionObserver((entries) => entries[0].isIntersecting && loadMore(), { rootMargin: "600px" }).observe(loadMoreBtn);
+  // "Load more…" works both ways: click it, or auto-load when it scrolls near
+  // the viewport (the button is unhidden by render() only when more rows exist).
+  if (loadMoreBtn) {
+    loadMoreBtn.addEventListener("click", loadMore);
+    new IntersectionObserver((entries) => entries[0].isIntersecting && loadMore(), { rootMargin: "600px" }).observe(loadMoreBtn);
+  }
 
   console.log("[Ungated] first render done");
 }).catch((e) => console.error("[Ungated] init failed:", e));

@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO(SEO): update both URLs to your actual deploy domain
-Sitemap: https://ungated.example.com/sitemap.xml
+Sitemap: https://freelyungated.vercel.app/sitemap.xml

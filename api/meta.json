@@ -40,8 +40,9 @@
   ],
   "prices": [
     "Free",
-    "Freemium"
+    "Freemium",
+    "Paid"
   ],
-  "generated": "2026-12-18T20:11:03.404Z",
-  "source": "https://github.com/Zelvior-Labs/ungated"
+  "generated": "2026-12-18T21:36:53.811Z",
+  "source": "https://github.com/zelvior/ungated"
 }

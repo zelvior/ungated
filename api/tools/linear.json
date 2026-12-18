@@ -1,12 +1,11 @@
 {
   "id": "linear",
   "title": "Linear",
-  "url": "https://agenticskills.io/skills/linear",
-  "category": "Agentic Skills",
-  "description": "Manage issues, projects, and team workflows in Linear project management tool.",
+  "url": "https://linear.app/",
+  "category": "Freebies",
+  "description": "Issue tracker with a streamlined interface. Free for unlimited members, up to 10MB file upload size, 250 issues (excl…",
   "tags": [
-    "agentic-skills",
-    "productivity"
+    "freebies"
   ],
-  "price": "Free"
+  "price": "Freemium"
 }

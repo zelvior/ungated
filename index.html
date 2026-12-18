@@ -4,23 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Ungated — Stop Gatekeeping. The Internet's Best Kept Secrets, Free.</title>
-  <meta name="description" content="Ungated is a free, open-source directory of 1,400+ hidden and gatekept websites: free-tier dev tools, AI platforms, design assets, and un-gated services. No sign-up, no paywall — stop gatekeeping." />
+  <meta name="description" content="Ungated is a free, open-source directory of 5,000+ hidden and gatekept websites: free-tier dev tools, AI platforms, design assets, and un-gated services. No sign-up, no paywall — stop gatekeeping." />
   <meta name="keywords" content="free for developers, ungated tools, hidden websites, free tier, open source, developer tools, AI tools, free design assets" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="author" content="Zelvior (Zelvior-Labs)" />
   <meta name="theme-color" content="#faf9f5" />
-  <!-- TODO(SEO): replace every "ungated.example.com" below with your actual deploy domain (Vercel / subdomain / GitHub Pages) -->
-  <link rel="canonical" href="https://ungated.example.com/" />
+  <link rel="canonical" href="https://freelyungated.vercel.app/" />
   <!-- Open Graph + X cards (social + AI-engine link previews) -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Ungated" />
   <meta property="og:title" content="Ungated — Stop Gatekeeping. The Internet's Best Kept Secrets, Free." />
-  <meta property="og:description" content="1,400+ free-tier tools, hidden resources, and un-gated services in one open directory. No sign-up, no paywall." />
-  <meta property="og:url" content="https://ungated.example.com/" />
-  <meta property="og:image" content="https://ungated.example.com/og-image.png" />
+  <meta property="og:description" content="5,000+ free-tier tools, hidden resources, and un-gated services in one open directory. No sign-up, no paywall." />
+  <meta property="og:url" content="https://freelyungated.vercel.app/" />
+  <meta property="og:image" content="https://freelyungated.vercel.app/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ungated — Stop Gatekeeping." />
-  <meta name="twitter:description" content="1,400+ free-tier tools and hidden resources in one open directory." />
+  <meta name="twitter:description" content="5,000+ free-tier tools and hidden resources in one open directory." />
+  <meta name="twitter:image" content="https://freelyungated.vercel.app/og-image.png" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23faf9f5'/%3E%3Ctext%20x='32'%20y='46'%20font-family='Arial,sans-serif'%20font-size='38'%20font-weight='900'%20fill='%23cc785c'%20text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E" />
   <!-- GridLine: used for every text (display + UI/body) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" />
@@ -33,7 +33,7 @@
     "name": "Ungated",
     "alternateName": "Ungated Directory",
     "description": "A free, static directory of hidden and gatekept websites: open-sourced tools, free-tier services, and un-gated resources.",
-    "url": "https://ungated.example.com/",
+    "url": "https://freelyungated.vercel.app/",
     "publisher": {
       "@type": "Organization",
       "name": "Zelvior-Labs",
@@ -53,7 +53,7 @@
     },
     "potentialAction": {
       "@type": "SearchAction",
-      "target": { "@type": "UrlTemplate", "urlTemplate": "https://ungated.example.com/?q={search_term_string}" },
+      "target": { "@type": "UrlTemplate", "urlTemplate": "https://freelyungated.vercel.app/?q={search_term_string}" },
       "query-input": "required name=search_term_string"
     }
   }
@@ -62,8 +62,9 @@
 <body>
   <!-- ===== NAVBAR ===== -->
   <header class="nav">
-    <a class="brand" href="#">ungated<span class="brand-dot">.</span></a>
+    <a class="brand" href="index.html">ungated<span class="brand-dot">.</span></a>
     <div class="nav-right">
+      <a class="nav-link" href="search.html">Search</a>
       <a class="nav-link" href="api.html">API</a>
       <a class="nav-link" href="about.html">About</a>
       <button id="saved-toggle" class="saved-toggle" aria-pressed="false" title="Show only saved sites">
@@ -135,6 +136,7 @@
           <h3 class="footer-title">Explore</h3>
           <ul class="footer-links">
             <li><a class="footer-link" href="index.html">Catalog</a></li>
+            <li><a class="footer-link" href="search.html">Search</a></li>
             <li><a class="footer-link" href="api.html">API</a></li>
             <li><a class="footer-link" href="about.html">About & Links</a></li>
           </ul>
@@ -207,8 +209,8 @@
       <h2 id="modal-title">Submit a Site</h2>
       <p>Since this site is a fully static repository, new listings are added through <strong>GitHub</strong>:</p>
       <ol class="modal-steps">
-        <li>Open this repo on GitHub and go to the <strong>Issues</strong> tab — create an issue titled <code>[Submit] Site Name</code> with the URL, category, and what makes it hidden or gatekept.</li>
-        <li>…or send a <strong>Pull Request</strong>: copy <code>data.js</code>, add your site to the <code>SITES</code> array (same shape as the existing entries), and open a PR.</li>
+        <li><a href="https://github.com/zelvior/ungated/issues/new?title=%5BSubmit%5D%20Site%20Name" target="_blank" rel="noopener">Open a GitHub issue</a> titled <code>[Submit] Site Name</code> with the URL, category, and what makes it hidden or gatekept.</li>
+        <li>…or send a <strong>Pull Request</strong>: add your site to the <code>SITES</code> array in <code>data.js</code>, run <code>npm run build</code> (regenerates the split data files + API), and open a PR. See <a href="https://github.com/zelvior/ungated/blob/master/CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>.</li>
       </ol>
       <p class="modal-note">After review, it ships to every visitor's browser on the next deploy. No sign-up, no paywall.</p>
     </div>
@@ -273,12 +275,13 @@
     <span class="chat-toggle-label">Ask</span>
   </button>
 
-  <!-- Scripts: load-data (multi-source, fault-tolerant) → db → app → chat. ?v=5 busts the browser cache
-       — old cached app.js referenced .tile classes that no longer exist, breaking cards.
-       load-data.js is async: app.js waits for window.whenSitesReady before rendering. -->
-  <script src="load-data.js?v=5"></script>
+  <!-- Scripts: load-data (multi-source, fault-tolerant) → db → app → chat.
+       ?v=N busts the browser cache when a script changes (old cached app.js once
+       referenced .tile classes that no longer exist, breaking cards).
+       load-data.js is async: app.js waits via whenSitesReady before rendering. -->
+  <script src="load-data.js?v=6"></script>
   <script src="db.js?v=3"></script>
-  <script src="app.js?v=3"></script>
-  <script src="chat.js?v=3"></script>
+  <script src="app.js?v=4"></script>
+  <script src="chat.js?v=4"></script>
 </body>
 </html>

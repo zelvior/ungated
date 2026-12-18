@@ -1,12 +1,12 @@
 {
   "id": "marketing-ideas",
-  "title": "Marketing Ideas",
-  "url": "https://agenticskills.io/skills/marketing-ideas",
+  "title": "marketing-ideas",
+  "url": "https://skills.rest/skill/marketing-ideas",
   "category": "Agentic Skills",
-  "description": "Generate creative marketing campaign ideas and growth experiments.",
+  "description": "Output categorized SaaS marketing ideas with execution notes and prioritized recommendations.",
   "tags": [
     "agentic-skills",
-    "marketing"
+    "marketing---sales"
   ],
   "price": "Free"
 }

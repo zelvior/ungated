@@ -1,12 +1,12 @@
 {
   "id": "rea",
-  "title": "REA",
-  "url": "https://agenticskills.io/skills/rea",
-  "category": "Agentic Skills",
-  "description": "Reverse engineers shipped software with an agent: native binaries, Electron and JavaScript apps, packaged Python.",
+  "title": "rea",
+  "url": "https://github.com/morluto/rea",
+  "category": "GitHub Repos",
+  "description": "GitHub repository: morluto/rea",
   "tags": [
-    "agentic-skills",
-    "reverse-engineering"
+    "developer-tools",
+    "github"
   ],
   "price": "Free"
 }

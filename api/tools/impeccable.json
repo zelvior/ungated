@@ -1,12 +1,12 @@
 {
   "id": "impeccable",
-  "title": "Impeccable",
-  "url": "https://www.skills.sh/pbakaus/impeccable/impeccable",
-  "category": "Agentic Skills",
-  "description": "Design language for production-grade UI craft.",
+  "title": "impeccable",
+  "url": "https://github.com/pbakaus/impeccable",
+  "category": "GitHub Repos",
+  "description": "GitHub repository: pbakaus/impeccable",
   "tags": [
-    "agentic-skills",
-    "design"
+    "developer-tools",
+    "github"
   ],
   "price": "Free"
 }
