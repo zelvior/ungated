@@ -1,0 +1,12 @@
+{
+  "id": "yahoofinance",
+  "title": "Yahoo Finance",
+  "url": "https://www.yahoofinanceapi.com/",
+  "category": "APIs",
+  "description": "Real time low latency Yahoo Finance API for stock market, crypto currencies, and currency exchange",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

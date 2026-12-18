@@ -1,0 +1,12 @@
+{
+  "id": "forismatic",
+  "title": "Forismatic",
+  "url": "http://forismatic.com/en/api/",
+  "category": "APIs",
+  "description": "Inspirational Quotes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

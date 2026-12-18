@@ -1,0 +1,12 @@
+{
+  "id": "sirv",
+  "title": "Sirv",
+  "url": "https://apidocs.sirv.com/",
+  "category": "APIs",
+  "description": "Image management solutions like optimization, manipulation, hosting",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

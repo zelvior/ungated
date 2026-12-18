@@ -1,0 +1,12 @@
+{
+  "id": "warnlayoffnotices",
+  "title": "WARN Layoff Notices",
+  "url": "https://pushbuild.com/apis/warn-layoff-notices.html",
+  "category": "APIs",
+  "description": "US state WARN Act layoff and plant-closure notices: employer, location, date, workers affected",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

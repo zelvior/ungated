@@ -1,0 +1,12 @@
+{
+  "id": "usstategovernmentjobs",
+  "title": "US State Government Jobs",
+  "url": "https://apify.com/founder-experiment/us-state-government-jobs",
+  "category": "APIs",
+  "description": "State civil service job postings for California, New York, Wisconsin and North Dakota in one schema",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

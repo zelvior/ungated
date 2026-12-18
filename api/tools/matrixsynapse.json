@@ -1,0 +1,12 @@
+{
+  "id": "matrixsynapse",
+  "title": "Matrix (Synapse)",
+  "url": "https://github.com/matrix-org/synapse",
+  "category": "GitHub Repos",
+  "description": "Matrix protocol reference server, a decentralized, federated, end-to-end encrypted messaging network.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

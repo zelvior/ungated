@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentireland",
+  "title": "Open Government, Ireland",
+  "url": "https://data.gov.ie/pages/developers",
+  "category": "APIs",
+  "description": "Ireland Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

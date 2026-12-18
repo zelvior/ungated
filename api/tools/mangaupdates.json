@@ -1,0 +1,12 @@
+{
+  "id": "mangaupdates",
+  "title": "MangaUpdates",
+  "url": "https://api.mangaupdates.com/",
+  "category": "APIs",
+  "description": "Manga database: series, releases, groups and reading lists",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

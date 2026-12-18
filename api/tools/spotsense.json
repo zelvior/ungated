@@ -1,0 +1,12 @@
+{
+  "id": "spotsense",
+  "title": "SpotSense",
+  "url": "https://spotsense.io/",
+  "category": "APIs",
+  "description": "Add location based interactions to your mobile app",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

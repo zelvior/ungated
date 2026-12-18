@@ -1,0 +1,12 @@
+{
+  "id": "ducksunlimited",
+  "title": "Ducks Unlimited",
+  "url": "https://gis.ducks.org/datasets/du-university-chapters/api",
+  "category": "APIs",
+  "description": "API explorer that gives a query URL with a JSON response of locations and cities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

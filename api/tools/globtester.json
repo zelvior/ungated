@@ -1,0 +1,11 @@
+{
+  "id": "globtester",
+  "title": "Glob tester",
+  "url": "https://globster.xyz/",
+  "category": "Freebies",
+  "description": "A website that allows you to design and test glob patterns. It also provides resources to learn glob patterns.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

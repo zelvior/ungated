@@ -1,0 +1,12 @@
+{
+  "id": "siteshot",
+  "title": "Site-Shot",
+  "url": "https://www.site-shot.com/start/",
+  "category": "APIs",
+  "description": "Website screenshots in real Chromium: full-page, country proxies, ad and cookie removal; free plan",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

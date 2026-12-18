@@ -1,0 +1,12 @@
+{
+  "id": "eslint",
+  "title": "eslint",
+  "url": "https://github.com/eslint/eslint",
+  "category": "GitHub Repos",
+  "description": "Pluggable JavaScript linter.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

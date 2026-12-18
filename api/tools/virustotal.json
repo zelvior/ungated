@@ -1,0 +1,12 @@
+{
+  "id": "virustotal",
+  "title": "VirusTotal",
+  "url": "https://docs.virustotal.com/reference/overview",
+  "category": "APIs",
+  "description": "VirusTotal File/URL Analysis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

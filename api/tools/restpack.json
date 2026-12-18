@@ -1,0 +1,12 @@
+{
+  "id": "restpack",
+  "title": "Restpack",
+  "url": "https://restpack.io/",
+  "category": "APIs",
+  "description": "Provides screenshot, HTML to PDF and content extraction APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

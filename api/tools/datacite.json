@@ -1,0 +1,12 @@
+{
+  "id": "datacite",
+  "title": "DataCite",
+  "url": "https://support.datacite.org/docs/rest-api",
+  "category": "APIs",
+  "description": "Search and retrieve DOI metadata for research datasets and publications",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

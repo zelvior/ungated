@@ -1,0 +1,11 @@
+{
+  "id": "cloudflaretunnel",
+  "title": "Cloudflare Tunnel",
+  "url": "https://www.cloudflare.com/products/tunnel/",
+  "category": "Cloud & Hosting",
+  "description": "You can expose locally running HTTP port over a tunnel to a random subdomain on trycloudflare.com use Quick Tunnels, …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

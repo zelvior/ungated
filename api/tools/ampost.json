@@ -1,0 +1,12 @@
+{
+  "id": "ampost",
+  "title": "Ampost",
+  "url": "https://ampost.io/docs",
+  "category": "APIs",
+  "description": "Publish and schedule posts on 11 social networks from one API, with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

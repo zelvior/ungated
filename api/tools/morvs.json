@@ -1,0 +1,12 @@
+{
+  "id": "morvs",
+  "title": "MORVS",
+  "url": "https://morvs.ai/api/",
+  "category": "APIs",
+  "description": "Source-linked US regulatory and public records: SEC filings, enforcement actions, recalls",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

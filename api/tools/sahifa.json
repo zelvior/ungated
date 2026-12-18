@@ -1,0 +1,12 @@
+{
+  "id": "sahifa",
+  "title": "Sahifa",
+  "url": "https://sahifa.dev/en/docs",
+  "category": "APIs",
+  "description": "HTML/URL to PDF and screenshots with Arabic and right-to-left support; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

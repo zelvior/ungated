@@ -1,0 +1,12 @@
+{
+  "id": "arcmira",
+  "title": "Arcmira",
+  "url": "https://arcmira.com/docs",
+  "category": "APIs",
+  "description": "YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

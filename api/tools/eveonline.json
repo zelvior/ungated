@@ -1,0 +1,12 @@
+{
+  "id": "eveonline",
+  "title": "Eve Online",
+  "url": "https://esi.evetech.net/ui",
+  "category": "APIs",
+  "description": "Third-Party Developer Documentation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

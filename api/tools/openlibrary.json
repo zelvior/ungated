@@ -1,0 +1,12 @@
+{
+  "id": "openlibrary",
+  "title": "Open Library",
+  "url": "https://openlibrary.org/developers/api",
+  "category": "APIs",
+  "description": "Books, book covers and related data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

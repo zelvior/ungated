@@ -1,0 +1,12 @@
+{
+  "id": "onlinesudokusudokumax",
+  "title": "Online Sudoku - Sudokumax",
+  "url": "https://sudokumax.com/developers",
+  "category": "APIs",
+  "description": "Free Sudoku puzzles, printable Sudoku worksheets and online play: https://sudokumax.com",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

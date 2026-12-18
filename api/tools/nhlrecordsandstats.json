@@ -1,0 +1,12 @@
+{
+  "id": "nhlrecordsandstats",
+  "title": "NHL Records and Stats",
+  "url": "https://gitlab.com/dword4/nhlapi",
+  "category": "APIs",
+  "description": "NHL historical data and statistics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

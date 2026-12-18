@@ -1,0 +1,12 @@
+{
+  "id": "openinterpreter",
+  "title": "Open Interpreter",
+  "url": "https://github.com/OpenInterpreter/open-interpreter",
+  "category": "GitHub Repos",
+  "description": "Natural language interface for letting an LLM run code on your computer.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

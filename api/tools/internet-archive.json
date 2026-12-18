@@ -1,0 +1,12 @@
+{
+  "id": "internet-archive",
+  "title": "Internet Archive",
+  "url": "https://archive.org",
+  "category": "Freebies",
+  "description": "Digital library of free & borrowable texts, movies, music & Wayback Machine.",
+  "tags": [
+    "freebies",
+    "archive"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "vantaspec",
+  "title": "VantaSpec",
+  "url": "https://vantaspec.com/api-docs",
+  "category": "APIs",
+  "description": "UK PC hardware prices, price history and specs across UK retailers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

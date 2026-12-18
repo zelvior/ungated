@@ -1,0 +1,11 @@
+{
+  "id": "nextdnsio",
+  "title": "nextdns.io",
+  "url": "https://nextdns.io",
+  "category": "Cloud & Hosting",
+  "description": "DNS-based firewall, 300K free queries monthly",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

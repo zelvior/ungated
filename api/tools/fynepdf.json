@@ -1,0 +1,12 @@
+{
+  "id": "fynepdf",
+  "title": "FynePDF",
+  "url": "https://fynepdf.com/developers/docs",
+  "category": "APIs",
+  "description": "Compress, convert, OCR, redact, merge, split and generate PDFs, and read them with AI",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

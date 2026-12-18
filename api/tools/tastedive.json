@@ -1,0 +1,12 @@
+{
+  "id": "tastedive",
+  "title": "TasteDive",
+  "url": "https://tastedive.com/read/api",
+  "category": "APIs",
+  "description": "Content-based recommendations for movies, music, TV shows, books, games, and podcasts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

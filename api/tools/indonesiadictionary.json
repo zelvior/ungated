@@ -1,0 +1,12 @@
+{
+  "id": "indonesiadictionary",
+  "title": "Indonesia Dictionary",
+  "url": "https://new-kbbi-api.herokuapp.com/",
+  "category": "APIs",
+  "description": "Indonesia dictionary many words",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

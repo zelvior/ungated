@@ -1,0 +1,12 @@
+{
+  "id": "firecrawl-cli",
+  "title": "Firecrawl CLI",
+  "url": "https://agenticskills.io/skills/firecrawl-cli",
+  "category": "Agentic Skills",
+  "description": "Scrape, crawl, search, and map the web from the CLI — clean, LLM-ready markdown with JS rendering.",
+  "tags": [
+    "agentic-skills",
+    "tools"
+  ],
+  "price": "Free"
+}

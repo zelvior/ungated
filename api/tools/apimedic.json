@@ -1,0 +1,12 @@
+{
+  "id": "apimedic",
+  "title": "ApiMedic",
+  "url": "https://apimedic.com/",
+  "category": "APIs",
+  "description": "ApiMedic offers a medical symptom checker API primarily for patients",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

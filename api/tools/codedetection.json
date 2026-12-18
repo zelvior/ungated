@@ -1,0 +1,12 @@
+{
+  "id": "codedetection",
+  "title": "Code Detection",
+  "url": "https://codedetectionapi.runtime.dev",
+  "category": "APIs",
+  "description": "Detect, label, format and enrich the code in your app or in your data pipeline",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

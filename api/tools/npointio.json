@@ -1,0 +1,11 @@
+{
+  "id": "npointio",
+  "title": "npoint.io",
+  "url": "https://www.npoint.io/",
+  "category": "Freebies",
+  "description": "JSON store with collaborative schema editing",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

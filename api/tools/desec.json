@@ -1,0 +1,11 @@
+{
+  "id": "desec",
+  "title": "deSEC",
+  "url": "https://desec.io",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS hosting with API support, designed with security in mind. Runs on open-source software and is supported by SSE.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

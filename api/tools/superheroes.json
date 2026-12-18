@@ -1,0 +1,12 @@
+{
+  "id": "superheroes",
+  "title": "SuperHeroes",
+  "url": "https://superheroapi.com",
+  "category": "APIs",
+  "description": "All SuperHeroes and Villains data from all universes under a single API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

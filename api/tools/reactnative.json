@@ -1,0 +1,12 @@
+{
+  "id": "reactnative",
+  "title": "React-Native",
+  "url": "https://github.com/facebook/react-native",
+  "category": "GitHub Repos",
+  "description": "Build native apps using React.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

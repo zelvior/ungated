@@ -1,0 +1,12 @@
+{
+  "id": "samgov",
+  "title": "SAM Gov",
+  "url": "https://samgovapi.io/docs",
+  "category": "APIs",
+  "description": "SAM.gov entities, contract opportunities, exclusions and USAspending awards as JSON, free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "carspecs",
+  "title": "CarSpecs",
+  "url": "https://carspecsapi.com/docs",
+  "category": "APIs",
+  "description": "Car specs for 70,000+ trims since 1945 (make, model, generation, trim) and a VIN decoder",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

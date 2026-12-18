@@ -1,0 +1,12 @@
+{
+  "id": "coinbasepro",
+  "title": "Coinbase Pro",
+  "url": "https://docs.pro.coinbase.com/#api",
+  "category": "APIs",
+  "description": "Cryptocurrency Trading Platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

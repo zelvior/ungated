@@ -1,0 +1,11 @@
+{
+  "id": "pantheonio",
+  "title": "pantheon.io",
+  "url": "https://pantheon.io/",
+  "category": "Cloud & Hosting",
+  "description": "Drupal and WordPress hosting, automated DevOps, and scalable infrastructure. Free for developers and agencies. No cus…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

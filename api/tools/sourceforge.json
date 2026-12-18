@@ -1,0 +1,11 @@
+{
+  "id": "sourceforge",
+  "title": "SourceForge",
+  "url": "https://sourceforge.net/",
+  "category": "Cloud & Hosting",
+  "description": "Find, Create, and Publish Open Source software for free",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

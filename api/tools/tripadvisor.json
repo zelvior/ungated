@@ -1,0 +1,12 @@
+{
+  "id": "tripadvisor",
+  "title": "Tripadvisor",
+  "url": "https://developer-tripadvisor.com/home/",
+  "category": "APIs",
+  "description": "Rating content for a hotel, restaurant, attraction or destination",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

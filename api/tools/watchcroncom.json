@@ -1,0 +1,11 @@
+{
+  "id": "watchcroncom",
+  "title": "watchcron.com",
+  "url": "https://watchcron.com",
+  "category": "Developer Tools",
+  "description": "Cron job monitoring with heartbeat pings and alerts. Free tier with up to 5 monitors and email notifications.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

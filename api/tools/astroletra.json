@@ -1,0 +1,12 @@
+{
+  "id": "astroletra",
+  "title": "Astroletra",
+  "url": "https://astroletra.com/datos/api/",
+  "category": "APIs",
+  "description": "Moon phase and sign, aspects, retrogrades and next lunation by time zone",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

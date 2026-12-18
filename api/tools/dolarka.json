@@ -1,0 +1,12 @@
+{
+  "id": "dolarka",
+  "title": "DolarKaç",
+  "url": "https://dolarkac.com/gelistirici-api",
+  "category": "APIs",
+  "description": "Turkish lira exchange rates, gold and crypto prices from the Istanbul free market",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

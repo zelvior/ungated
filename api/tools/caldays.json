@@ -1,0 +1,12 @@
+{
+  "id": "caldays",
+  "title": "caldays",
+  "url": "https://caldays.com/api",
+  "category": "APIs",
+  "description": "Public holidays for 195+ countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

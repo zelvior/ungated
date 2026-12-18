@@ -1,0 +1,12 @@
+{
+  "id": "speedtest",
+  "title": "speedtest",
+  "url": "https://github.com/librespeed/speedtest",
+  "category": "GitHub Repos",
+  "description": "Libre internet speed test",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

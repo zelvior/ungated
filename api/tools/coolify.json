@@ -1,0 +1,12 @@
+{
+  "id": "coolify",
+  "title": "Coolify",
+  "url": "https://coolify.io",
+  "category": "Developer Tools",
+  "description": "Self-hosting with superpowers - deploy apps, databases, 360+ services. Open-source Heroku alternative.",
+  "tags": [
+    "developer-tools",
+    "self-hosted"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "firmbase",
+  "title": "Firmbase",
+  "url": "https://firmbase.be/en/api/docs",
+  "category": "APIs",
+  "description": "Belgian company register (KBO/CBE), Official Gazette notices and VAT validation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

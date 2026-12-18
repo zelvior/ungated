@@ -1,0 +1,12 @@
+{
+  "id": "milvus",
+  "title": "Milvus",
+  "url": "https://github.com/milvus-io/milvus",
+  "category": "GitHub Repos",
+  "description": "High-performance vector database built for large-scale AI applications.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

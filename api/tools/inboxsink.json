@@ -1,0 +1,12 @@
+{
+  "id": "inboxsink",
+  "title": "inboxsink",
+  "url": "https://inboxsink.com/docs",
+  "category": "APIs",
+  "description": "Disposable inboxes for end-to-end tests that wait for the email and extract OTP codes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

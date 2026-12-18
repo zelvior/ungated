@@ -1,0 +1,12 @@
+{
+  "id": "urantiapapers",
+  "title": "Urantia Papers",
+  "url": "https://urantia.dev",
+  "category": "APIs",
+  "description": "Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

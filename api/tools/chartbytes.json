@@ -1,0 +1,12 @@
+{
+  "id": "chartbytes",
+  "title": "ChartBytes",
+  "url": "https://chartbytes.meridian-digital.pro",
+  "category": "APIs",
+  "description": "Chart image API: turn a URL into a PNG or SVG chart (bar, line, area, scatter, pie, donut, stacked)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

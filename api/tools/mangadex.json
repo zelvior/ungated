@@ -1,0 +1,12 @@
+{
+  "id": "mangadex",
+  "title": "MangaDex",
+  "url": "https://api.mangadex.org/docs/",
+  "category": "APIs",
+  "description": "Manga Database and Community",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

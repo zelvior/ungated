@@ -1,0 +1,11 @@
+{
+  "id": "weatherxu",
+  "title": "WeatherXu",
+  "url": "https://weatherxu.com/",
+  "category": "AI Tools",
+  "description": "Global weather data including current conditions, hourly and daily forecasts, and weather alerts via our API. Integra…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

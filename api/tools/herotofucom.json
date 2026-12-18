@@ -1,0 +1,11 @@
+{
+  "id": "herotofucom",
+  "title": "HeroTofu.com",
+  "url": "https://herotofu.com/",
+  "category": "Productivity",
+  "description": "Forms backend with bot detection and encrypted archive. Forward submissions via UI to email, Slack, or Zapier. Use yo…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

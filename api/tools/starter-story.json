@@ -1,0 +1,12 @@
+{
+  "id": "starter-story",
+  "title": "Starter Story",
+  "url": "https://starterstory.com",
+  "category": "Freebies",
+  "description": "Researched database of real, profitable businesses - explore, filter, export to ChatGPT.",
+  "tags": [
+    "freebies",
+    "startup"
+  ],
+  "price": "Freemium"
+}

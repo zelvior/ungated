@@ -1,0 +1,12 @@
+{
+  "id": "1inch",
+  "title": "1inch",
+  "url": "https://business.1inch.com/portal/documentation",
+  "category": "APIs",
+  "description": "API for querying decentralize exchange",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

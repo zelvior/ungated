@@ -1,0 +1,12 @@
+{
+  "id": "mailcheckai",
+  "title": "MailCheck.ai",
+  "url": "https://www.mailcheck.ai/#documentation",
+  "category": "APIs",
+  "description": "Prevent users to sign up with temporary email addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

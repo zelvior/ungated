@@ -1,0 +1,12 @@
+{
+  "id": "tvdb",
+  "title": "TVDB",
+  "url": "https://thetvdb.com/api-information",
+  "category": "APIs",
+  "description": "Television data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

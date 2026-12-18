@@ -1,0 +1,11 @@
+{
+  "id": "inboxkittencom",
+  "title": "inboxkitten.com",
+  "url": "https://inboxkitten.com/",
+  "category": "Productivity",
+  "description": "Free temporary/disposable email inbox, with up to 3-day email auto-deletes. Open source and can be self-hosted.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

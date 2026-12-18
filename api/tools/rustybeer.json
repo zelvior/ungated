@@ -1,0 +1,12 @@
+{
+  "id": "rustybeer",
+  "title": "Rustybeer",
+  "url": "https://rustybeer.herokuapp.com/",
+  "category": "APIs",
+  "description": "Beer brewing tools",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

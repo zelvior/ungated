@@ -1,0 +1,12 @@
+{
+  "id": "glowjakt",
+  "title": "Glowjakt",
+  "url": "https://glowjakt.se/openapi.json",
+  "category": "APIs",
+  "description": "Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

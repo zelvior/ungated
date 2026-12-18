@@ -1,0 +1,12 @@
+{
+  "id": "amadeusfordevelopers",
+  "title": "Amadeus for Developers",
+  "url": "https://developers.amadeus.com/self-service",
+  "category": "APIs",
+  "description": "Travel Search - Limited usage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "llmlatencytracker",
+  "title": "LLM Latency Tracker",
+  "url": "https://llmlatency.dev/data",
+  "category": "APIs",
+  "description": "Measured latency, time to first token and uptime of 40+ AI inference APIs, by region",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

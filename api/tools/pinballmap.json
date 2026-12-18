@@ -1,0 +1,12 @@
+{
+  "id": "pinballmap",
+  "title": "Pinball Map",
+  "url": "https://pinballmap.com/api/v1/docs",
+  "category": "APIs",
+  "description": "A crowdsourced map of public pinball machines",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

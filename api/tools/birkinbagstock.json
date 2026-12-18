@@ -1,0 +1,12 @@
+{
+  "id": "birkinbagstock",
+  "title": "BirkinBagStock",
+  "url": "https://birkinbagstock.com/.well-known/openapi.json",
+  "category": "APIs",
+  "description": "Independent Hermès resale index: inventory, market prices, auction calendar and results",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

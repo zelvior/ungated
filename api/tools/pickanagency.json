@@ -1,0 +1,12 @@
+{
+  "id": "pickanagency",
+  "title": "Pick an Agency",
+  "url": "https://www.pickanagency.com/developers",
+  "category": "APIs",
+  "description": "Search 47,000+ marketing agencies by service, location and rating",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

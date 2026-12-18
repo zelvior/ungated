@@ -1,0 +1,12 @@
+{
+  "id": "blaguexyz",
+  "title": "Blague.xyz",
+  "url": "https://blague.xyz/",
+  "category": "APIs",
+  "description": "La plus grande API de Blagues FR/The biggest FR jokes API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

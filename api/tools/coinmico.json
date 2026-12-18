@@ -1,0 +1,12 @@
+{
+  "id": "coinmico",
+  "title": "Coinmico",
+  "url": "https://docs.coinmico.com",
+  "category": "APIs",
+  "description": "Crypto prices, volume and liquidity measured from real trades on 50+ exchanges and DEXs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

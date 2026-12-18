@@ -1,0 +1,12 @@
+{
+  "id": "opencollective",
+  "title": "Open Collective",
+  "url": "https://docs.opencollective.com/help/developers/api",
+  "category": "APIs",
+  "description": "Get Open Collective data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

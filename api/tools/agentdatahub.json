@@ -1,0 +1,12 @@
+{
+  "id": "agentdatahub",
+  "title": "Agent Data Hub",
+  "url": "https://api.agentdatahub.de/docs",
+  "category": "APIs",
+  "description": "Official statistics, central bank rates and FX, with source and licence in every answer",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

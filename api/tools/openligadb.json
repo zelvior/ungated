@@ -1,0 +1,12 @@
+{
+  "id": "openligadb",
+  "title": "OpenLigaDB",
+  "url": "https://www.openligadb.de",
+  "category": "APIs",
+  "description": "Crowd sourced sports league results",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

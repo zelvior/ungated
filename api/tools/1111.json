@@ -1,0 +1,11 @@
+{
+  "id": "1111",
+  "title": "1.1.1.1",
+  "url": "https://developers.cloudflare.com/1.1.1.1/",
+  "category": "Cloud & Hosting",
+  "description": "Free public DNS Resolver, which is fast and secure (encrypt your DNS query), provided by Cloudflare. Useful to bypass…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

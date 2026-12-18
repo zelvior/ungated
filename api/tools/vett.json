@@ -1,0 +1,12 @@
+{
+  "id": "vett",
+  "title": "Vett",
+  "url": "https://wimberly.solutions/api/free-sanctions-check/",
+  "category": "APIs",
+  "description": "Screen names & companies against OFAC, PEP, watchlists & recalls",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

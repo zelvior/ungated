@@ -1,0 +1,12 @@
+{
+  "id": "recreationinformationdatabase",
+  "title": "Recreation Information Database",
+  "url": "https://ridb.recreation.gov/",
+  "category": "APIs",
+  "description": "Recreational areas, federal lands, historic sites, museums, and other attractions/resources(US)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

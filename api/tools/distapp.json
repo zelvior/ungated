@@ -1,0 +1,11 @@
+{
+  "id": "distapp",
+  "title": "DistApp",
+  "url": "https://distapp.app",
+  "category": "Productivity",
+  "description": "Manage and distribute Android, iOS and Desktop apps. Useful for tester or self distribution. Try it for free with 2 a…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

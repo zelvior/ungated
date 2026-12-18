@@ -1,0 +1,11 @@
+{
+  "id": "substack",
+  "title": "Substack",
+  "url": "https://substack.com",
+  "category": "Productivity",
+  "description": "Unlimited free newsletter service. Start paying when you charge for it.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

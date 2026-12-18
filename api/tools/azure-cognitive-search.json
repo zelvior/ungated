@@ -1,0 +1,12 @@
+{
+  "id": "azure-cognitive-search",
+  "title": "Azure Cognitive Search",
+  "url": "https://agenticskills.io/skills/azure-cognitive-search",
+  "category": "Agentic Skills",
+  "description": "Build search and RAG indexes on Azure Cognitive Search: vector + hybrid search, semantic ranking.",
+  "tags": [
+    "agentic-skills",
+    "ai-ml"
+  ],
+  "price": "Free"
+}

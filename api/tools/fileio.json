@@ -1,0 +1,11 @@
+{
+  "id": "fileio",
+  "title": "file.io",
+  "url": "https://www.file.io",
+  "category": "Freebies",
+  "description": "2 GB storage of files. A file is auto-deleted after one download. REST API to interact with the storage. Rate limit o…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

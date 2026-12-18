@@ -1,0 +1,12 @@
+{
+  "id": "restfulapi",
+  "title": "restful-api",
+  "url": "https://restful-api.dev",
+  "category": "APIs",
+  "description": "Fake REST API for testing and prototyping with CRUD endpoints",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

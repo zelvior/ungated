@@ -1,0 +1,11 @@
+{
+  "id": "slackcom",
+  "title": "slack.com",
+  "url": "https://slack.com/",
+  "category": "Productivity",
+  "description": "Free for unlimited users with some feature limitations",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

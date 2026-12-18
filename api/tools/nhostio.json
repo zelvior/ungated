@@ -1,0 +1,11 @@
+{
+  "id": "nhostio",
+  "title": "nhost.io",
+  "url": "https://nhost.io",
+  "category": "Cloud & Hosting",
+  "description": "Serverless backend for web and mobile apps. The free plan includes PostgreSQL, GraphQL (Hasura), Authentication, Stor…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

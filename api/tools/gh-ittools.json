@@ -1,0 +1,12 @@
+{
+  "id": "gh-ittools",
+  "title": "IT Tools",
+  "url": "https://github.com/CorentinTh/it-tools.git",
+  "category": "GitHub Repos",
+  "description": "Collection of handy online tools for developers, with great UX.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

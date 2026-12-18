@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentsweden",
+  "title": "Open Government, Sweden",
+  "url": "https://www.dataportal.se/en/dataservice/91_29789/api-for-the-statistical-database",
+  "category": "APIs",
+  "description": "Sweden Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

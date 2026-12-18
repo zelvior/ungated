@@ -1,0 +1,12 @@
+{
+  "id": "therundown",
+  "title": "TheRundown",
+  "url": "https://therundown.io/",
+  "category": "APIs",
+  "description": "Real-time sports data: odds, scores, stats & prediction markets, 30+ leagues, 18+ sportsbooks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

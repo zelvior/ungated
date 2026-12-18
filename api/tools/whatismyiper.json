@@ -1,0 +1,12 @@
+{
+  "id": "whatismyiper",
+  "title": "WhatIsMyIPer",
+  "url": "https://whatismyiper.com/api",
+  "category": "APIs",
+  "description": "IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

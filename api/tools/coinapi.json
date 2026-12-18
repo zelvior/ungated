@@ -1,0 +1,12 @@
+{
+  "id": "coinapi",
+  "title": "CoinAPI",
+  "url": "https://docs.coinapi.io/",
+  "category": "APIs",
+  "description": "All Currency Exchanges integrate under a single api",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

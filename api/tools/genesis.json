@@ -1,0 +1,12 @@
+{
+  "id": "genesis",
+  "title": "GENESIS",
+  "url": "https://www.destatis.de/EN/Service/OpenData/api-webservice.html",
+  "category": "APIs",
+  "description": "Federal Statistical Office Germany",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

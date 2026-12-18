@@ -1,0 +1,11 @@
+{
+  "id": "dockerhub",
+  "title": "Docker Hub",
+  "url": "https://hub.docker.com",
+  "category": "Freebies",
+  "description": "One free private repository and unlimited public repositories to build and store Docker images",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

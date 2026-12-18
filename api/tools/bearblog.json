@@ -1,0 +1,11 @@
+{
+  "id": "bearblog",
+  "title": "BearBlog",
+  "url": "https://bearblog.dev/",
+  "category": "Freebies",
+  "description": "Minimalist, Markdown-powered blog and website builder.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

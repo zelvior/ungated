@@ -1,0 +1,12 @@
+{
+  "id": "nhtsavehiclerecalls",
+  "title": "NHTSA Vehicle Recalls",
+  "url": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-nhtsa-vehicle-recalls",
+  "category": "APIs",
+  "description": "NHTSA safety recalls by model year, make and model with component, consequence and remedy",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

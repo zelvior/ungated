@@ -1,0 +1,12 @@
+{
+  "id": "run-parity",
+  "title": "run-parity",
+  "url": "https://skills.rest/skill/run-parity",
+  "category": "Agentic Skills",
+  "description": "Compare React Doctor NDJSON diagnostic reports between pull request heads and base branches.",
+  "tags": [
+    "agentic-skills",
+    "software-engineering"
+  ],
+  "price": "Free"
+}

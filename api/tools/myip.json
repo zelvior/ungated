@@ -1,0 +1,12 @@
+{
+  "id": "myip",
+  "title": "MY IP",
+  "url": "https://www.myip.com/api-docs/",
+  "category": "APIs",
+  "description": "Get IP address information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

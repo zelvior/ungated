@@ -1,0 +1,12 @@
+{
+  "id": "quotelinkssecfundamentals",
+  "title": "Quotelinks SEC Fundamentals",
+  "url": "https://www.quotelinks.com/api/sec-fundamentals/",
+  "category": "APIs",
+  "description": "Standardized financial statements, profiles and filings for 21,000+ companies from SEC EDGAR",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

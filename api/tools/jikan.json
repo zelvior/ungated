@@ -1,0 +1,12 @@
+{
+  "id": "jikan",
+  "title": "Jikan",
+  "url": "https://jikan.moe",
+  "category": "APIs",
+  "description": "Unofficial MyAnimeList API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

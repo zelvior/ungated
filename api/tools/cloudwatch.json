@@ -1,0 +1,11 @@
+{
+  "id": "cloudwatch",
+  "title": "CloudWatch",
+  "url": "https://aws.amazon.com/cloudwatch/",
+  "category": "Cloud & Hosting",
+  "description": "10 custom metrics and alarms, 1M API requests, 5GB of log data ingestion and 5GB of log data archive",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

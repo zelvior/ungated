@@ -1,0 +1,11 @@
+{
+  "id": "emqxserverless",
+  "title": "EMQX Serverless",
+  "url": "https://www.emqx.com/en/cloud/serverless-mqtt",
+  "category": "Productivity",
+  "description": "Scalable and secure serverless MQTT broker you can get in seconds. 1M session minutes/month free forever (no credit c…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kelleybluebook",
+  "title": "Kelley Blue Book",
+  "url": "http://developer.kbb.com/#!/data/1-Default",
+  "category": "APIs",
+  "description": "Vehicle info, pricing, configuration, plus much more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

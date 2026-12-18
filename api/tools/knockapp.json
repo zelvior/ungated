@@ -1,0 +1,11 @@
+{
+  "id": "knockapp",
+  "title": "knock.app",
+  "url": "https://knock.app",
+  "category": "Productivity",
+  "description": "Notifications infrastructure for developers. Send to multiple channels like in-app, email, SMS, Slack, and push with …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

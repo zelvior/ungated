@@ -1,0 +1,12 @@
+{
+  "id": "azuredevopshealth",
+  "title": "Azure DevOps Health",
+  "url": "https://docs.microsoft.com/en-us/rest/api/resourcehealth",
+  "category": "APIs",
+  "description": "Resource health helps you diagnose and get support when an Azure issue impacts your resources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

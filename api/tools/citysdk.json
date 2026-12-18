@@ -1,0 +1,12 @@
+{
+  "id": "citysdk",
+  "title": "CitySDK",
+  "url": "http://www.citysdk.eu/citysdk-toolkit/",
+  "category": "APIs",
+  "description": "Open APIs for select European cities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "datocms",
+  "title": "DatoCMS",
+  "url": "https://www.datocms.com/",
+  "category": "Productivity",
+  "description": "Offers free tier for small projects. DatoCMS is a GraphQL-based CMS. On the lower tier, you have 100k/month calls.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

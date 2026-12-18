@@ -1,0 +1,12 @@
+{
+  "id": "transmission",
+  "title": "transmission",
+  "url": "https://github.com/transmission/transmission",
+  "category": "GitHub Repos",
+  "description": "Torrent client",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

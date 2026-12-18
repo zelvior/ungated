@@ -1,0 +1,11 @@
+{
+  "id": "revecto",
+  "title": "Revecto",
+  "url": "https://revecto.dev",
+  "category": "AI Tools",
+  "description": "HTML to PDF API. Includes 500 PDFs/month, 2 templates.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

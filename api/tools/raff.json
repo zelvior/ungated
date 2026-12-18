@@ -1,0 +1,11 @@
+{
+  "id": "raff",
+  "title": "Raff",
+  "url": "https://rafftechnologies.com/products/managed-databases",
+  "category": "Cloud & Hosting",
+  "description": "Managed PostgreSQL, MySQL and Valkey, 1 free database per account with no expiry, 1 vCPU, 1 GB RAM and 2 GB storage (…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "usholidayreference",
+  "title": "US Holiday Reference",
+  "url": "https://api.usefulgoodsco.com/",
+  "category": "APIs",
+  "description": "US federal holidays, observances, and daylight saving dates as free JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

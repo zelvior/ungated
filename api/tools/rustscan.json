@@ -1,0 +1,12 @@
+{
+  "id": "rustscan",
+  "title": "RustScan",
+  "url": "https://github.com/RustScan/RustScan",
+  "category": "GitHub Repos",
+  "description": "A modern port scanner that can scan 65k ports in 3 seconds; designed for speed and scriptability.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

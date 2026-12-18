@@ -1,0 +1,12 @@
+{
+  "id": "rankfabrikplaces",
+  "title": "RankFabrik Places",
+  "url": "https://rankfabrik.com/produits/etablissements",
+  "category": "APIs",
+  "description": "Search businesses and points of interest by city, deduplicated with a coverage report",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

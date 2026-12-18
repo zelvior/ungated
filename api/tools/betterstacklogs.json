@@ -1,0 +1,11 @@
+{
+  "id": "betterstacklogs",
+  "title": "Better Stack Logs",
+  "url": "https://betterstack.com/log-management",
+  "category": "Developer Tools",
+  "description": "ClickHouse-based SQL-compatible log management. The free plan includes 3 GB of logs retained for three days.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

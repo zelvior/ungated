@@ -1,0 +1,12 @@
+{
+  "id": "duckduckgo",
+  "title": "DuckDuckGo",
+  "url": "https://api.duckduckgo.com/",
+  "category": "APIs",
+  "description": "Instant answers, abstracts and definitions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

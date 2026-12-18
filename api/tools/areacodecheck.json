@@ -1,0 +1,12 @@
+{
+  "id": "areacodecheck",
+  "title": "AreaCodeCheck",
+  "url": "https://areacodecheck.com/phone-api",
+  "category": "APIs",
+  "description": "Country and dialling code for any phone number, plus area code and timezone for +1 numbers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

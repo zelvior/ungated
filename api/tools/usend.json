@@ -1,0 +1,12 @@
+{
+  "id": "usend",
+  "title": "usend",
+  "url": "https://usend.app",
+  "category": "Developer Tools",
+  "description": "Email delivery and testing platform.",
+  "tags": [
+    "developer-tools",
+    "email"
+  ],
+  "price": "Free"
+}

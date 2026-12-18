@@ -1,0 +1,11 @@
+{
+  "id": "codeblocks",
+  "title": "Code::Blocks",
+  "url": "https://codeblocks.org",
+  "category": "Freebies",
+  "description": "Free Fortran & C/C++ IDE. Open Source and runs on Windows,macOS & Linux.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

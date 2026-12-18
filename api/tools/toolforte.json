@@ -1,0 +1,12 @@
+{
+  "id": "toolforte",
+  "title": "ToolForte",
+  "url": "https://toolforte.com/developers",
+  "category": "APIs",
+  "description": "Deterministic utilities: IBAN/VAT validation, cron parsing, regex, diffs, Dutch holidays, test data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "thunderclient",
+  "title": "Thunder Client",
+  "url": "https://www.thunderclient.com/",
+  "category": "APIs",
+  "description": "API testing tool",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

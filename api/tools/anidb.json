@@ -1,0 +1,12 @@
+{
+  "id": "anidb",
+  "title": "AniDB",
+  "url": "https://wiki.anidb.net/HTTP_API_Definition",
+  "category": "APIs",
+  "description": "Anime Database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

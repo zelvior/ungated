@@ -1,0 +1,11 @@
+{
+  "id": "getpantrycloud",
+  "title": "getpantry.cloud",
+  "url": "https://getpantry.cloud/",
+  "category": "Freebies",
+  "description": "A simple JSON data storage API perfect for personal projects, hackathons, and mobile apps!",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

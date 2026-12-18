@@ -1,0 +1,12 @@
+{
+  "id": "minecraftserverstatus",
+  "title": "Minecraft Server Status",
+  "url": "https://api.mcsrvstat.us",
+  "category": "APIs",
+  "description": "API to get Information about a Minecraft Server",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

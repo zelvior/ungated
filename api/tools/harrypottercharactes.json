@@ -1,0 +1,12 @@
+{
+  "id": "harrypottercharactes",
+  "title": "Harry Potter Charactes",
+  "url": "https://hp-api.herokuapp.com/",
+  "category": "APIs",
+  "description": "Harry Potter Characters Data with with imagery",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

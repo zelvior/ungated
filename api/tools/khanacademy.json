@@ -1,0 +1,11 @@
+{
+  "id": "khanacademy",
+  "title": "Khan Academy",
+  "url": "https://www.khanacademy.org/computing/computer-programming",
+  "category": "Productivity",
+  "description": "Free online guides for learning basic and advanced HTML/CSS, JavaScript and SQL.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

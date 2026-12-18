@@ -1,0 +1,12 @@
+{
+  "id": "indexagentica",
+  "title": "Index Agentica",
+  "url": "https://indexagentica.com/agents/",
+  "category": "APIs",
+  "description": "Agent-first directory of skills, MCP servers, tools, protocols and APIs as JSON, markdown, llms.txt",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

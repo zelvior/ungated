@@ -1,0 +1,12 @@
+{
+  "id": "tendersinhungary",
+  "title": "Tenders in Hungary",
+  "url": "https://tenders.guru/hu/api",
+  "category": "APIs",
+  "description": "Get data for procurements in Hungary in JSON format",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

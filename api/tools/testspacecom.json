@@ -1,0 +1,11 @@
+{
+  "id": "testspacecom",
+  "title": "Testspace.com",
+  "url": "https://testspace.com/",
+  "category": "Developer Tools",
+  "description": "A Dashboard for publishing automated test results and a Framework for implementing manual tests as code using GitHub.…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

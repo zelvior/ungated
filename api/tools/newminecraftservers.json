@@ -1,0 +1,12 @@
+{
+  "id": "newminecraftservers",
+  "title": "NewMinecraftServers",
+  "url": "https://newminecraftservers.net/minecraft-api",
+  "category": "APIs",
+  "description": "Minecraft server directory: search, address lookup, player-count history and service status",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

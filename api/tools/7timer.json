@@ -1,0 +1,12 @@
+{
+  "id": "7timer",
+  "title": "7Timer!",
+  "url": "http://www.7timer.info/doc.php?lang=en",
+  "category": "APIs",
+  "description": "Weather, especially for Astroweather",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "leadmerlin",
+  "title": "LeadMerlin",
+  "url": "https://leadmerlin.com/docs/",
+  "category": "APIs",
+  "description": "Local business leads from Google Maps with owner names, checked emails and website tech stack",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

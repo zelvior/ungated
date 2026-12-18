@@ -1,0 +1,11 @@
+{
+  "id": "codefactor",
+  "title": "CodeFactor",
+  "url": "https://www.codefactor.io",
+  "category": "Developer Tools",
+  "description": "Automated Code Review for Git. The free version includes unlimited users, public repositories, and one private repo.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

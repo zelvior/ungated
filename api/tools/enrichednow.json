@@ -1,0 +1,12 @@
+{
+  "id": "enrichednow",
+  "title": "EnrichedNow",
+  "url": "https://docs.enrichednow.com",
+  "category": "APIs",
+  "description": "Structured JSON records from 450+ ready-made scrapers across 200+ sites",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

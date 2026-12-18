@@ -1,0 +1,12 @@
+{
+  "id": "intrinio",
+  "title": "Intrinio",
+  "url": "https://intrinio.com/",
+  "category": "APIs",
+  "description": "A wide selection of financial data feeds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

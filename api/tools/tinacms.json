@@ -1,0 +1,11 @@
+{
+  "id": "tinacms",
+  "title": "TinaCMS",
+  "url": "https://tina.io/",
+  "category": "Productivity",
+  "description": "Replacing Forestry.io. Open source Git-backed headless CMS that supports Markdown, MDX, and JSON. The basic offer is …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

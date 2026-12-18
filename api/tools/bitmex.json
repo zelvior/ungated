@@ -1,0 +1,12 @@
+{
+  "id": "bitmex",
+  "title": "Bitmex",
+  "url": "https://www.bitmex.com/app/apiOverview",
+  "category": "APIs",
+  "description": "Real-Time Cryptocurrency derivatives trading platform based in Hong Kong",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

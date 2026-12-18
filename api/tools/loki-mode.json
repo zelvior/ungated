@@ -1,0 +1,12 @@
+{
+  "id": "loki-mode",
+  "title": "Loki Mode",
+  "url": "https://agenticskills.io/skills/loki-mode",
+  "category": "Agentic Skills",
+  "description": "Hands a task, issue or spec to the Loki engine, which builds and checks the change and opens a pull request.",
+  "tags": [
+    "agentic-skills",
+    "agents"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "generadordni",
+  "title": "GeneradorDNI",
+  "url": "https://api.generadordni.es",
+  "category": "APIs",
+  "description": "Data generator API. Profiles, vehicles, banks and cards, etc",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

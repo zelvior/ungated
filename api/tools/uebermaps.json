@@ -1,0 +1,12 @@
+{
+  "id": "uebermaps",
+  "title": "Uebermaps",
+  "url": "https://uebermaps.com/api/v2",
+  "category": "APIs",
+  "description": "Discover and share maps with friends",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

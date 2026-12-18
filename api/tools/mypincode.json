@@ -1,0 +1,12 @@
+{
+  "id": "mypincode",
+  "title": "MyPincode",
+  "url": "https://mypincode.live",
+  "category": "APIs",
+  "description": "Indian PIN code and postal office lookup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

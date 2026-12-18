@@ -1,0 +1,12 @@
+{
+  "id": "clawsec",
+  "title": "ClawSec",
+  "url": "https://agenticskills.io/skills/clawsec",
+  "category": "Agentic Skills",
+  "description": "Security skill suite with drift detection, automated audits, and skill integrity verification.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

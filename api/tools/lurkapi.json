@@ -1,0 +1,12 @@
+{
+  "id": "lurkapi",
+  "title": "LurkAPI",
+  "url": "https://lurkapi.com/docs",
+  "category": "APIs",
+  "description": "Public posts, profiles, ads and transcripts from 16 social platforms as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

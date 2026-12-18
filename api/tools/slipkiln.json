@@ -1,0 +1,12 @@
+{
+  "id": "slipkiln",
+  "title": "SlipKiln",
+  "url": "https://slipkiln.com/docs/",
+  "category": "APIs",
+  "description": "Render HTML or JSON templates (invoice, receipt, certificate) to PDF",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

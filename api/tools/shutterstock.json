@@ -1,0 +1,12 @@
+{
+  "id": "shutterstock",
+  "title": "shutterstock",
+  "url": "https://api-reference.shutterstock.com/",
+  "category": "APIs",
+  "description": "Stock Photos and Videos",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

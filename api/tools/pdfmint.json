@@ -1,0 +1,12 @@
+{
+  "id": "pdfmint",
+  "title": "PDFMint",
+  "url": "https://pdf.mintapis.com/docs",
+  "category": "APIs",
+  "description": "HTML, Markdown or a URL to PDF or PNG, with a no-key demo endpoint and a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

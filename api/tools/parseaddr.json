@@ -1,0 +1,12 @@
+{
+  "id": "parseaddr",
+  "title": "ParseAddr",
+  "url": "https://parseaddr.com/docs",
+  "category": "APIs",
+  "description": "Split free-text postal addresses into structured fields",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "calendarific",
+  "title": "Calendarific",
+  "url": "https://calendarific.com",
+  "category": "AI Tools",
+  "description": "Enterprise-grade Public holiday API service for over 200 countries. The free plan includes 500 calls per month.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

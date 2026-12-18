@@ -1,0 +1,12 @@
+{
+  "id": "unicum",
+  "title": "Unicum",
+  "url": "https://unicum.gg/docs",
+  "category": "APIs",
+  "description": "World of Tanks player, clan and tank stats, ratings and leaderboards for EU, NA and Asia",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

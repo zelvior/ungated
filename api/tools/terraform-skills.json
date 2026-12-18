@@ -1,0 +1,12 @@
+{
+  "id": "terraform-skills",
+  "title": "Terraform Skills",
+  "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=terraform-skills",
+  "category": "Agentic Skills",
+  "description": "8 skills for infrastructure as code with Terraform.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dynamicdocs",
+  "title": "DynamicDocs",
+  "url": "https://advicement.io",
+  "category": "AI Tools",
+  "description": "Generate PDF documents with JSON to PDF API based on LaTeX templates. The free plan allows 50 API calls per month and…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "petimportguide",
+  "title": "Pet Import Guide",
+  "url": "https://petimportguide.com/api/",
+  "category": "APIs",
+  "description": "Pet import rules for 350 routes, checked against official sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

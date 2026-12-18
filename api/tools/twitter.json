@@ -1,0 +1,12 @@
+{
+  "id": "twitter",
+  "title": "Twitter",
+  "url": "https://developer.twitter.com/en/docs",
+  "category": "APIs",
+  "description": "Read and write Twitter data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

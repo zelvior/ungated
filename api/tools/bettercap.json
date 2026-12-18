@@ -1,0 +1,12 @@
+{
+  "id": "bettercap",
+  "title": "Bettercap",
+  "url": "https://github.com/bettercap/bettercap",
+  "category": "GitHub Repos",
+  "description": "The “Swiss Army Knife” for 802.11, BLE, and Ethernet reconnaissance and MITM attacks.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

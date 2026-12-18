@@ -1,0 +1,12 @@
+{
+  "id": "correios",
+  "title": "Correios",
+  "url": "https://cws.correios.com.br/ajuda",
+  "category": "APIs",
+  "description": "Integration to provide information and prepare shipments using Correio's services",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

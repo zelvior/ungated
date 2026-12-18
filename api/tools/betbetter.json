@@ -1,0 +1,12 @@
+{
+  "id": "betbetter",
+  "title": "Bet Better",
+  "url": "https://betbetter.world/api/",
+  "category": "APIs",
+  "description": "Sports model win probabilities and fair odds across 13 leagues",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

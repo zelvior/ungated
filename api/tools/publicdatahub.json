@@ -1,0 +1,12 @@
+{
+  "id": "publicdatahub",
+  "title": "PublicDataHub",
+  "url": "https://publicdatahub.org/api",
+  "category": "APIs",
+  "description": "US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

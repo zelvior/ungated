@@ -1,0 +1,12 @@
+{
+  "id": "tamtam",
+  "title": "TamTam",
+  "url": "https://dev.tamtam.chat/",
+  "category": "APIs",
+  "description": "Bot API to interact with TamTam",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

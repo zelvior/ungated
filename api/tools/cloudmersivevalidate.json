@@ -1,0 +1,12 @@
+{
+  "id": "cloudmersivevalidate",
+  "title": "Cloudmersive Validate",
+  "url": "https://cloudmersive.com/validate-api",
+  "category": "APIs",
+  "description": "Validate email addresses, phone numbers, VAT numbers and domain names",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

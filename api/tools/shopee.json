@@ -1,0 +1,12 @@
+{
+  "id": "shopee",
+  "title": "Shopee",
+  "url": "https://open.shopee.com/documents?version=1",
+  "category": "APIs",
+  "description": "Shopee's official API for integration of various services from Shopee",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

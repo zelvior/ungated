@@ -1,0 +1,11 @@
+{
+  "id": "tigris",
+  "title": "Tigris",
+  "url": "https://www.tigrisdata.com/",
+  "category": "Freebies",
+  "description": "S3-compatible object storage with no egress fees. The free tier includes 5 GB of storage, 10,000 write requests and 1…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

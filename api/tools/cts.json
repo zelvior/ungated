@@ -1,0 +1,12 @@
+{
+  "id": "cts",
+  "title": "CTS",
+  "url": "https://api.cts-strasbourg.eu/",
+  "category": "APIs",
+  "description": "CTS Realtime API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

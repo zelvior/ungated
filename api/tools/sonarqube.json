@@ -1,0 +1,12 @@
+{
+  "id": "sonarqube",
+  "title": "SonarQube",
+  "url": "https://sonarcloud.io/web_api",
+  "category": "APIs",
+  "description": "SonarQube REST APIs to detect bugs, code smells & security vulnerabilities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

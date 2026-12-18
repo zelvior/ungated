@@ -1,0 +1,12 @@
+{
+  "id": "openalex",
+  "title": "OpenAlex",
+  "url": "https://docs.openalex.org/",
+  "category": "APIs",
+  "description": "Open catalog of scholarly works, authors, institutions, sources, and concepts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

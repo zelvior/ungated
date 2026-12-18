@@ -1,0 +1,11 @@
+{
+  "id": "thumbnailws",
+  "title": "thumbnail.ws",
+  "url": "https://thumbnail.ws",
+  "category": "Freebies",
+  "description": "API for generating thumbnails of websites. Free 1,000 requests/month.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

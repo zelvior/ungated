@@ -1,0 +1,12 @@
+{
+  "id": "litgpt",
+  "title": "LitGPT",
+  "url": "https://github.com/Lightning-AI/litgpt",
+  "category": "GitHub Repos",
+  "description": "Hackable implementation of open-source LLMs with training and inference.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

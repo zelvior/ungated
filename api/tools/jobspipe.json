@@ -1,0 +1,12 @@
+{
+  "id": "jobspipe",
+  "title": "JobsPipe",
+  "url": "https://docs.jobspipe.dev",
+  "category": "APIs",
+  "description": "Live job postings from 30+ ATS feeds and job boards in one normalized JSON schema",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

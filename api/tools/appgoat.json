@@ -1,0 +1,12 @@
+{
+  "id": "appgoat",
+  "title": "AppGoat",
+  "url": "https://docs.appgoat.ai",
+  "category": "APIs",
+  "description": "App Store and Google Play apps, reviews, keywords, rankings, top charts and competitors",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

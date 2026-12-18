@@ -1,0 +1,12 @@
+{
+  "id": "yugioh",
+  "title": "Yu-Gi-Oh!",
+  "url": "https://db.ygoprodeck.com/api-guide/",
+  "category": "APIs",
+  "description": "Yu-Gi-Oh! TCG Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

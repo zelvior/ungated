@@ -1,0 +1,12 @@
+{
+  "id": "transportforczechrepublic",
+  "title": "Transport for Czech Republic",
+  "url": "https://www.chaps.cz/eng/products/idos-internet",
+  "category": "APIs",
+  "description": "Czech transport API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

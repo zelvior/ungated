@@ -1,0 +1,11 @@
+{
+  "id": "vpndetection",
+  "title": "VPNDetection",
+  "url": "https://vpndetection.io",
+  "category": "AI Tools",
+  "description": "VPN, proxy and hosting detection API for any IP address. The free plan answers the VPN, Tor and relay flags, country …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

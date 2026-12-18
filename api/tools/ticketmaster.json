@@ -1,0 +1,12 @@
+{
+  "id": "ticketmaster",
+  "title": "Ticketmaster",
+  "url": "http://developer.ticketmaster.com/products-and-docs/apis/getting-started/",
+  "category": "APIs",
+  "description": "Search events, attractions, or venues",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

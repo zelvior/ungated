@@ -1,0 +1,12 @@
+{
+  "id": "better-auth-best-practices",
+  "title": "Better Auth Best Practices",
+  "url": "https://agenticskills.io/skills/better-auth",
+  "category": "Agentic Skills",
+  "description": "Best practices for implementing Better Auth authentication flows — OAuth, sessions, plugins.",
+  "tags": [
+    "agentic-skills",
+    "backend"
+  ],
+  "price": "Free"
+}

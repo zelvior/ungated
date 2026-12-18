@@ -1,0 +1,12 @@
+{
+  "id": "upgrading-react-native",
+  "title": "Upgrading React Native",
+  "url": "https://agenticskills.io/skills/upgrading-react-native",
+  "category": "Agentic Skills",
+  "description": "Upgrade React Native apps to newer versions: apply rn-diff-purge template diffs, update package.json.",
+  "tags": [
+    "agentic-skills",
+    "mobile"
+  ],
+  "price": "Free"
+}

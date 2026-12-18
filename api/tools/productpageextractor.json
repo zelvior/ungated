@@ -1,0 +1,12 @@
+{
+  "id": "productpageextractor",
+  "title": "Product Page Extractor",
+  "url": "https://rapidapi.com/MohamedBahaa/api/product-page-extractor",
+  "category": "APIs",
+  "description": "Product name, price, currency, stock and offers from store pages via JSON-LD and OpenGraph",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

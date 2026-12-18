@@ -1,0 +1,12 @@
+{
+  "id": "freetogame",
+  "title": "FreeToGame",
+  "url": "https://www.freetogame.com/api-doc",
+  "category": "APIs",
+  "description": "Free-To-Play Games Database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

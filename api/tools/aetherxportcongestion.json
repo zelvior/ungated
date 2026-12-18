@@ -1,0 +1,12 @@
+{
+  "id": "aetherxportcongestion",
+  "title": "Aether-X Port Congestion",
+  "url": "https://aether-x-oracle-production.up.railway.app/docs",
+  "category": "APIs",
+  "description": "Real-time port congestion risk scores, ETA delays and waiting vessels for 15 global ports",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

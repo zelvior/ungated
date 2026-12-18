@@ -1,0 +1,12 @@
+{
+  "id": "vatvalidation",
+  "title": "VAT Validation",
+  "url": "https://www.abstractapi.com/vat-validation-rates-api",
+  "category": "APIs",
+  "description": "Validate VAT numbers and calculate VAT rates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

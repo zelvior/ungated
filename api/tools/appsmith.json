@@ -1,0 +1,11 @@
+{
+  "id": "appsmith",
+  "title": "appsmith",
+  "url": "https://www.appsmith.com/",
+  "category": "Cloud & Hosting",
+  "description": "Low code project to build admin panels, internal tools, and dashboards. Integrates with 15+ databases and any API.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

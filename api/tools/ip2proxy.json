@@ -1,0 +1,12 @@
+{
+  "id": "ip2proxy",
+  "title": "IP2Proxy",
+  "url": "https://www.ip2location.com/web-service/ip2proxy",
+  "category": "APIs",
+  "description": "Detect proxy and VPN using IP address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

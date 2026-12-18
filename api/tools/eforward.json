@@ -1,0 +1,11 @@
+{
+  "id": "eforward",
+  "title": "eForward",
+  "url": "https://eforward.com",
+  "category": "Productivity",
+  "description": "Email forwarding for custom domains. Free plan includes 1 domain, 1 mailbox, 10 aliases (catch-all ones count too), c…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

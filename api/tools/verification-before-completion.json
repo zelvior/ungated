@@ -1,0 +1,12 @@
+{
+  "id": "verification-before-completion",
+  "title": "Verification Before Completion",
+  "url": "https://agenticskills.io/skills/verification-before-completion",
+  "category": "Agentic Skills",
+  "description": "Ensures fixes are verified before declaring tasks done — prevents false completions.",
+  "tags": [
+    "agentic-skills",
+    "testing"
+  ],
+  "price": "Free"
+}

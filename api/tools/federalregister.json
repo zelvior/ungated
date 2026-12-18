@@ -1,0 +1,12 @@
+{
+  "id": "federalregister",
+  "title": "Federal Register",
+  "url": "https://www.federalregister.gov/reader-aids/developer-resources/rest-api",
+  "category": "APIs",
+  "description": "The Daily Journal of the United States Government",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

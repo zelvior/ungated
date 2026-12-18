@@ -1,0 +1,12 @@
+{
+  "id": "convertfly",
+  "title": "ConvertFly",
+  "url": "https://convertfly.io/docs/api",
+  "category": "APIs",
+  "description": "Convert documents, images, audio, video, ebooks and archives between formats",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

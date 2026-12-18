@@ -1,0 +1,12 @@
+{
+  "id": "proxyforge",
+  "title": "ProxyForge",
+  "url": "https://proxyforge.dev",
+  "category": "APIs",
+  "description": "Free auto-updating list of live-tested proxies (HTTP/HTTPS/SOCKS4/SOCKS5), refreshed every 6 h",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

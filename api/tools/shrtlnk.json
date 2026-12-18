@@ -1,0 +1,12 @@
+{
+  "id": "shrtlnk",
+  "title": "Shrtlnk",
+  "url": "https://shrtlnk.dev/",
+  "category": "APIs",
+  "description": "Simple and efficient short link creation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

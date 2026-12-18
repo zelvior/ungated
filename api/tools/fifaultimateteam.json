@@ -1,0 +1,12 @@
+{
+  "id": "fifaultimateteam",
+  "title": "FIFA Ultimate Team",
+  "url": "https://www.easports.com/fifa/ultimate-team/api/fut/item",
+  "category": "APIs",
+  "description": "FIFA Ultimate Team items API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

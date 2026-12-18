@@ -1,0 +1,12 @@
+{
+  "id": "dummyproducts",
+  "title": "Dummy Products",
+  "url": "https://dummyproducts-api.herokuapp.com/",
+  "category": "APIs",
+  "description": "An api to fetch dummy e-commerce products JSON data with placeholder images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

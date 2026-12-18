@@ -1,0 +1,12 @@
+{
+  "id": "genmagic",
+  "title": "GenMagic",
+  "url": "https://genmagic.co/developers",
+  "category": "APIs",
+  "description": "One key for 90+ image and video models (Veo, Kling, Seedance, FLUX) plus speech, OpenAI-compatible",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

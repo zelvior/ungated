@@ -1,0 +1,12 @@
+{
+  "id": "iplogs",
+  "title": "IPLogs",
+  "url": "https://iplogs.com/docs",
+  "category": "APIs",
+  "description": "Free VPN, proxy, Tor and datacenter IP detection. 13 sources, active probing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

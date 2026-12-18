@@ -1,0 +1,12 @@
+{
+  "id": "chinesecharacterweb",
+  "title": "Chinese Character Web",
+  "url": "http://ccdb.hemiola.com/",
+  "category": "APIs",
+  "description": "Chinese character definitions and pronunciations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

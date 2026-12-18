@@ -1,0 +1,12 @@
+{
+  "id": "actiniagrassgis",
+  "title": "Actinia Grass GIS",
+  "url": "https://actinia.mundialis.de/api_docs/",
+  "category": "APIs",
+  "description": "Actinia is an open source REST API for geographical data that uses GRASS GIS",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

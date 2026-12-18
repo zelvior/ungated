@@ -1,0 +1,11 @@
+{
+  "id": "buildkite",
+  "title": "Buildkite",
+  "url": "https://buildkite.com",
+  "category": "Developer Tools",
+  "description": "CI Pipelines free for 3 users and 5k job minutes/month. Test Analytics free",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

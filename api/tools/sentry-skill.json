@@ -1,0 +1,12 @@
+{
+  "id": "sentry-skill",
+  "title": "Sentry Skill",
+  "url": "https://agenticskills.io/skills/sentry-skill",
+  "category": "Agentic Skills",
+  "description": "Inspect Sentry issues, summarize production errors, and pull application health data.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

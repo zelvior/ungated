@@ -1,0 +1,12 @@
+{
+  "id": "aws-skills",
+  "title": "AWS Skills",
+  "url": "https://agenticskills.io/skills/aws-skills",
+  "category": "Agentic Skills",
+  "description": "AWS development with CDK best practices, cost optimization, and serverless patterns.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

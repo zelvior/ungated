@@ -1,0 +1,12 @@
+{
+  "id": "openfire",
+  "title": "Openfire",
+  "url": "https://github.com/igniterealtime/Openfire",
+  "category": "GitHub Repos",
+  "description": "Real-time collaboration server based on XMPP protocol.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

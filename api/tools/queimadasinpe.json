@@ -1,0 +1,12 @@
+{
+  "id": "queimadasinpe",
+  "title": "Queimadas INPE",
+  "url": "https://terrabrasilis.dpi.inpe.br/queimadas/portal/",
+  "category": "APIs",
+  "description": "Access to heat focus data (probable wildfire)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

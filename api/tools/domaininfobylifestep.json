@@ -1,0 +1,12 @@
+{
+  "id": "domaininfobylifestep",
+  "title": "Domain Info by LifeStep",
+  "url": "https://dns.lifestep.io",
+  "category": "APIs",
+  "description": "DNS records, SPF/DMARC detection and TLS certificate expiry",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "voxodds",
+  "title": "VoxOdds",
+  "url": "https://voxodds.com/api",
+  "category": "APIs",
+  "description": "Polymarket and Kalshi odds, all-in executable quotes, EV checks and audited forecast scores",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "certpost",
+  "title": "CertPost",
+  "url": "https://www.certpost.ai",
+  "category": "Developer Tools",
+  "description": "Live SSL/TLS certificate monitoring on port 443 or custom ports (SMTP/IMAP). Reads the served certificate on the wire…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

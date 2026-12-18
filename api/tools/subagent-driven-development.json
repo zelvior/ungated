@@ -1,0 +1,12 @@
+{
+  "id": "subagent-driven-development",
+  "title": "Subagent-Driven Development",
+  "url": "https://agenticskills.io/skills/subagent-driven-development",
+  "category": "Agentic Skills",
+  "description": "Fast iteration with two-stage review — spec compliance first, then code quality.",
+  "tags": [
+    "agentic-skills",
+    "testing"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "top5stocks",
+  "title": "Top 5 Stocks",
+  "url": "https://top5stocks.netlify.app/developers",
+  "category": "APIs",
+  "description": "Daily AI-ranked stock and crypto watchlists",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "agentpaydoctools",
+  "title": "AgentPay Doc Tools",
+  "url": "https://agentpay-tools.agentpay-apis.workers.dev",
+  "category": "APIs",
+  "description": "PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bigquery",
+  "title": "BigQuery",
+  "url": "https://cloud.google.com/bigquery",
+  "category": "Cloud & Hosting",
+  "description": "1 TB of querying per month, 10 GB of storage each month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

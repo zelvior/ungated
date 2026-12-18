@@ -1,0 +1,12 @@
+{
+  "id": "rainviewer",
+  "title": "RainViewer",
+  "url": "https://www.rainviewer.com/api.html",
+  "category": "APIs",
+  "description": "Radar data collected from different websites across the Internet",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dotsweep",
+  "title": "dotsweep",
+  "url": "https://dotsweep.com/docs",
+  "category": "APIs",
+  "description": "Domain availability across 1200+ TLDs with registration and renewal prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

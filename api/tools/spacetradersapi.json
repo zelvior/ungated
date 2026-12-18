@@ -1,0 +1,12 @@
+{
+  "id": "spacetradersapi",
+  "title": "SpaceTradersAPI",
+  "url": "https://spacetraders.io?rel=pub-apis",
+  "category": "APIs",
+  "description": "A playable inter-galactic space trading MMOAPI",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

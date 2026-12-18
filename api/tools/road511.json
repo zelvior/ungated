@@ -1,0 +1,12 @@
+{
+  "id": "road511",
+  "title": "Road511",
+  "url": "https://road511.com/docs.html",
+  "category": "APIs",
+  "description": "Unified traffic data from 65 US/CA jurisdictions: events, cameras, signs, bridges, truck routes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

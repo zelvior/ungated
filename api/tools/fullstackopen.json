@@ -1,0 +1,11 @@
+{
+  "id": "fullstackopen",
+  "title": "Full Stack Open",
+  "url": "https://fullstackopen.com/en/",
+  "category": "Productivity",
+  "description": "Free university-level course on modern web development with React, Node.js, GraphQL, TypeScript, and more. Fully onli…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

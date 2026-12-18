@@ -1,0 +1,12 @@
+{
+  "id": "joshuaproject",
+  "title": "Joshua Project",
+  "url": "https://api.joshuaproject.net/",
+  "category": "APIs",
+  "description": "People groups of the world with the fewest followers of Christ",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "currencybeacon",
+  "title": "CurrencyBeacon",
+  "url": "https://currencybeacon.com/",
+  "category": "AI Tools",
+  "description": "Realtime currency data API for fintech apps. The free plan includes 5,000 calls per month.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

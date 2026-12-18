@@ -1,0 +1,12 @@
+{
+  "id": "thedriveai",
+  "title": "The Drive AI",
+  "url": "https://dev.thedrive.ai/docs",
+  "category": "APIs",
+  "description": "Extract and analyze data from 107+ file types and URLs into structured JSON, with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

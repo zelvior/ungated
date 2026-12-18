@@ -1,0 +1,12 @@
+{
+  "id": "zerobounce",
+  "title": "ZeroBounce",
+  "url": "https://www.zerobounce.net/docs/",
+  "category": "APIs",
+  "description": "Validate and score email addresses, find business emails and check recent inbox activity",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

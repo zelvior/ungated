@@ -1,0 +1,12 @@
+{
+  "id": "messari",
+  "title": "Messari",
+  "url": "https://messari.io/api",
+  "category": "APIs",
+  "description": "Provides API endpoints for thousands of crypto assets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

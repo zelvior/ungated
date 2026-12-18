@@ -1,0 +1,12 @@
+{
+  "id": "wallstreetbets",
+  "title": "WallstreetBets",
+  "url": "https://dashboard.nbshare.io/apps/reddit/api/",
+  "category": "APIs",
+  "description": "WallstreetBets Stock Comments Sentiment Analysis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

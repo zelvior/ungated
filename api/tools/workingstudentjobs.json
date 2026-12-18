@@ -1,0 +1,12 @@
+{
+  "id": "workingstudentjobs",
+  "title": "Working Student Jobs",
+  "url": "https://www.workingstudentjobs.de/developers",
+  "category": "APIs",
+  "description": "Working student and internship jobs in Germany, filterable by city, field and language",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

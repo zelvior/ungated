@@ -1,0 +1,12 @@
+{
+  "id": "transportforhonoluluus",
+  "title": "Transport for Honolulu, US",
+  "url": "http://hea.thebus.org/api_info.asp",
+  "category": "APIs",
+  "description": "Honolulu Transportation Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

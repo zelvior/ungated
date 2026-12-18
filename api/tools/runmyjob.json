@@ -1,0 +1,11 @@
+{
+  "id": "runmyjob",
+  "title": "RunMyJob",
+  "url": "https://runmyjob.io",
+  "category": "Developer Tools",
+  "description": "Run GitHub Actions and GitLab CI pipelines smarter with real-time scaling Spike Instances. Free tier includes 400 vCP…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

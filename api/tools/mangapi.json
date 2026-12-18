@@ -1,0 +1,12 @@
+{
+  "id": "mangapi",
+  "title": "Mangapi",
+  "url": "https://rapidapi.com/pierre.carcellermeunier/api/mangapi3/",
+  "category": "APIs",
+  "description": "Translate manga pages from one language to another",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

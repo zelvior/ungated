@@ -1,0 +1,12 @@
+{
+  "id": "compareflightprices",
+  "title": "Compare Flight Prices",
+  "url": "https://rapidapi.com/obryan-software-obryan-software-default/api/compare-flight-prices/",
+  "category": "APIs",
+  "description": "API for comparing flight prices across platforms",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "audexum",
+  "title": "Audexum",
+  "url": "https://audexum.com/docs",
+  "category": "APIs",
+  "description": "Speech-to-text in 25 languages and text-to-speech with 43 voices in 32 languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

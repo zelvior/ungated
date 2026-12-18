@@ -1,0 +1,12 @@
+{
+  "id": "euskalmet",
+  "title": "Euskalmet",
+  "url": "https://opendata.euskadi.eus/api-euskalmet/-/api-de-euskalmet/",
+  "category": "APIs",
+  "description": "Meteorological data of the Basque Country",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

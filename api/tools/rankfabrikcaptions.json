@@ -1,0 +1,12 @@
+{
+  "id": "rankfabrikcaptions",
+  "title": "RankFabrik Captions",
+  "url": "https://rankfabrik.com/produits/transcription",
+  "category": "APIs",
+  "description": "Extract transcripts and captions from YouTube videos",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

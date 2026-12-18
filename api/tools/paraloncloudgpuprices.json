@@ -1,0 +1,12 @@
+{
+  "id": "paraloncloudgpuprices",
+  "title": "ParalonCloud GPU Prices",
+  "url": "https://paraloncloud.com/resources/free-gpu-price-api",
+  "category": "APIs",
+  "description": "Live GPU rental prices per machine and per GPU, on-demand or spot, in stock or not, every 30 s",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

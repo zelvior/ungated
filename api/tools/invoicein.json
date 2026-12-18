@@ -1,0 +1,12 @@
+{
+  "id": "invoicein",
+  "title": "InvoiceIn",
+  "url": "https://invoicein.peculiar.systems/",
+  "category": "APIs",
+  "description": "Parse and validate received e-invoices: XRechnung, ZUGFeRD, Peppol, FatturaPA, KSeF",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

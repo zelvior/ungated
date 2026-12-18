@@ -1,0 +1,11 @@
+{
+  "id": "deepscanio",
+  "title": "deepscan.io",
+  "url": "https://deepscan.io",
+  "category": "Developer Tools",
+  "description": "Advanced static analysis for automatically finding runtime errors in JavaScript code, free for Open Source",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

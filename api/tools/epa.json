@@ -1,0 +1,12 @@
+{
+  "id": "epa",
+  "title": "EPA",
+  "url": "https://www.epa.gov/developers/data-data-products#apis",
+  "category": "APIs",
+  "description": "Web services and data sets from the US Environmental Protection Agency",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "subdomainwatch",
+  "title": "SubdomainWatch",
+  "url": "https://www.subdomainwatch.com/",
+  "category": "Developer Tools",
+  "description": "Attack surface monitoring and CI/CD takeover guard. Free standalone DNS scanner, GitHub Action with SARIF export, and…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

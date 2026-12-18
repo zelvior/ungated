@@ -1,0 +1,12 @@
+{
+  "id": "editpdftools",
+  "title": "EditPDF Tools",
+  "url": "https://editpdf.tools/compress-pdf-api",
+  "category": "APIs",
+  "description": "Compress PDF files over HTTPS with 3 quality levels. Free tier: 30 files/month, up to 10 MB",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

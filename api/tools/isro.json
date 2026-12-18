@@ -1,0 +1,12 @@
+{
+  "id": "isro",
+  "title": "ISRO",
+  "url": "https://isro.vercel.app",
+  "category": "APIs",
+  "description": "ISRO Space Crafts Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

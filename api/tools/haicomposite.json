@@ -1,0 +1,12 @@
+{
+  "id": "haicomposite",
+  "title": "HAI Composite",
+  "url": "https://happyai.today/developers/",
+  "category": "APIs",
+  "description": "Daily history for an equal-weighted index of 53 AI stocks and its constituents",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

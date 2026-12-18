@@ -1,0 +1,12 @@
+{
+  "id": "databricks",
+  "title": "Databricks",
+  "url": "https://docs.databricks.com/dev-tools/api/latest/index.html",
+  "category": "APIs",
+  "description": "Service to manage your databricks account,clusters, notebooks, jobs and workspaces",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

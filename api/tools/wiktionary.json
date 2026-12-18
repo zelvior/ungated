@@ -1,0 +1,12 @@
+{
+  "id": "wiktionary",
+  "title": "Wiktionary",
+  "url": "https://en.wiktionary.org/w/api.php",
+  "category": "APIs",
+  "description": "Collaborative dictionary data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

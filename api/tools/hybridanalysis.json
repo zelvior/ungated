@@ -1,0 +1,12 @@
+{
+  "id": "hybridanalysis",
+  "title": "Hybrid Analysis",
+  "url": "https://www.hybrid-analysis.com/docs/api/v2",
+  "category": "APIs",
+  "description": "File and URL malware analysis powered by Falcon Sandbox",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

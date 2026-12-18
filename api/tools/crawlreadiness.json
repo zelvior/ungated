@@ -1,0 +1,12 @@
+{
+  "id": "crawlreadiness",
+  "title": "Crawl Readiness",
+  "url": "https://www.crawlreadiness.com",
+  "category": "APIs",
+  "description": "Check what 50+ AI crawlers can read on a website and whether a page permits an AI use",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

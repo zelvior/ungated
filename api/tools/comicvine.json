@@ -1,0 +1,12 @@
+{
+  "id": "comicvine",
+  "title": "Comic Vine",
+  "url": "https://comicvine.gamespot.com/api/documentation",
+  "category": "APIs",
+  "description": "Comics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

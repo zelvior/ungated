@@ -1,0 +1,12 @@
+{
+  "id": "hgweather",
+  "title": "HG Weather",
+  "url": "https://hgbrasil.com/status/weather",
+  "category": "APIs",
+  "description": "Provides weather forecast data for cities in Brazil",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

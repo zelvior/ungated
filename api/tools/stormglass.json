@@ -1,0 +1,12 @@
+{
+  "id": "stormglass",
+  "title": "Storm Glass",
+  "url": "https://stormglass.io/",
+  "category": "APIs",
+  "description": "Global marine weather from multiple sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

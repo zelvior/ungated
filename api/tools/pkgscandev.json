@@ -1,0 +1,11 @@
+{
+  "id": "pkgscandev",
+  "title": "pkgscan.dev",
+  "url": "https://pkgscan.dev",
+  "category": "Developer Tools",
+  "description": "Multi-engine supply chain scanner for npm, PyPI, VS Code extensions, Cargo, Maven, NuGet, RubyGems, Go and AI agent s…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

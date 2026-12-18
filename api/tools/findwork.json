@@ -1,0 +1,12 @@
+{
+  "id": "findwork",
+  "title": "Findwork",
+  "url": "https://findwork.dev/developers/",
+  "category": "APIs",
+  "description": "Job board",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

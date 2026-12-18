@@ -1,0 +1,12 @@
+{
+  "id": "huggingfacetransformers",
+  "title": "Hugging Face Transformers",
+  "url": "https://github.com/huggingface/transformers",
+  "category": "GitHub Repos",
+  "description": "State-of-the-art machine learning for Pytorch, TensorFlow, and JAX.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "securexcel",
+  "title": "SecureXcel",
+  "url": "https://securexcel.com/api",
+  "category": "APIs",
+  "description": "DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

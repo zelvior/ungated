@@ -1,0 +1,12 @@
+{
+  "id": "mailfloss",
+  "title": "mailfloss",
+  "url": "https://developers.mailfloss.com",
+  "category": "APIs",
+  "description": "Stop spam signups: block disposable and invalid emails and suggest typo fixes. 500 free a month",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

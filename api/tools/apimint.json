@@ -1,0 +1,12 @@
+{
+  "id": "apimint",
+  "title": "api-mint",
+  "url": "https://api-mint.hoiwan.workers.dev",
+  "category": "APIs",
+  "description": "Free utility APIs: timezone, forex rates, crypto prices, page metadata",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

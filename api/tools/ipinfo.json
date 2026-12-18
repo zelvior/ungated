@@ -1,0 +1,11 @@
+{
+  "id": "ipinfo",
+  "title": "IPinfo",
+  "url": "https://ipinfo.io/",
+  "category": "AI Tools",
+  "description": "Fast, accurate, and free (up to 50k/month) IP address data API. Offers APIs with details on geolocation, companies, c…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

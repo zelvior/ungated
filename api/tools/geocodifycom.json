@@ -1,0 +1,11 @@
+{
+  "id": "geocodifycom",
+  "title": "geocodify.com",
+  "url": "https://geocodify.com/",
+  "category": "Freebies",
+  "description": "Geocoding and Geoparsing via API or CSV Upload. 10k free queries/month.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

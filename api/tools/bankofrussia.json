@@ -1,0 +1,12 @@
+{
+  "id": "bankofrussia",
+  "title": "Bank of Russia",
+  "url": "https://www.cbr.ru/development/SXML/",
+  "category": "APIs",
+  "description": "Exchange rates and currency conversion",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

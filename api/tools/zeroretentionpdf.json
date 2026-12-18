@@ -1,0 +1,12 @@
+{
+  "id": "zeroretentionpdf",
+  "title": "Zero Retention PDF",
+  "url": "https://xeropdf.com",
+  "category": "APIs",
+  "description": "Zero-retention HTML to PDF conversion",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "localtonet",
+  "title": "localtonet",
+  "url": "https://localtonet.com/",
+  "category": "Developer Tools",
+  "description": "Multi-protocol tunneling for HTTP, TLS, TCP, UDP, File Server (Default, SFTP, WebDAV), and Proxy Tunnel (HTTP, SOCKS5…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

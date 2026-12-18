@@ -1,0 +1,12 @@
+{
+  "id": "kimiquotes",
+  "title": "kimiquotes",
+  "url": "https://kimiquotes.herokuapp.com/doc",
+  "category": "APIs",
+  "description": "Team radio and interview quotes by Finnish F1 legend Kimi Räikkönen",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

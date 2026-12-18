@@ -1,0 +1,12 @@
+{
+  "id": "w14n",
+  "title": "w14n",
+  "url": "https://api.w14n.dev/v1",
+  "category": "APIs",
+  "description": "Brazilian company profiles by CNPJ, CNAE establishment counts and municipality coordinates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

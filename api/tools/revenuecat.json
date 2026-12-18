@@ -1,0 +1,11 @@
+{
+  "id": "revenuecat",
+  "title": "RevenueCat",
+  "url": "https://www.revenuecat.com/",
+  "category": "Freebies",
+  "description": "Hosted backend for in-app purchases and subscriptions (iOS and Android). Free up to $2.5k/mo in tracked revenue.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

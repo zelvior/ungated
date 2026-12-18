@@ -1,0 +1,12 @@
+{
+  "id": "profilephotospecs",
+  "title": "Profile Photo Specs",
+  "url": "https://narkis.ai/developers",
+  "category": "APIs",
+  "description": "Profile picture sizes, file limits and formats for 28 platforms and passports, with sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

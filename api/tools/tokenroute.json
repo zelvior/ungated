@@ -1,0 +1,12 @@
+{
+  "id": "tokenroute",
+  "title": "TokenRoute",
+  "url": "https://tokenroute.app/docs/quickstart",
+  "category": "APIs",
+  "description": "One OpenAI-compatible endpoint for hundreds of LLMs, with a free tier and per-token pricing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

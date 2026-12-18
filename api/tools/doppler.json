@@ -1,0 +1,11 @@
+{
+  "id": "doppler",
+  "title": "Doppler",
+  "url": "https://doppler.com/",
+  "category": "Developer Tools",
+  "description": "Universal Secrets Manager for application secrets and config, with support for syncing to various cloud providers. Fr…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

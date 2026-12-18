@@ -1,0 +1,12 @@
+{
+  "id": "registrum",
+  "title": "Registrum",
+  "url": "https://api.registrum.co.uk/docs",
+  "category": "APIs",
+  "description": "UK company data: profiles, directors, PSC, iXBRL-parsed financials, ECCTA status",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

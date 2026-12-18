@@ -1,0 +1,12 @@
+{
+  "id": "salestaxcalculator",
+  "title": "Sales Tax Calculator",
+  "url": "https://salestaxcalculatorapi.com",
+  "category": "APIs",
+  "description": "Computes exact sales tax amounts and breakdowns for checkout and billing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

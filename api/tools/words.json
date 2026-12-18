@@ -1,0 +1,12 @@
+{
+  "id": "words",
+  "title": "Words",
+  "url": "https://www.wordsapi.com/docs/",
+  "category": "APIs",
+  "description": "Definitions and synonyms for more than 150,000 words",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

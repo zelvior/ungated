@@ -1,0 +1,12 @@
+{
+  "id": "postgres",
+  "title": "Postgres",
+  "url": "https://agenticskills.io/skills/postgres",
+  "category": "Agentic Skills",
+  "description": "Execute safe read-only SQL queries against PostgreSQL with multi-connection support.",
+  "tags": [
+    "agentic-skills",
+    "database"
+  ],
+  "price": "Free"
+}

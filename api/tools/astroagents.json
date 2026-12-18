@@ -1,0 +1,12 @@
+{
+  "id": "astroagents",
+  "title": "Astro Agents",
+  "url": "https://astro-agent.dev/llms.txt",
+  "category": "APIs",
+  "description": "Deterministic Western and Vedic astrology: natal charts, transits, kundli, dashas, panchang",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

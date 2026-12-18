@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentaustralia",
+  "title": "Open Government, Australia",
+  "url": "https://www.data.gov.au/",
+  "category": "APIs",
+  "description": "Australian Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

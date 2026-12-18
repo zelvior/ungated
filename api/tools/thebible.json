@@ -1,0 +1,12 @@
+{
+  "id": "thebible",
+  "title": "The Bible",
+  "url": "https://docs.api.bible",
+  "category": "APIs",
+  "description": "Everything you need from the Bible in one discoverable place",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

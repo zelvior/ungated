@@ -1,0 +1,11 @@
+{
+  "id": "emailjs",
+  "title": "EmailJS",
+  "url": "https://www.emailjs.com/",
+  "category": "Productivity",
+  "description": "This is not an entire email server; this is just an email client that you can use to send emails right from the clien…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

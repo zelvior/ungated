@@ -1,0 +1,11 @@
+{
+  "id": "apiflash",
+  "title": "ApiFlash",
+  "url": "https://apiflash.com",
+  "category": "Freebies",
+  "description": "A screenshot API based on Aws Lambda and Chrome. Handles full page, captures timing, and viewport dimensions.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

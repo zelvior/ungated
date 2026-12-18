@@ -1,0 +1,12 @@
+{
+  "id": "nameoceanwhois",
+  "title": "NameOcean WHOIS",
+  "url": "https://nameocean.net/developers/api/#op-whoisLookup",
+  "category": "APIs",
+  "description": "WHOIS/RDAP data of any domain as JSON: registrar, dates, status, nameservers, DNSSEC",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

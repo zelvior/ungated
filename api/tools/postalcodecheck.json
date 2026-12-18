@@ -1,0 +1,12 @@
+{
+  "id": "postalcodecheck",
+  "title": "PostalCodeCheck",
+  "url": "https://postalcodecheck.com/postal-code-api",
+  "category": "APIs",
+  "description": "City, region and coordinates for 887,000+ postal codes across 95 countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

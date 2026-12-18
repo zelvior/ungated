@@ -1,0 +1,12 @@
+{
+  "id": "schipholairport",
+  "title": "Schiphol Airport",
+  "url": "https://developer.schiphol.nl/",
+  "category": "APIs",
+  "description": "Schiphol",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

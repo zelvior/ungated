@@ -1,0 +1,12 @@
+{
+  "id": "kweather",
+  "title": "KWeather",
+  "url": "https://api.kweather.co.kr/docs/kw-current",
+  "category": "APIs",
+  "description": "Korean neighborhood-level weather, forecasts, fine dust and warnings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

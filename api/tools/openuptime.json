@@ -1,0 +1,11 @@
+{
+  "id": "openuptime",
+  "title": "OpenUptime",
+  "url": "https://openuptime.app",
+  "category": "Developer Tools",
+  "description": "Hosted uptime monitoring and status pages. Free tier includes 3 active monitors with 5-minute check intervals, 26,000…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

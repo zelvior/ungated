@@ -1,0 +1,11 @@
+{
+  "id": "qualyscom",
+  "title": "qualys.com",
+  "url": "https://www.qualys.com/community-edition",
+  "category": "Developer Tools",
+  "description": "Find web app vulnerabilities, audit for OWASP Risks",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

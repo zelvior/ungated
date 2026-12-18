@@ -1,0 +1,12 @@
+{
+  "id": "izi",
+  "title": "Izi",
+  "url": "http://api-docs.izi.travel/",
+  "category": "APIs",
+  "description": "Audio guide for travellers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

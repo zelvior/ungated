@@ -1,0 +1,11 @@
+{
+  "id": "gitlabcom",
+  "title": "gitlab.com",
+  "url": "https://about.gitlab.com/",
+  "category": "Developer Tools",
+  "description": "Unlimited public and private Git repos with up to 5 collaborators. Includes CI/CD, Static Hosting, Container Registry…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

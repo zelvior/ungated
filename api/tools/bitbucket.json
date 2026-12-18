@@ -1,0 +1,11 @@
+{
+  "id": "bitbucket",
+  "title": "Bitbucket",
+  "url": "https://bitbucket.org/",
+  "category": "Developer Tools",
+  "description": "Unlimited public and private Git repos for up to 5 users with Pipelines for CI/CD",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

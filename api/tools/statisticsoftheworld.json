@@ -1,0 +1,12 @@
+{
+  "id": "statisticsoftheworld",
+  "title": "Statistics of the World",
+  "url": "https://statisticsoftheworld.com/api-docs",
+  "category": "APIs",
+  "description": "Economic data for 218 countries — GDP, population, inflation, and 440+ indicators from IMF and World Bank",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

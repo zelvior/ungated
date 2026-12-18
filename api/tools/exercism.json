@@ -1,0 +1,11 @@
+{
+  "id": "exercism",
+  "title": "Exercism",
+  "url": "https://exercism.org",
+  "category": "Productivity",
+  "description": "Free, open-source programming education in over 75 programming languages, with human mentoring. A nonprofit organisat…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "refugerestrooms",
+  "title": "REFUGE Restrooms",
+  "url": "https://www.refugerestrooms.org/api/docs/#!/restrooms",
+  "category": "APIs",
+  "description": "Provides safe restroom access for transgender, intersex and gender nonconforming individuals",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

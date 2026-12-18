@@ -1,0 +1,11 @@
+{
+  "id": "wormholorg",
+  "title": "wormhol.org",
+  "url": "https://www.wormhol.org/",
+  "category": "Productivity",
+  "description": "Straightforward file sharing service. Share unlimited files up to 5GB with as many peers as you want.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

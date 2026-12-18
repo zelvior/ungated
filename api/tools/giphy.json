@@ -1,0 +1,12 @@
+{
+  "id": "giphy",
+  "title": "Giphy",
+  "url": "https://developers.giphy.com/docs/",
+  "category": "APIs",
+  "description": "Get all your gifs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

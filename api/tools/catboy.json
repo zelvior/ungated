@@ -1,0 +1,12 @@
+{
+  "id": "catboy",
+  "title": "Catboy",
+  "url": "https://catboys.com/api",
+  "category": "APIs",
+  "description": "Neko images, funny GIFs & more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

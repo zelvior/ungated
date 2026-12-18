@@ -1,0 +1,12 @@
+{
+  "id": "funfact",
+  "title": "Fun Fact",
+  "url": "https://api.aakhilv.me",
+  "category": "APIs",
+  "description": "A simple HTTPS api that can randomly select and return a fact from the FFA database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

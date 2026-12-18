@@ -1,0 +1,12 @@
+{
+  "id": "jooble",
+  "title": "Jooble",
+  "url": "https://jooble.org/api/about",
+  "category": "APIs",
+  "description": "Job search engine",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

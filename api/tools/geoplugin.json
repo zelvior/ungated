@@ -1,0 +1,12 @@
+{
+  "id": "geoplugin",
+  "title": "geoPlugin",
+  "url": "https://www.geoplugin.com",
+  "category": "APIs",
+  "description": "IP geolocation and currency conversion",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

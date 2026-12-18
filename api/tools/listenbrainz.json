@@ -1,0 +1,12 @@
+{
+  "id": "listenbrainz",
+  "title": "ListenBrainz",
+  "url": "https://listenbrainz.readthedocs.io/en/latest/users/api/index.html",
+  "category": "APIs",
+  "description": "Open music listening data: scrobble history, statistics and recommendations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

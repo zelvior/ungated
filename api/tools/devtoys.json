@@ -1,0 +1,12 @@
+{
+  "id": "devtoys",
+  "title": "DevToys",
+  "url": "https://github.com/DevToys-app/DevToys",
+  "category": "GitHub Repos",
+  "description": "Cross-platform bundle of tools for doing quick tasks",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hacker-news",
+  "title": "Hacker News",
+  "url": "https://news.ycombinator.com",
+  "category": "Freebies",
+  "description": "Social news aggregator for tech and startups.",
+  "tags": [
+    "freebies",
+    "news"
+  ],
+  "price": "Free"
+}

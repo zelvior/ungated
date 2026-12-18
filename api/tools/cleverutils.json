@@ -1,0 +1,12 @@
+{
+  "id": "cleverutils",
+  "title": "CleverUtils",
+  "url": "https://cleverutils.com/api",
+  "category": "APIs",
+  "description": "Convert files between 200+ formats, free with no API key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

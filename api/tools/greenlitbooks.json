@@ -1,0 +1,12 @@
+{
+  "id": "greenlitbooks",
+  "title": "Greenlit Books",
+  "url": "https://greenlitbooks.com/developers",
+  "category": "APIs",
+  "description": "Catalog of practical AI books with search, series, glossary and a claim ledger",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

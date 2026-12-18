@@ -1,0 +1,12 @@
+{
+  "id": "openfigi",
+  "title": "OpenFIGI",
+  "url": "https://www.openfigi.com/api",
+  "category": "APIs",
+  "description": "Equity, index, futures, options symbology from Bloomberg LP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

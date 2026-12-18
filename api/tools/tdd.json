@@ -1,0 +1,12 @@
+{
+  "id": "tdd",
+  "title": "TDD",
+  "url": "https://www.skills.sh/mattpocock/skills/tdd",
+  "category": "Agentic Skills",
+  "description": "Test-driven development practices for AI agents.",
+  "tags": [
+    "agentic-skills",
+    "testing"
+  ],
+  "price": "Free"
+}

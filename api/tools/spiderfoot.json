@@ -1,0 +1,12 @@
+{
+  "id": "spiderfoot",
+  "title": "SpiderFoot",
+  "url": "https://github.com/smicallef/spiderfoot",
+  "category": "GitHub Repos",
+  "description": "Automates OSINT collection from over 100 public data sources for threat intelligence.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

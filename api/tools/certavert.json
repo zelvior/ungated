@@ -1,0 +1,11 @@
+{
+  "id": "certavert",
+  "title": "CertAvert",
+  "url": "https://certavert.com/monitoring",
+  "category": "Developer Tools",
+  "description": "Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 25 domain…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

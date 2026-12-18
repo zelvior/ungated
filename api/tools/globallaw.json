@@ -1,0 +1,12 @@
+{
+  "id": "globallaw",
+  "title": "Global law",
+  "url": "https://lexifina.com/api/global-law",
+  "category": "APIs",
+  "description": "Legislation of 200+ countries as a dated history: find by citation, read as of a date, search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

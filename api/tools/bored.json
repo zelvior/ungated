@@ -1,0 +1,12 @@
+{
+  "id": "bored",
+  "title": "Bored",
+  "url": "https://bored-api.appbrewery.com/",
+  "category": "APIs",
+  "description": "Find random activities to fight boredom",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

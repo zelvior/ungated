@@ -1,0 +1,12 @@
+{
+  "id": "jinaai",
+  "title": "Jina AI",
+  "url": "https://jina.ai",
+  "category": "APIs",
+  "description": "Free AI API for embeddings, reranking, and text processing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

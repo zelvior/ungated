@@ -1,0 +1,12 @@
+{
+  "id": "contratero",
+  "title": "Contratero",
+  "url": "https://contratero.es/docs",
+  "category": "APIs",
+  "description": "Spanish public tenders and awards from the official PLACSP platform, updated hourly",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

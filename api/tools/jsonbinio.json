@@ -1,0 +1,12 @@
+{
+  "id": "jsonbinio",
+  "title": "JSONbin.io",
+  "url": "https://jsonbin.io",
+  "category": "APIs",
+  "description": "Free JSON storage service. Ideal for small scale Web apps, Websites and Mobile apps",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

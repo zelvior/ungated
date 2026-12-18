@@ -1,0 +1,11 @@
+{
+  "id": "appinvento",
+  "title": "Appinvento",
+  "url": "https://appinvento.io/",
+  "category": "Developer Tools",
+  "description": "A free no-code app builder. It provides complete access to the automatically generated backend source code and allows…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

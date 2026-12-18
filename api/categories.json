@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Cloud & Hosting",
+    "slug": "cloud-and-hosting",
+    "count": 249
+  },
+  {
+    "name": "AI Tools",
+    "slug": "ai-tools",
+    "count": 187
+  },
+  {
+    "name": "Developer Tools",
+    "slug": "developer-tools",
+    "count": 302
+  },
+  {
+    "name": "Productivity",
+    "slug": "productivity",
+    "count": 333
+  },
+  {
+    "name": "Design",
+    "slug": "design",
+    "count": 17
+  },
+  {
+    "name": "Freebies",
+    "slug": "freebies",
+    "count": 398
+  },
+  {
+    "name": "APIs",
+    "slug": "apis",
+    "count": 2409
+  },
+  {
+    "name": "GitHub Repos",
+    "slug": "github-repos",
+    "count": 818
+  },
+  {
+    "name": "Agentic Skills",
+    "slug": "agentic-skills",
+    "count": 341
+  }
+]

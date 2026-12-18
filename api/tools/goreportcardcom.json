@@ -1,0 +1,11 @@
+{
+  "id": "goreportcardcom",
+  "title": "goreportcard.com",
+  "url": "https://goreportcard.com/",
+  "category": "Developer Tools",
+  "description": "Code Quality for Go projects, free for Open Source",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

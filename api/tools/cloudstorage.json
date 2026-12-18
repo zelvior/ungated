@@ -1,0 +1,11 @@
+{
+  "id": "cloudstorage",
+  "title": "Cloud Storage",
+  "url": "https://cloud.google.com/storage",
+  "category": "Cloud & Hosting",
+  "description": "5GB, 1GB network egress",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

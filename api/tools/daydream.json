@@ -1,0 +1,12 @@
+{
+  "id": "daydream",
+  "title": "Daydream",
+  "url": "https://gen.daydream.live/docs",
+  "category": "APIs",
+  "description": "Make instrumental songs with five stems from a description",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

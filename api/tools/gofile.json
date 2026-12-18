@@ -1,0 +1,12 @@
+{
+  "id": "gofile",
+  "title": "GoFile",
+  "url": "https://gofile.io/api",
+  "category": "APIs",
+  "description": "Unlimited size file uploads for free",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

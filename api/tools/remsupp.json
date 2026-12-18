@@ -1,0 +1,11 @@
+{
+  "id": "remsupp",
+  "title": "RemSupp",
+  "url": "https://remsupp.com",
+  "category": "Freebies",
+  "description": "On-demand support and permanent access to devices (2 sessions/day for free)",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

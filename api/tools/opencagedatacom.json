@@ -1,0 +1,11 @@
+{
+  "id": "opencagedatacom",
+  "title": "opencagedata.com",
+  "url": "https://opencagedata.com",
+  "category": "Freebies",
+  "description": "Geocoding API aggregating OpenStreetMap and other open geo sources. Two thousand five hundred free queries/day.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

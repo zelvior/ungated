@@ -1,0 +1,12 @@
+{
+  "id": "needaticket",
+  "title": "NeedATicket",
+  "url": "https://needaticket.co.uk/developers",
+  "category": "APIs",
+  "description": "UK and US resale ticket prices from StubHub",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

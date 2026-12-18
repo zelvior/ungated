@@ -1,0 +1,12 @@
+{
+  "id": "googleearthengine",
+  "title": "Google Earth Engine",
+  "url": "https://developers.google.com/earth-engine/",
+  "category": "APIs",
+  "description": "A cloud-based platform for planetary-scale environmental data analysis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

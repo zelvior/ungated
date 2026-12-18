@@ -1,0 +1,12 @@
+{
+  "id": "inspiration",
+  "title": "Inspiration",
+  "url": "https://inspiration.goprogram.ai/docs/",
+  "category": "APIs",
+  "description": "Motivational and Inspirational quotes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "countrystatecity",
+  "title": "CountryStateCity",
+  "url": "https://countrystatecity.in/",
+  "category": "APIs",
+  "description": "World countries, states, regions, provinces, cities & towns in JSON, SQL, XML, YAML, & CSV format",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

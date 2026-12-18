@@ -1,0 +1,12 @@
+{
+  "id": "mapbox",
+  "title": "Mapbox",
+  "url": "https://docs.mapbox.com/",
+  "category": "APIs",
+  "description": "Create/customize beautiful digital maps",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

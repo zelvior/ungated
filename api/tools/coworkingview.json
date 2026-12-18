@@ -1,0 +1,12 @@
+{
+  "id": "coworkingview",
+  "title": "CoworkingView",
+  "url": "https://coworkingview.com/en/api",
+  "category": "APIs",
+  "description": "Coworking spaces and offices in 63 European and Gulf cities with operator-published prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

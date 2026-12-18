@@ -1,0 +1,12 @@
+{
+  "id": "gdbrowser",
+  "title": "GDBrowser",
+  "url": "https://gdbrowser.com/api",
+  "category": "APIs",
+  "description": "Easy way to use the Geometry Dash Servers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "crowdincom",
+  "title": "crowdin.com",
+  "url": "https://crowdin.com/",
+  "category": "Productivity",
+  "description": "Unlimited projects, unlimited strings, and collaborators for Open Source",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

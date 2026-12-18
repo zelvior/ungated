@@ -1,0 +1,12 @@
+{
+  "id": "humor",
+  "title": "Humor",
+  "url": "https://humorapi.com",
+  "category": "APIs",
+  "description": "Humor, Jokes, and Memes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "iconify",
+  "title": "Iconify",
+  "url": "https://iconify.design/docs/api/",
+  "category": "APIs",
+  "description": "Search and fetch SVG icons from 200+ open source icon sets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

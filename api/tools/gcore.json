@@ -1,0 +1,11 @@
+{
+  "id": "gcore",
+  "title": "Gcore",
+  "url": "https://gcorelabs.com/",
+  "category": "Cloud & Hosting",
+  "description": "Global content delivery network, 1 TB and 1 million requests per month free and",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

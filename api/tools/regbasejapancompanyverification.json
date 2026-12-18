@@ -1,0 +1,12 @@
+{
+  "id": "regbasejapancompanyverification",
+  "title": "RegBase Japan Company Verification",
+  "url": "https://regbase.local-connect-design.trade",
+  "category": "APIs",
+  "description": "Signed evidence records for Japanese companies by corporate number, with Ed25519 verification",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

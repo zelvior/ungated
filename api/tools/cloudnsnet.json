@@ -1,0 +1,11 @@
+{
+  "id": "cloudnsnet",
+  "title": "cloudns.net",
+  "url": "https://www.cloudns.net/",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS hosting up to 1 domain with 50 records",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

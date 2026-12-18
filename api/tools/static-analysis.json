@@ -1,0 +1,12 @@
+{
+  "id": "static-analysis",
+  "title": "Static Analysis",
+  "url": "https://agenticskills.io/skills/static-analysis",
+  "category": "Agentic Skills",
+  "description": "Static analysis toolkit with CodeQL, Semgrep, and SARIF result processing for security auditing.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

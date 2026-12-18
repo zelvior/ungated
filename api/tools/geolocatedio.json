@@ -1,0 +1,11 @@
+{
+  "id": "geolocatedio",
+  "title": "Geolocated.io",
+  "url": "https://geolocated.io",
+  "category": "AI Tools",
+  "description": "IP Geolocation API with multi-continent servers, offering a free plan with 2,000 requests per day.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nophishy",
+  "title": "NoPhishy",
+  "url": "https://rapidapi.com/Amiichu/api/exerra-phishing-check/",
+  "category": "APIs",
+  "description": "Check links to see if they're known phishing attempts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

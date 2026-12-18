@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentsingapore",
+  "title": "Open Government, Singapore",
+  "url": "https://data.gov.sg/",
+  "category": "APIs",
+  "description": "Singapore Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

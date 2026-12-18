@@ -1,0 +1,11 @@
+{
+  "id": "logflareapp",
+  "title": "logflare.app",
+  "url": "https://logflare.app/",
+  "category": "Developer Tools",
+  "description": "Free for up to 12,960,000 entries per app per month, 3 days retention",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "scrappa",
+  "title": "Scrappa",
+  "url": "https://scrappa.co/docs",
+  "category": "APIs",
+  "description": "Google Search, Maps, Jobs, YouTube and review site results as structured JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

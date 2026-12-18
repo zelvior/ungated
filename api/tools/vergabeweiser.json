@@ -1,0 +1,12 @@
+{
+  "id": "vergabeweiser",
+  "title": "Vergabeweiser",
+  "url": "https://vergabeweiser.de/api",
+  "category": "APIs",
+  "description": "German public tenders and contract awards from open procurement data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

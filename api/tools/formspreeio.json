@@ -1,0 +1,11 @@
+{
+  "id": "formspreeio",
+  "title": "Formspree.io",
+  "url": "https://formspree.io/",
+  "category": "Productivity",
+  "description": "Send email using an HTTP POST request. The free tier limits to 50 submissions per form per month.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

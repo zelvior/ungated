@@ -1,0 +1,12 @@
+{
+  "id": "git-safety",
+  "title": "git-safety",
+  "url": "https://skills.rest/skill/git-safety-redis",
+  "category": "Agentic Skills",
+  "description": "Block unsafe Git operations on protected branches during commits, pushes, merges, rebases, resets, and deletions.",
+  "tags": [
+    "agentic-skills",
+    "legal---compliance"
+  ],
+  "price": "Free"
+}

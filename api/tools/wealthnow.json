@@ -1,0 +1,12 @@
+{
+  "id": "wealthnow",
+  "title": "Wealthnow",
+  "url": "https://app.wealthnow.io/docs/introduction",
+  "category": "APIs",
+  "description": "Real-time and historical stock and crypto prices, fundamentals, SEC filings, insider and 13F data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

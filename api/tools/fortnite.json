@@ -1,0 +1,12 @@
+{
+  "id": "fortnite",
+  "title": "Fortnite",
+  "url": "https://fortnitetracker.com/site-api",
+  "category": "APIs",
+  "description": "Fortnite Stats",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

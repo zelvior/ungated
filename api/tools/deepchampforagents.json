@@ -1,0 +1,12 @@
+{
+  "id": "deepchampforagents",
+  "title": "DeepChamp for Agents",
+  "url": "https://deepchampai.com/docs/agents",
+  "category": "APIs",
+  "description": "Free sports slate and matchup research context for AI agents, over REST and MCP; research only",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

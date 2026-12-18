@@ -1,0 +1,12 @@
+{
+  "id": "mono",
+  "title": "Mono",
+  "url": "https://mono.co/",
+  "category": "APIs",
+  "description": "Connect with users’ bank accounts and access transaction data in Africa",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

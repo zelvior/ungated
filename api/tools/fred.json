@@ -1,0 +1,12 @@
+{
+  "id": "fred",
+  "title": "FRED",
+  "url": "https://fred.stlouisfed.org/docs/api/fred/",
+  "category": "APIs",
+  "description": "Economic data from the Federal Reserve Bank of St. Louis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fxratesapi",
+  "title": "FxRatesAPI",
+  "url": "https://fxratesapi.com",
+  "category": "Freebies",
+  "description": "Provides real-time and historical exchange rates. The free tier requires attribution.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

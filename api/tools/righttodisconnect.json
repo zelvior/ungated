@@ -1,0 +1,12 @@
+{
+  "id": "righttodisconnect",
+  "title": "Right to Disconnect",
+  "url": "https://righttodisconnect.jdries.nl/api/",
+  "category": "APIs",
+  "description": "Right-to-disconnect employment law by EU country: binding status, statute, and sanctions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

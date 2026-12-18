@@ -1,0 +1,11 @@
+{
+  "id": "protectumus",
+  "title": "Protectumus",
+  "url": "https://protectumus.com",
+  "category": "Developer Tools",
+  "description": "Free website security check, site antivirus, and server firewall (WAF) for PHP. Email notifications for registered us…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

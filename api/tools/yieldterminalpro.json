@@ -1,0 +1,12 @@
+{
+  "id": "yieldterminalpro",
+  "title": "YieldTerminal Pro",
+  "url": "https://yieldterminalpro.com/developers",
+  "category": "APIs",
+  "description": "Quarterly revenue, net income and EPS read from company results filings, each with its SEC link",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

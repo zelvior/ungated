@@ -1,0 +1,12 @@
+{
+  "id": "travelrisk",
+  "title": "Travel Risk",
+  "url": "https://travelriskapi.com/docs",
+  "category": "APIs",
+  "description": "Government travel advisories, disaster and conflict alerts and country risk scores",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

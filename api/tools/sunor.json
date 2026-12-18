@@ -1,0 +1,12 @@
+{
+  "id": "sunor",
+  "title": "Sunor",
+  "url": "https://docs.sunor.cc",
+  "category": "APIs",
+  "description": "AI music generation API via Suno, with pay-as-you-go credits",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

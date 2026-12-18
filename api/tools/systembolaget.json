@@ -1,0 +1,12 @@
+{
+  "id": "systembolaget",
+  "title": "Systembolaget",
+  "url": "https://api-portal.systembolaget.se",
+  "category": "APIs",
+  "description": "Government owned liquor store in Sweden",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

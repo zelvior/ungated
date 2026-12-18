@@ -1,0 +1,12 @@
+{
+  "id": "bewary",
+  "title": "Bewary",
+  "url": "https://bewary.app/docs",
+  "category": "APIs",
+  "description": "Scam checks for links, domains, phone numbers, emails, crypto wallets and IBANs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

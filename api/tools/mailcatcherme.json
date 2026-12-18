@@ -1,0 +1,11 @@
+{
+  "id": "mailcatcherme",
+  "title": "mailcatcher.me",
+  "url": "https://mailcatcher.me/",
+  "category": "Productivity",
+  "description": "Catches mail and serves it through a web interface.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

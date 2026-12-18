@@ -1,0 +1,12 @@
+{
+  "id": "quizapiio",
+  "title": "quizapi.io",
+  "url": "https://quizapi.io/",
+  "category": "APIs",
+  "description": "Access to various kind of quiz questions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

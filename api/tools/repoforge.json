@@ -1,0 +1,11 @@
+{
+  "id": "repoforge",
+  "title": "RepoForge",
+  "url": "https://repoforge.io",
+  "category": "Cloud & Hosting",
+  "description": "Private cloud-hosted repository for Python, Debian, NPM packages and Docker registries. Free plan for open source/pub…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

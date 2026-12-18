@@ -1,0 +1,12 @@
+{
+  "id": "terraceweather",
+  "title": "Terrace Weather",
+  "url": "https://terrace.javiermateo.dev/swagger-ui.html",
+  "category": "APIs",
+  "description": "Terrace open/closed verdict for restaurants, from the weather forecast",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

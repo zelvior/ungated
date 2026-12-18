@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmenttaiwan",
+  "title": "Open Government, Taiwan",
+  "url": "https://data.gov.tw/",
+  "category": "APIs",
+  "description": "Taiwan Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

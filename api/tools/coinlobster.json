@@ -1,0 +1,12 @@
+{
+  "id": "coinlobster",
+  "title": "CoinLobster",
+  "url": "https://coinlobster.com/developers",
+  "category": "APIs",
+  "description": "Live executed whale trades across 15 exchanges and on-chain DEX with an unusualness radar",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

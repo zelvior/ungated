@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentpoland",
+  "title": "Open Government, Poland",
+  "url": "https://dane.gov.pl/en",
+  "category": "APIs",
+  "description": "Poland Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

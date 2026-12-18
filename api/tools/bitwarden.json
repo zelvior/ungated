@@ -1,0 +1,12 @@
+{
+  "id": "bitwarden",
+  "title": "BitWarden",
+  "url": "https://bitwarden.com/help/api/",
+  "category": "APIs",
+  "description": "Best open-source password manager",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

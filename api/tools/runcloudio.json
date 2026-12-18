@@ -1,0 +1,11 @@
+{
+  "id": "runcloudio",
+  "title": "runcloud.io",
+  "url": "https://runcloud.io/",
+  "category": "Productivity",
+  "description": "Server management focusing mainly on PHP projects. Free for up to 1 server.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

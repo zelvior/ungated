@@ -1,0 +1,12 @@
+{
+  "id": "cryptokeyhole",
+  "title": "CryptoKeyhole",
+  "url": "https://cryptokeyhole.com/data-access/",
+  "category": "APIs",
+  "description": "On-chain and market metrics for Bitcoin, Ethereum and more, computed from self-hosted nodes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

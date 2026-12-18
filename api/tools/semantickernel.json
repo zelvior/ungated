@@ -1,0 +1,12 @@
+{
+  "id": "semantickernel",
+  "title": "Semantic Kernel",
+  "url": "https://github.com/microsoft/semantic-kernel",
+  "category": "GitHub Repos",
+  "description": "Microsoft’s SDK for combining LLMs with conventional code and plugins.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

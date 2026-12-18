@@ -1,0 +1,11 @@
+{
+  "id": "parsivex",
+  "title": "Parsivex",
+  "url": "https://www.parsivex.com",
+  "category": "Cloud & Hosting",
+  "description": "Parsivex scans your AWS account for idle EC2, unattached EBS, oversized RDS, stale snapshots, NAT gateway overuse etc…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

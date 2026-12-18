@@ -1,0 +1,11 @@
+{
+  "id": "tinybird",
+  "title": "Tinybird",
+  "url": "https://tinybird.co",
+  "category": "Cloud & Hosting",
+  "description": "A serverless managed ClickHouse with connection-less data ingest over HTTP and lets you publish SQL queries as manage…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

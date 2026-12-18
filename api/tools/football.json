@@ -1,0 +1,12 @@
+{
+  "id": "football",
+  "title": "Football",
+  "url": "https://rapidapi.com/GiulianoCrescimbeni/api/football98/",
+  "category": "APIs",
+  "description": "A simple Open Source Football API to get squads’ stats, best scorers and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

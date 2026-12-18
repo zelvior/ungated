@@ -1,0 +1,11 @@
+{
+  "id": "projectlockercom",
+  "title": "projectlocker.com",
+  "url": "https://projectlocker.com",
+  "category": "Developer Tools",
+  "description": "One free private project (Git and Subversion) with 50 MB of space",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

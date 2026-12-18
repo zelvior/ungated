@@ -1,0 +1,11 @@
+{
+  "id": "ory",
+  "title": "Ory",
+  "url": "https://ory.sh/",
+  "category": "Productivity",
+  "description": "AuthN/AuthZ/OAuth2.0/Zero Trust managed security platform. Forever free developer accounts with all security features…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

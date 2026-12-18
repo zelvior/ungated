@@ -1,0 +1,12 @@
+{
+  "id": "twitch",
+  "title": "Twitch",
+  "url": "https://dev.twitch.tv/docs",
+  "category": "APIs",
+  "description": "Game Streaming API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

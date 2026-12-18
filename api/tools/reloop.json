@@ -1,0 +1,11 @@
+{
+  "id": "reloop",
+  "title": "Reloop",
+  "url": "https://reloop.sh",
+  "category": "Productivity",
+  "description": "Transactional email API and SMTP for developers. Free plan: 3,000 emails/month, 200 emails/day, one custom domain and…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "coprfedorainfracloudorg",
+  "title": "copr.fedorainfracloud.org",
+  "url": "https://copr.fedorainfracloud.org",
+  "category": "Freebies",
+  "description": "Mock-based RPM build service for Fedora and EL.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

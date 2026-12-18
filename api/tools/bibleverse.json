@@ -1,0 +1,12 @@
+{
+  "id": "bibleverse",
+  "title": "Bible Verse",
+  "url": "https://bibleverse-api.com/docs/",
+  "category": "APIs",
+  "description": "Bible text by reference in 1,000+ translations and 250+ languages, as JSON or plain text",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

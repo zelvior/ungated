@@ -1,0 +1,12 @@
+{
+  "id": "news",
+  "title": "News",
+  "url": "https://newsapi.org/",
+  "category": "APIs",
+  "description": "Headlines currently published on a range of news sources and blogs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

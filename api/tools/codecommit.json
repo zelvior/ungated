@@ -1,0 +1,11 @@
+{
+  "id": "codecommit",
+  "title": "CodeCommit",
+  "url": "https://aws.amazon.com/codecommit/",
+  "category": "Cloud & Hosting",
+  "description": "5 active users, 5k repositories/account, 50GB storage/month and 10K requests/month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

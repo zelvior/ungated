@@ -1,0 +1,12 @@
+{
+  "id": "skybiometry",
+  "title": "SkyBiometry",
+  "url": "https://skybiometry.com/documentation/",
+  "category": "APIs",
+  "description": "Face Detection, Face Recognition and Face Grouping",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

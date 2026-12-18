@@ -1,0 +1,12 @@
+{
+  "id": "-net-nuget",
+  "title": ".NET NuGet",
+  "url": "https://agenticskills.io/skills/dotnet-nuget",
+  "category": "Agentic Skills",
+  "description": "NuGet and .NET package management: dependency management, version pinning, and modernization.",
+  "tags": [
+    "agentic-skills",
+    "backend"
+  ],
+  "price": "Free"
+}

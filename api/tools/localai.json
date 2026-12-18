@@ -1,0 +1,12 @@
+{
+  "id": "localai",
+  "title": "LocalAI",
+  "url": "https://github.com/mudler/LocalAI",
+  "category": "GitHub Repos",
+  "description": "OpenAI API-compatible local inference engine supporting multiple models.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

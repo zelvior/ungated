@@ -1,0 +1,12 @@
+{
+  "id": "randomstuff",
+  "title": "Random Stuff",
+  "url": "https://api-docs.pgamerx.com/",
+  "category": "APIs",
+  "description": "Can be used to get AI Response, jokes, memes, and much more at lightning-fast speed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

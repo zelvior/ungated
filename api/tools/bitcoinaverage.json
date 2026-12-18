@@ -1,0 +1,12 @@
+{
+  "id": "bitcoinaverage",
+  "title": "BitcoinAverage",
+  "url": "https://apiv2.bitcoinaverage.com/",
+  "category": "APIs",
+  "description": "Digital Asset Price Data for the blockchain industry",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "runmat",
+  "title": "RunMat",
+  "url": "https://runmat.com/sandbox",
+  "category": "Freebies",
+  "description": "GPU-accelerated numerical computing IDE in the browser. Write and run MATLAB-syntax .m files with automatic GPU accel…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

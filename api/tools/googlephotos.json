@@ -1,0 +1,12 @@
+{
+  "id": "googlephotos",
+  "title": "Google Photos",
+  "url": "https://developers.google.com/photos",
+  "category": "APIs",
+  "description": "Integrate Google Photos with your apps or devices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

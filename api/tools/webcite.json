@@ -1,0 +1,12 @@
+{
+  "id": "webcite",
+  "title": "Webcite",
+  "url": "https://webcite.co/api-docs",
+  "category": "APIs",
+  "description": "Parse documents to Markdown with OCR and verify claims against sources with citations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

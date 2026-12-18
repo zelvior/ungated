@@ -1,0 +1,12 @@
+{
+  "id": "digikey",
+  "title": "Digi-Key",
+  "url": "https://www.digikey.com/en/resources/api-solutions",
+  "category": "APIs",
+  "description": "Retrieve price and inventory of electronic components as well as place orders",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

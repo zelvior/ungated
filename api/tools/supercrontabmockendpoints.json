@@ -1,0 +1,12 @@
+{
+  "id": "supercrontabmockendpoints",
+  "title": "Supercrontab Mock Endpoints",
+  "url": "https://supercrontab.com/mock",
+  "category": "APIs",
+  "description": "Mock endpoints in 8 formats, each returning any of 14 HTTP status codes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

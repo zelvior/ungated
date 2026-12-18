@@ -1,0 +1,11 @@
+{
+  "id": "ownkube",
+  "title": "Ownkube",
+  "url": "https://ownkube.io",
+  "category": "Cloud & Hosting",
+  "description": "A cloud for personal software. Deploy apps, workers, jobs and managed databases with your coding agent, on prepaid cr…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

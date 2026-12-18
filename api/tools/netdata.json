@@ -1,0 +1,12 @@
+{
+  "id": "netdata",
+  "title": "Netdata",
+  "url": "https://github.com/netdata/netdata",
+  "category": "GitHub Repos",
+  "description": "Per-second, real-time health and performance monitoring for entire distributed clusters.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

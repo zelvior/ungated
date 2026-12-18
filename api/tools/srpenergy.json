@@ -1,0 +1,12 @@
+{
+  "id": "srpenergy",
+  "title": "Srp Energy",
+  "url": "https://srpenergy-api-client-python.readthedocs.io/en/latest/api.html",
+  "category": "APIs",
+  "description": "Hourly usage energy report for Srp customers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

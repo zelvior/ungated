@@ -1,0 +1,12 @@
+{
+  "id": "helix",
+  "title": "helix",
+  "url": "https://github.com/helix-editor/helix",
+  "category": "GitHub Repos",
+  "description": "Vim-like modal text editor",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

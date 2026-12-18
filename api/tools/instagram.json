@@ -1,0 +1,12 @@
+{
+  "id": "instagram",
+  "title": "Instagram",
+  "url": "https://www.instagram.com/developer/",
+  "category": "APIs",
+  "description": "Instagram Login, Share on Instagram, Social Plugins and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cloudbrowser",
+  "title": "Cloudbrowser",
+  "url": "https://cloudbrowser.tv/docs/api",
+  "category": "APIs",
+  "description": "Manage persistent Chrome browsers for agents with CDP connections, pause and fork",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

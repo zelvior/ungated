@@ -1,0 +1,11 @@
+{
+  "id": "mixpanel",
+  "title": "Mixpanel",
+  "url": "https://mixpanel.com/",
+  "category": "Freebies",
+  "description": "100,000 monthly tracked users, unlimited data history and seats, US or EU data residency",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

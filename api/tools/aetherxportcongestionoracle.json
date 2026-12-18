@@ -1,0 +1,12 @@
+{
+  "id": "aetherxportcongestionoracle",
+  "title": "Aether-X Port Congestion Oracle",
+  "url": "https://rapidapi.com/belegante/api/aether-x-port-congestion-oracle",
+  "category": "APIs",
+  "description": "Predictive port congestion, ETA delay and freight volatility signals for 16 global ports",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

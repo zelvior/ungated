@@ -1,0 +1,12 @@
+{
+  "id": "covid19",
+  "title": "Covid-19",
+  "url": "https://covid19api.com/",
+  "category": "APIs",
+  "description": "Covid 19 spread, infection and recovery",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

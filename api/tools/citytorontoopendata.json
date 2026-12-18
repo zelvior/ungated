@@ -1,0 +1,12 @@
+{
+  "id": "citytorontoopendata",
+  "title": "City, Toronto Open Data",
+  "url": "https://open.toronto.ca/",
+  "category": "APIs",
+  "description": "Toronto (CA) City Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

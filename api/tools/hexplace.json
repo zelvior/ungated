@@ -1,0 +1,12 @@
+{
+  "id": "hexplace",
+  "title": "hexplace",
+  "url": "https://hexplace.org/developers/",
+  "category": "APIs",
+  "description": "Climate by month, rents, home prices, amenities and rankings for 800 towns in Portugal",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dnsvivo",
+  "title": "DNSvivo",
+  "url": "https://dnsvivo.com/",
+  "category": "Cloud & Hosting",
+  "description": "Free managed DNS with automatic failover, weighted load balancing, and Dynamic DNS (DDNS). Includes 2 domains, 5 IP a…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

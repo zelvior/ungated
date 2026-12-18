@@ -1,0 +1,12 @@
+{
+  "id": "prezto",
+  "title": "Prezto",
+  "url": "https://github.com/sorin-ionescu/prezto",
+  "category": "GitHub Repos",
+  "description": "A speedy Zsh configuration framework.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

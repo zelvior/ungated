@@ -1,0 +1,12 @@
+{
+  "id": "ipgeo",
+  "title": "IPGEO",
+  "url": "https://api.techniknews.net/ipgeo/",
+  "category": "APIs",
+  "description": "Unlimited free IP Address API with useful information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

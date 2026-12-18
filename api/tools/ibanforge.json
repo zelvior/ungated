@@ -1,0 +1,12 @@
+{
+  "id": "ibanforge",
+  "title": "IBANforge",
+  "url": "https://ibanforge.com/docs",
+  "category": "APIs",
+  "description": "IBAN checks and sourced bank/BIC references; free format checks and a keyless validation trial",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

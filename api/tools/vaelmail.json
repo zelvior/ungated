@@ -1,0 +1,11 @@
+{
+  "id": "vaelmail",
+  "title": "VaelMail",
+  "url": "https://vaelmail.com",
+  "category": "Productivity",
+  "description": "Privacy-first webmail with deterministic 16-digit account keys and zero phone verification. Free tier includes 50 MB …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

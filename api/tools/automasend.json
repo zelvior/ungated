@@ -1,0 +1,11 @@
+{
+  "id": "automasend",
+  "title": "automasend",
+  "url": "https://automasend.com",
+  "category": "Productivity",
+  "description": "Custom domain email forwarding to Gmail, Outlook, Slack, Discord, Telegram, Microsoft Teams, and HMAC-SHA256 webhooks…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

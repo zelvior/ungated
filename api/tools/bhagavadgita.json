@@ -1,0 +1,12 @@
+{
+  "id": "bhagavadgita",
+  "title": "Bhagavad Gita",
+  "url": "https://docs.bhagavadgitaapi.in",
+  "category": "APIs",
+  "description": "Open Source Shrimad Bhagavad Gita API including 21+ authors translation in Sanskrit/English/Hindi",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "instabox",
+  "title": "InstaBox",
+  "url": "https://instabox.sh/",
+  "category": "Cloud & Hosting",
+  "description": "Cloud Linux machine for AI agents and developers, running on Firecracker microVMs with Docker and common toolchains p…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rainbowweather",
+  "title": "Rainbow Weather",
+  "url": "https://developer.rainbow.ai/",
+  "category": "APIs",
+  "description": "Global real-time nowcasting API powered by radar + satellite fusion",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "http2pro",
+  "title": "HTTP2.Pro",
+  "url": "https://http2.pro/doc/api",
+  "category": "APIs",
+  "description": "Test endpoints for client and server HTTP/2 protocol support",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

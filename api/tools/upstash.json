@@ -1,0 +1,11 @@
+{
+  "id": "upstash",
+  "title": "Upstash",
+  "url": "https://upstash.com/",
+  "category": "Cloud & Hosting",
+  "description": "Serverless Redis with free tier up to 500K monthly commands, 256MB max database size, and 20 concurrent connections",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

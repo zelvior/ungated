@@ -1,0 +1,12 @@
+{
+  "id": "estimatetax",
+  "title": "EstimateTax",
+  "url": "https://estimatetax.net/api/",
+  "category": "APIs",
+  "description": "US federal, state and local income tax calculation for 2026, with the source of every figure",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

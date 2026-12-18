@@ -1,0 +1,12 @@
+{
+  "id": "anonli",
+  "title": "anon.li",
+  "url": "https://anon.li/docs/api",
+  "category": "APIs",
+  "description": "Create and manage anonymous email aliases, forwarding recipients and custom domains",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

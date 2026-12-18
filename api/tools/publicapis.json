@@ -1,0 +1,12 @@
+{
+  "id": "publicapis",
+  "title": "public-apis",
+  "url": "https://github.com/public-apis/public-apis",
+  "category": "GitHub Repos",
+  "description": "List of free public APIs for development.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

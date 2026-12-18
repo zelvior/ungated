@@ -1,0 +1,12 @@
+{
+  "id": "citygdask",
+  "title": "City, Gdańsk",
+  "url": "https://ckan.multimediagdansk.pl/en",
+  "category": "APIs",
+  "description": "Gdańsk (PL) City Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

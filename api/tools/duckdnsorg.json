@@ -1,0 +1,11 @@
+{
+  "id": "duckdnsorg",
+  "title": "duckdns.org",
+  "url": "https://www.duckdns.org/",
+  "category": "Cloud & Hosting",
+  "description": "Free DDNS with up to 5 domains on the free tier. With configuration guides for various setups.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

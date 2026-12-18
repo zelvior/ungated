@@ -1,0 +1,12 @@
+{
+  "id": "projectnoosphere",
+  "title": "Project Noosphere",
+  "url": "https://projectnoosphere.org/api-docs",
+  "category": "APIs",
+  "description": "Open CC0 commons of fixes for software problems, each with reports of whether it worked",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

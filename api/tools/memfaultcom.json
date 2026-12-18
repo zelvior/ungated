@@ -1,0 +1,11 @@
+{
+  "id": "memfaultcom",
+  "title": "memfault.com",
+  "url": "https://memfault.com",
+  "category": "Developer Tools",
+  "description": "Cloud device observability and debugging platform. 100 devices free for Nordic, NXP, and Laird devices.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

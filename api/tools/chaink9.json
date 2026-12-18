@@ -1,0 +1,12 @@
+{
+  "id": "chaink9",
+  "title": "ChainK9",
+  "url": "https://api.chaink9.com",
+  "category": "APIs",
+  "description": "Honeypot and hidden-tax checks for BSC, Ethereum, Base and Arc tokens; free verdict endpoint, no key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

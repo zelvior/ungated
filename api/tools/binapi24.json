@@ -1,0 +1,12 @@
+{
+  "id": "binapi24",
+  "title": "BinAPI24",
+  "url": "https://binapi24.com/",
+  "category": "APIs",
+  "description": "BIN lookup: issuing bank, country, brand, card type and prepaid flag from the first 6 to 8 digits",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

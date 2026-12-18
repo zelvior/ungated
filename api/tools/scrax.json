@@ -1,0 +1,12 @@
+{
+  "id": "scrax",
+  "title": "Scrax",
+  "url": "https://rapidapi.com/mtaahoperators/api/scrax",
+  "category": "APIs",
+  "description": "Web scraping API that only bills for successful scrapes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

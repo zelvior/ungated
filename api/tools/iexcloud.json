@@ -1,0 +1,12 @@
+{
+  "id": "iexcloud",
+  "title": "IEX Cloud",
+  "url": "https://iexcloud.io/docs/api/",
+  "category": "APIs",
+  "description": "Realtime & Historical Stock and Market Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

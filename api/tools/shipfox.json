@@ -1,0 +1,11 @@
+{
+  "id": "shipfox",
+  "title": "Shipfox",
+  "url": "https://www.shipfox.io/",
+  "category": "Developer Tools",
+  "description": "Run your GitHub actions 2x faster, 3.000 build minutes free each month.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

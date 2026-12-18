@@ -1,0 +1,12 @@
+{
+  "id": "ukcompanieshouse",
+  "title": "UK Companies House",
+  "url": "https://developer.company-information.service.gov.uk/",
+  "category": "APIs",
+  "description": "UK Companies House Data from the UK government",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

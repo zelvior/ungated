@@ -1,0 +1,12 @@
+{
+  "id": "gpt4all",
+  "title": "GPT4All",
+  "url": "https://github.com/nomic-ai/gpt4all",
+  "category": "GitHub Repos",
+  "description": "Run open-source LLMs offline on your machine (no internet, privacy-first).",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

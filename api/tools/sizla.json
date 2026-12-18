@@ -1,0 +1,12 @@
+{
+  "id": "sizla",
+  "title": "siz.la",
+  "url": "https://siz.la/docs",
+  "category": "APIs",
+  "description": "URL shortener with QR codes, link-in-bio pages and click stats",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

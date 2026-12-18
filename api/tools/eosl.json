@@ -1,0 +1,12 @@
+{
+  "id": "eosl",
+  "title": "EOSL",
+  "url": "https://eosl.ai/api/",
+  "category": "APIs",
+  "description": "Hardware end-of-sale and end-of-service-life dates by part number, source-linked",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

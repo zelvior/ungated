@@ -1,0 +1,12 @@
+{
+  "id": "apiskins",
+  "title": "API Skins",
+  "url": "https://apiskins.com/api-docs",
+  "category": "APIs",
+  "description": "CS2 skin prices across marketplaces, buy orders, sales, item data, inventories and a 3D skin viewer",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

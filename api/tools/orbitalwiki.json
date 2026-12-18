@@ -1,0 +1,12 @@
+{
+  "id": "orbitalwiki",
+  "title": "OrbitalWiki",
+  "url": "https://orbitalwiki.com/developers",
+  "category": "APIs",
+  "description": "Catalog of 16,000+ satellites merging CelesTrak, GCAT, Wikidata; free tier included",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

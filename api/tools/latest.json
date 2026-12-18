@@ -1,0 +1,12 @@
+{
+  "id": "latest",
+  "title": "latest@",
+  "url": "https://latestat.com/api",
+  "category": "APIs",
+  "description": "Latest versions and end-of-life dates for 500+ software products",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

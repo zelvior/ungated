@@ -1,0 +1,12 @@
+{
+  "id": "poststack",
+  "title": "PostStack",
+  "url": "https://poststack.dev/docs",
+  "category": "APIs",
+  "description": "EU-hosted email API for transactional and marketing email, with contacts, broadcasts, and analytics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

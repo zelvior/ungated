@@ -1,0 +1,12 @@
+{
+  "id": "owasptop10",
+  "title": "OWASP Top 10",
+  "url": "https://github.com/OWASP/Top10",
+  "category": "GitHub Repos",
+  "description": "The standard awareness document for developers and web application security.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

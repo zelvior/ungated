@@ -1,0 +1,12 @@
+{
+  "id": "emboss",
+  "title": "Emboss",
+  "url": "https://getemboss.ai/docs",
+  "category": "APIs",
+  "description": "Make PDF forms fillable, fill them from JSON or documents, and read filled forms back",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

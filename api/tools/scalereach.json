@@ -1,0 +1,12 @@
+{
+  "id": "scalereach",
+  "title": "ScaleReach",
+  "url": "https://docs.scalereach.ai",
+  "category": "APIs",
+  "description": "Turn long videos into short vertical clips with AI captions and face-tracking crop",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

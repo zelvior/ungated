@@ -1,0 +1,12 @@
+{
+  "id": "babydata",
+  "title": "BabyData",
+  "url": "https://babydata.co.uk/api/",
+  "category": "APIs",
+  "description": "UK pregnancy due date, ovulation and Statutory Maternity Pay calculators",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

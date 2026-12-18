@@ -1,0 +1,240 @@
+[
+  {
+    "id": "codeberg",
+    "title": "Codeberg",
+    "url": "https://codeberg.org/",
+    "category": "Developer Tools",
+    "description": "Unlimited public and private Git repos for free and open-source projects (with unlimited collaborators). Powered by F…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "hoppscotch",
+    "title": "Hoppscotch",
+    "url": "https://hoppscotch.io",
+    "category": "Developer Tools",
+    "description": "A free, fast, and beautiful API request builder.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "insomnia",
+    "title": "Insomnia",
+    "url": "https://insomnia.rest",
+    "category": "Developer Tools",
+    "description": "Open-source API client for designing and testing APIs, it supports REST and GraphQL",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "shieldsio",
+    "title": "shields.io",
+    "url": "https://shields.io",
+    "category": "Developer Tools",
+    "description": "Quality metadata badges for open source projects",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ittools",
+    "title": "IT-Tools",
+    "url": "https://it-tools.tech",
+    "category": "Developer Tools",
+    "description": "Handy online tools for developers: JWT decoders, hash generators, regex testers, formatters — all run locally in your browser.",
+    "tags": [
+      "developer-tools",
+      "open-source",
+      "offline"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ittools-jwt",
+    "title": "IT-Tools JWT Decoder",
+    "url": "https://it-tools.tech/jwt-parser",
+    "category": "Developer Tools",
+    "description": "Decode and inspect JWT tokens entirely in your browser with zero data sent to external servers.",
+    "tags": [
+      "jwt",
+      "security",
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ittools-hash",
+    "title": "IT-Tools Hash Generator",
+    "url": "https://it-tools.tech/hash-generator",
+    "category": "Developer Tools",
+    "description": "Generate MD5, SHA-1, SHA-256, SHA-512, and bcrypt hashes directly in your browser.",
+    "tags": [
+      "crypto",
+      "hash",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ittools-sql",
+    "title": "IT-Tools SQL Formatter",
+    "url": "https://it-tools.tech/sql-prettifier",
+    "category": "Developer Tools",
+    "description": "Format and beautify complex SQL queries instantly, supporting multiple dialects.",
+    "tags": [
+      "sql",
+      "formatter",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "oss-gallery",
+    "title": "OSS Gallery",
+    "url": "https://oss.gallery",
+    "category": "Developer Tools",
+    "description": "Collection of open-source projects built with Dub.",
+    "tags": [
+      "developer-tools",
+      "open-source"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "carbon",
+    "title": "Carbon",
+    "url": "https://carbon.now.sh",
+    "category": "Developer Tools",
+    "description": "Create and share beautiful images of your source code.",
+    "tags": [
+      "developer-tools",
+      "code-image"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ray-so",
+    "title": "ray.so",
+    "url": "https://ray.so",
+    "category": "Developer Tools",
+    "description": "Turn your code into beautiful images with syntax colors.",
+    "tags": [
+      "developer-tools",
+      "code-image"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "pocketbase",
+    "title": "PocketBase",
+    "url": "https://pocketbase.io",
+    "category": "Developer Tools",
+    "description": "Open source backend in 1 file: realtime DB, auth, file storage, admin dashboard.",
+    "tags": [
+      "developer-tools",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "better-auth",
+    "title": "Better Auth",
+    "url": "https://better-auth.com",
+    "category": "Developer Tools",
+    "description": "Most comprehensive authentication framework.",
+    "tags": [
+      "developer-tools",
+      "auth"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "coolify",
+    "title": "Coolify",
+    "url": "https://coolify.io",
+    "category": "Developer Tools",
+    "description": "Self-hosting with superpowers - deploy apps, databases, 360+ services. Open-source Heroku alternative.",
+    "tags": [
+      "developer-tools",
+      "self-hosted"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "documenso",
+    "title": "Documenso",
+    "url": "https://documenso.com",
+    "category": "Developer Tools",
+    "description": "Open source DocuSign alternative - sign everywhere, workflows, templates.",
+    "tags": [
+      "developer-tools",
+      "esign"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "postmom",
+    "title": "Postmom",
+    "url": "https://postmom.com",
+    "category": "Developer Tools",
+    "description": "Email testing and debugging tool.",
+    "tags": [
+      "developer-tools",
+      "email"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "usend",
+    "title": "usend",
+    "url": "https://usend.app",
+    "category": "Developer Tools",
+    "description": "Email delivery and testing platform.",
+    "tags": [
+      "developer-tools",
+      "email"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "nowpayments",
+    "title": "NOWPayments",
+    "url": "https://nowpayments.io",
+    "category": "Developer Tools",
+    "description": "Crypto payment gateway for Bitcoin, USDT, Ethereum and more.",
+    "tags": [
+      "developer-tools",
+      "crypto"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "obscura",
+    "title": "Obscura",
+    "url": "https://obscura.xyz",
+    "category": "Developer Tools",
+    "description": "Developer productivity tools.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "zdevkit",
+    "title": "ZDevKit",
+    "url": "https://zdevkit.vercel.app",
+    "category": "Developer Tools",
+    "description": "Developer toolkit by Zelvior.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Free"
+  }
+]

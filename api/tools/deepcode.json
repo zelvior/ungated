@@ -1,0 +1,12 @@
+{
+  "id": "deepcode",
+  "title": "Deepcode",
+  "url": "https://www.deepcode.ai",
+  "category": "APIs",
+  "description": "AI for code review",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

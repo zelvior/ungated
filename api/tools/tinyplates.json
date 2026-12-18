@@ -1,0 +1,12 @@
+{
+  "id": "tinyplates",
+  "title": "Tiny Plates",
+  "url": "https://www.tinyplates.dev/docs",
+  "category": "APIs",
+  "description": "Structured recipes, semantic search, serving adjustments and shopping lists",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

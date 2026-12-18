@@ -1,0 +1,12 @@
+{
+  "id": "tomtom",
+  "title": "TomTom",
+  "url": "https://developer.tomtom.com/",
+  "category": "APIs",
+  "description": "Maps, Directions, Places and Traffic APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

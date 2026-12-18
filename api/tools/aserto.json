@@ -1,0 +1,11 @@
+{
+  "id": "aserto",
+  "title": "Aserto",
+  "url": "https://www.aserto.com",
+  "category": "Productivity",
+  "description": "Fine-grained authorization as a service for applications and APIs. Free up to 1000 MAUs and 100 authorizer instances.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "aistupidlevel",
+  "title": "AI Stupid Level",
+  "url": "https://aistupidlevel.info/api-docs",
+  "category": "APIs",
+  "description": "Benchmark scores, rankings and drift data for major LLM APIs, re-measured on a fixed schedule",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

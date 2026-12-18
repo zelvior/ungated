@@ -1,0 +1,12 @@
+{
+  "id": "bancodobrasil",
+  "title": "Banco do Brasil",
+  "url": "https://developers.bb.com.br/home",
+  "category": "APIs",
+  "description": "All Banco do Brasil financial transaction APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "terramate",
+  "title": "Terramate",
+  "url": "https://terramate.io/",
+  "category": "Developer Tools",
+  "description": "Terramate is an orchestration and management platform for Infrastructure as Code (IaC) tools such as Terraform, OpenT…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

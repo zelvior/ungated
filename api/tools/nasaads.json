@@ -1,0 +1,12 @@
+{
+  "id": "nasaads",
+  "title": "NASA ADS",
+  "url": "https://ui.adsabs.harvard.edu/help/api/api-docs.html",
+  "category": "APIs",
+  "description": "NASA Astrophysics Data System",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

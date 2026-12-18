@@ -1,0 +1,12 @@
+{
+  "id": "taskwarrior",
+  "title": "taskwarrior",
+  "url": "https://github.com/GothenburgBitFactory/taskwarrior",
+  "category": "GitHub Repos",
+  "description": "Task list management utility",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

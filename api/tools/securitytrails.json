@@ -1,0 +1,12 @@
+{
+  "id": "securitytrails",
+  "title": "SecurityTrails",
+  "url": "https://securitytrails.com/corp/apidocs",
+  "category": "APIs",
+  "description": "Domain and IP related information such as current and historical WHOIS and DNS records",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

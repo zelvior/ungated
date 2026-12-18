@@ -1,0 +1,11 @@
+{
+  "id": "noip",
+  "title": "noip",
+  "url": "https://www.noip.com/",
+  "category": "Cloud & Hosting",
+  "description": "a dynamic DNS service that allows up to 3 hostnames free with confirmation every 30 days",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

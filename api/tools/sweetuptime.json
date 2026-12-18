@@ -1,0 +1,11 @@
+{
+  "id": "sweetuptime",
+  "title": "SweetUptime",
+  "url": "https://dicloud.net/sweetuptime-server-uptime-monitoring/",
+  "category": "Developer Tools",
+  "description": "Server monitoring, uptime monitoring, DNS & domain monitoring. Monitor 10 server, 10 uptime, and 10 domain for free.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

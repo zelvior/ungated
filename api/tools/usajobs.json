@@ -1,0 +1,12 @@
+{
+  "id": "usajobs",
+  "title": "USAJOBS",
+  "url": "https://developer.usajobs.gov/",
+  "category": "APIs",
+  "description": "US government job board",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

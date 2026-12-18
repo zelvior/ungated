@@ -1,0 +1,12 @@
+{
+  "id": "cloudconvert",
+  "title": "CloudConvert",
+  "url": "https://cloudconvert.com/api/v2",
+  "category": "APIs",
+  "description": "Online file converter for audio, video, document, ebook, archive, image, spreadsheet, presentation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

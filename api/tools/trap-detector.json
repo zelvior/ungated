@@ -1,0 +1,12 @@
+{
+  "id": "trap-detector",
+  "title": "trap-detector",
+  "url": "https://skills.rest/skill/trap-detector",
+  "category": "Agentic Skills",
+  "description": "Scan investment recommendations for fraud indicators and return a risk rating.",
+  "tags": [
+    "agentic-skills",
+    "finance---accounting"
+  ],
+  "price": "Free"
+}

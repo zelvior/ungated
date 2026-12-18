@@ -1,0 +1,12 @@
+{
+  "id": "revaddress",
+  "title": "RevAddress",
+  "url": "https://revaddress.com/docs/",
+  "category": "APIs",
+  "description": "US address standardization, congressional and state legislative districts, Census data; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

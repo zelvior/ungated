@@ -1,0 +1,12 @@
+{
+  "id": "weboftrust",
+  "title": "Web of Trust",
+  "url": "https://support.mywot.com/hc/en-us/sections/360004477734-API-",
+  "category": "APIs",
+  "description": "IP/domain/URL reputation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

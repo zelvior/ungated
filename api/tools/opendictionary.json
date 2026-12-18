@@ -1,0 +1,12 @@
+{
+  "id": "opendictionary",
+  "title": "Open Dictionary",
+  "url": "https://opendictionary.dev/docs/",
+  "category": "APIs",
+  "description": "English definitions, IPA, audio, etymologies and translations from Wiktionary",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

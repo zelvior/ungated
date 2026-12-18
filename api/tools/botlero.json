@@ -1,0 +1,12 @@
+{
+  "id": "botlero",
+  "title": "Botlero",
+  "url": "https://botlero.com/api/robots",
+  "category": "APIs",
+  "description": "Sourced, quoted specs for humanoid robots",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

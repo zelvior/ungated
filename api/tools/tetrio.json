@@ -1,0 +1,12 @@
+{
+  "id": "tetrio",
+  "title": "TETR.IO",
+  "url": "https://tetr.io/about/api/",
+  "category": "APIs",
+  "description": "TETR.IO Tetra Channel API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

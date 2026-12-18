@@ -1,0 +1,12 @@
+{
+  "id": "minimax-xlsx",
+  "title": "minimax-xlsx",
+  "url": "https://skills.rest/skill/minimax-xlsx-minimax-ai",
+  "category": "Agentic Skills",
+  "description": "Edit and validate Excel XML workbooks while preserving formulas and references without openpyxl.",
+  "tags": [
+    "agentic-skills",
+    "finance---accounting"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dataparliamentuk",
+  "title": "Data.parliament.uk",
+  "url": "https://explore.data.parliament.uk/?learnmore=Members",
+  "category": "APIs",
+  "description": "Contains live datasets including information about petitions, bills, MP votes, attendance and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "transportforaucklandnewzealand",
+  "title": "Transport for Auckland, New Zealand",
+  "url": "https://dev-portal.at.govt.nz/",
+  "category": "APIs",
+  "description": "Auckland Transport",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

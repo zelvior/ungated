@@ -1,0 +1,12 @@
+{
+  "id": "thelordoftherings",
+  "title": "The Lord of the Rings",
+  "url": "https://the-one-api.dev/",
+  "category": "APIs",
+  "description": "The Lord of the Rings API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

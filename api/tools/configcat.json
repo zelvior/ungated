@@ -1,0 +1,11 @@
+{
+  "id": "configcat",
+  "title": "ConfigCat",
+  "url": "https://configcat.com",
+  "category": "Developer Tools",
+  "description": "ConfigCat is a developer-centric feature flag service with unlimited team size, excellent support, and a reasonable p…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "steamgpt",
+  "title": "SteamGPT",
+  "url": "https://steamgpt.net",
+  "category": "APIs",
+  "description": "Steam profiles, SteamID conversion, VAC/game bans, FACEIT stats and friends",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ganjoor",
+  "title": "Ganjoor",
+  "url": "https://api.ganjoor.net",
+  "category": "APIs",
+  "description": "Classic Persian poetry works including access to related manuscripts, recitations and music tracks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

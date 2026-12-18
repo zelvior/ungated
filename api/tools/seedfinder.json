@@ -1,0 +1,12 @@
+{
+  "id": "seedfinder",
+  "title": "SeedFinder",
+  "url": "https://mineseedfinder.vercel.app/seedfinder",
+  "category": "APIs",
+  "description": "Minecraft Bedrock structures prediction",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

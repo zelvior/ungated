@@ -1,0 +1,12 @@
+{
+  "id": "econpulse",
+  "title": "EconPulse",
+  "url": "https://econpulse.io",
+  "category": "APIs",
+  "description": "Live economic data — CPI, PPI, energy, treasury rates, BTC premium",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

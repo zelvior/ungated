@@ -1,0 +1,12 @@
+{
+  "id": "asp-net-core",
+  "title": "ASP.NET Core",
+  "url": "https://agenticskills.io/skills/dotnet-aspnet",
+  "category": "Agentic Skills",
+  "description": "ASP.NET Core skills from the .NET team: build Web API endpoints, and convert Blazor Server apps.",
+  "tags": [
+    "agentic-skills",
+    "backend"
+  ],
+  "price": "Free"
+}

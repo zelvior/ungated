@@ -1,0 +1,12 @@
+{
+  "id": "claudecode",
+  "title": "Claude Code",
+  "url": "https://github.com/anthropics/claude-code",
+  "category": "GitHub Repos",
+  "description": "Agentic coding tool that lives in your terminal and understands your entire codebase.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

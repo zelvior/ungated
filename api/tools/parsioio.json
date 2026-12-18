@@ -1,0 +1,11 @@
+{
+  "id": "parsioio",
+  "title": "Parsio.io",
+  "url": "https://parsio.io",
+  "category": "Productivity",
+  "description": "Free email parser (Forward email, extract the data, send it to your server)",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

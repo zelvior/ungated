@@ -1,0 +1,12 @@
+{
+  "id": "postmom",
+  "title": "Postmom",
+  "url": "https://postmom.com",
+  "category": "Developer Tools",
+  "description": "Email testing and debugging tool.",
+  "tags": [
+    "developer-tools",
+    "email"
+  ],
+  "price": "Free"
+}

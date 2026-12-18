@@ -1,0 +1,12 @@
+{
+  "id": "seatgeek",
+  "title": "SeatGeek",
+  "url": "https://platform.seatgeek.com/",
+  "category": "APIs",
+  "description": "Search events, venues and performers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

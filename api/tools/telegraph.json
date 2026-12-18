@@ -1,0 +1,12 @@
+{
+  "id": "telegraph",
+  "title": "Telegraph",
+  "url": "https://telegra.ph/api",
+  "category": "APIs",
+  "description": "Create attractive blogs easily, to share",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

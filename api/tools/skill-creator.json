@@ -1,0 +1,12 @@
+{
+  "id": "skill-creator",
+  "title": "Skill Creator",
+  "url": "https://agenticskills.io/skills/skill-creator",
+  "category": "Agentic Skills",
+  "description": "Interactive Q&A-driven tool that guides you through building new SKILL.md files from scratch.",
+  "tags": [
+    "agentic-skills",
+    "productivity"
+  ],
+  "price": "Free"
+}

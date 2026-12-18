@@ -1,0 +1,12 @@
+{
+  "id": "ufcalendarfightdata",
+  "title": "UFCalendar Fight Data",
+  "url": "https://api.ufcalendar.com/docs",
+  "category": "APIs",
+  "description": "UFC, PFL, OKTAGON, BKFC and RIZIN events, results, round stats, rankings history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

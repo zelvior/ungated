@@ -1,0 +1,11 @@
+{
+  "id": "requestly",
+  "title": "Requestly",
+  "url": "https://requestly.com/",
+  "category": "Developer Tools",
+  "description": "Open-source Chrome Extension to Intercept, Redirect and Mock HTTP Requests.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

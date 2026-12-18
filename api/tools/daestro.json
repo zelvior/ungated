@@ -1,0 +1,11 @@
+{
+  "id": "daestro",
+  "title": "Daestro",
+  "url": "https://daestro.com",
+  "category": "Cloud & Hosting",
+  "description": "Run compute jobs across Cloud Providers & On-Prem. The free tier includes up to 10 concurrent job runs, 2 compute spa…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

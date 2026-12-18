@@ -1,0 +1,12 @@
+{
+  "id": "upres",
+  "title": "UpRes",
+  "url": "https://upres.ai/docs/api",
+  "category": "APIs",
+  "description": "AI image upscaling to 8K with 18 models (Real-ESRGAN, SeedVR2, AuraSR)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

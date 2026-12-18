@@ -1,0 +1,12 @@
+{
+  "id": "varlock",
+  "title": "Varlock",
+  "url": "https://agenticskills.io/skills/varlock-claude-skill",
+  "category": "Agentic Skills",
+  "description": "Secure environment variable management — secrets never appear in sessions, logs, or git.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

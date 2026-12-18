@@ -1,0 +1,12 @@
+{
+  "id": "wakatime",
+  "title": "WakaTime",
+  "url": "https://wakatime.com/developers",
+  "category": "APIs",
+  "description": "Automated time tracking leaderboards for programmers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

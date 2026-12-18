@@ -1,0 +1,12 @@
+{
+  "id": "fakeemail",
+  "title": "Fake Email",
+  "url": "https://fake-email.pro/api/docs",
+  "category": "APIs",
+  "description": "Disposable inboxes for email tests: long-poll for a message, get its OTP code and confirm link",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

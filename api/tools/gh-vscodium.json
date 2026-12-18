@@ -1,0 +1,12 @@
+{
+  "id": "gh-vscodium",
+  "title": "vscodium",
+  "url": "https://github.com/VSCodium/vscodium",
+  "category": "GitHub Repos",
+  "description": "VS Code without Microsoft",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

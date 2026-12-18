@@ -1,0 +1,12 @@
+{
+  "id": "mailmint",
+  "title": "MailMint",
+  "url": "https://mailmint.app.mintapis.com/docs",
+  "category": "APIs",
+  "description": "Parse inbound emails into JSON fields you define, each with a confidence score and evidence",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

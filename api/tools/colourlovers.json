@@ -1,0 +1,12 @@
+{
+  "id": "colourlovers",
+  "title": "ColourLovers",
+  "url": "http://www.colourlovers.com/api",
+  "category": "APIs",
+  "description": "Get various patterns, palettes and images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

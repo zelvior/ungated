@@ -1,0 +1,11 @@
+{
+  "id": "logdog",
+  "title": "log.dog",
+  "url": "https://log.dog/",
+  "category": "Developer Tools",
+  "description": "LogDog is a remote debugging/logging SDK (iOS and Android) with a web ui. Captures all logs, requests and events in r…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

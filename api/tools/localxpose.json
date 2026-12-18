@@ -1,0 +1,11 @@
+{
+  "id": "localxpose",
+  "title": "LocalXpose",
+  "url": "https://localxpose.io",
+  "category": "Developer Tools",
+  "description": "Reverse proxy that enables you to expose your localhost servers to the internet. The free plan has 15 minutes tunnel …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

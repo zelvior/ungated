@@ -1,0 +1,12 @@
+{
+  "id": "crewai",
+  "title": "CrewAI",
+  "url": "https://github.com/crewAIInc/crewAI",
+  "category": "GitHub Repos",
+  "description": "AI agent orchestration framework for building collaborative AI teams.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

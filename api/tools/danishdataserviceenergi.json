@@ -1,0 +1,12 @@
+{
+  "id": "danishdataserviceenergi",
+  "title": "Danish data service Energi",
+  "url": "https://www.energidataservice.dk/",
+  "category": "APIs",
+  "description": "Open energy data from Energinet to society",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

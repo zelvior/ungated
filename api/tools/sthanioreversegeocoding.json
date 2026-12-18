@@ -1,0 +1,12 @@
+{
+  "id": "sthanioreversegeocoding",
+  "title": "sthan.io Reverse Geocoding",
+  "url": "https://sthan.io/products/reverse-geocoding-usa",
+  "category": "APIs",
+  "description": "Convert latitude and longitude to the nearest US street address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

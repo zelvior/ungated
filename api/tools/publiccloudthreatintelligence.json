@@ -1,0 +1,11 @@
+{
+  "id": "publiccloudthreatintelligence",
+  "title": "Public Cloud Threat Intelligence",
+  "url": "https://cloudintel.himanshuanand.com/",
+  "category": "Developer Tools",
+  "description": "High confidence Indicator of Compromise(IOC) targeting public cloud infrastructure, A portion is available on github …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

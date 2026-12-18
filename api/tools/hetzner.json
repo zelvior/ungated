@@ -1,0 +1,11 @@
+{
+  "id": "hetzner",
+  "title": "Hetzner",
+  "url": "https://www.hetzner.com/dns-console",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS hosting from Hetzner with API support.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

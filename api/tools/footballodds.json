@@ -1,0 +1,12 @@
+{
+  "id": "footballodds",
+  "title": "Football Odds",
+  "url": "https://footballoddsapi.com/#docs",
+  "category": "APIs",
+  "description": "Real-time 1X2, Asian handicap and totals odds from 10 bookmaker feeds, with value bets and arbitrage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

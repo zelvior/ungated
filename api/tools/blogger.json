@@ -1,0 +1,12 @@
+{
+  "id": "blogger",
+  "title": "Blogger",
+  "url": "https://developers.google.com/blogger/",
+  "category": "APIs",
+  "description": "The Blogger APIs allows client applications to view and update Blogger content",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

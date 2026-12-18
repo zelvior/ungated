@@ -1,0 +1,12 @@
+{
+  "id": "digimoninformation",
+  "title": "Digimon Information",
+  "url": "https://digimon-api.vercel.app/",
+  "category": "APIs",
+  "description": "Provides information about digimon creatures",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

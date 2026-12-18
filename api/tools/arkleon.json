@@ -1,0 +1,12 @@
+{
+  "id": "arkleon",
+  "title": "Arkleon",
+  "url": "https://arkleon.com",
+  "category": "APIs",
+  "description": "Point-in-time SEC EDGAR fundamentals over /v1",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

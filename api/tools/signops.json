@@ -1,0 +1,12 @@
+{
+  "id": "signops",
+  "title": "SignOps",
+  "url": "https://signops.dev/docs/",
+  "category": "APIs",
+  "description": "Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

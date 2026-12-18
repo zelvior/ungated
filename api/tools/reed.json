@@ -1,0 +1,12 @@
+{
+  "id": "reed",
+  "title": "Reed",
+  "url": "https://www.reed.co.uk/developers",
+  "category": "APIs",
+  "description": "Job board aggregator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

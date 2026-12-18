@@ -1,0 +1,11 @@
+{
+  "id": "cyberchef",
+  "title": "CyberChef",
+  "url": "https://gchq.github.io/CyberChef/",
+  "category": "Developer Tools",
+  "description": "A simple, intuitive web app for analyzing and decoding/encoding data without dealing with complex tools or programmin…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

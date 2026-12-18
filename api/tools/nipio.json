@@ -1,0 +1,11 @@
+{
+  "id": "nipio",
+  "title": "nip.io",
+  "url": "https://nip.io/",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS service that when queried with a hostname with an embedded IP address returns that IP address.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

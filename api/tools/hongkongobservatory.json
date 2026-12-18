@@ -1,0 +1,12 @@
+{
+  "id": "hongkongobservatory",
+  "title": "Hong Kong Observatory",
+  "url": "https://www.hko.gov.hk/en/abouthko/opendata_intro.htm",
+  "category": "APIs",
+  "description": "Provide weather information, earthquake information, and climate data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

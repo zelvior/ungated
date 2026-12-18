@@ -1,0 +1,11 @@
+{
+  "id": "qdrant",
+  "title": "Qdrant",
+  "url": "https://qdrant.tech/",
+  "category": "Cloud & Hosting",
+  "description": "Vector Database for embedding data, single node cluster with 0.5 vCPU, 1GB RAM, and 4GB disk.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

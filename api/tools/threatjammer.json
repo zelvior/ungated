@@ -1,0 +1,12 @@
+{
+  "id": "threatjammer",
+  "title": "Threat Jammer",
+  "url": "https://threatjammer.com/docs/index",
+  "category": "APIs",
+  "description": "Risk scoring service from curated threat intelligence data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

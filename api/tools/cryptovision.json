@@ -1,0 +1,12 @@
+{
+  "id": "cryptovision",
+  "title": "Crypto Vision",
+  "url": "https://cryptocurrency.cv/developers",
+  "category": "APIs",
+  "description": "Free crypto news aggregator with market context, JSON REST and RSS",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "gitdailies",
+  "title": "GitDailies",
+  "url": "https://gitdailies.com",
+  "category": "Productivity",
+  "description": "Daily reports of your team's Commit and Pull Request activity on GitHub. Includes Push visualizer, peer recognition s…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

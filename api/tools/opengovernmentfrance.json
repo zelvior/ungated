@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentfrance",
+  "title": "Open Government, France",
+  "url": "https://www.data.gouv.fr/",
+  "category": "APIs",
+  "description": "French Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

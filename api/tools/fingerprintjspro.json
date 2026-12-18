@@ -1,0 +1,12 @@
+{
+  "id": "fingerprintjspro",
+  "title": "FingerprintJS Pro",
+  "url": "https://dev.fingerprintjs.com/docs",
+  "category": "APIs",
+  "description": "Fraud detection API offering highly accurate browser fingerprinting",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "worththerip",
+  "title": "Worth the Rip",
+  "url": "https://worththerip.com/api/",
+  "category": "APIs",
+  "description": "Sealed trading-card product prices and expected value across 10 TCGs, refreshed every 2 hours",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

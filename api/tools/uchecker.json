@@ -1,0 +1,12 @@
+{
+  "id": "uchecker",
+  "title": "uchecker",
+  "url": "https://api.uchecker.net/docs",
+  "category": "APIs",
+  "description": "Bulk email verification with full SMTP server responses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

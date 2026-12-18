@@ -1,0 +1,12 @@
+{
+  "id": "ecourtsindia",
+  "title": "eCourtsIndia",
+  "url": "https://ecourtsindia.com/api",
+  "category": "APIs",
+  "description": "Indian court case status, judgments, and hearing schedule API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

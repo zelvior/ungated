@@ -1,0 +1,12 @@
+{
+  "id": "web3storage",
+  "title": "Web3 Storage",
+  "url": "https://web3.storage/",
+  "category": "APIs",
+  "description": "File Sharing and Storage for Free with 1TB Space",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

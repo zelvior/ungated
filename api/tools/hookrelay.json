@@ -1,0 +1,11 @@
+{
+  "id": "hookrelay",
+  "title": "Hook Relay",
+  "url": "https://www.hookrelay.dev/",
+  "category": "Freebies",
+  "description": "Add webhook support to your app without the hassles: done-for-you queueing, retries with backoff, and logging. The fr…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "mockodev",
+  "title": "Mocko.dev",
+  "url": "https://mocko.dev/",
+  "category": "AI Tools",
+  "description": "Proxy your API, choose which endpoints to mock in the cloud and inspect traffic, for free. Speed up your development …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

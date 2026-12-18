@@ -1,0 +1,12 @@
+{
+  "id": "skill-seekers",
+  "title": "Skill Seekers",
+  "url": "https://agenticskills.io/skills/skill-seekers",
+  "category": "Agentic Skills",
+  "description": "Automatically converts any documentation website into an installable Claude AI skill.",
+  "tags": [
+    "agentic-skills",
+    "tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hipsum",
+  "title": "Hipsum",
+  "url": "https://hipsum.co",
+  "category": "APIs",
+  "description": "Hipster-themed lorem ipsum generator for placeholder text",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

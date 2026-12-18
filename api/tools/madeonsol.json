@@ -1,0 +1,12 @@
+{
+  "id": "madeonsol",
+  "title": "MadeOnSol",
+  "url": "https://madeonsol.com/developer",
+  "category": "APIs",
+  "description": "Real-time Solana & Robinhood Chain KOL trades, deployer reputation, and DEX activity",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

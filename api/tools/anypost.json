@@ -1,0 +1,11 @@
+{
+  "id": "anypost",
+  "title": "Anypost",
+  "url": "https://anypost.com",
+  "category": "Productivity",
+  "description": "transactional and broadcast email API. 3,000 emails/month free, then as low as 8¢ per 1k",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

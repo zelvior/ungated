@@ -1,0 +1,12 @@
+{
+  "id": "gateio",
+  "title": "Gateio",
+  "url": "https://www.gate.io/api2",
+  "category": "APIs",
+  "description": "API provides spot, margin and futures trading operations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

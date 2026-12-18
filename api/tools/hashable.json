@@ -1,0 +1,12 @@
+{
+  "id": "hashable",
+  "title": "Hashable",
+  "url": "https://hashable.space/pages/api/",
+  "category": "APIs",
+  "description": "A REST API to access high level cryptographic functions and methods",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

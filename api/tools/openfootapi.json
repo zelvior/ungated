@@ -1,0 +1,12 @@
+{
+  "id": "openfootapi",
+  "title": "OpenFoot API",
+  "url": "https://openfootapi.com/docs",
+  "category": "APIs",
+  "description": "Football fixtures, results, standings, lineups, live events and shot-level xG across 75 competitions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

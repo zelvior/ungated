@@ -1,0 +1,12 @@
+{
+  "id": "ipidb",
+  "title": "IPIDB",
+  "url": "https://ipidb.com/docs",
+  "category": "APIs",
+  "description": "IP geolocation, ASN, blacklist and MAC vendor lookup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "brazil",
+  "title": "Brazil",
+  "url": "https://brasilapi.com.br/",
+  "category": "APIs",
+  "description": "Community driven API for Brazil Public Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

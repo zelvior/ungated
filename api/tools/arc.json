@@ -1,0 +1,12 @@
+{
+  "id": "arc",
+  "title": "ARC",
+  "url": "https://www.arcreport.ai/developers",
+  "category": "APIs",
+  "description": "Open data on whether AI shopping agents can reach checkout at specific online stores",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

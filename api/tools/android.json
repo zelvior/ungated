@@ -1,0 +1,12 @@
+{
+  "id": "android",
+  "title": "android",
+  "url": "https://github.com/LineageOS/android",
+  "category": "GitHub Repos",
+  "description": "Alternate Android OS",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

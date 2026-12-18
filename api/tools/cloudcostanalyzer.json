@@ -1,0 +1,11 @@
+{
+  "id": "cloudcostanalyzer",
+  "title": "Cloud Cost Analyzer",
+  "url": "https://cca.dragonfractal.com/",
+  "category": "Cloud & Hosting",
+  "description": "Scan AWS and Azure for cost waste with 92 automated checks including idle NAT gateways, gp2 volumes, and over-provisi…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

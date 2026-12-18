@@ -1,0 +1,12 @@
+{
+  "id": "genshinimpact",
+  "title": "Genshin Impact",
+  "url": "https://genshin.dev",
+  "category": "APIs",
+  "description": "Genshin Impact game data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

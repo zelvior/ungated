@@ -1,0 +1,12 @@
+{
+  "id": "pinnwire",
+  "title": "PinnWire",
+  "url": "https://pinnwire.com/docs.html",
+  "category": "APIs",
+  "description": "Real-time Pinnacle odds for 13 sports — live and prematch over REST, WebSocket and SSE drop alerts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

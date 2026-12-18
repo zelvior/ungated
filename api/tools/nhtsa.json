@@ -1,0 +1,12 @@
+{
+  "id": "nhtsa",
+  "title": "NHTSA",
+  "url": "https://vpic.nhtsa.dot.gov/api/",
+  "category": "APIs",
+  "description": "NHTSA Product Information Catalog and Vehicle Listing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

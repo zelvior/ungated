@@ -1,0 +1,12 @@
+{
+  "id": "prezziinvista",
+  "title": "Prezzi in Vista",
+  "url": "https://www.prezzinvista.it/developers/",
+  "category": "APIs",
+  "description": "Offers in the weekly flyers of Italian supermarket and electronics chains, with the nearest store",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

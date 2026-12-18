@@ -1,0 +1,12 @@
+{
+  "id": "stablediffusion",
+  "title": "Stable Diffusion",
+  "url": "https://github.com/CompVis/stable-diffusion",
+  "category": "GitHub Repos",
+  "description": "Open-source text-to-image generation model.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

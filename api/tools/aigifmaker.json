@@ -1,0 +1,12 @@
+{
+  "id": "aigifmaker",
+  "title": "AI GIF Maker",
+  "url": "https://aigifmaker.readthedocs.io/en/latest/",
+  "category": "APIs",
+  "description": "Turn text into animated GIFs with AI GIF Maker",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "thunderbit",
+  "title": "Thunderbit",
+  "url": "https://thunderbit.com/docs/introduction",
+  "category": "APIs",
+  "description": "Extract web pages as Markdown or structured data for AI apps",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "shknhintanyt",
+  "title": "Sähkön hinta nyt",
+  "url": "https://xn--shknhintanyt-gcb8w.org/integraatiot/",
+  "category": "APIs",
+  "description": "Finnish and Nordic day-ahead electricity spot prices (15-minute), cheapest hours",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "canienter",
+  "title": "Can I enter",
+  "url": "https://canienter.com",
+  "category": "APIs",
+  "description": "Visa and entry requirements for 199 passports, cited to official sources, verified daily",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

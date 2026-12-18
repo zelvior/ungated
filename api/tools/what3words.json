@@ -1,0 +1,12 @@
+{
+  "id": "what3words",
+  "title": "What3Words",
+  "url": "https://what3words.com",
+  "category": "APIs",
+  "description": "Three words as rememberable and unique coordinates worldwide",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

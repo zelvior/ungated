@@ -1,0 +1,12 @@
+{
+  "id": "epo",
+  "title": "EPO",
+  "url": "https://developers.epo.org/",
+  "category": "APIs",
+  "description": "European patent search system api",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

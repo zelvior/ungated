@@ -1,0 +1,11 @@
+{
+  "id": "pingzo",
+  "title": "Pingzo",
+  "url": "https://www.pingzoapp.com",
+  "category": "Developer Tools",
+  "description": "Free tier offers 1 uptime/API monitor with 15-minute check intervals and instant email alerts.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

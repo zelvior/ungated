@@ -1,0 +1,12 @@
+{
+  "id": "flyitalyadsb",
+  "title": "FlyItalyADSB",
+  "url": "https://flyitalyadsb.com/en/data/api/docs/",
+  "category": "APIs",
+  "description": "Live and historical ADS-B and MLAT aircraft positions worldwide, from a community receiver network",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

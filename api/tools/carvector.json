@@ -1,0 +1,12 @@
+{
+  "id": "carvector",
+  "title": "CarVector",
+  "url": "https://carvector.io/docs",
+  "category": "APIs",
+  "description": "Vehicle specs, images, recalls, and DTC codes across 1925-2029",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

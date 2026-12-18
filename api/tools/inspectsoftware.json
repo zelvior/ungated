@@ -1,0 +1,11 @@
+{
+  "id": "inspectsoftware",
+  "title": "inspect.software",
+  "url": "https://inspect.software/",
+  "category": "Developer Tools",
+  "description": "Public record of automated open-source repository audits: security posture, maintainability, dependency health, and m…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

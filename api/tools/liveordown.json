@@ -1,0 +1,12 @@
+{
+  "id": "liveordown",
+  "title": "LiveOrDown",
+  "url": "https://liveordown.com/developers",
+  "category": "APIs",
+  "description": "Live up/down status of 240+ online services, checked every minute from 3 regions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

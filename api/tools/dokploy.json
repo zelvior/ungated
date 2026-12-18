@@ -1,0 +1,12 @@
+{
+  "id": "dokploy",
+  "title": "Dokploy",
+  "url": "https://github.com/Dokploy/dokploy",
+  "category": "GitHub Repos",
+  "description": "Simple, modern, self-hosted PaaS. Deploy Node, Python, Docker apps with zero configuration.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

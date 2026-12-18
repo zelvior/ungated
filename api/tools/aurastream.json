@@ -1,0 +1,12 @@
+{
+  "id": "aurastream",
+  "title": "AuraStream",
+  "url": "https://aurastream.unbiased-alpha.com/docs/",
+  "category": "APIs",
+  "description": "Crypto, FX, macro, COT, SEC filings and alt data from 47 sources through one endpoint and one schema",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

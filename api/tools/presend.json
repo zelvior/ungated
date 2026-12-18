@@ -1,0 +1,12 @@
+{
+  "id": "presend",
+  "title": "Presend",
+  "url": "https://presend.pages.dev/api",
+  "category": "APIs",
+  "description": "Security and developer utility API -- malware, vulnerability, and domain checks, no signup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

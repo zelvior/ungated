@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentluxembourg",
+  "title": "Open Government, Luxembourg",
+  "url": "https://data.public.lu",
+  "category": "APIs",
+  "description": "Luxembourgish Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "defillama",
+  "title": "DefiLlama",
+  "url": "https://defillama.com/docs/api",
+  "category": "APIs",
+  "description": "Open and transparent DeFi data, TVL, coin prices, volumes, and yields",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

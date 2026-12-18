@@ -1,0 +1,12 @@
+{
+  "id": "shipmenttracking",
+  "title": "ShipmentTracking",
+  "url": "https://shipmenttrackingapi.com/docs",
+  "category": "APIs",
+  "description": "Free USPS, UPS, FedEx and DHL package tracking, normalized to nine statuses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

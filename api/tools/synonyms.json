@@ -1,0 +1,12 @@
+{
+  "id": "synonyms",
+  "title": "Synonyms",
+  "url": "https://www.synonyms.com/synonyms_api.php",
+  "category": "APIs",
+  "description": "Synonyms, thesaurus and antonyms information for any given word",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gridvigil",
+  "title": "GridVigil",
+  "url": "https://gridvigil.com/developers",
+  "category": "APIs",
+  "description": "Pressure scores, demand, generation mix and alerts for the 10 major U.S. power grids",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

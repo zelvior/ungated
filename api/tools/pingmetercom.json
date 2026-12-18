@@ -1,0 +1,11 @@
+{
+  "id": "pingmetercom",
+  "title": "Pingmeter.com",
+  "url": "https://pingmeter.com/",
+  "category": "Developer Tools",
+  "description": "5 uptime monitors with 10-minute interval. Monitor SSH, HTTP, HTTPS, and any custom TCP ports.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

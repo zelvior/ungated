@@ -1,0 +1,12 @@
+{
+  "id": "nationalbankofpoland",
+  "title": "National Bank of Poland",
+  "url": "http://api.nbp.pl/en.html",
+  "category": "APIs",
+  "description": "A collection of currency exchange rates (data in XML and JSON)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

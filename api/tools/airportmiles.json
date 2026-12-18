@@ -1,0 +1,12 @@
+{
+  "id": "airportmiles",
+  "title": "AirportMiles",
+  "url": "https://airportmiles.com/api",
+  "category": "APIs",
+  "description": "Airport codes, distances, routes and passenger numbers as static JSON files",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

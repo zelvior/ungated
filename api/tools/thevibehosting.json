@@ -1,0 +1,11 @@
+{
+  "id": "thevibehosting",
+  "title": "The Vibe Hosting",
+  "url": "https://thevibehosting.com/",
+  "category": "Cloud & Hosting",
+  "description": "Frictionless vibe hosting for coding agents. One curl gets your agent a root Linux box on an HTTPS subdomain within s…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

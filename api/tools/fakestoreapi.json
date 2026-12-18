@@ -1,0 +1,12 @@
+{
+  "id": "fakestoreapi",
+  "title": "FakeStoreAPI",
+  "url": "https://fakestoreapi.com/",
+  "category": "APIs",
+  "description": "Fake store rest API for your e-commerce or shopping website prototype",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

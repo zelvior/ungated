@@ -1,0 +1,12 @@
+{
+  "id": "edgepedia",
+  "title": "Edgepedia",
+  "url": "https://www.edgechat.ai/developers",
+  "category": "APIs",
+  "description": "Search and read Edgepedia, a free and growing encyclopedia with citations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

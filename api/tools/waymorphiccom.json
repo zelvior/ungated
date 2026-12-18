@@ -1,0 +1,11 @@
+{
+  "id": "waymorphiccom",
+  "title": "waymorphic.com",
+  "url": "https://waymorphic.com/",
+  "category": "Freebies",
+  "description": "Vector map tiles (OpenMapTiles schema), MapLibre styles, geocoding and reverse geocoding APIs. No API key, no request…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

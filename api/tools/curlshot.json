@@ -1,0 +1,12 @@
+{
+  "id": "curlshot",
+  "title": "CurlShot",
+  "url": "https://curlshot.com/docs",
+  "category": "APIs",
+  "description": "Screenshots, PDFs and scrolling videos of any URL, HTML or Markdown; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

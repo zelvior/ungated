@@ -1,0 +1,11 @@
+{
+  "id": "pagehaus",
+  "title": "Pagehaus",
+  "url": "https://pagehaus.app",
+  "category": "Cloud & Hosting",
+  "description": "Hosting for plain HTML sites, uploaded over SFTP or in the browser. Free plan: 1 site, 250 MB storage, 20 GB transfer…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

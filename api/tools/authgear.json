@@ -1,0 +1,11 @@
+{
+  "id": "authgear",
+  "title": "Authgear",
+  "url": "https://www.authgear.com",
+  "category": "Productivity",
+  "description": "Bring Passwordless, OTPs, 2FA, SSO to your apps in minutes. All Front-end included. Free up to 5000 MAUs.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

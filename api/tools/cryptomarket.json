@@ -1,0 +1,12 @@
+{
+  "id": "cryptomarket",
+  "title": "CryptoMarket",
+  "url": "https://api.exchange.cryptomkt.com/",
+  "category": "APIs",
+  "description": "Cryptocurrencies Trading platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

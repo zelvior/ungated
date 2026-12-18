@@ -1,0 +1,11 @@
+{
+  "id": "protonpass",
+  "title": "Proton Pass",
+  "url": "https://proton.me/pass",
+  "category": "Productivity",
+  "description": "Password manager with built-in email aliases, 2FA authenticator, sharing and passkeys. Available on web, browser exte…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

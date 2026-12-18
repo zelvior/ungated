@@ -1,0 +1,11 @@
+{
+  "id": "webex",
+  "title": "Webex",
+  "url": "https://www.webex.com/",
+  "category": "Productivity",
+  "description": "Video meetings with a free plan offering 40 minutes per meeting with 100 attendees.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rustbuddy",
+  "title": "RustBuddy",
+  "url": "https://rustbuddy.dev/developers",
+  "category": "APIs",
+  "description": "Rust (game) skin prices from Steam and third-party marketplaces, with offers and price history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "vuldb",
+  "title": "VulDB",
+  "url": "https://vuldb.com/?doc.api",
+  "category": "APIs",
+  "description": "VulDB API allows to initiate queries for one or more items along with transactional bots",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "randomdog",
+  "title": "RandomDog",
+  "url": "https://random.dog/woof.json",
+  "category": "APIs",
+  "description": "Random pictures of dogs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ipintelligence",
+  "title": "IP Intelligence",
+  "url": "https://dataandapis.com/apis/ip-intelligence",
+  "category": "APIs",
+  "description": "Country, ASN, datacenter, cloud and Tor detection with an explainable risk score for any IP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ipwhoisnetblacklist",
+  "title": "IPWhois.net Blacklist",
+  "url": "https://ipwhois.net/blacklist/docs",
+  "category": "APIs",
+  "description": "Community IP blacklist to check and report abusive IP addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

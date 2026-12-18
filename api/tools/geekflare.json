@@ -1,0 +1,12 @@
+{
+  "id": "geekflare",
+  "title": "GeekFlare",
+  "url": "https://apidocs.geekflare.com/docs/geekflare-api",
+  "category": "APIs",
+  "description": "Provide numerous capabilities for important testing and monitoring methods for websites",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

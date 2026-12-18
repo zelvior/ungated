@@ -1,0 +1,11 @@
+{
+  "id": "nile",
+  "title": "Nile",
+  "url": "https://www.thenile.dev/",
+  "category": "Cloud & Hosting",
+  "description": "A Postgres platform for B2B apps. Unlimited databases, Always available with no shutdown, 1GB of storage (total), 50 …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

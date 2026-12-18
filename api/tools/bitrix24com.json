@@ -1,0 +1,11 @@
+{
+  "id": "bitrix24com",
+  "title": "bitrix24.com",
+  "url": "https://www.bitrix24.com/",
+  "category": "Freebies",
+  "description": "Intranet and project management tool. The free plan has 5GB for unlimited users.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

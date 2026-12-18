@@ -1,0 +1,12 @@
+{
+  "id": "collector",
+  "title": "collector",
+  "url": "https://github.com/mijorus/collector",
+  "category": "GitHub Repos",
+  "description": "Drag multiple files and folders to \"hold\"",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

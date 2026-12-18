@@ -1,0 +1,12 @@
+{
+  "id": "ipwhois",
+  "title": "ipwhois",
+  "url": "https://ipwhois.io/documentation",
+  "category": "APIs",
+  "description": "IP geolocation with country, city, coordinates, ISP, timezone and flag data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

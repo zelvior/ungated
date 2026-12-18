@@ -1,0 +1,12 @@
+{
+  "id": "qrkept",
+  "title": "QR Kept",
+  "url": "https://qrkept.com/free-qr-code-api",
+  "category": "APIs",
+  "description": "Free QR code API: one GET request returns an SVG, no key or account",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

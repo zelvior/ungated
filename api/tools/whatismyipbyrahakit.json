@@ -1,0 +1,12 @@
+{
+  "id": "whatismyipbyrahakit",
+  "title": "What Is My IP by RahaKit",
+  "url": "https://rahakit.com/what-is-my-ip/",
+  "category": "APIs",
+  "description": "Free IP lookup API returning IPv4/IPv6, geolocation, ASN and network details as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "clipparse",
+  "title": "ClipParse",
+  "url": "https://docs.clipparse.com/",
+  "category": "APIs",
+  "description": "Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

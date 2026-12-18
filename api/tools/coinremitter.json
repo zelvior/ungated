@@ -1,0 +1,12 @@
+{
+  "id": "coinremitter",
+  "title": "Coinremitter",
+  "url": "https://coinremitter.com/docs",
+  "category": "APIs",
+  "description": "Cryptocurrencies Payment & Prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

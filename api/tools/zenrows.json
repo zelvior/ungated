@@ -1,0 +1,12 @@
+{
+  "id": "zenrows",
+  "title": "ZenRows",
+  "url": "https://www.zenrows.com/",
+  "category": "APIs",
+  "description": "Web Scraping API that bypasses anti-bot solutions while offering JS rendering, and rotating proxies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

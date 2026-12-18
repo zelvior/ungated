@@ -1,0 +1,11 @@
+{
+  "id": "spacelift",
+  "title": "Spacelift",
+  "url": "https://spacelift.io/",
+  "category": "Developer Tools",
+  "description": "Management platform for Infrastructure as Code. Free plan features: IaC collaboration, Terraform module registry, Cha…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

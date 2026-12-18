@@ -1,0 +1,12 @@
+{
+  "id": "serpwiz",
+  "title": "SerpWiz",
+  "url": "https://serpwiz.com/docs",
+  "category": "APIs",
+  "description": "Google Search and Google Maps results as JSON, up to 200 places per Maps query",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

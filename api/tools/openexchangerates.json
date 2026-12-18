@@ -1,0 +1,12 @@
+{
+  "id": "openexchangerates",
+  "title": "Open Exchange Rates",
+  "url": "https://docs.openexchangerates.org/",
+  "category": "APIs",
+  "description": "Live and historical exchange rates for 200+ currencies with free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

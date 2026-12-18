@@ -1,0 +1,12 @@
+{
+  "id": "staffsign",
+  "title": "staffSign",
+  "url": "https://staffsign.de/docs",
+  "category": "APIs",
+  "description": "Digital employment contract API with QES/eIDAS support for HR and staffing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

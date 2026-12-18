@@ -1,0 +1,11 @@
+{
+  "id": "buttondown",
+  "title": "Buttondown",
+  "url": "https://buttondown.com/",
+  "category": "Productivity",
+  "description": "Newsletter service. Up to 100 subscribers free",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

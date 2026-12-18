@@ -1,0 +1,11 @@
+{
+  "id": "framagitorg",
+  "title": "framagit.org",
+  "url": "https://framagit.org/",
+  "category": "Developer Tools",
+  "description": "Framagit is the software forge of Framasoft based on the Gitlab software includes CI, Static Pages, Project pages and…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

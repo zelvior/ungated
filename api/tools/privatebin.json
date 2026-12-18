@@ -1,0 +1,12 @@
+{
+  "id": "privatebin",
+  "title": "PrivateBin",
+  "url": "https://github.com/PrivateBin/PrivateBin",
+  "category": "GitHub Repos",
+  "description": "Private alternative to pastebin",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

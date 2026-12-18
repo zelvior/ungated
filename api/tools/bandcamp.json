@@ -1,0 +1,12 @@
+{
+  "id": "bandcamp",
+  "title": "Bandcamp",
+  "url": "https://bandcamp.com/developer",
+  "category": "APIs",
+  "description": "API of Music store Bandcamp",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

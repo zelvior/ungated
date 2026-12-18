@@ -1,0 +1,12 @@
+{
+  "id": "salahtable",
+  "title": "SalahTable",
+  "url": "https://salahtable.com/prayer-times-api",
+  "category": "APIs",
+  "description": "Islamic prayer times for 400+ cities, by day or month, with six calculation methods",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

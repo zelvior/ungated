@@ -1,0 +1,12 @@
+{
+  "id": "magicthegathering",
+  "title": "Magic The Gathering",
+  "url": "http://magicthegathering.io/",
+  "category": "APIs",
+  "description": "Magic The Gathering Game Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "clashofclans",
+  "title": "Clash of Clans",
+  "url": "https://developer.clashofclans.com",
+  "category": "APIs",
+  "description": "Clash of Clans Game Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

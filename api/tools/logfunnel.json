@@ -1,0 +1,11 @@
+{
+  "id": "logfunnel",
+  "title": "LogFunnel",
+  "url": "https://logfunnel.com",
+  "category": "Developer Tools",
+  "description": "Event tracking and alerts for apps and background jobs. Free plan: 3,000 events/month, 7 days of history, 1 alert cha…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

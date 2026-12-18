@@ -1,0 +1,11 @@
+{
+  "id": "moesif",
+  "title": "Moesif",
+  "url": "https://www.moesif.com",
+  "category": "Freebies",
+  "description": "API analytics for REST and GraphQL. (Free up to 500,000 API calls/mo)",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

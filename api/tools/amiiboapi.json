@@ -1,0 +1,12 @@
+{
+  "id": "amiiboapi",
+  "title": "AmiiboAPI",
+  "url": "https://amiiboapi.com/",
+  "category": "APIs",
+  "description": "Nintendo Amiibo Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

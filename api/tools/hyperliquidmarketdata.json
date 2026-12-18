@@ -1,0 +1,12 @@
+{
+  "id": "hyperliquidmarketdata",
+  "title": "Hyperliquid Market Data",
+  "url": "https://rapidapi.com/theliminalguy/api/hyperliquid-market-data-oi-funding-open-interest",
+  "category": "APIs",
+  "description": "Hyperliquid open interest, funding and cross-venue predicted rates per coin",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

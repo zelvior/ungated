@@ -1,0 +1,11 @@
+{
+  "id": "synccom",
+  "title": "sync.com",
+  "url": "https://www.sync.com/",
+  "category": "Freebies",
+  "description": "End-to-End cloud storage service. 5 GB of free storage",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "whatpulse",
+  "title": "WhatPulse",
+  "url": "https://developer.whatpulse.org/#web-api",
+  "category": "APIs",
+  "description": "Small application that measures your keyboard/mouse usage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

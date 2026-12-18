@@ -1,0 +1,12 @@
+{
+  "id": "pastebin",
+  "title": "Pastebin",
+  "url": "https://pastebin.com/doc_api",
+  "category": "APIs",
+  "description": "Plain Text Storage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

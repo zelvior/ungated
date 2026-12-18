@@ -1,0 +1,12 @@
+{
+  "id": "airatecard",
+  "title": "AI Rate Card",
+  "url": "https://airatecard.com/docs",
+  "category": "APIs",
+  "description": "Daily-checked AI model API prices from 120+ providers, price history and cost estimates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

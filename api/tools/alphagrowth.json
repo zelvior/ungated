@@ -1,0 +1,12 @@
+{
+  "id": "alphagrowth",
+  "title": "AlphaGrowth",
+  "url": "https://alphagrowth.io/openapi.json",
+  "category": "APIs",
+  "description": "Crypto project metrics, community growth, funding rounds, investors, chains, fees and DAO treasuries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

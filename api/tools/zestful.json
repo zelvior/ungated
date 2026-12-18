@@ -1,0 +1,12 @@
+{
+  "id": "zestful",
+  "title": "Zestful",
+  "url": "https://zestfuldata.com/",
+  "category": "APIs",
+  "description": "Parse recipe ingredients",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

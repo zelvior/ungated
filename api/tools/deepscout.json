@@ -1,0 +1,12 @@
+{
+  "id": "deepscout",
+  "title": "DeepScout",
+  "url": "https://docs.deepscout.ai",
+  "category": "APIs",
+  "description": "Scrape product data from any e-shop and match the same products across shops, without EAN",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

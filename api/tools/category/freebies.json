@@ -1,0 +1,4413 @@
+[
+  {
+    "id": "acunotecom",
+    "title": "acunote.com",
+    "url": "https://www.acunote.com/",
+    "category": "Freebies",
+    "description": "Free project management and SCRUM software for up to 5 team members",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "agilehero",
+    "title": "AgileHero",
+    "url": "https://agilehero.io/",
+    "category": "Freebies",
+    "description": "All-in-one project management tool. Free plan includes kanban board, backlog, epics, estimation poker, MCP server, RE…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "archboard",
+    "title": "Archboard",
+    "url": "https://getarchboard.app/",
+    "category": "Freebies",
+    "description": "Architecture diagrams your team and AI agents edit live. Free plan: 1 seat, 3 diagrams, all built-in node packs and l…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "asanacom",
+    "title": "asana.com",
+    "url": "https://asana.com/",
+    "category": "Freebies",
+    "description": "Free for private project with collaborators",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "backlog",
+    "title": "Backlog",
+    "url": "https://backlog.com",
+    "category": "Freebies",
+    "description": "Everything your team needs to release great projects in one platform. The free plan offers 1 Project with ten users &…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "basecamp",
+    "title": "Basecamp",
+    "url": "https://basecamp.com/personal",
+    "category": "Freebies",
+    "description": "To-do lists, milestone management, forum-like messaging, file sharing, and time tracking. Up to 3 projects, 20 users,…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bitrix24com",
+    "title": "bitrix24.com",
+    "url": "https://www.bitrix24.com/",
+    "category": "Freebies",
+    "description": "Intranet and project management tool. The free plan has 5GB for unlimited users.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cacoocom",
+    "title": "cacoo.com",
+    "url": "https://cacoo.com/",
+    "category": "Freebies",
+    "description": "Online real-time diagrams: flowchart, UML, network. Free max. 15 users/diagram, 25 sheets",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "clickupcom",
+    "title": "clickup.com",
+    "url": "https://clickup.com/",
+    "category": "Freebies",
+    "description": "Project management. Free, premium version with cloud storage. Mobile applications and Git integrations are available.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "clockify",
+    "title": "Clockify",
+    "url": "https://clockify.me",
+    "category": "Freebies",
+    "description": "Time tracker and timesheet app that lets you track work hours across projects. Unlimited users, free forever.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudcraft",
+    "title": "Cloudcraft",
+    "url": "https://cloudcraft.co/",
+    "category": "Freebies",
+    "description": "Design a professional architecture diagram in minutes with the Cloudcraft visual designer, optimized for AWS with int…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "confluence",
+    "title": "Confluence",
+    "url": "https://www.atlassian.com/software/confluence",
+    "category": "Freebies",
+    "description": "Atlassian's content collaboration tool is used to help teams collaborate and share knowledge efficiently. Free plan f…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "crosswork",
+    "title": "Crosswork",
+    "url": "https://crosswork.app/",
+    "category": "Freebies",
+    "description": "Versatile project management platform. Free for up to 3 projects, unlimited users, 1 GB storage.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "diagramsnet",
+    "title": "diagrams.net",
+    "url": "https://app.diagrams.net/",
+    "category": "Freebies",
+    "description": "Online diagrams stored locally in Google Drive, OneDrive, or Dropbox. Free for all features and storage levels",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "easyretroio",
+    "title": "easyretro.io",
+    "url": "https://www.easyretro.io/",
+    "category": "Freebies",
+    "description": "Simple and intuitive sprint retrospective tool. The free plan has three public boards and one survey per board per mo…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "freedcampcom",
+    "title": "freedcamp.com",
+    "url": "https://freedcamp.com/",
+    "category": "Freebies",
+    "description": "tasks, discussions, milestones, time tracking, calendar, files and password manager. Free plan with unlimited project…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gforge",
+    "title": "GForge",
+    "url": "https://gforge.com",
+    "category": "Freebies",
+    "description": "Project Management and issue Tracking toolset for complex projects with self-premises and SaaS options. SaaS free pla…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gleekio",
+    "title": "gleek.io",
+    "url": "https://www.gleek.io",
+    "category": "Freebies",
+    "description": "Free description-to-diagrams tool for developers. Create informal UML class, object, or entity-relationship diagrams …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "helploom",
+    "title": "Helploom",
+    "url": "https://helploom.com",
+    "category": "Freebies",
+    "description": "Customer support software that offers a live chat on the free forever plan. Simple, lightweight and beautiful. Setup …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "heyretro",
+    "title": "HeyRetro",
+    "url": "https://heyretro.io/",
+    "category": "Freebies",
+    "description": "Real-time sprint retrospective platform with voting, timers, surveys, guest collaboration, and ice-breaker games. The…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hygger",
+    "title": "Hygger",
+    "url": "https://hygger.io",
+    "category": "Freebies",
+    "description": "Project management platform. The free plan offers unlimited users, projects & boards with 100 MB of Storage.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ilograph",
+    "title": "Ilograph",
+    "url": "https://www.ilograph.com/",
+    "category": "Freebies",
+    "description": "interactive diagrams that allow users to see their infrastructure from multiple perspectives and levels of detail. Ch…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jira",
+    "title": "Jira",
+    "url": "https://www.atlassian.com/software/jira",
+    "category": "Freebies",
+    "description": "Advanced software development project management tool used in many corporate environments. Free plan for up to 10 users.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kanbn",
+    "title": "kan.bn",
+    "url": "https://kan.bn/",
+    "category": "Freebies",
+    "description": "A powerful, flexible kanban app that helps you organise work, track progress, and deliver results-all in one place. F…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kanbanflowcom",
+    "title": "kanbanflow.com",
+    "url": "https://kanbanflow.com/",
+    "category": "Freebies",
+    "description": "Board-based project management. Free, premium version with more options",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kanbantoolcom",
+    "title": "kanbantool.com",
+    "url": "https://kanbantool.com/",
+    "category": "Freebies",
+    "description": "Kanban board-based project management. The free plan has two boards and two users, without attachments or files.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kitemakerco",
+    "title": "Kitemaker.co",
+    "url": "https://kitemaker.co",
+    "category": "Freebies",
+    "description": "Collaborate through all phases of the product development process and keep track of work across Slack, Discord, Figma…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kiterapp",
+    "title": "Kiter.app",
+    "url": "https://www.kiter.app/",
+    "category": "Freebies",
+    "description": "Let anyone organize their job search and track interviews, opportunities, and connections. Powerful web app and Chrom…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kumuio",
+    "title": "Kumu.io",
+    "url": "https://kumu.io/",
+    "category": "Freebies",
+    "description": "Relationship maps with animation, decorations, filters, clustering, spreadsheet imports, etc. The free tier allows un…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "leigacom",
+    "title": "leiga.com",
+    "url": "https://www.leiga.com/",
+    "category": "Freebies",
+    "description": "Leiga is a SaaS product that uses AI to automatically manage your projects, helping your team stay focused and unleas…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "linear",
+    "title": "Linear",
+    "url": "https://linear.app/",
+    "category": "Freebies",
+    "description": "Issue tracker with a streamlined interface. Free for unlimited members, up to 10MB file upload size, 250 issues (excl…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lucidchart",
+    "title": "Lucidchart",
+    "url": "https://www.lucidchart.com/",
+    "category": "Freebies",
+    "description": "An online diagram tool with collaboration features. Free plan with three editable documents, 100 professional templat…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "meistertask",
+    "title": "MeisterTask",
+    "url": "https://www.meistertask.com/",
+    "category": "Freebies",
+    "description": "Online task management for teams. Free up to 3 projects and unlimited project members.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "myspecdev",
+    "title": "myspec.dev",
+    "url": "https://myspec.dev/",
+    "category": "Freebies",
+    "description": "Spec-Driven Development (SDD) architect tool that interviews developers and generates structured 4-file spec bundles …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ntask",
+    "title": "nTask",
+    "url": "https://www.ntaskmanager.com/",
+    "category": "Freebies",
+    "description": "Project management software that enables your teams to collaborate, plan, analyze, and manage everyday tasks. The ess…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "plane",
+    "title": "Plane",
+    "url": "https://plane.so/",
+    "category": "Freebies",
+    "description": "Plane is a simple, extensible, open-source project and product management tool. Free for unlimited members, up to 5MB…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "planitpokercom",
+    "title": "planitpoker.com",
+    "url": "https://www.planitpoker.com/",
+    "category": "Freebies",
+    "description": "Free online planning poker (estimation tool)",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pointpoker",
+    "title": "point.poker",
+    "url": "https://www.point.poker/",
+    "category": "Freebies",
+    "description": "Online Planning Poker (consensus-based estimation tool). Free for unlimited users, teams, sessions, rounds, and votes…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pulsered",
+    "title": "Pulse.red",
+    "url": "https://pulse.red",
+    "category": "Freebies",
+    "description": "Free Minimalistic Time Tracker and Timesheet app for projects.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "scrumfast",
+    "title": "ScrumFast",
+    "url": "https://www.scrumfast.com",
+    "category": "Freebies",
+    "description": "Scrum board with a very intuitive interface, free up to 5 users.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sflow",
+    "title": "Sflow",
+    "url": "https://sflow.io",
+    "category": "Freebies",
+    "description": "sflow.io is a project management tool built for agile software development, marketing, sales, and customer support, e…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shake",
+    "title": "Shake",
+    "url": "https://www.shakebugs.com/",
+    "category": "Freebies",
+    "description": "In-app bug reporting and feedback tool for mobile apps. Free plan, ten bug reports per app/month.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shortcut",
+    "title": "Shortcut",
+    "url": "https://shortcut.com/",
+    "category": "Freebies",
+    "description": "Project management platform. Free for up to 10 users forever.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "suggix",
+    "title": "Suggix",
+    "url": "https://www.suggix.com/",
+    "category": "Freebies",
+    "description": "Feedback, roadmap, and changelog tool; free plan has unlimited roadmap and changelog features, plus 1 feedback board,…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "taigaio",
+    "title": "taiga.io",
+    "url": "https://taiga.io/",
+    "category": "Freebies",
+    "description": "Project management platform for startups and agile developers, free for Open Source",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "taskadecom",
+    "title": "taskade.com",
+    "url": "https://www.taskade.com/",
+    "category": "Freebies",
+    "description": "Real-time collaborative task lists and team outlines. The free plan has one workspace with unlimited tasks and projec…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "teamworkcom",
+    "title": "teamwork.com",
+    "url": "https://teamwork.com/",
+    "category": "Freebies",
+    "description": "Project management & Team Chat. Free for five users and two projects. Premium plans are available.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "teleretrocom",
+    "title": "teleretro.com",
+    "url": "https://www.teleretro.com/",
+    "category": "Freebies",
+    "description": "Simple and fun retrospective tool with icebreakers, gifs and emojis. The free plan includes three retros and unlimite…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tenzu",
+    "title": "Tenzu",
+    "url": "https://tenzu.net/",
+    "category": "Freebies",
+    "description": "Lightweight project management tool for agile teams. The SaaS relies on free contributions; users can always choose t…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "titanappsio",
+    "title": "titanapps.io",
+    "url": "https://titanapps.io/",
+    "category": "Freebies",
+    "description": "productivity tools for Jira and monday.com offering structured checklists, templates, and approvals inside issues/tas…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "todoistcom",
+    "title": "todoist.com",
+    "url": "https://todoist.com/",
+    "category": "Freebies",
+    "description": "Collaborative and individual task management. The free plan has: 5 active projects, five users in the project, file u…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "toggl",
+    "title": "Toggl",
+    "url": "https://toggl.com/",
+    "category": "Freebies",
+    "description": "Provides two free productivity tools. Toggl Track for time management and tracking app with a free plan provides seam…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "trellocom",
+    "title": "trello.com",
+    "url": "https://trello.com/",
+    "category": "Freebies",
+    "description": "Board-based project management. Unlimited Personal Boards, 10 Team Boards.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tweek",
+    "title": "Tweek",
+    "url": "https://tweek.so/",
+    "category": "Freebies",
+    "description": "Simple Weekly To-Do Calendar & Task Management.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "userjot",
+    "title": "UserJot",
+    "url": "https://userjot.com",
+    "category": "Freebies",
+    "description": "Live chat, feedback boards, a roadmap, and a changelog, so everything your customers say reaches the people and agent…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wikifactory",
+    "title": "Wikifactory",
+    "url": "https://wikifactory.com/",
+    "category": "Freebies",
+    "description": "Product designing Service with Projects, VCS & Issues. The free plan offers unlimited projects & collaborators and 3G…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "yodiz",
+    "title": "Yodiz",
+    "url": "https://www.yodiz.com/",
+    "category": "Freebies",
+    "description": "Agile development and issue tracking. Free up to 3 users, unlimited projects.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "youtrack",
+    "title": "YouTrack",
+    "url": "https://www.jetbrains.com/youtrack/buy/#edition=incloud",
+    "category": "Freebies",
+    "description": "Free hosted YouTrack (InCloud) for FOSS projects and private projects (free for three users). Includes time tracking …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zenhubcom",
+    "title": "zenhub.com",
+    "url": "https://www.zenhub.com",
+    "category": "Freebies",
+    "description": "The only project management solution inside GitHub. Free for public repos, OSS, and nonprofit organizations",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zenkitcom",
+    "title": "zenkit.com",
+    "url": "https://zenkit.com",
+    "category": "Freebies",
+    "description": "Project management and collaboration tool. Free for up to 5 members, 5 GB attachments.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zube",
+    "title": "Zube",
+    "url": "https://zube.io",
+    "category": "Freebies",
+    "description": "Project management with free plan for 4 Projects & 4 users. GitHub integration is available.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "androidfilehost",
+    "title": "AndroidFileHost",
+    "url": "https://androidfilehost.com/",
+    "category": "Freebies",
+    "description": "Free file-sharing platform with unlimited speed, bandwidth, file count, download count, etc. It is mainly aimed for A…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "anonlidrop",
+    "title": "anon.li Drop",
+    "url": "https://anon.li/drop",
+    "category": "Freebies",
+    "description": "Zero-knowledge E2EE file sharing with client-side AES-256-GCM encryption and zero server-side data access. Free uploa…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "borgbasecom",
+    "title": "borgbase.com",
+    "url": "https://www.borgbase.com/",
+    "category": "Freebies",
+    "description": "Simple and secure offsite backup hosting for Borg Backup. 10 GB free backup space and two repositories.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudinarycom",
+    "title": "cloudinary.com",
+    "url": "https://cloudinary.com/",
+    "category": "Freebies",
+    "description": "Image upload, powerful manipulations, storage, and delivery for sites and apps, with Ruby, Python, Java, PHP, Objecti…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "degoocom",
+    "title": "degoo.com",
+    "url": "https://degoo.com/",
+    "category": "Freebies",
+    "description": "AI based cloud storage with free up to 20 GB, three devices, 5 GB referral bonus (90 days account inactivity).",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dlvrsh",
+    "title": "dlvr.sh",
+    "url": "https://dlvr.sh/",
+    "category": "Freebies",
+    "description": "Temporary file delivery for agents and automation. Free tier includes 10 deliveries every 24 hours with API, MCP, and…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dropshare",
+    "title": "Dropshare",
+    "url": "https://dropsha.re",
+    "category": "Freebies",
+    "description": "Zero-knowledge file sharing. End-to-end encrypted file sharing with AES-256-GCM encryption, client-side processing, a…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "embedly",
+    "title": "embed.ly",
+    "url": "https://embed.ly/",
+    "category": "Freebies",
+    "description": "Provides APIs for embedding media in a webpage, responsive image scaling, and extracting elements from a webpage. Fre…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ente",
+    "title": "Ente",
+    "url": "https://ente.io/",
+    "category": "Freebies",
+    "description": "Ente is an end-to-end encrypted cloud for photos, videos and 2FA secrets. Can also be self-hosted along with a genero…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "filecafe",
+    "title": "file.cafe",
+    "url": "https://file.cafe/",
+    "category": "Freebies",
+    "description": "Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account.…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fileshotio",
+    "title": "FileShot.io",
+    "url": "https://fileshot.io",
+    "category": "Freebies",
+    "description": "Zero-knowledge encrypted file sharing. AES-256-GCM browser-side encryption ensures files are encrypted in-browser bef…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fileio",
+    "title": "file.io",
+    "url": "https://www.file.io",
+    "category": "Freebies",
+    "description": "2 GB storage of files. A file is auto-deleted after one download. REST API to interact with the storage. Rate limit o…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "freetoolssite",
+    "title": "freetools.site",
+    "url": "https://freetools.site/",
+    "category": "Freebies",
+    "description": "Free online tools. Convert or edit documents, images, audio, video, and more.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "getpantrycloud",
+    "title": "getpantry.cloud",
+    "url": "https://getpantry.cloud/",
+    "category": "Freebies",
+    "description": "A simple JSON data storage API perfect for personal projects, hackathons, and mobile apps!",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gofileio",
+    "title": "GoFile.io",
+    "url": "https://gofile.io/",
+    "category": "Freebies",
+    "description": "Free file sharing and storage platform can be used via web-based UI & also API. unlimited file size, bandwidth, downl…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gumletcom",
+    "title": "gumlet.com",
+    "url": "https://www.gumlet.com/",
+    "category": "Freebies",
+    "description": "Image and video hosting, processing and streaming via CDN. Provides generous free tier of 250 GB / month for videos a…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "icedrivenet",
+    "title": "icedrive.net",
+    "url": "https://www.icedrive.net/",
+    "category": "Freebies",
+    "description": "Simple cloud storage service. 10 GB free storage",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "imagechartscom",
+    "title": "image-charts.com",
+    "url": "https://www.image-charts.com/",
+    "category": "Freebies",
+    "description": "Unlimited image chart generation with a watermark",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "imageengine",
+    "title": "ImageEngine",
+    "url": "https://imageengine.io/",
+    "category": "Freebies",
+    "description": "ImageEngine is an easy to use global image CDN. Sub 60 sec setup. AVIF and JPEGXL support, WordPress-, Magento-, Reac…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "imagekitio",
+    "title": "imagekit.io",
+    "url": "https://imagekit.io",
+    "category": "Freebies",
+    "description": "Image CDN with automatic optimization, real-time transformation, and storage that you can integrate with existing set…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "imgbb",
+    "title": "ImgBB",
+    "url": "https://imgbb.com/",
+    "category": "Freebies",
+    "description": "ImgBB is an unlimited image hosting service. Drag and drop your image anywhere on the screen. 32 MB / image limit. Re…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "imgen",
+    "title": "imgen",
+    "url": "https://www.jitbit.com/imgen/",
+    "category": "Freebies",
+    "description": "On the fly image generation API (text over background, logo) for opengraph images, free, no watermark, CDN",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "imgix",
+    "title": "imgix",
+    "url": "https://www.imgix.com/",
+    "category": "Freebies",
+    "description": "Image Caching, management and CDN. Free plan includes 1000 origin images, infinite transformations and 100 GB bandwidth",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "imgduckcom",
+    "title": "imgduck.com",
+    "url": "https://imgduck.com/",
+    "category": "Freebies",
+    "description": "Minimalist and fast image hosting service with direct link and API support. Free tier offers 1GB storage and unlimite…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "internxtcom",
+    "title": "internxt.com",
+    "url": "https://internxt.com",
+    "category": "Freebies",
+    "description": "Internxt Drive is a zero-knowledge file storage service based on absolute privacy and uncompromising security. Sign u…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "krakenio",
+    "title": "kraken.io",
+    "url": "https://kraken.io/",
+    "category": "Freebies",
+    "description": "Image optimization for website performance as a service, free plan up to 1 MB file size",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "libreqr",
+    "title": "LibreQR",
+    "url": "https://libreqr.com",
+    "category": "Freebies",
+    "description": "Free QR code generator focused on privacy and no tracking. Free to use with no data collection.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mconverter",
+    "title": "MConverter",
+    "url": "https://mconverter.eu/",
+    "category": "Freebies",
+    "description": "Convert files in bulk. Supports many formats, including AVIF and JXL. Extract image frames from videos. Compress PDFs…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nitropackio",
+    "title": "nitropack.io",
+    "url": "https://nitropack.io/",
+    "category": "Freebies",
+    "description": "Accelerate your site's speed on autopilot with complete front-end optimization (caching, images and code optimization…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "npointio",
+    "title": "npoint.io",
+    "url": "https://www.npoint.io/",
+    "category": "Freebies",
+    "description": "JSON store with collaborative schema editing",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mantledb",
+    "title": "MantleDB",
+    "url": "https://mantledb.sh",
+    "category": "Freebies",
+    "description": "Anonymous JSON storage for scripts and tiny apps. No signup required; uses Master AID for updates and Read-Only RID f…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "weteam",
+    "title": "We.Team",
+    "url": "https://www.we.team/en",
+    "category": "Freebies",
+    "description": "Encrypt, share, copy, and move all your cloud storage files from one place. The basic plan provides unlimited file tr…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "packagecloudio",
+    "title": "packagecloud.io",
+    "url": "https://packagecloud.io/",
+    "category": "Freebies",
+    "description": "Hosted Package Repositories for YUM, APT, RubyGem and PyPI.  Limited free plans and open-source plans are available v…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pcloudcom",
+    "title": "pcloud.com",
+    "url": "https://www.pcloud.com/",
+    "category": "Freebies",
+    "description": "Cloud storage service. Up to 10 GB of free storage",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pinataipfs",
+    "title": "Pinata IPFS",
+    "url": "https://pinata.cloud",
+    "category": "Freebies",
+    "description": "Pinata is the simplest way to upload and manage files on IPFS. Our friendly user interface and IPFS API make Pinata t…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "plotly",
+    "title": "plot.ly",
+    "url": "https://plot.ly/",
+    "category": "Freebies",
+    "description": "Graph and share your data. The free tier includes unlimited public files and ten private files",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "podiocom",
+    "title": "podio.com",
+    "url": "https://podio.com/",
+    "category": "Freebies",
+    "description": "You can use Podio with a team of up to five people and try out the features of the Basic Plan, except user management",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "protondrive",
+    "title": "Proton Drive",
+    "url": "https://proton.me/drive",
+    "category": "Freebies",
+    "description": "Ultra-secure cloud storage for files and key documents. Free plan offers 5gb of storage space.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "qrdx",
+    "title": "QRdx",
+    "url": "https://qrdx.dev",
+    "category": "Freebies",
+    "description": "Free Open-source QR code generator, plus an image API that needs no key (SVG, PNG, WebP or EPS). Free: unlimited stat…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "qrtracer",
+    "title": "QRtracer",
+    "url": "https://qrtracer.io",
+    "category": "Freebies",
+    "description": "Free QR code generator with built-in scan analytics, bulk generation & brand customisation, focused on reliability wi…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "quickchart",
+    "title": "QuickChart",
+    "url": "https://quickchart.io",
+    "category": "Freebies",
+    "description": "Generate embeddable image charts, graphs, and QR codes",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "redboothcom",
+    "title": "redbooth.com",
+    "url": "https://redbooth.com",
+    "category": "Freebies",
+    "description": "P2P file syncing, free for up to 2 users",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "resmushit",
+    "title": "resmush.it",
+    "url": "https://resmush.it",
+    "category": "Freebies",
+    "description": "reSmush.it is a FREE API that provides image optimization. reSmush.it has been implemented on the most common CMS suc…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rixl",
+    "title": "Rixl",
+    "url": "https://rixl.com",
+    "category": "Freebies",
+    "description": "Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sirvcom",
+    "title": "sirv.com",
+    "url": "https://sirv.com/",
+    "category": "Freebies",
+    "description": "Smart Image CDN with on-the-fly image optimization and resizing. The free tier includes 500 MB of storage and 2 GB of…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "slingsite",
+    "title": "SlingSite",
+    "url": "https://slingsite.github.io",
+    "category": "Freebies",
+    "description": "Create all the optimized versions of your images and videos. For Free. In bulk. For each image, you get the following…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "synccom",
+    "title": "sync.com",
+    "url": "https://www.sync.com/",
+    "category": "Freebies",
+    "description": "End-to-End cloud storage service. 5 GB of free storage",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tigris",
+    "title": "Tigris",
+    "url": "https://www.tigrisdata.com/",
+    "category": "Freebies",
+    "description": "S3-compatible object storage with no egress fees. The free tier includes 5 GB of storage, 10,000 write requests and 1…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tinypngcom",
+    "title": "tinypng.com",
+    "url": "https://tinypng.com/",
+    "category": "Freebies",
+    "description": "API to compress and resize PNG and JPEG images, offers 500 compressions for free each month",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "transloaditcom",
+    "title": "transloadit.com",
+    "url": "https://transloadit.com/",
+    "category": "Freebies",
+    "description": "Handles file uploads and encoding of video, audio, images, documents. Free for Open source, charities, and students v…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "twicpicscom",
+    "title": "twicpics.com",
+    "url": "https://www.twicpics.com",
+    "category": "Freebies",
+    "description": "Responsive images as a service. It provides an image CDN, a media processing API, and a frontend library to automate …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "uploadcarecom",
+    "title": "uploadcare.com",
+    "url": "https://uploadcare.com/hub/developers/",
+    "category": "Freebies",
+    "description": "Uploadcare provides the media pipeline with the ultimate toolkit based on cutting-edge algorithms. All features are a…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vaocherappqrcodegenerator",
+    "title": "VaocherApp QR Code Generator",
+    "url": "https://www.vaocherapp.com/qr-code-generator",
+    "category": "Freebies",
+    "description": "Easily create custom QR codes for gift cards, gift vouchers, and promotions. Support custom styling, color, logo...",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "apppage",
+    "title": "app.page",
+    "url": "https://app.page",
+    "category": "Freebies",
+    "description": "A website builder for landing, support and privacy pages that app stores ask for. Free for 1 app, and includes access…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "beste",
+    "title": "Beste",
+    "url": "https://beste.co",
+    "category": "Freebies",
+    "description": "A composition-first website builder based on shadcn/ui blocks. The free plan lets you connect your own custom domain,…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "boxysvg",
+    "title": "BoxySVG",
+    "url": "https://boxy-svg.com",
+    "category": "Freebies",
+    "description": "A free installable Web app for drawing SVGs and exporting in SVG, PNG, jpeg, and other formats.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "brandicons",
+    "title": "BrandIcons",
+    "url": "https://brandicons.dev",
+    "category": "Freebies",
+    "description": "Favicon API. AI-based discovery for domains without icons or even without web servers. Free tier includes 500,000 req…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "calendariconsgenerator",
+    "title": "Calendar Icons Generator",
+    "url": "https://calendariconsgenerator.app/",
+    "category": "Freebies",
+    "description": "Generate an entire year's worth of unique icons in a single click, absolutely FREE",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "canva",
+    "title": "Canva",
+    "url": "https://canva.com",
+    "category": "Freebies",
+    "description": "Free online design tool to create visual content.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codedthemes",
+    "title": "CodedThemes",
+    "url": "https://codedthemes.com/",
+    "category": "Freebies",
+    "description": "Offers a well-crafted admin dashboard & and UI kits designed to simplify and speed up modern web development.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "excalidraw",
+    "title": "Excalidraw",
+    "url": "https://excalidraw.com/",
+    "category": "Freebies",
+    "description": "A free online drawing document web page with free save to local and export support.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "figmacom",
+    "title": "figma.com",
+    "url": "https://www.figma.com",
+    "category": "Freebies",
+    "description": "Online, collaborative design tool for teams; free tier includes unlimited files and viewers with a max of 2 editors a…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flows",
+    "title": "Flows",
+    "url": "https://flows.sh/",
+    "category": "Freebies",
+    "description": "A fully customizable product adoption platform for building onboarding and user engagement experiences. Free for up t…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "joydemo",
+    "title": "JoyDemo",
+    "url": "https://joydemo.com",
+    "category": "Freebies",
+    "description": "Create interactive and clickable demos of your website or app. Free with unlimited demos and unlimited views.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lensdumpcom",
+    "title": "lensdump.com",
+    "url": "https://lensdump.com/",
+    "category": "Freebies",
+    "description": "Free cloud image hosting.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "logodev",
+    "title": "Logo.dev",
+    "url": "https://www.logo.dev",
+    "category": "Freebies",
+    "description": "Company logo API with 44M+ brands that's as easy as calling a URL. First 10,000 API calls are free.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "logoapish",
+    "title": "logoapi.sh",
+    "url": "https://logoapi.sh/",
+    "category": "Freebies",
+    "description": "Company logo API with no key or signup, the ideal Clearbit logo API alternative with SVG logos for any domain. 2M fre…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "marvelappcom",
+    "title": "marvelapp.com",
+    "url": "https://marvelapp.com/",
+    "category": "Freebies",
+    "description": "Design, prototyping, and collaboration, free plan limited to one user and project.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mindmupcom",
+    "title": "Mindmup.com",
+    "url": "https://www.mindmup.com/",
+    "category": "Freebies",
+    "description": "Unlimited mind maps for free and store them in the cloud. Your mind maps are available everywhere, instantly, from an…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mockplusidoc",
+    "title": "Mockplus iDoc",
+    "url": "https://www.mockplus.com/idoc",
+    "category": "Freebies",
+    "description": "Mockplus iDoc is a powerful design collaboration & handoff tool. Free Plan includes three users and five projects wit…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "photopeacom",
+    "title": "photopea.com",
+    "url": "https://www.photopea.com",
+    "category": "Freebies",
+    "description": "A Free, Advanced online design editor with Adobe Photoshop UI supporting PSD, XCF & Sketch formats (Adobe Photoshop, …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "plasmic",
+    "title": "Plasmic",
+    "url": "https://www.plasmic.app/",
+    "category": "Freebies",
+    "description": "A fast, easy-to-use, robust web design tool and page builder that integrates into your codebase. Build responsive pag…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "protoio",
+    "title": "Proto.io",
+    "url": "https://www.proto.io",
+    "category": "Freebies",
+    "description": "Create fully interactive UI prototypes without coding. The free tier is available when the free trial ends. The free …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "quantux",
+    "title": "Quant Ux",
+    "url": "https://quant-ux.com/",
+    "category": "Freebies",
+    "description": "Quant Ux is a prototyping and design tool. - It's completely free and also open source.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shadcnstudio",
+    "title": "Shadcn Studio",
+    "url": "https://shadcnstudio.com/theme-editor",
+    "category": "Freebies",
+    "description": "Preview your theme changes across different components and layouts.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "canva2",
+    "title": "Canva",
+    "url": "https://www.canva.com/mockups/",
+    "category": "Freebies",
+    "description": "Create product mockups, 200 free mockups.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "svgiconscom",
+    "title": "SVGicons.com",
+    "url": "https://svgicons.com/",
+    "category": "Freebies",
+    "description": "Free search engine for 312K+ open-source SVG icons with ready-to-use SVG, React, Vue, HTML, and CSS code.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "teleporthq",
+    "title": "TeleportHQ",
+    "url": "https://teleporthq.io/",
+    "category": "Freebies",
+    "description": "Low-code Front-end Design & Development Platform. TeleportHQ is the collaborative front-end platform to instantly cre…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "umso",
+    "title": "Umso",
+    "url": "https://www.umso.com/",
+    "category": "Freebies",
+    "description": "Generate, edit, and publish beautiful websites and landing pages for your startup, all without code. The free plan co…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "unicornplatform",
+    "title": "Unicorn Platform",
+    "url": "https://unicornplatform.com/",
+    "category": "Freebies",
+    "description": "Effortless landing page builder with hosting. One website for free.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "updraftsapp",
+    "title": "Updrafts.app",
+    "url": "https://updrafts.app",
+    "category": "Freebies",
+    "description": "WYSIWYG website builder for tailwindcss-based designs. Free for non-commercial usage.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webflow",
+    "title": "Webflow",
+    "url": "https://webflow.com",
+    "category": "Freebies",
+    "description": "WYSIWYG website builder with animations and website hosting. Free for two projects.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webstudio",
+    "title": "Webstudio",
+    "url": "https://webstudio.is/",
+    "category": "Freebies",
+    "description": "Open-source alternative to Webflow. The free plan offers unlimited websites on their domain. Five websites with custo…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "whimsicalcom",
+    "title": "whimsical.com",
+    "url": "https://whimsical.com/",
+    "category": "Freebies",
+    "description": "Collaborative flowcharts, wireframes, sticky notes and mind maps. Create up to 4 free boards.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zeplin",
+    "title": "Zeplin",
+    "url": "https://zeplin.io/",
+    "category": "Freebies",
+    "description": "Designer and developer collaboration platform. Show designs, assets, and style guides. Free for one project.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wrappixel",
+    "title": "WrapPixel",
+    "url": "https://www.wrappixel.com/",
+    "category": "Freebies",
+    "description": "Download High Quality Free and Premium Admin dashboard template created with Angular, React, VueJs, NextJS, and NuxtJ…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "themeselection",
+    "title": "Themeselection",
+    "url": "https://themeselection.com/",
+    "category": "Freebies",
+    "description": "Selected high quality, modern design, professional and easy-to-use Free Admin Dashboard Template,",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "adminmart",
+    "title": "AdminMart",
+    "url": "https://adminmart.com/",
+    "category": "Freebies",
+    "description": "High-Quality Free and Premium Admin Dashboard and Website Templates created with Angular, Bootstrap, React, VueJs, Ne…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "clockworkmicro",
+    "title": "Clockwork Micro",
+    "url": "https://clockworkmicro.com/",
+    "category": "Freebies",
+    "description": "Map tools that work like clockwork. Fifty thousand free monthly queries (map tiles, db2vector, elevation).",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "foursquare",
+    "title": "Foursquare",
+    "url": "https://developer.foursquare.com/",
+    "category": "Freebies",
+    "description": "Location discovery, venue search, and context-aware content from Places API and Pilgrim SDK.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "geoapifycom",
+    "title": "geoapify.com",
+    "url": "https://www.geoapify.com/",
+    "category": "Freebies",
+    "description": "Vector and raster map tiles, geocoding, places, routing, isolines APIs. Three thousand free requests/day.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "geocodio",
+    "title": "geocod.io",
+    "url": "https://www.geocod.io/",
+    "category": "Freebies",
+    "description": "Geocoding via API or CSV Upload. Two thousand five hundred free queries/day.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "geocodifycom",
+    "title": "geocodify.com",
+    "url": "https://geocodify.com/",
+    "category": "Freebies",
+    "description": "Geocoding and Geoparsing via API or CSV Upload. 10k free queries/month.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "geojsio",
+    "title": "geojs.io",
+    "url": "https://www.geojs.io/",
+    "category": "Freebies",
+    "description": "Highly available REST/JSON/JSONP IP Geolocation lookup API.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "geokeoapi",
+    "title": "Geokeo api",
+    "url": "https://geokeo.com",
+    "category": "Freebies",
+    "description": "Geocoding API with language correction and more. Worldwide coverage. 2,500 free daily queries",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "graphhoppercom",
+    "title": "graphhopper.com",
+    "url": "https://www.graphhopper.com/",
+    "category": "Freebies",
+    "description": "A free developer package is offered for Routing, Route Optimization, Distance Matrix, Geocoding, and Map Matching.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "here",
+    "title": "here",
+    "url": "https://developer.here.com/",
+    "category": "Freebies",
+    "description": "APIs and SDKs for maps and location-aware apps. 250k transactions/month for free.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipstack",
+    "title": "ipstack",
+    "url": "https://ipstack.com/",
+    "category": "Freebies",
+    "description": "Locate and identify Website Visitors by IP Address",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "latlng",
+    "title": "LatLng",
+    "url": "https://www.latlng.work",
+    "category": "Freebies",
+    "description": "Geocoding, reverse geocoding, places, static maps, and vector map tiles APIs. Free tier includes 3,000 geocoding requ…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "locationiqcom",
+    "title": "locationiq.com",
+    "url": "https://locationiq.com/",
+    "category": "Freebies",
+    "description": "Geocoding, Maps, and Routing APIs. Five thousand requests/day for free.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mapboxcom",
+    "title": "mapbox.com",
+    "url": "https://www.mapbox.com/",
+    "category": "Freebies",
+    "description": "Maps, geospatial services and SDKs for displaying map data.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mapmiracom",
+    "title": "mapmira.com",
+    "url": "https://mapmira.com/",
+    "category": "Freebies",
+    "description": "Map tiles, geocoding, routing, and map matching APIs. Free each month: 25,000 map loads, 100,000 raw tiles, 30,000 se…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mapricotcom",
+    "title": "mapricot.com",
+    "url": "https://mapricot.com/",
+    "category": "Freebies",
+    "description": "Free map tiles, plus geocoding, places, routing, and IP lookup APIs. 250,000 free requests every 30 days.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mapsstamencom",
+    "title": "maps.stamen.com",
+    "url": "https://maps.stamen.com/",
+    "category": "Freebies",
+    "description": "Free map tiles and tile hosting.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "maptilercom",
+    "title": "maptiler.com",
+    "url": "https://www.maptiler.com/cloud/",
+    "category": "Freebies",
+    "description": "Vector maps, map services and SDKs for map visualization. Free vector tiles with weekly updates and four map styles.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nominatimorg",
+    "title": "nominatim.org",
+    "url": "https://nominatim.org/",
+    "category": "Freebies",
+    "description": "OpenStreetMap's free geocoding service, providing global address search functionality and reverse geocoding capabilit…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "opencagedatacom",
+    "title": "opencagedata.com",
+    "url": "https://opencagedata.com",
+    "category": "Freebies",
+    "description": "Geocoding API aggregating OpenStreetMap and other open geo sources. Two thousand five hundred free queries/day.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "opengeocodingcom",
+    "title": "opengeocoding.com",
+    "url": "https://opengeocoding.com",
+    "category": "Freebies",
+    "description": "Source-available geocoder in Rust: address search, autocomplete and reverse geocoding on open data. Self-host it or u…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "osmnames",
+    "title": "osmnames",
+    "url": "https://osmnames.org/",
+    "category": "Freebies",
+    "description": "Geocoding, search results ranked by the popularity of related Wikipedia page.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "positionstack",
+    "title": "positionstack",
+    "url": "https://positionstack.com/",
+    "category": "Freebies",
+    "description": "Free geocoding for global places and coordinates. 25,000 Requests per month for personal use.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stadiamapscom",
+    "title": "stadiamaps.com",
+    "url": "https://stadiamaps.com/",
+    "category": "Freebies",
+    "description": "Map tiles, routing, navigation, and other geospatial APIs. 200,000 free credits/month for non-commercial usage and te…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "waymatrix",
+    "title": "WayMatrix",
+    "url": "https://www.waymatrix.io",
+    "category": "Freebies",
+    "description": "Provides travel duration and distance matrices, directions and isochrone API for North America. The free plan covers …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "waymorphiccom",
+    "title": "waymorphic.com",
+    "url": "https://waymorphic.com/",
+    "category": "Freebies",
+    "description": "Vector map tiles (OpenMapTiles schema), MapLibre styles, geocoding and reverse geocoding APIs. No API key, no request…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "buildopensuseorg",
+    "title": "build.opensuse.org",
+    "url": "https://build.opensuse.org/",
+    "category": "Freebies",
+    "description": "Package build service for multiple distros (SUSE, EL, Fedora, Debian, etc.).",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "coprfedorainfracloudorg",
+    "title": "copr.fedorainfracloud.org",
+    "url": "https://copr.fedorainfracloud.org",
+    "category": "Freebies",
+    "description": "Mock-based RPM build service for Fedora and EL.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "helplaunchpadnet",
+    "title": "help.launchpad.net",
+    "url": "https://help.launchpad.net/Packaging",
+    "category": "Freebies",
+    "description": "Ubuntu and Debian build service.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "androidstudio",
+    "title": "Android Studio",
+    "url": "https://developer.android.com/studio",
+    "category": "Freebies",
+    "description": "Android Studio provides the fastest tools for building apps on every type of Android device. Open Source IDE is free …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "apachenetbeans",
+    "title": "Apache Netbeans",
+    "url": "https://netbeans.apache.org/",
+    "category": "Freebies",
+    "description": "Development Environment, Tooling Platform and Application Framework.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "apiaryio",
+    "title": "apiary.io",
+    "url": "https://apiary.io/",
+    "category": "Freebies",
+    "description": "Collaborative design API with instant API mock and generated documentation (Free for unlimited API blueprints and unl…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bbedit",
+    "title": "BBEdit",
+    "url": "https://www.barebones.com/",
+    "category": "Freebies",
+    "description": "BBEdit is a popular and extensible editor for macOS. Free Mode provides a powerful core feature set and an upgrade pa…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "binder",
+    "title": "Binder",
+    "url": "https://mybinder.org/",
+    "category": "Freebies",
+    "description": "Turn a Git repo into a collection of interactive notebooks. It is a free public service.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bluej",
+    "title": "BlueJ",
+    "url": "https://bluej.org",
+    "category": "Freebies",
+    "description": "A free Java Development Environment designed for beginners, used by millions worldwide. Powered by Oracle & simple GU…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "brackets",
+    "title": "Brackets",
+    "url": "https://brackets.io/",
+    "category": "Freebies",
+    "description": "Brackets is an open-source text editor specifically designed for web development. It is lightweight, easy to use, and…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cacherio",
+    "title": "cacher.io",
+    "url": "https://www.cacher.io",
+    "category": "Freebies",
+    "description": "Code snippet organizer with labels and support for 100+ programming languages.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cocalcai",
+    "title": "cocalc.ai",
+    "url": "https://cocalc.ai/",
+    "category": "Freebies",
+    "description": "Collaborative calculation in the cloud. Browser access to full Ubuntu with built-in collaboration and lots of free so…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codeblocks",
+    "title": "Code::Blocks",
+    "url": "https://codeblocks.org",
+    "category": "Freebies",
+    "description": "Free Fortran & C/C++ IDE. Open Source and runs on Windows,macOS & Linux.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codeground",
+    "title": "Codeground",
+    "url": "https://codeground.ai/",
+    "category": "Freebies",
+    "description": "Free browser IDE and playgrounds for 15+ languages plus Postgres, MySQL, MongoDB, and Redis. Shareable snippets, codi…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codigaio",
+    "title": "codiga.io",
+    "url": "https://codiga.io/",
+    "category": "Freebies",
+    "description": "Coding Assistant that lets you search, define, and reuse code snippets directly in your IDE. Free for individual and …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "componentsstudio",
+    "title": "Components.studio",
+    "url": "https://webcomponents.dev/",
+    "category": "Freebies",
+    "description": "Code components in isolation, visualize them in stories, test them, and publish them on npm.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "eclipseche",
+    "title": "Eclipse Che",
+    "url": "https://www.eclipse.dev/che/",
+    "category": "Freebies",
+    "description": "Web-based and Kubernetes-Native IDE for Developer Teams with multi-language support. Open Source and community-driven…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "forgecode",
+    "title": "ForgeCode",
+    "url": "https://forgecode.dev/",
+    "category": "Freebies",
+    "description": "AI-enabled pair programmer for Claude, GPT4 Series, Grok, Deepseek, Gemini and all frontier models. Works natively wi…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "getvm",
+    "title": "GetVM",
+    "url": "https://getvm.io",
+    "category": "Freebies",
+    "description": "Instant free Linux and IDEs chrome sidebar. The free tier includes 5 VMs per day.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jdoodle",
+    "title": "JDoodle",
+    "url": "https://www.jdoodle.com",
+    "category": "Freebies",
+    "description": "Online compiler and editor for more than 60 programming languages with a free plan for REST API code compiling up to …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jetbrainscom",
+    "title": "jetbrains.com",
+    "url": "https://jetbrains.com/products.html",
+    "category": "Freebies",
+    "description": "Productivity tools, IDEs and deploy tools (aka IntelliJ IDEA, PyCharm, etc). Free license for students, teachers, Ope…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jsonplaceholder",
+    "title": "JSONPlaceholder",
+    "url": "https://jsonplaceholder.typicode.com/",
+    "category": "Freebies",
+    "description": "Some REST API endpoints that return some fake data in JSON format. The source code is also available if you would lik…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lazarus",
+    "title": "Lazarus",
+    "url": "https://www.lazarus-ide.org/",
+    "category": "Freebies",
+    "description": "Lazarus is a Delphi-compatible cross-platform IDE for Rapid Application Development.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "livecodes",
+    "title": "LiveCodes",
+    "url": "https://livecodes.io",
+    "category": "Freebies",
+    "description": "An open-source client-side code playground that supports 90+ languages/frameworks. Projects can be saved, exported, s…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "marscode",
+    "title": "MarsCode",
+    "url": "https://www.marscode.com/",
+    "category": "Freebies",
+    "description": "A free AI-powered cloud-based IDE.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "microjaymock",
+    "title": "micro-jaymock",
+    "url": "https://micro-jaymock.now.sh/",
+    "category": "Freebies",
+    "description": "Tiny API mocking microservice for generating fake JSON data.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mockaroo",
+    "title": "mockaroo",
+    "url": "https://mockaroo.com/",
+    "category": "Freebies",
+    "description": "Mockaroo lets you generate realistic test data in CSV, JSON, SQL, and Excel formats. You can also create mocks for ba…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mocklets",
+    "title": "Mocklets",
+    "url": "https://mocklets.com",
+    "category": "Freebies",
+    "description": "an HTTP-based mock API simulator that helps simulate APIs for faster parallel development and more comprehensive test…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "onecompiler",
+    "title": "OneCompiler",
+    "url": "https://onecompiler.com/",
+    "category": "Freebies",
+    "description": "Free online compiler supporting 70+ languages including Java, Python, C++, JavaScript.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "onlinecompilerio",
+    "title": "OnlineCompiler.io",
+    "url": "https://onlinecompiler.io/",
+    "category": "Freebies",
+    "description": "Online compiler and code execution API for 46 languages. The editor is free with no sign-in, and the free API plan in…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "onlinegdb",
+    "title": "OnlineGDB",
+    "url": "https://onlinegdb.com",
+    "category": "Freebies",
+    "description": "A free online ide thats supports 40+ languages and is pre installed with tons of libraries; and also has a debugging …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pterocos",
+    "title": "pterocos",
+    "url": "https://pterocos.eu.org",
+    "category": "Freebies",
+    "description": "a free opensource browser-based coding environment for front-end developers. write html, css and js with a vs code-gr…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "paiza",
+    "title": "Paiza",
+    "url": "https://paiza.cloud/en/",
+    "category": "Freebies",
+    "description": "Develop Web apps in Browser without needing to set up anything. Free Plan offers one server with 24 24-hour lifetime …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "phpsandbox",
+    "title": "PHPSandbox",
+    "url": "https://phpsandbox.io/",
+    "category": "Freebies",
+    "description": "Online development environment for PHP",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "runmat",
+    "title": "RunMat",
+    "url": "https://runmat.com/sandbox",
+    "category": "Freebies",
+    "description": "GPU-accelerated numerical computing IDE in the browser. Write and run MATLAB-syntax .m files with automatic GPU accel…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sololearn",
+    "title": "SoloLearn",
+    "url": "https://code.sololearn.com",
+    "category": "Freebies",
+    "description": "A cloud programming playground well-suited for running code snippets. Supports various programming languages. No regi…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stackblitzcom",
+    "title": "stackblitz.com",
+    "url": "https://stackblitz.com/",
+    "category": "Freebies",
+    "description": "Online/Cloud Code IDE to create, edit, & deploy full-stack apps. Support any popular NodeJs-based frontend & backend …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sublimetext",
+    "title": "Sublime Text",
+    "url": "https://www.sublimetext.com/",
+    "category": "Freebies",
+    "description": "Sublime Text is a popular, versatile, and highly customizable text editor used for coding and text editing tasks.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "visualstudiocode",
+    "title": "Visual Studio Code",
+    "url": "https://code.visualstudio.com/",
+    "category": "Freebies",
+    "description": "Code editor redefined and optimized for building and debugging modern web and cloud applications. Developed by Micros…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "visualstudiocommunity",
+    "title": "Visual Studio Community",
+    "url": "https://visualstudio.microsoft.com/vs/community/",
+    "category": "Freebies",
+    "description": "Fully-featured IDE with thousands of extensions, cross-platform app development (Microsoft extensions available for d…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vscodium",
+    "title": "VSCodium",
+    "url": "https://vscodium.com/",
+    "category": "Freebies",
+    "description": "Community-driven, without telemetry/tracking, and freely-licensed binary distribution of Microsoft’s editor VSCode",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wakatimecom",
+    "title": "wakatime.com",
+    "url": "https://wakatime.com/",
+    "category": "Freebies",
+    "description": "Quantified self-metrics about your coding activity using text editor plugins, limited plan for free.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "waveterminal",
+    "title": "Wave Terminal",
+    "url": "https://waveterm.dev/",
+    "category": "Freebies",
+    "description": "Wave is an open-source, cross-platform terminal for seamless workflows. Render anything inline. Save sessions and his…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "a7s",
+    "title": "A7s",
+    "url": "https://a7s.ai/",
+    "category": "Freebies",
+    "description": "Web analytics for the AI agent era with separate human and AI traffic tracking, revenue attribution, GSC SEO radars, …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "amplitudecom",
+    "title": "amplitude.com",
+    "url": "https://amplitude.com/",
+    "category": "Freebies",
+    "description": "1 million monthly events, up to 2 apps",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appfit",
+    "title": "AppFit",
+    "url": "https://appfit.io",
+    "category": "Freebies",
+    "description": "AppFit is a comprehensive analytics and product management tool designed to facilitate seamless, cross-platform manag…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "aptabase",
+    "title": "Aptabase",
+    "url": "https://aptabase.com",
+    "category": "Freebies",
+    "description": "Open Source, Privacy-Friendly, and Simple Analytics for Mobile and Desktop Apps. SDKs for Swift, Kotlin, React Native…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "avo",
+    "title": "Avo",
+    "url": "https://avo.app/",
+    "category": "Freebies",
+    "description": "Simplified analytics release workflow. Single-source-of-truth tracking plan, type-safe analytics tracking library, in…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "beampipeio",
+    "title": "Beampipe.io",
+    "url": "https://beampipe.io",
+    "category": "Freebies",
+    "description": "Beampipe is simple, privacy-focussed web analytics. free for up to 5 domains & 10k monthly page views.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cabin",
+    "title": "Cabin",
+    "url": "https://withcabin.com",
+    "category": "Freebies",
+    "description": "Privacy-first, cookie-free web analytics with per-page carbon estimates and an MCP server for AI assistants. Free pla…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "clicky",
+    "title": "Clicky",
+    "url": "https://clicky.com",
+    "category": "Freebies",
+    "description": "Website Analytics Platform. Free Plan for one website with 3000 views analytics.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "counterdev",
+    "title": "counter.dev",
+    "url": "https://counter.dev",
+    "category": "Freebies",
+    "description": "Web analytics made simple and therefore privacy friendly. Free or pay what you want by donation.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "datasense",
+    "title": "Datasense",
+    "url": "https://usedatasense.com/",
+    "category": "Freebies",
+    "description": "Web analytics with JavaScript error tracking, goals, and revenue attribution. Free plan: 1 site, 5,000 events per month.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "devdome",
+    "title": "DevDome",
+    "url": "https://devdome.com",
+    "category": "Freebies",
+    "description": "Cookieless web analytics for WordPress that counts human visitors separately from bots and AI crawlers. Free plan: un…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "docbeacon",
+    "title": "DocBeacon",
+    "url": "https://docbeacon.io",
+    "category": "Freebies",
+    "description": "Secure document sharing with document tracking and engagement Analytics. Free plan supports up to 20 PDF documents (1…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dwhdev",
+    "title": "Dwh.dev",
+    "url": "https://dwh.dev",
+    "category": "Freebies",
+    "description": "Data Cloud Observability Solution (Snowflake). Free for personal use.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "expensify",
+    "title": "Expensify",
+    "url": "https://www.expensify.com/",
+    "category": "Freebies",
+    "description": "Expense reporting, free personal reporting approval workflow",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fivetran",
+    "title": "Fivetran",
+    "url": "https://www.fivetran.com/",
+    "category": "Freebies",
+    "description": "Reverse ETL & Operational Analytics Platform. Sync 10 fields from your data warehouse to 60+ SaaS like Salesforce, Ze…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "getinsightsio",
+    "title": "getinsights.io",
+    "url": "https://getinsights.io",
+    "category": "Freebies",
+    "description": "Privacy-focused, cookie-free analytics, free for up to 3k events/month.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gizmoanalytics",
+    "title": "Gizmo Analytics",
+    "url": "https://gizmoanalytics.io/",
+    "category": "Freebies",
+    "description": "Simple analytics for people managing lots of sites. Install manually or let Claude/Cursor do it for you. Free for up …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "goatcounter",
+    "title": "GoatCounter",
+    "url": "https://www.goatcounter.com/",
+    "category": "Freebies",
+    "description": "GoatCounter is an open-source web analytics platform available as a hosted service (free for non-commercial use) or s…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "googleanalytics",
+    "title": "Google Analytics",
+    "url": "https://analytics.google.com/",
+    "category": "Freebies",
+    "description": "Google Analytics",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "heapio",
+    "title": "heap.io",
+    "url": "https://heap.io",
+    "category": "Freebies",
+    "description": "Automatically captures every user action in iOS or web apps. Free for up to 10K monthly sessions.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hightouch",
+    "title": "Hightouch",
+    "url": "https://hightouch.com/",
+    "category": "Freebies",
+    "description": "Hightouch is a Reverse ETL platform that helps you sync customer data from your data warehouse to your CRM, marketing…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hitkeep",
+    "title": "HitKeep",
+    "url": "https://hitkeep.com/",
+    "category": "Freebies",
+    "description": "Privacy-focused, open-source web and product analytics platform with a free cloud plan for 3 websites, 3 team members…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hotjar",
+    "title": "Hotjar",
+    "url": "https://contentsquare.com/",
+    "category": "Freebies",
+    "description": "Website Analytics and Reports . Free Plan allows 2000 pageviews/day. One hundred snapshots/day (max capacity: 300). T…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lyssna",
+    "title": "Lyssna",
+    "url": "https://www.lyssna.com/",
+    "category": "Freebies",
+    "description": "Test designs and mockups on real people and track visitors. The free plan includes unlimited quick studies, three sea…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mixpanel",
+    "title": "Mixpanel",
+    "url": "https://mixpanel.com/",
+    "category": "Freebies",
+    "description": "100,000 monthly tracked users, unlimited data history and seats, US or EU data residency",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "moesif",
+    "title": "Moesif",
+    "url": "https://www.moesif.com",
+    "category": "Freebies",
+    "description": "API analytics for REST and GraphQL. (Free up to 500,000 API calls/mo)",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "posthog",
+    "title": "PostHog",
+    "url": "https://posthog.com",
+    "category": "Freebies",
+    "description": "Full Product Analytics suite free for up to 1m tracked events per month. Also provides unlimited in-App Surveys with …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pug",
+    "title": "Pug",
+    "url": "https://pug.sh",
+    "category": "Freebies",
+    "description": "Open-source product analytics with autocapture, trends, funnels, retention, user flows and unified user profiles. Fre…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "repohistory",
+    "title": "Repohistory",
+    "url": "https://repohistory.com",
+    "category": "Freebies",
+    "description": "Beautiful dashboard for tracking GitHub repo traffic history longer than 14 days. Free Plan allows users to monitor t…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rowzero",
+    "title": "Row Zero",
+    "url": "https://rowzero.com",
+    "category": "Freebies",
+    "description": "Blazingly fast, connected spreadsheet. Connect directly to data databases, S3, and APIs. Import, analyze, graph, and …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rudderstack",
+    "title": "RudderStack",
+    "url": "https://rudderstack.com/",
+    "category": "Freebies",
+    "description": "Event streaming to 200+ destinations and data warehouse, plus reverse ETL. Comes with MCP server and CLI for AI agent…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rybbit",
+    "title": "Rybbit",
+    "url": "https://rybbit.io",
+    "category": "Freebies",
+    "description": "Open-source and cookieless alternative to Google Analytics that is 10x more intuitive. Free plans has 3,000 monthly e…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "seline",
+    "title": "Seline",
+    "url": "https://seline.so",
+    "category": "Freebies",
+    "description": "Seline is a simple & private website and product analytics. Cookieless, lightweight, independent. Free plan includes …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "spreelytics",
+    "title": "Spreelytics",
+    "url": "https://spreelytics.com",
+    "category": "Freebies",
+    "description": "Privacy first website and product analytics SaaS that can trace your revenue sources. Free plan: 1 million events per…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "statcounter",
+    "title": "StatCounter",
+    "url": "https://statcounter.com/",
+    "category": "Freebies",
+    "description": "Website Viewer Analytics. Free plan for analytics of 500 most recent visitors.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stats4u",
+    "title": "Stats4U",
+    "url": "https://www.stats4u.net/",
+    "category": "Freebies",
+    "description": "A visitor counter and web stats service operated from Poland, since 2006. Website owners choose a counter design copy…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "statsig2",
+    "title": "Statsig",
+    "url": "https://statsig.com",
+    "category": "Freebies",
+    "description": "All-in-one platform spanning across analytics, feature flagging, and A/B testing. Free for up to 1m metered events pe…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tracelog",
+    "title": "TraceLog",
+    "url": "https://tracelog.io/",
+    "category": "Freebies",
+    "description": "AI Analytics for E-commerce. Ask questions in natural language about your analytics, get actionable recommendations a…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "trackingplan",
+    "title": "Trackingplan",
+    "url": "https://www.trackingplan.com/",
+    "category": "Freebies",
+    "description": "Automatically detect digital analytics, marketing data and pixels issues, maintain up-to-date tracking plans, and fos…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "trackwithdicloud",
+    "title": "TrackWith Dicloud",
+    "url": "https://dicloud.net/trackwith-privacy-focused-analytics/",
+    "category": "Freebies",
+    "description": "Free lightweight privacy-focused alternative to Google Analytics. Unlimited pageviews, unlimited visitor, unlimited p…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "truvisits",
+    "title": "TruVisits",
+    "url": "https://truvisits.app",
+    "category": "Freebies",
+    "description": "Privacy-first Web and Product analytics platform, that counts only human visits with bots sorted out, with goals, fun…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "umami",
+    "title": "Umami",
+    "url": "https://umami.is/",
+    "category": "Freebies",
+    "description": "Simple, fast, privacy-focused, open-source alternative to Google Analytics.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fullstorycom",
+    "title": "FullStory.com",
+    "url": "https://www.fullstory.com",
+    "category": "Freebies",
+    "description": "1,000 sessions/month with one month data retention and three user seats. More information here.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "howukucom",
+    "title": "howuku.com",
+    "url": "https://howuku.com",
+    "category": "Freebies",
+    "description": "Track user interaction, engagement, and event. Free for up to 5,000 visits/month",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "inspectletcom",
+    "title": "inspectlet.com",
+    "url": "https://www.inspectlet.com/",
+    "category": "Freebies",
+    "description": "2,500 sessions/month free for one website",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "logrocketcom",
+    "title": "LogRocket.com",
+    "url": "https://www.logrocket.com",
+    "category": "Freebies",
+    "description": "1,000 sessions/month with 30-day retention, error tracking, live mode",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "microsoftclarity",
+    "title": "Microsoft Clarity",
+    "url": "https://clarity.microsoft.com/",
+    "category": "Freebies",
+    "description": "Session recording completely free with \"no traffic limits\", no project limits, and no sampling",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mouseflowcom",
+    "title": "mouseflow.com",
+    "url": "https://mouseflow.com/",
+    "category": "Freebies",
+    "description": "500 sessions/month free for one website",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "openreplaycom",
+    "title": "OpenReplay.com",
+    "url": "https://www.openreplay.com",
+    "category": "Freebies",
+    "description": "Open-source session replay with dev tools for bug reproduction, live session for real-time support, and product analy…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "reactflowcom",
+    "title": "Reactflow.com",
+    "url": "https://www.reactflow.com/",
+    "category": "Freebies",
+    "description": "Per site: 1,000 pages views/day, three heatmaps, three widgets, free bug tracking",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "smartlookcom",
+    "title": "smartlook.com",
+    "url": "https://www.smartlook.com/",
+    "category": "Freebies",
+    "description": "free packages for web and mobile apps (1500 sessions/month), three heatmaps, one funnel, 1-month data history",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "uxtweakcom",
+    "title": "UXtweak.com",
+    "url": "https://www.uxtweak.com/",
+    "category": "Freebies",
+    "description": "Record and watch how visitors use your website or app. Free unlimited time for small projects",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "checkthatphone",
+    "title": "CheckThatPhone",
+    "url": "https://checkthatphone.com",
+    "category": "Freebies",
+    "description": "Phone number validation and carrier lookup API for US and Canadian numbers. Free 500 API lookups/month with card on file",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "numverify",
+    "title": "numverify",
+    "url": "https://numverify.com/",
+    "category": "Freebies",
+    "description": "Global phone number validation and lookup JSON API. 100 API requests/month",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "veriphone",
+    "title": "veriphone",
+    "url": "https://veriphone.io/",
+    "category": "Freebies",
+    "description": "Global phone number verification in a free, fast, reliable JSON API. 1000 requests/month",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "adaptyio",
+    "title": "Adapty.io",
+    "url": "https://adapty.io/",
+    "category": "Freebies",
+    "description": "One-stop solution with open-source SDK for mobile in-app subscription integration to iOS, Android, React Native, Flut…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "allratestoday",
+    "title": "AllRatesToday",
+    "url": "https://allratestoday.com",
+    "category": "Freebies",
+    "description": "Real-time mid-market exchange rates for 150+ currencies with official JavaScript, Python, and PHP SDKs. Free tier inc…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "autumn",
+    "title": "Autumn",
+    "url": "https://useautumn.com/",
+    "category": "Freebies",
+    "description": "Billing infrastructure for SaaS: pricing models, entitlements, usage tracking and checkout. The free plan includes 25…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "billdogio",
+    "title": "BillDog.io",
+    "url": "https://billdog.io/",
+    "category": "Freebies",
+    "description": "In-app subscription paywalls, A/B testing, product analytics, and messaging with SDKs for iOS, Android, React Native,…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "canjean",
+    "title": "Canjean",
+    "url": "https://canjean.com/exchange-rate-api",
+    "category": "Freebies",
+    "description": "Free exchange rate API for 150+ currencies in JSON, CSV and plain text, no API key or sign-up.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "churnkey",
+    "title": "Churnkey",
+    "url": "https://churnkey.co",
+    "category": "Freebies",
+    "description": "Cancel flows (open-sourced), churn metrics, and revenue analytics for subscription businesses. Free forever.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "currencyapi",
+    "title": "Currencyapi",
+    "url": "https://currencyapi.com",
+    "category": "Freebies",
+    "description": "Free currency conversion and exchange rate data API. Free 300 requests per month, 10 requests per minute for private …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "currencyapi2",
+    "title": "CurrencyApi",
+    "url": "https://currencyapi.net/",
+    "category": "Freebies",
+    "description": "Live Currency Rates for Physical and Cryptocurrencies, delivered in JSON and XML. The free tier offers 1,250 API requ…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "currencyfreaks",
+    "title": "CurrencyFreaks",
+    "url": "https://currencyfreaks.com/",
+    "category": "Freebies",
+    "description": "Provides current and historical currency exchange rates. Free DEVELOPER plan available with 1000 requests/month.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "currencylayer",
+    "title": "currencylayer",
+    "url": "https://currencylayer.com/",
+    "category": "Freebies",
+    "description": "Reliable Exchange Rates and Currency Conversion for your Business, 100 API requests/month free.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "exchangerateapicom",
+    "title": "exchangerate-api.com",
+    "url": "https://www.exchangerate-api.com",
+    "category": "Freebies",
+    "description": "An easy-to-use currency conversion JSON API. The free tier updates once per day with a limit of 1,500 requests/month.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fxratesapi",
+    "title": "FxRatesAPI",
+    "url": "https://fxratesapi.com",
+    "category": "Freebies",
+    "description": "Provides real-time and historical exchange rates. The free tier requires attribution.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "moesifapimonetization",
+    "title": "Moesif API Monetization",
+    "url": "https://www.moesif.com/",
+    "category": "Freebies",
+    "description": "Generate revenue from APIs via usage-based billing. Connect to Stripe, Chargebee, etc. The free tier offers 30,000 ev…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "parityvend",
+    "title": "ParityVend",
+    "url": "https://www.ambeteco.com/ParityVend/",
+    "category": "Freebies",
+    "description": "Automatically adjust pricing based on visitor location to expand your business globally and reach new markets (purcha…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "qonversion",
+    "title": "Qonversion",
+    "url": "https://qonversion.io/",
+    "category": "Freebies",
+    "description": "All-in-one cross-platform subscription management platform offering analytics, A/B testing, Apple Search Ads, remote …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "revenuecat",
+    "title": "RevenueCat",
+    "url": "https://www.revenuecat.com/",
+    "category": "Freebies",
+    "description": "Hosted backend for in-app purchases and subscriptions (iOS and Android). Free up to $2.5k/mo in tracked revenue.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "usagerail",
+    "title": "UsageRail",
+    "url": "https://usagerail.com/",
+    "category": "Freebies",
+    "description": "API keys, rate limits, quotas and usage-based billing for paid APIs, checked inside your own server with no gateway. …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vatlayer",
+    "title": "vatlayer",
+    "url": "https://vatlayer.com/",
+    "category": "Freebies",
+    "description": "Instant VAT number validation and EU VAT rates API, free 100 API requests/month",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appish",
+    "title": "Appish",
+    "url": "https://appi.sh/",
+    "category": "Freebies",
+    "description": "Host Docker containers for demos with just a docker push. Free tier includes 1 slot with 2-hour sessions.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "containerregistryservice",
+    "title": "Container Registry Service",
+    "url": "https://container-registry.com/",
+    "category": "Freebies",
+    "description": "Harbor based Container Management Solution. The free tier offers 1 GB of storage for private repositories.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dockerhub",
+    "title": "Docker Hub",
+    "url": "https://hub.docker.com",
+    "category": "Freebies",
+    "description": "One free private repository and unlimited public repositories to build and store Docker images",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "quayio",
+    "title": "quay.io",
+    "url": "https://quay.io/",
+    "category": "Freebies",
+    "description": "Build and store container images with unlimited free public repositories",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ttlsh",
+    "title": "ttl.sh",
+    "url": "https://ttl.sh/",
+    "category": "Freebies",
+    "description": "Anonymous & ephemeral Docker image registry",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ayedot",
+    "title": "AyeDot",
+    "url": "https://ayedot.com/",
+    "category": "Freebies",
+    "description": "Share your ideas, knowledge, and stories with the world for Free in the form of Modern multimedia short-format Minibl…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bearblog",
+    "title": "BearBlog",
+    "url": "https://bearblog.dev/",
+    "category": "Freebies",
+    "description": "Minimalist, Markdown-powered blog and website builder.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "devto",
+    "title": "Dev.to",
+    "url": "https://dev.to/",
+    "category": "Freebies",
+    "description": "Where programmers share ideas and help each other grow.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hashnode",
+    "title": "Hashnode",
+    "url": "https://hashnode.com/",
+    "category": "Freebies",
+    "description": "Hassle-free Blogging Software for Developers!.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "medium",
+    "title": "Medium",
+    "url": "https://medium.com/",
+    "category": "Freebies",
+    "description": "Get more thoughtful about what matters to you.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "justblogged",
+    "title": "JustBlogged",
+    "url": "https://justblogged.com",
+    "category": "Freebies",
+    "description": "Free blogging platform with custom domain support, and fast global performance.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "graphcomment",
+    "title": "GraphComment",
+    "url": "https://graphcomment.com/",
+    "category": "Freebies",
+    "description": "GraphComment is a comments platform that helps you build an active community from the website’s audience.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "intensedebate",
+    "title": "IntenseDebate",
+    "url": "https://intensedebate.com/",
+    "category": "Freebies",
+    "description": "A feature-rich comment system for WordPress, Tumblr, Blogger, and many other website platforms.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "remarkbox",
+    "title": "Remarkbox",
+    "url": "https://www.remarkbox.com/",
+    "category": "Freebies",
+    "description": "Open source hosted comments platform, pay what you can for \"One moderator on a few domains with complete control over…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "utterances",
+    "title": "Utterances",
+    "url": "https://utteranc.es/",
+    "category": "Freebies",
+    "description": "A lightweight comments widget built on GitHub issues. Use GitHub issues for blog comments, wiki pages, and more!",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "apiflash",
+    "title": "ApiFlash",
+    "url": "https://apiflash.com",
+    "category": "Freebies",
+    "description": "A screenshot API based on Aws Lambda and Chrome. Handles full page, captures timing, and viewport dimensions.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "phantomjscloud",
+    "title": "PhantomJsCloud",
+    "url": "https://PhantomJsCloud.com",
+    "category": "Freebies",
+    "description": "Browser automation and page rendering.  Free Tier offers up to 500 pages/day.  Free Tier since 2017.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ironfangrender",
+    "title": "Ironfang Render",
+    "url": "https://ironfang.com/render",
+    "category": "Freebies",
+    "description": "UK-based screenshot, PDF, image, QR code and clip rendering API with reusable templates and signed URLs. 250 free ren…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "screenshotbasecom",
+    "title": "screenshotbase.com",
+    "url": "https://screenshotbase.com",
+    "category": "Freebies",
+    "description": "300 free screenshots / month. Take screenshots from any url. Fast, free & scalable.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "screenshotlayercom",
+    "title": "screenshotlayer.com",
+    "url": "https://screenshotlayer.com/",
+    "category": "Freebies",
+    "description": "Capture highly customizable snapshots of any website. Free 100 snapshots/month",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "screenshotmachinecom",
+    "title": "screenshotmachine.com",
+    "url": "https://www.screenshotmachine.com/",
+    "category": "Freebies",
+    "description": "Capture 100 snapshots/month, png, gif and jpg, including full-length captures, not only home page",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "screenshotscout",
+    "title": "Screenshot Scout",
+    "url": "https://screenshotscout.com/",
+    "category": "Freebies",
+    "description": "Screenshot API for developers. Clean, production-ready screenshots from any URL in one request. Free plan includes 20…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shotpipe",
+    "title": "Shotpipe",
+    "url": "https://shotpipe.io",
+    "category": "Freebies",
+    "description": "Screenshot and Open Graph image API built for static sites. Free tier includes 100 renders/month, no card required. c…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "thumbnailws",
+    "title": "thumbnail.ws",
+    "url": "https://thumbnail.ws",
+    "category": "Freebies",
+    "description": "API for generating thumbnails of websites. Free 1,000 requests/month.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localscreenshot",
+    "title": "localscreenshot",
+    "url": "https://localscreenshot.com",
+    "category": "Freebies",
+    "description": "Screenshot API that turns any public page into an image or a PDF, from 227 countries, with cookie banners, ads and ch…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shotlane",
+    "title": "Shotlane",
+    "url": "https://shotlane.dev",
+    "category": "Freebies",
+    "description": "Screenshots, clean Markdown and PDFs of any web page, rendered in current Chrome. Hide cookie banners, ads and other …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "screenshotengine",
+    "title": "ScreenshotEngine",
+    "url": "https://www.screenshotengine.com",
+    "category": "Freebies",
+    "description": "A different Screenshot API that returns image, scrolling video, PDF or auto-updating screenshots from a single GET re…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flutlab",
+    "title": "FlutLab",
+    "url": "https://flutlab.io/",
+    "category": "Freebies",
+    "description": "FlutLab is a modern Flutter online IDE and the best place to create, debug, and build cross-platform projects. Build …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flutterflow2",
+    "title": "FlutterFlow",
+    "url": "https://flutterflow.io/",
+    "category": "Freebies",
+    "description": "FlutterFlow is a browser-based drag-and-drop interface to build mobile app using flutter.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "concord",
+    "title": "Concord",
+    "url": "https://www.concord.tech/",
+    "category": "Freebies",
+    "description": "Full data privacy platform, including consent management, privacy request handling (DSARs), and data mapping. Free ti…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cookiefirst",
+    "title": "Cookiefirst",
+    "url": "https://cookiefirst.com/",
+    "category": "Freebies",
+    "description": "Cookie banners, auditing, and multi-language consent management solution. The free tier offers a one-time scan and a …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "iubenda",
+    "title": "Iubenda",
+    "url": "https://www.iubenda.com/",
+    "category": "Freebies",
+    "description": "Privacy and cookie policies and consent management. The free tier offers limited privacy and cookie policy as well as…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ketch",
+    "title": "Ketch",
+    "url": "https://www.ketch.com/",
+    "category": "Freebies",
+    "description": "Consent management and privacy framework tool. The free tier offers most features with a limited visitor count.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "binsharenet",
+    "title": "BinShare.net",
+    "url": "https://binshare.net",
+    "category": "Freebies",
+    "description": "Create & share code or binaries. Available to share as a beautiful image e.g. for Twitter / Facebook post or as a lin…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "blynk",
+    "title": "Blynk",
+    "url": "https://blynk.io",
+    "category": "Freebies",
+    "description": "A SaaS with API to control, build & evaluate IoT devices. Free Developer Plan with 5 devices, Free Cloud & data stora…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cronjoborg",
+    "title": "cron-job.org",
+    "url": "https://cron-job.org",
+    "category": "Freebies",
+    "description": "Online cronjobs service. Unlimited jobs are free of charge.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cronhooks",
+    "title": "Cronhooks",
+    "url": "https://cronhooks.io/",
+    "category": "Freebies",
+    "description": "Schedule on-time or recurring webhooks. The free plan allows 5 ad-hoc schedules.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fossa",
+    "title": "FOSSA",
+    "url": "https://fossa.com/",
+    "category": "Freebies",
+    "description": "Scalable, end-to-end management for third-party code, license compliance and vulnerabilities.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hookrelay",
+    "title": "Hook Relay",
+    "url": "https://www.hookrelay.dev/",
+    "category": "Freebies",
+    "description": "Add webhook support to your app without the hassles: done-for-you queueing, retries with backoff, and logging. The fr…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "newreleasesio",
+    "title": "newreleases.io",
+    "url": "https://newreleases.io/",
+    "category": "Freebies",
+    "description": "Receive notifications on email, Slack, Telegram, Discord, and custom webhooks for new releases from GitHub, GitLab, B…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pdfmonkey",
+    "title": "PDFMonkey",
+    "url": "https://www.pdfmonkey.io/",
+    "category": "Freebies",
+    "description": "Manage PDF templates in a dashboard, call the API with dynamic data, and download your PDF. Offers 20 free documents …",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pikacodescreenshots",
+    "title": "Pika Code Screenshots",
+    "url": "https://pika.style/templates/code-image",
+    "category": "Freebies",
+    "description": "Create beautiful, customizable screenshots from code snippets and VSCode using the extension.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "quicktypeio",
+    "title": "QuickType.io",
+    "url": "https://quicktype.io/",
+    "category": "Freebies",
+    "description": "Quickly auto-generate models/class/type/interface and serializers from JSON, schema, and GraphQL for working with dat…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "readmecom",
+    "title": "readme.com",
+    "url": "https://readme.com/",
+    "category": "Freebies",
+    "description": "Beautiful documentation made easy, free for Open Source.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "redirectpizza",
+    "title": "redirect.pizza",
+    "url": "https://redirect.pizza/",
+    "category": "Freebies",
+    "description": "Easily manage redirects with HTTPS support. The free plan includes 10 sources and 100,000 hits per month.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "redirectionio",
+    "title": "redirection.io",
+    "url": "https://redirection.io/",
+    "category": "Freebies",
+    "description": "SaaS tool for managing HTTP redirections for businesses, marketing and SEO.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "redirhub",
+    "title": "RedirHub",
+    "url": "https://www.redirhub.com/",
+    "category": "Freebies",
+    "description": "API-first URL redirect infrastructure with custom nameservers, edge network, HTTPS, and proactive link monitoring. Fr…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "reqbin",
+    "title": "ReqBin",
+    "url": "https://reqbin.com/",
+    "category": "Freebies",
+    "description": "Post HTTP Requests Online. Popular Request Methods include GET, POST, PUT, DELETE, and HEAD. Supports Headers and Tok…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "smartcarapi",
+    "title": "Smartcar API",
+    "url": "https://smartcar.com",
+    "category": "Freebies",
+    "description": "An API for cars to locate, get fuel tank, battery levels, odometer, unlock/lock doors, etc.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "splainly",
+    "title": "Splainly",
+    "url": "https://splainly.app",
+    "category": "Freebies",
+    "description": "Create product explainer videos for sales and marketing needs. Videos are free to create and can be downloaded or rem…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sunriseandsunset",
+    "title": "Sunrise and Sunset",
+    "url": "https://sunrisesunset.io/api/",
+    "category": "Freebies",
+    "description": "Get sunrise and sunset times for a given longitude and latitude.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "superfeedrcom",
+    "title": "superfeedr.com",
+    "url": "https://superfeedr.com/",
+    "category": "Freebies",
+    "description": "Real-time PubSubHubbub compliant feeds, export, analytics. Free with less customization",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "surveymonkeycom",
+    "title": "SurveyMonkey.com",
+    "url": "https://www.surveymonkey.com",
+    "category": "Freebies",
+    "description": "Create online surveys. Analyze the results online. The free plan allows only 10 questions and 100 responses per survey.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "syncdate",
+    "title": "SYNCDATE",
+    "url": "https://syncdate.app",
+    "category": "Freebies",
+    "description": "Two-way Google Calendar sync. Free tier: 2 accounts, unlimited events.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "versionfeeds",
+    "title": "Versionfeeds",
+    "url": "https://versionfeeds.com",
+    "category": "Freebies",
+    "description": "Custom RSS feeds for releases of your favorite software. Have the latest versions of your programming languages, libr…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "keepersh",
+    "title": "Keeper.sh",
+    "url": "https://www.keeper.sh",
+    "category": "Freebies",
+    "description": "A calendar syncing tool that keeps your work, personal, business or student calendars in sync. Free for up to 2 calen…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "parsec",
+    "title": "Parsec",
+    "url": "https://parsec.app/",
+    "category": "Freebies",
+    "description": "Free for installation on unlimited number of devices(for personal use) and allows up to 20 connections to a single de…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "anydesk",
+    "title": "AnyDesk",
+    "url": "https://anydesk.com",
+    "category": "Freebies",
+    "description": "Free for 3 devices, no limits on the number and duration of sessions",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "getscreenme",
+    "title": "Getscreen.me",
+    "url": "https://getscreen.me",
+    "category": "Freebies",
+    "description": "Free for 2 devices, no limits on the number and duration of sessions",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "remsupp",
+    "title": "RemSupp",
+    "url": "https://remsupp.com",
+    "category": "Freebies",
+    "description": "On-demand support and permanent access to devices (2 sessions/day for free)",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rustdesk",
+    "title": "RustDesk",
+    "url": "https://rustdesk.com/",
+    "category": "Freebies",
+    "description": "Open source virtual/remote desktop infrastructure for everyone!",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stardesk",
+    "title": "StarDesk",
+    "url": "https://www.stardesk.net",
+    "category": "Freebies",
+    "description": "Free remote desktop for work and gaming with 4K HDR/144fps streaming across Windows, macOS, iOS, and Android.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deviceview",
+    "title": "DeviceView",
+    "url": "https://deviceview.ai",
+    "category": "Freebies",
+    "description": "Unattended remote view and control for Android, iOS, Windows, macOS and Linux (including Wayland) devices over peer-t…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "getlocalhostdirect",
+    "title": "get.localhost.direct",
+    "url": "https://get.localhost.direct",
+    "category": "Freebies",
+    "description": "A better .localhost.direct Wildcard public CA signed SSL cert for localhost development with sub-domain support",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "globtester",
+    "title": "Glob tester",
+    "url": "https://globster.xyz/",
+    "category": "Freebies",
+    "description": "A website that allows you to design and test glob patterns. It also provides resources to learn glob patterns.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "killercoda",
+    "title": "Killer Coda",
+    "url": "https://killercoda.com/",
+    "category": "Freebies",
+    "description": "Interactive playground in your browser to study Linux, Kubernetes, Containers, Programming, DevOps, Networking",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "microsoft365developerprogram",
+    "title": "Microsoft 365 Developer Program",
+    "url": "https://developer.microsoft.com/microsoft-365/dev-program",
+    "category": "Freebies",
+    "description": "Get a free sandbox, tools, and other resources you need to build solutions for the Microsoft 365 platform. The subscr…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mysqlvisualexplain",
+    "title": "MySQL Visual Explain",
+    "url": "https://mysqlexplain.com",
+    "category": "Freebies",
+    "description": "Easy-to-understand and free MySQL EXPLAIN output visualizer to optimize slow queries.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "redhatfordevelopers",
+    "title": "RedHat for Developers",
+    "url": "https://developers.redhat.com",
+    "category": "Freebies",
+    "description": "Free access to Red Hat products including RHEL, OpenShift, CodeReady, etc. exclusively for developers. Individual pla…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sandboxhttpsmscom",
+    "title": "sandbox.httpsms.com",
+    "url": "https://sandbox.httpsms.com",
+    "category": "Freebies",
+    "description": "Send and receive test SMS messages for free.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "simplebackupscom",
+    "title": "SimpleBackups.com",
+    "url": "https://simplebackups.com/",
+    "category": "Freebies",
+    "description": "Backup automation service for servers and databases (MySQL, PostgreSQL, MongoDB) stored directly into cloud storage p…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "simplerestore",
+    "title": "SimpleRestore",
+    "url": "https://simplerestore.io",
+    "category": "Freebies",
+    "description": "Hassle-free MySQL backup restoration. Restore MySQL backups to any remote database without code or a server.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "snapshooter",
+    "title": "SnapShooter",
+    "url": "https://snapshooter.com/",
+    "category": "Freebies",
+    "description": "Backup solution for DigitalOcean, AWS, LightSail, Hetzner, and Exoscale, with support for direct database, file syste…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vpssnaps",
+    "title": "VPS Snaps",
+    "url": "https://vpssnaps.com",
+    "category": "Freebies",
+    "description": "Automated server backups and snapshots across 8 cloud providers, stored in your own bucket or Google Drive. Free plan…",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipoi-trademark",
+    "title": "IPOI Trademark Search",
+    "url": "https://www.ipoi.gov.ie/en/ip-search-tools/trademark-search/trade-mark-international-searching/",
+    "category": "Freebies",
+    "description": "Official Irish trademark search tool for international trademarks.",
+    "tags": [
+      "freebies",
+      "search"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "chrome-web-store",
+    "title": "Chrome Web Store",
+    "url": "https://chromewebstore.google.com",
+    "category": "Freebies",
+    "description": "Add new features to your browser and personalize your browsing experience.",
+    "tags": [
+      "freebies",
+      "extension"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "crunchbase",
+    "title": "Crunchbase",
+    "url": "https://www.crunchbase.com",
+    "category": "Freebies",
+    "description": "Discover private company data, funding insights, and AI-powered predictions.",
+    "tags": [
+      "freebies",
+      "startup"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "trustpilot",
+    "title": "Trustpilot",
+    "url": "https://www.trustpilot.com",
+    "category": "Freebies",
+    "description": "Verified customer reviews platform for businesses.",
+    "tags": [
+      "freebies",
+      "reviews"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shopify-app-store",
+    "title": "Shopify App Store",
+    "url": "https://apps.shopify.com",
+    "category": "Freebies",
+    "description": "Customize your online store with Shopify-approved apps for marketing, design, fulfillment.",
+    "tags": [
+      "freebies",
+      "ecommerce"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hacker-news",
+    "title": "Hacker News",
+    "url": "https://news.ycombinator.com",
+    "category": "Freebies",
+    "description": "Social news aggregator for tech and startups.",
+    "tags": [
+      "freebies",
+      "news"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "dzone",
+    "title": "DZone",
+    "url": "https://dzone.com",
+    "category": "Freebies",
+    "description": "Developer community with articles, guides, and trends.",
+    "tags": [
+      "freebies",
+      "developer"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "starter-story",
+    "title": "Starter Story",
+    "url": "https://starterstory.com",
+    "category": "Freebies",
+    "description": "Researched database of real, profitable businesses - explore, filter, export to ChatGPT.",
+    "tags": [
+      "freebies",
+      "startup"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "yourstory",
+    "title": "YourStory",
+    "url": "https://yourstory.com",
+    "category": "Freebies",
+    "description": "Media platform for Indian startups and entrepreneurs.",
+    "tags": [
+      "freebies",
+      "startup"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "indie-hackers",
+    "title": "Indie Hackers",
+    "url": "https://www.indiehackers.com",
+    "category": "Freebies",
+    "description": "Community of profitable indie founders sharing revenue, metrics, tactics.",
+    "tags": [
+      "freebies",
+      "startup"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "alternative-me",
+    "title": "Alternative.me",
+    "url": "https://alternative.me",
+    "category": "Freebies",
+    "description": "Find suitable software alternatives, reviews and comments.",
+    "tags": [
+      "freebies",
+      "alternative"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "stackshare",
+    "title": "StackShare",
+    "url": "https://stackshare.io",
+    "category": "Freebies",
+    "description": "Discover and compare tech stacks.",
+    "tags": [
+      "freebies",
+      "tech-stack"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "privacytools",
+    "title": "PrivacyTools.io",
+    "url": "https://privacytools.io",
+    "category": "Freebies",
+    "description": "Best privacy tools & software guide - reliable since 2015.",
+    "tags": [
+      "freebies",
+      "privacy"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "betalist",
+    "title": "BetaList",
+    "url": "https://betalist.com",
+    "category": "Freebies",
+    "description": "Discover and get early access to tomorrow's startups.",
+    "tags": [
+      "freebies",
+      "startup"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "failory",
+    "title": "Failory",
+    "url": "http://www.failory.com",
+    "category": "Freebies",
+    "description": "Learn from startup failures and successes in 5 min or less.",
+    "tags": [
+      "freebies",
+      "startup"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "trustmrr",
+    "title": "TrustMRR",
+    "url": "https://trustmrr.com",
+    "category": "Freebies",
+    "description": "Buy and sell SaaS startups with verified revenue metrics.",
+    "tags": [
+      "freebies",
+      "saas",
+      "marketplace"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "uneed",
+    "title": "uneed",
+    "url": "https://uneed.com",
+    "category": "Freebies",
+    "description": "Curated product discovery platform.",
+    "tags": [
+      "freebies",
+      "product"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "tinylaunch",
+    "title": "TinyLaunch",
+    "url": "https://tinylaunch.com",
+    "category": "Freebies",
+    "description": "Product launch platform - get high-authority backlinks, badges, visibility.",
+    "tags": [
+      "freebies",
+      "launch"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "fazier",
+    "title": "Fazier",
+    "url": "https://fazier.com",
+    "category": "Freebies",
+    "description": "Discover tech startups and find your next favourite product daily.",
+    "tags": [
+      "freebies",
+      "discovery"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "wip",
+    "title": "WIP",
+    "url": "https://wip.com",
+    "category": "Freebies",
+    "description": "Caffeine pouches for founders.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Paid"
+  },
+  {
+    "id": "founderpass",
+    "title": "FounderPass",
+    "url": "https://founderpass.com",
+    "category": "Freebies",
+    "description": "$4M+ startup discounts and deals for founders.",
+    "tags": [
+      "freebies",
+      "discount"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "launchingnext",
+    "title": "Launching Next",
+    "url": "https://launchingnext.com",
+    "category": "Freebies",
+    "description": "Showcases the world's most promising new startups every day.",
+    "tags": [
+      "freebies",
+      "startup"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "tinystartups",
+    "title": "Tiny Startups",
+    "url": "https://tinystartups.com",
+    "category": "Freebies",
+    "description": "#1 startup launch platform & Product Hunt alternative for indie founders.",
+    "tags": [
+      "freebies",
+      "launch"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "microfounder",
+    "title": "MicroFounder",
+    "url": "https://microfounder.com",
+    "category": "Freebies",
+    "description": "Build a profitable microstartup as a solo developer.",
+    "tags": [
+      "freebies",
+      "solo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "internet-archive",
+    "title": "Internet Archive",
+    "url": "https://archive.org",
+    "category": "Freebies",
+    "description": "Digital library of free & borrowable texts, movies, music & Wayback Machine.",
+    "tags": [
+      "freebies",
+      "archive"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "gutenberg",
+    "title": "Project Gutenberg",
+    "url": "http://gutenberg.org",
+    "category": "Freebies",
+    "description": "60,000+ free eBooks in public domain.",
+    "tags": [
+      "freebies",
+      "ebook"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "pdfdrive",
+    "title": "PDF Drive",
+    "url": "https://www.pdfdrive.com",
+    "category": "Freebies",
+    "description": "Faster previews, personalized experience, free PDF downloads.",
+    "tags": [
+      "freebies",
+      "ebook"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "openculture",
+    "title": "Open Culture",
+    "url": "https://www.openculture.com",
+    "category": "Freebies",
+    "description": "Best free cultural & educational media - courses, audiobooks, textbooks, movies.",
+    "tags": [
+      "freebies",
+      "education"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "wolframalpha",
+    "title": "WolframAlpha",
+    "url": "https://www.wolframalpha.com",
+    "category": "Freebies",
+    "description": "Computational knowledge engine for math, science, engineering, linguistics.",
+    "tags": [
+      "freebies",
+      "compute"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sharetext",
+    "title": "ShareText",
+    "url": "https://sharetext.io",
+    "category": "Freebies",
+    "description": "Free online notepad & clipboard - paste text, get short link & QR. Markdown, syntax highlight.",
+    "tags": [
+      "freebies",
+      "clipboard"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "audityxe",
+    "title": "audityxe.xyz",
+    "url": "https://audityxe.xyz",
+    "category": "Freebies",
+    "description": "Personal project site.",
+    "tags": [
+      "freebies"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "zelvior-download-manager",
+    "title": "Zelvior Download Manager",
+    "url": "https://zelviordownloadmanager.vercel.app",
+    "category": "Freebies",
+    "description": "Download manager by Zelvior.",
+    "tags": [
+      "freebies",
+      "download"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "zplay",
+    "title": "ZPlay by Zelvior",
+    "url": "https://zplaybyzelvior.vercel.app",
+    "category": "Freebies",
+    "description": "Music player by Zelvior.",
+    "tags": [
+      "freebies",
+      "music"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "freedroptext",
+    "title": "FreeDropText",
+    "url": "https://freedroptext.vercel.app",
+    "category": "Freebies",
+    "description": "Free text sharing by Zelvior.",
+    "tags": [
+      "freebies",
+      "text"
+    ],
+    "price": "Free"
+  }
+]

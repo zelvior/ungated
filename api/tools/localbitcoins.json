@@ -1,0 +1,12 @@
+{
+  "id": "localbitcoins",
+  "title": "Localbitcoins",
+  "url": "https://localbitcoins.com/api-docs/",
+  "category": "APIs",
+  "description": "P2P platform to buy and sell Bitcoins",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "superlogsh",
+  "title": "superlog.sh",
+  "url": "https://superlog.sh/",
+  "category": "Developer Tools",
+  "description": "Open-source OpenTelemetry observability (traces, logs, and metrics) with AI-agent incident investigation. The free ti…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

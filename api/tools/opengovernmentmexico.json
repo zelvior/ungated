@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentmexico",
+  "title": "Open Government, Mexico",
+  "url": "https://www.inegi.org.mx/datos/",
+  "category": "APIs",
+  "description": "Mexican Statistical Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

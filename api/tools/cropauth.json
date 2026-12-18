@@ -1,0 +1,12 @@
+{
+  "id": "cropauth",
+  "title": "cropauth",
+  "url": "https://cropauth-api.axolo6.workers.dev/",
+  "category": "APIs",
+  "description": "German and French plant protection product authorisations, with a dated daily change feed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

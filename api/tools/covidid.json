@@ -1,0 +1,12 @@
+{
+  "id": "covidid",
+  "title": "COVID-ID",
+  "url": "https://data.covid19.go.id/public/api/prov.json",
+  "category": "APIs",
+  "description": "Indonesian government Covid data per province",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

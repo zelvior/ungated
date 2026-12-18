@@ -1,0 +1,12 @@
+{
+  "id": "playerdb",
+  "title": "PlayerDB",
+  "url": "https://playerdb.co/",
+  "category": "APIs",
+  "description": "Query Minecraft, Steam and XBox Accounts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

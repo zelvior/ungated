@@ -1,0 +1,12 @@
+{
+  "id": "apogeoapi",
+  "title": "ApogeoAPI",
+  "url": "https://apogeoapi.com",
+  "category": "APIs",
+  "description": "Bundled API for countries, states, cities, IP geolocation, and live exchange rates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

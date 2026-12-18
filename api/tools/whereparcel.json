@@ -1,0 +1,12 @@
+{
+  "id": "whereparcel",
+  "title": "WhereParcel",
+  "url": "https://whereparcel.com/docs",
+  "category": "APIs",
+  "description": "Unified parcel tracking API across 60+ carriers worldwide (USPS, FedEx, UPS, DHL, etc.)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

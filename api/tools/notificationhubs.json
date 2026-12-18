@@ -1,0 +1,11 @@
+{
+  "id": "notificationhubs",
+  "title": "Notification Hubs",
+  "url": "https://azure.microsoft.com/services/notification-hubs/",
+  "category": "Cloud & Hosting",
+  "description": "1 million push notifications",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

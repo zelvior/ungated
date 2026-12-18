@@ -1,0 +1,12 @@
+{
+  "id": "tideswatch",
+  "title": "tides.watch",
+  "url": "https://tides.watch/api/",
+  "category": "APIs",
+  "description": "Worldwide tide times and heights from official and open sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

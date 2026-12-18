@@ -1,0 +1,12 @@
+{
+  "id": "geodbcities",
+  "title": "GeoDB Cities",
+  "url": "http://geodb-cities-api.wirefreethought.com/",
+  "category": "APIs",
+  "description": "Get global city, region, and country data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "agents-sdk",
+  "title": "Agents SDK",
+  "url": "https://agenticskills.io/skills/agents-sdk",
+  "category": "Agentic Skills",
+  "description": "Build stateful AI agents with scheduling, RPC, and MCP servers on Cloudflare's platform.",
+  "tags": [
+    "agentic-skills",
+    "agents"
+  ],
+  "price": "Free"
+}

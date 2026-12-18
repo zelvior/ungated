@@ -1,0 +1,12 @@
+{
+  "id": "watchdata",
+  "title": "Watchdata",
+  "url": "https://docs.watchdata.io",
+  "category": "APIs",
+  "description": "Provide simple and reliable API access to Ethereum blockchain",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

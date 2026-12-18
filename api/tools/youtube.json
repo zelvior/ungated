@@ -1,0 +1,12 @@
+{
+  "id": "youtube",
+  "title": "YouTube",
+  "url": "https://developers.google.com/youtube/",
+  "category": "APIs",
+  "description": "Add YouTube functionality to your sites and apps",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

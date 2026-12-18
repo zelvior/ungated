@@ -1,0 +1,12 @@
+{
+  "id": "rushhourplanner",
+  "title": "Rush Hour Planner",
+  "url": "https://rushhourplanner.com/openapi.json",
+  "category": "APIs",
+  "description": "Hourly drive-time forecast and best departure for road routes in the US, UK and Canada",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

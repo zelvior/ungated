@@ -1,0 +1,12 @@
+{
+  "id": "proxykingdom",
+  "title": "ProxyKingdom",
+  "url": "https://proxykingdom.com",
+  "category": "APIs",
+  "description": "Rotating Proxy API that produces a working proxy on every request",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

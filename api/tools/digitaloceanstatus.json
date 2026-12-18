@@ -1,0 +1,12 @@
+{
+  "id": "digitaloceanstatus",
+  "title": "DigitalOcean Status",
+  "url": "https://status.digitalocean.com/api",
+  "category": "APIs",
+  "description": "Status of all DigitalOcean services",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

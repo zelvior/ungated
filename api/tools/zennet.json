@@ -1,0 +1,12 @@
+{
+  "id": "zennet",
+  "title": "Zennet",
+  "url": "https://zennet.cloud",
+  "category": "APIs",
+  "description": "x402 pay-per-use APIs: Polymarket signals, CEX/DEX spreads, contract risk scores, gas oracle",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

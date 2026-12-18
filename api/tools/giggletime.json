@@ -1,0 +1,12 @@
+{
+  "id": "giggletime",
+  "title": "GiggleTime",
+  "url": "https://www.giggletime.app/en/widget",
+  "category": "APIs",
+  "description": "Family-friendly joke of the day in 26 languages, with translated labels",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

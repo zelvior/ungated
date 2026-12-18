@@ -1,0 +1,12 @@
+{
+  "id": "ballranks",
+  "title": "Ball Ranks",
+  "url": "https://ballranks.com/developers",
+  "category": "APIs",
+  "description": "NFL and NBA fantasy rankings and player projections",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "grafanacloud",
+  "title": "Grafana Cloud",
+  "url": "https://grafana.com/products/cloud/",
+  "category": "Developer Tools",
+  "description": "Grafana Cloud is a composable observability platform that integrates metrics and logs with Grafana. Free: 3 users, te…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

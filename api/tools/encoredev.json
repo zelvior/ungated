@@ -1,0 +1,11 @@
+{
+  "id": "encoredev",
+  "title": "encore.dev",
+  "url": "https://encore.dev/",
+  "category": "Cloud & Hosting",
+  "description": "Backend framework using static analysis to provide automatic infrastructure, boilerplate-free code, and more. Include…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

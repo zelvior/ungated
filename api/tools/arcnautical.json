@@ -1,0 +1,12 @@
+{
+  "id": "arcnautical",
+  "title": "ArcNautical",
+  "url": "https://arcnautical.com/developers/",
+  "category": "APIs",
+  "description": "Screen any ship by IMO for OFAC/EU/UN/UK sanctions, ownership opacity and a vetting grade",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

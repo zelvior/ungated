@@ -1,0 +1,12 @@
+{
+  "id": "ddownload",
+  "title": "ddownload",
+  "url": "https://ddownload.com/api",
+  "category": "APIs",
+  "description": "File Sharing and Storage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

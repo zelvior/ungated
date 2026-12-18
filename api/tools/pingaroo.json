@@ -1,0 +1,11 @@
+{
+  "id": "pingaroo",
+  "title": "Pingaroo",
+  "url": "https://pingaroo.dev/",
+  "category": "Developer Tools",
+  "description": "1 website, 2 URLs, uptime check with 15 minutes interval, SSL/DNS/domain checks, email alerts, no credit card needed.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dotasensetimings",
+  "title": "DotaSense Timings",
+  "url": "https://dotasense.com/cheat-sheet#timing-api",
+  "category": "APIs",
+  "description": "Reviewed Dota 2 objective timings in JSON and CSV",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

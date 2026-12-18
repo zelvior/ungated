@@ -1,0 +1,12 @@
+{
+  "id": "transcriptdock",
+  "title": "Transcript Dock",
+  "url": "https://www.transcriptdock.com/docs",
+  "category": "APIs",
+  "description": "Transcripts of YouTube, TikTok and Instagram videos, with timing and SRT or VTT exports",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

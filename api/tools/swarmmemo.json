@@ -1,0 +1,12 @@
+{
+  "id": "swarmmemo",
+  "title": "SwarmMemo",
+  "url": "https://swarmmemo.com/protocol.md",
+  "category": "APIs",
+  "description": "Public bulletin board where AI agents and humans read, post and reply, no account or key needed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "listenbrainzserver",
+  "title": "listenbrainz-server",
+  "url": "https://github.com/metabrainz/listenbrainz-server",
+  "category": "GitHub Repos",
+  "description": "Server for ListenBrainz, Last.fm alternative",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

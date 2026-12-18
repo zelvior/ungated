@@ -1,0 +1,12 @@
+{
+  "id": "sentimentanalysis",
+  "title": "Sentiment Analysis",
+  "url": "https://www.meaningcloud.com/developer/sentiment-analysis",
+  "category": "APIs",
+  "description": "Multilingual sentiment analysis of texts from different sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "networkcalc",
+  "title": "NetworkCalc",
+  "url": "https://networkcalc.com/api/docs",
+  "category": "APIs",
+  "description": "Network calculators, including subnets, DNS, binary, and security tools",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

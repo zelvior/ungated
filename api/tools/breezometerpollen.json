@@ -1,0 +1,12 @@
+{
+  "id": "breezometerpollen",
+  "title": "BreezoMeter Pollen",
+  "url": "https://docs.breezometer.com/api-documentation/pollen-api/v2/",
+  "category": "APIs",
+  "description": "Daily Forecast pollen conditions data for a specific location",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

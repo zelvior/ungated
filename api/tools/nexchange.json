@@ -1,0 +1,12 @@
+{
+  "id": "nexchange",
+  "title": "Nexchange",
+  "url": "https://nexchange2.docs.apiary.io/",
+  "category": "APIs",
+  "description": "Automated cryptocurrency exchange service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

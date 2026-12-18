@@ -1,0 +1,11 @@
+{
+  "id": "triggerdev",
+  "title": "Trigger.dev",
+  "url": "https://trigger.dev",
+  "category": "Developer Tools",
+  "description": "Open-source background jobs and AI agent platform with durable tasks, no timeouts, and realtime. Free plan includes $…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

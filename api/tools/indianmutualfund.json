@@ -1,0 +1,12 @@
+{
+  "id": "indianmutualfund",
+  "title": "Indian Mutual Fund",
+  "url": "https://www.mfapi.in/",
+  "category": "APIs",
+  "description": "Get complete history of India Mutual Funds Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

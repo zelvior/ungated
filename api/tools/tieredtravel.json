@@ -1,0 +1,12 @@
+{
+  "id": "tieredtravel",
+  "title": "TieredTravel",
+  "url": "https://tieredtravel.com/api-docs",
+  "category": "APIs",
+  "description": "Daily travel costs at budget, mid-range and luxury for 100 cities, plus walking routes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

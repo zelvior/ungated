@@ -1,0 +1,12 @@
+{
+  "id": "mothersdaycalendar",
+  "title": "Mother's Day Calendar",
+  "url": "https://mothersdaycalendar.com/en/api/",
+  "category": "APIs",
+  "description": "Mother's Day dates, country rules, sources and confidence as static JSON and CSV",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

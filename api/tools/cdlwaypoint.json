@@ -1,0 +1,12 @@
+{
+  "id": "cdlwaypoint",
+  "title": "CDL Waypoint",
+  "url": "https://cdldotguide.com/developers/",
+  "category": "APIs",
+  "description": "US DOT physical clinics, CDL schools, state medical card rules and CDL fees as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

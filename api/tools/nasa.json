@@ -1,0 +1,12 @@
+{
+  "id": "nasa",
+  "title": "NASA",
+  "url": "https://api.nasa.gov",
+  "category": "APIs",
+  "description": "NASA data, including imagery",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

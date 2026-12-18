@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentdenmark",
+  "title": "Open Government, Denmark",
+  "url": "https://www.opendata.dk/",
+  "category": "APIs",
+  "description": "Denmark Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

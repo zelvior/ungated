@@ -1,0 +1,11 @@
+{
+  "id": "codeground",
+  "title": "Codeground",
+  "url": "https://codeground.ai/",
+  "category": "Freebies",
+  "description": "Free browser IDE and playgrounds for 15+ languages plus Postgres, MySQL, MongoDB, and Redis. Shareable snippets, codi…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

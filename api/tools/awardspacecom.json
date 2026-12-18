@@ -1,0 +1,11 @@
+{
+  "id": "awardspacecom",
+  "title": "Awardspace.com",
+  "url": "https://www.awardspace.com",
+  "category": "Cloud & Hosting",
+  "description": "Free web hosting + a free short domain, PHP, MySQL, App Installer, Email Sending & No Ads.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

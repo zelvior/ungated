@@ -1,0 +1,12 @@
+{
+  "id": "kipriotranslate",
+  "title": "Kiprio Translate",
+  "url": "https://kiprio.com/v1/translate",
+  "category": "APIs",
+  "description": "Free text translation with language detection, supports 50+ languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

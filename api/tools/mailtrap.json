@@ -1,0 +1,12 @@
+{
+  "id": "mailtrap",
+  "title": "Mailtrap",
+  "url": "https://mailtrap.io",
+  "category": "APIs",
+  "description": "Email API and SMTP for sending transactional and bulk emails, with email testing sandbox for safe development",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

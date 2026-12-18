@@ -1,0 +1,12 @@
+{
+  "id": "violentmonkey",
+  "title": "violentmonkey",
+  "url": "https://github.com/violentmonkey/violentmonkey",
+  "category": "GitHub Repos",
+  "description": "Userscript manager",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

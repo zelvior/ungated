@@ -1,0 +1,12 @@
+{
+  "id": "livesecform4insidertrades",
+  "title": "Live SEC Form 4 Insider Trades",
+  "url": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-sec-form-4-insider-trades",
+  "category": "APIs",
+  "description": "Latest SEC Form 4 insider trading filings from EDGAR, by ticker or market-wide",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

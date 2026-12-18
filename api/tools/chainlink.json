@@ -1,0 +1,12 @@
+{
+  "id": "chainlink",
+  "title": "Chainlink",
+  "url": "https://chain.link/developer-resources",
+  "category": "APIs",
+  "description": "Build hybrid smart contracts with Chainlink",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

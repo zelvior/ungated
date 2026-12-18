@@ -1,0 +1,12 @@
+{
+  "id": "windsock",
+  "title": "Windsock",
+  "url": "https://windsock.ai/app/docs",
+  "category": "APIs",
+  "description": "Aircraft valuations, FAA registry lookups, cost of ownership and aviation market data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

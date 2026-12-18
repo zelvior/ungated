@@ -1,0 +1,12 @@
+{
+  "id": "bugsnax",
+  "title": "Bugsnax",
+  "url": "https://www.bugsnaxapi.com/",
+  "category": "APIs",
+  "description": "Get information about Bugsnax",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

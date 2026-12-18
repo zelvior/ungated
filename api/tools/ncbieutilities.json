@@ -1,0 +1,12 @@
+{
+  "id": "ncbieutilities",
+  "title": "NCBI E-utilities",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK25501/",
+  "category": "APIs",
+  "description": "Biomedical literature, sequences and gene databases",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

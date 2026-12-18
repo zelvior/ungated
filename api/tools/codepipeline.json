@@ -1,0 +1,11 @@
+{
+  "id": "codepipeline",
+  "title": "CodePipeline",
+  "url": "https://aws.amazon.com/codepipeline/",
+  "category": "Cloud & Hosting",
+  "description": "1 active pipeline/month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

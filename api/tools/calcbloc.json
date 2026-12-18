@@ -1,0 +1,12 @@
+{
+  "id": "calcbloc",
+  "title": "CalcBloc",
+  "url": "https://calcbloc.com/developers",
+  "category": "APIs",
+  "description": "Take-home pay, employer cost and official tax tables for US, UK, AU, NZ, CA, IE, IN",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

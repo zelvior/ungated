@@ -1,0 +1,12 @@
+{
+  "id": "mercury",
+  "title": "Mercury",
+  "url": "https://mercury.postlight.com/web-parser/",
+  "category": "APIs",
+  "description": "Web parser",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

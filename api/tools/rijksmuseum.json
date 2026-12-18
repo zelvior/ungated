@@ -1,0 +1,12 @@
+{
+  "id": "rijksmuseum",
+  "title": "Rijksmuseum",
+  "url": "https://data.rijksmuseum.nl/",
+  "category": "APIs",
+  "description": "RijksMuseum Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

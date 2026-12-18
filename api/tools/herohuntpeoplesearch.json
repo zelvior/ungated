@@ -1,0 +1,12 @@
+{
+  "id": "herohuntpeoplesearch",
+  "title": "HeroHunt People Search",
+  "url": "https://www.herohunt.ai/people-search-api",
+  "category": "APIs",
+  "description": "Search 1 billion people profiles across LinkedIn and GitHub for talent sourcing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

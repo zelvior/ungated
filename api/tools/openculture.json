@@ -1,0 +1,12 @@
+{
+  "id": "openculture",
+  "title": "Open Culture",
+  "url": "https://www.openculture.com",
+  "category": "Freebies",
+  "description": "Best free cultural & educational media - courses, audiobooks, textbooks, movies.",
+  "tags": [
+    "freebies",
+    "education"
+  ],
+  "price": "Free"
+}

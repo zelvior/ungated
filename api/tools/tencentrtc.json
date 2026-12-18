@@ -1,0 +1,11 @@
+{
+  "id": "tencentrtc",
+  "title": "Tencent RTC",
+  "url": "https://trtc.io/",
+  "category": "Productivity",
+  "description": "Tencent Real-Time Communication (TRTC) offers solutions for group audio/video calls.10,000 free minutes/month for the…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

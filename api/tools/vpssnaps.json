@@ -1,0 +1,11 @@
+{
+  "id": "vpssnaps",
+  "title": "VPS Snaps",
+  "url": "https://vpssnaps.com",
+  "category": "Freebies",
+  "description": "Automated server backups and snapshots across 8 cloud providers, stored in your own bucket or Google Drive. Free plan…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

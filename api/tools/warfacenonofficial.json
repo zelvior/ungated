@@ -1,0 +1,12 @@
+{
+  "id": "warfacenonofficial",
+  "title": "Warface (non-official)",
+  "url": "https://api.wfstats.cf",
+  "category": "APIs",
+  "description": "Official API proxy with better data structure and more features",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

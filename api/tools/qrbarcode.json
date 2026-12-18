@@ -1,0 +1,12 @@
+{
+  "id": "qrbarcode",
+  "title": "QR & Barcode",
+  "url": "https://solsigs.com/qrapi/",
+  "category": "APIs",
+  "description": "QR codes and barcodes (Code 128, EAN-13, Data Matrix, PDF417 + more). SVG or PNG output",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

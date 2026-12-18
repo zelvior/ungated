@@ -1,0 +1,12 @@
+{
+  "id": "geodatasource",
+  "title": "GeoDataSource",
+  "url": "https://www.geodatasource.com/web-service",
+  "category": "APIs",
+  "description": "Geocoding of city name by using latitude and longitude coordinates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

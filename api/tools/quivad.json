@@ -1,0 +1,12 @@
+{
+  "id": "quivad",
+  "title": "QuiVad",
+  "url": "https://www.quivad.com/api",
+  "category": "APIs",
+  "description": "Net short positions disclosed to 23 market regulators, fund by fund, since 2010",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

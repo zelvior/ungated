@@ -1,0 +1,12 @@
+{
+  "id": "pontofato",
+  "title": "PontoFato",
+  "url": "https://pontofato.com/api/",
+  "category": "APIs",
+  "description": "Brazilian postal codes (CEP) with IBGE coordinates, addresses and the companies registered there",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

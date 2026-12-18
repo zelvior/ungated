@@ -1,0 +1,12 @@
+{
+  "id": "schemashield",
+  "title": "SchemaShield",
+  "url": "https://rapidapi.com/kaiasistentedavid/api/schema-change-risk",
+  "category": "APIs",
+  "description": "Read-only preflight for breaking schema changes and downstream query impact",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

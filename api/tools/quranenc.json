@@ -1,0 +1,12 @@
+{
+  "id": "quranenc",
+  "title": "QuranEnc",
+  "url": "https://quranenc.com/en/home/api",
+  "category": "APIs",
+  "description": "Multilingual Quran verse translations, explanations, and audio",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

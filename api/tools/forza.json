@@ -1,0 +1,12 @@
+{
+  "id": "forza",
+  "title": "Forza",
+  "url": "https://docs.forza-api.tk",
+  "category": "APIs",
+  "description": "Show random image of car from Forza",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

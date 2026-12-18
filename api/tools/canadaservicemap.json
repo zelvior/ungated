@@ -1,0 +1,12 @@
+{
+  "id": "canadaservicemap",
+  "title": "Canada Service Map",
+  "url": "https://canadaservicemap.ca/developers",
+  "category": "APIs",
+  "description": "Canadian public services, who handles them, official links and offices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

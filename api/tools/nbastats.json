@@ -1,0 +1,12 @@
+{
+  "id": "nbastats",
+  "title": "NBA Stats",
+  "url": "https://any-api.com/nba_com/nba_com/docs/API_Description",
+  "category": "APIs",
+  "description": "Current and historical NBA Statistics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

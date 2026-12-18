@@ -1,0 +1,12 @@
+{
+  "id": "mapquest",
+  "title": "MapQuest",
+  "url": "https://developer.mapquest.com/",
+  "category": "APIs",
+  "description": "To access tools and resources to map the world",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

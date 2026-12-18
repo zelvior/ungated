@@ -1,0 +1,11 @@
+{
+  "id": "timezoneio",
+  "title": "timezone.io",
+  "url": "https://www.timezone.io/docs/worldtimeapi",
+  "category": "AI Tools",
+  "description": "Current time, UTC offset and DST for any time zone or IP address, compatible with the shut-down WorldTimeAPI (clients…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "quotelinksexchangerates",
+  "title": "Quotelinks Exchange Rates",
+  "url": "https://www.quotelinks.com/api/exchange-rates/",
+  "category": "APIs",
+  "description": "ECB daily euro reference rates for 30 currencies since 1999, with conversion; Frankfurter v1 format",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

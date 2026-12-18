@@ -1,0 +1,11 @@
+{
+  "id": "influxdb",
+  "title": "InfluxDB",
+  "url": "https://www.influxdata.com/",
+  "category": "Cloud & Hosting",
+  "description": "Timeseries database, free up to 3MB/5 minutes writes, 30MB/5 minutes reads and 10,000 cardinalities series",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

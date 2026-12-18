@@ -1,0 +1,12 @@
+{
+  "id": "glitterly",
+  "title": "Glitterly",
+  "url": "https://developers.glitterly.app",
+  "category": "APIs",
+  "description": "Image generation API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

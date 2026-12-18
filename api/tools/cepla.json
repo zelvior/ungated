@@ -1,0 +1,12 @@
+{
+  "id": "cepla",
+  "title": "Cep.la",
+  "url": "http://cep.la/",
+  "category": "APIs",
+  "description": "Brazil RESTful API to find information about streets, zip codes, neighborhoods, cities and states",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

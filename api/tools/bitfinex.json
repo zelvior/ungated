@@ -1,0 +1,12 @@
+{
+  "id": "bitfinex",
+  "title": "Bitfinex",
+  "url": "https://docs.bitfinex.com/docs",
+  "category": "APIs",
+  "description": "Cryptocurrency Trading Platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

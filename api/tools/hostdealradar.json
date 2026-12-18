@@ -1,0 +1,12 @@
+{
+  "id": "hostdealradar",
+  "title": "HostDealRadar",
+  "url": "https://hostdealradar.com/ai/",
+  "category": "APIs",
+  "description": "Source-backed hosting price and provider record lookup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

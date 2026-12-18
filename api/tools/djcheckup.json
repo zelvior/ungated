@@ -1,0 +1,11 @@
+{
+  "id": "djcheckup",
+  "title": "DJ Checkup",
+  "url": "https://djcheckup.com",
+  "category": "Developer Tools",
+  "description": "Scan your Django site for security flaws with this free, automated checkup tool. Forked from the Pony Checkup site.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

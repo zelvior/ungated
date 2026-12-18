@@ -1,0 +1,11 @@
+{
+  "id": "pingbreakcom",
+  "title": "pingbreak.com",
+  "url": "https://pingbreak.com/",
+  "category": "Developer Tools",
+  "description": "Modern uptime monitoring service. Check unlimited URLs and get downtime notifications via Discord, Slack, or email.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

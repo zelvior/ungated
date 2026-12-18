@@ -1,0 +1,12 @@
+{
+  "id": "pdf-extractor",
+  "title": "pdf-extractor",
+  "url": "https://skills.rest/skill/pdf-extractor-alibaba",
+  "category": "Agentic Skills",
+  "description": "Extract text, tables, and metadata from PDF documents into JSON.",
+  "tags": [
+    "agentic-skills",
+    "data---analytics"
+  ],
+  "price": "Free"
+}

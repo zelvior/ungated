@@ -1,0 +1,12 @@
+{
+  "id": "banipool",
+  "title": "BaniPool",
+  "url": "https://banipool.com/docs/api",
+  "category": "APIs",
+  "description": "Multichain DEX liquidity pools (Uniswap, Aerodrome, Orca, Raydium) with TVL, volume and fee APR",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

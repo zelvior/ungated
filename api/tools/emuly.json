@@ -1,0 +1,11 @@
+{
+  "id": "emuly",
+  "title": "Emuly",
+  "url": "https://emuly.xyz",
+  "category": "Developer Tools",
+  "description": "Run an Android emulator for free in the cloud. It uses your free GitHub Codespaces allowance.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

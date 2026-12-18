@@ -1,0 +1,12 @@
+{
+  "id": "pagecdn",
+  "title": "PageCDN",
+  "url": "https://pagecdn.com/docs/public-api",
+  "category": "APIs",
+  "description": "Public API for javascript, css and font libraries on PageCDN",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

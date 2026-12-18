@@ -1,0 +1,12 @@
+{
+  "id": "slack",
+  "title": "Slack",
+  "url": "https://api.slack.com/",
+  "category": "APIs",
+  "description": "Team Instant Messaging",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "marketaux",
+  "title": "MarketAux",
+  "url": "https://www.marketaux.com/",
+  "category": "APIs",
+  "description": "Live stock market news with tagged tickers + sentiment and stats JSON API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

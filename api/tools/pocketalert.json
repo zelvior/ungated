@@ -1,0 +1,11 @@
+{
+  "id": "pocketalert",
+  "title": "Pocket Alert",
+  "url": "https://pocketalert.app",
+  "category": "Productivity",
+  "description": "Send push notifications to your iOS and Android devices. Effortlessly integrate via API or Webhooks and maintain full…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

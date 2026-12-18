@@ -1,0 +1,11 @@
+{
+  "id": "testtlscom",
+  "title": "TestTLS.com",
+  "url": "https://testtls.com",
+  "category": "Developer Tools",
+  "description": "Test an SSL/TLS service for secure server configuration, certificates, chains, etc. Not limited to HTTPS.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

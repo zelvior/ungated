@@ -1,0 +1,11 @@
+{
+  "id": "ngrokcom",
+  "title": "ngrok.com",
+  "url": "https://ngrok.com/",
+  "category": "Developer Tools",
+  "description": "Expose locally running servers over a tunnel to a public URL.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

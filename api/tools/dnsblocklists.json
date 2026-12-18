@@ -1,0 +1,12 @@
+{
+  "id": "dnsblocklists",
+  "title": "dns-blocklists",
+  "url": "https://github.com/mullvad/dns-blocklists",
+  "category": "GitHub Repos",
+  "description": "DNS Blocklists",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "polykalfees",
+  "title": "PolyKal Fees",
+  "url": "https://polymarket-kalshi.com/fee-schedule/",
+  "category": "APIs",
+  "description": "Kalshi & Polymarket trading fee rates and formulas as verified JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "openai-pdf",
+  "title": "OpenAI PDF",
+  "url": "https://agenticskills.io/skills/openai-pdf",
+  "category": "Agentic Skills",
+  "description": "Read, create, and review PDFs with layout and visual formatting integrity.",
+  "tags": [
+    "agentic-skills",
+    "documents"
+  ],
+  "price": "Free"
+}

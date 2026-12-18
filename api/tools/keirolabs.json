@@ -1,0 +1,12 @@
+{
+  "id": "keirolabs",
+  "title": "Keirolabs",
+  "url": "https://docs.keirolabs.cloud",
+  "category": "APIs",
+  "description": "Web search, Google results, page extraction to Markdown and cited answers for AI agents",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sigmastudioz-visualizer",
+  "title": "SigmaStudioz Visualizer",
+  "url": "https://agenticskills.io/skills/visualizer",
+  "category": "Agentic Skills",
+  "description": "Builds working visual explanations: interactive diagrams, data explorers, simulations, Three.js scenes.",
+  "tags": [
+    "agentic-skills",
+    "data-science"
+  ],
+  "price": "Free"
+}

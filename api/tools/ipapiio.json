@@ -1,0 +1,12 @@
+{
+  "id": "ipapiio",
+  "title": "IP-API.io",
+  "url": "https://ip-api.io",
+  "category": "APIs",
+  "description": "IP geolocation with VPN/proxy/Tor detection, reputation and risk score",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

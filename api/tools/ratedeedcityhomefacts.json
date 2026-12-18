@@ -1,0 +1,12 @@
+{
+  "id": "ratedeedcityhomefacts",
+  "title": "RateDeed City Home Facts",
+  "url": "https://www.ratedeed.com/developers/city-data",
+  "category": "APIs",
+  "description": "Housing age, heating, climate, trade wages, licensing and permit offices for 724 US cities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

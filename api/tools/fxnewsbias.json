@@ -1,0 +1,12 @@
+{
+  "id": "fxnewsbias",
+  "title": "FXNewsBias",
+  "url": "https://fxnewsbias.com/developers",
+  "category": "APIs",
+  "description": "AI-scored news sentiment for the 8 major forex currencies, refreshed every 3 hours",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

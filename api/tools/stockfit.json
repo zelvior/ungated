@@ -1,0 +1,12 @@
+{
+  "id": "stockfit",
+  "title": "StockFit",
+  "url": "https://api.stockfit.io/docs",
+  "category": "APIs",
+  "description": "SEC filings, financial statements, earnings, ETF holdings and ownership data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

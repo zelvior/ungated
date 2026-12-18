@@ -1,0 +1,12 @@
+{
+  "id": "classify",
+  "title": "Classify",
+  "url": "https://classify-web.herokuapp.com/#/api",
+  "category": "APIs",
+  "description": "Encrypting & decrypting text messages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

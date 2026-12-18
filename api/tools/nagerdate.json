@@ -1,0 +1,12 @@
+{
+  "id": "nagerdate",
+  "title": "Nager.Date",
+  "url": "https://date.nager.at",
+  "category": "APIs",
+  "description": "Public holidays for more than 90 countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

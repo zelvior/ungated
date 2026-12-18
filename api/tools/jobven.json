@@ -1,0 +1,12 @@
+{
+  "id": "jobven",
+  "title": "Jobven",
+  "url": "https://jobven.com/docs/getting-started",
+  "category": "APIs",
+  "description": "Job postings tracked as roles open and close, with webhooks on changes, from employer career pages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

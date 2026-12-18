@@ -1,0 +1,11 @@
+{
+  "id": "vask",
+  "title": "vask",
+  "url": "https://vask.dev",
+  "category": "Productivity",
+  "description": "Realtime messaging service, Pusher-compatible. Dev tier is limited to local development only and free with 100 concur…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

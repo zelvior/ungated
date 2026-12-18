@@ -1,0 +1,12 @@
+{
+  "id": "deckofcards",
+  "title": "Deck of Cards",
+  "url": "http://deckofcardsapi.com/",
+  "category": "APIs",
+  "description": "Deck of Cards",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

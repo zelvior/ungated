@@ -1,0 +1,12 @@
+{
+  "id": "thecalendar",
+  "title": "The Calendar",
+  "url": "https://the-calendar.net/api/",
+  "category": "APIs",
+  "description": "Public holidays for US states and 30 countries plus sports and finance calendars as static JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "coinbase",
+  "title": "Coinbase",
+  "url": "https://developers.coinbase.com",
+  "category": "APIs",
+  "description": "Bitcoin, Bitcoin Cash, Litecoin and Ethereum Prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

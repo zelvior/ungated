@@ -1,0 +1,12 @@
+{
+  "id": "bilbop",
+  "title": "bilbop",
+  "url": "https://api.bilbop.org",
+  "category": "APIs",
+  "description": "Solana USDC x402 pay-per-call tools for agents: SPL mint info, token brief, text summarize, Piper TTS, brand feedback",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

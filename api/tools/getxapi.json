@@ -1,0 +1,12 @@
+{
+  "id": "getxapi",
+  "title": "GetXAPI",
+  "url": "https://www.getxapi.com/",
+  "category": "APIs",
+  "description": "Read Twitter / X data and post tweets, likes, retweets, follows, DMs via REST",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

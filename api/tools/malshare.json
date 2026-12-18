@@ -1,0 +1,12 @@
+{
+  "id": "malshare",
+  "title": "MalShare",
+  "url": "https://malshare.com/doc.php",
+  "category": "APIs",
+  "description": "Malware Archive / file sourcing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

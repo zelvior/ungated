@@ -1,0 +1,12 @@
+{
+  "id": "pinecone",
+  "title": "Pinecone",
+  "url": "https://pinecone.io",
+  "category": "AI Tools",
+  "description": "Trusted AI knowledge company - vector database, Nexus, Marketplace.",
+  "tags": [
+    "ai-tools",
+    "vector-db"
+  ],
+  "price": "Freemium"
+}

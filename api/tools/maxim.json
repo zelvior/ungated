@@ -1,0 +1,11 @@
+{
+  "id": "maxim",
+  "title": "Maxim",
+  "url": "https://www.getmaxim.ai",
+  "category": "AI Tools",
+  "description": "An LLM evaluation and observability platform with agent simulation and prompt playground. Free tier offers 10k monthl…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

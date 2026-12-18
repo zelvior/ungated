@@ -1,0 +1,12 @@
+{
+  "id": "justtranscribe",
+  "title": "JustTranscribe",
+  "url": "https://justtranscribe.ai/developers",
+  "category": "APIs",
+  "description": "Timestamped transcripts with speaker labels from YouTube, TikTok links or audio and video files",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "removeac",
+  "title": "remove.ac",
+  "url": "https://remove.ac/api-info",
+  "category": "APIs",
+  "description": "Remove image backgrounds up to 50 MP with a remove.bg-compatible REST API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

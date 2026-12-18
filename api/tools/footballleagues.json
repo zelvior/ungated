@@ -1,0 +1,12 @@
+{
+  "id": "footballleagues",
+  "title": "Football Leagues",
+  "url": "https://football-api.yuvron.online/reference",
+  "category": "APIs",
+  "description": "Standings, fixtures, live scores, lineups and player stats for 11 European football competitions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "mozillaobservatory",
+  "title": "Mozilla Observatory",
+  "url": "https://observatory.mozilla.org/",
+  "category": "Developer Tools",
+  "description": "Find and fix security vulnerabilities in your site.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lambda",
+  "title": "Lambda",
+  "url": "https://aws.amazon.com/lambda/",
+  "category": "Cloud & Hosting",
+  "description": "1 million requests/month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

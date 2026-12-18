@@ -1,0 +1,12 @@
+{
+  "id": "sodax",
+  "title": "SODAX",
+  "url": "https://docs.sodax.com/developers/http-api",
+  "category": "APIs",
+  "description": "Cross-network swap quotes and intents across 20+ networks, plus token, price and intent data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

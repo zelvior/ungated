@@ -1,0 +1,12 @@
+{
+  "id": "obrasgov",
+  "title": "Obrasgov",
+  "url": "https://api-publica.obrasgov.gestao.gov.br/obras/docs",
+  "category": "APIs",
+  "description": "Data on federally funded public works in Brazil, including projects, contracts and progress",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

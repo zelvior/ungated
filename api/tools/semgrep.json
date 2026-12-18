@@ -1,0 +1,11 @@
+{
+  "id": "semgrep",
+  "title": "semgrep",
+  "url": "https://semgrep.dev",
+  "category": "Developer Tools",
+  "description": "Scan code for security issues and vulnerable dependencies with SAST and SCA. Free tier includes up to 10 contributors…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

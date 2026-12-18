@@ -1,0 +1,12 @@
+{
+  "id": "neotimodgfipmirror",
+  "title": "Neotimo DGFiP Mirror",
+  "url": "https://neotimo.com/annuaire-dgfip",
+  "category": "APIs",
+  "description": "French DGFiP registry of certified e-invoicing platforms (Plateformes Agréées), searchable by SIRET",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

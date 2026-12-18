@@ -1,0 +1,12 @@
+{
+  "id": "sthanioaddressverification",
+  "title": "sthan.io Address Verification",
+  "url": "https://sthan.io/products/address-verification-usa",
+  "category": "APIs",
+  "description": "Validate and standardize US addresses, with ZIP+4 and deliverability status",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

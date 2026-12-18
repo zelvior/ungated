@@ -1,0 +1,12 @@
+{
+  "id": "xlsxinspector",
+  "title": "XLSX Inspector",
+  "url": "https://api.lifestep.io",
+  "category": "APIs",
+  "description": "Inspect XLSX/XLSM structure: sheets, formulas, macros and external links",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

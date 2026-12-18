@@ -1,0 +1,12 @@
+{
+  "id": "geographql",
+  "title": "GeographQL",
+  "url": "https://geographql.netlify.app",
+  "category": "APIs",
+  "description": "A Country, State, and City GraphQL API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

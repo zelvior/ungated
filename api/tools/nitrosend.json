@@ -1,0 +1,12 @@
+{
+  "id": "nitrosend",
+  "title": "Nitrosend",
+  "url": "https://docs.nitrosend.com/api",
+  "category": "APIs",
+  "description": "Send marketing and transactional email; manage contacts, segments and flows",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

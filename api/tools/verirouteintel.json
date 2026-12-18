@@ -1,0 +1,12 @@
+{
+  "id": "verirouteintel",
+  "title": "VeriRoute Intel",
+  "url": "https://verirouteintel.com",
+  "category": "APIs",
+  "description": "CNAM caller ID, carrier/LRN lookup and spam scoring for North American phone numbers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

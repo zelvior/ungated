@@ -1,0 +1,11 @@
+{
+  "id": "financialdata",
+  "title": "Financial Data",
+  "url": "https://financialdata.net/",
+  "category": "AI Tools",
+  "description": "Stock market and financial data API. Free plan allows 300 requests per day.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

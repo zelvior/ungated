@@ -1,0 +1,12 @@
+{
+  "id": "cats",
+  "title": "Cats",
+  "url": "https://docs.thecatapi.com/",
+  "category": "APIs",
+  "description": "Pictures of cats from Tumblr",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

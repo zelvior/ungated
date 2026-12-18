@@ -1,0 +1,12 @@
+{
+  "id": "monerometrics",
+  "title": "monerometrics",
+  "url": "https://monerometrics.net",
+  "category": "APIs",
+  "description": "Reorg-aware Monero (XMR) network metrics, mining-pool centralization and chain reorganizations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

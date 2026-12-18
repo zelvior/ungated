@@ -1,0 +1,12 @@
+{
+  "id": "cookbooksocialnutrition",
+  "title": "CookbookSocial Nutrition",
+  "url": "https://cookbooksocial.app/api",
+  "category": "APIs",
+  "description": "Nutrition data for 4,631 ingredients with food names in 19 languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

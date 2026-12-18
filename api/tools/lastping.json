@@ -1,0 +1,11 @@
+{
+  "id": "lastping",
+  "title": "LastPing",
+  "url": "https://lastping.dev",
+  "category": "Developer Tools",
+  "description": "Dead man's switch for AI agents, cron jobs and CI. Free for individuals with unlimited monitors and destinations. Let…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "swapi",
+  "title": "SWAPI",
+  "url": "https://swapi.dev/",
+  "category": "APIs",
+  "description": "All the Star Wars data you've ever wanted",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

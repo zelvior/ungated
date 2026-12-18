@@ -1,0 +1,12 @@
+{
+  "id": "socialapi",
+  "title": "SocialAPI",
+  "url": "https://socialapi.sh/docs",
+  "category": "APIs",
+  "description": "Public profiles, posts, comments and trends from TikTok, Instagram, YouTube, X, Reddit and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

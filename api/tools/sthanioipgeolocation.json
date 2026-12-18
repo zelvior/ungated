@@ -1,0 +1,12 @@
+{
+  "id": "sthanioipgeolocation",
+  "title": "sthan.io IP Geolocation",
+  "url": "https://sthan.io/products/ip-geolocation",
+  "category": "APIs",
+  "description": "Look up the geographic location of any IPv4 or IPv6 address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

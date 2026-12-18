@@ -1,0 +1,12 @@
+{
+  "id": "oddsmagnet",
+  "title": "Oddsmagnet",
+  "url": "https://data.oddsmagnet.com",
+  "category": "APIs",
+  "description": "Odds history from multiple UK bookmakers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

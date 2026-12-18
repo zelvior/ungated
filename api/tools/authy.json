@@ -1,0 +1,11 @@
+{
+  "id": "authy",
+  "title": "Authy",
+  "url": "https://authy.com",
+  "category": "Productivity",
+  "description": "Two-factor authentication (2FA) on multiple devices, with backups. Drop-in replacement for Google Authenticator. Free…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

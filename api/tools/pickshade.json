@@ -1,0 +1,12 @@
+{
+  "id": "pickshade",
+  "title": "PickShade",
+  "url": "https://pickshade.com/api",
+  "category": "APIs",
+  "description": "Convert colors, check WCAG and APCA contrast, build palettes, gradients and tokens",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

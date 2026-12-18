@@ -1,0 +1,11 @@
+{
+  "id": "phareio",
+  "title": "phare.io",
+  "url": "https://phare.io/",
+  "category": "Developer Tools",
+  "description": "Uptime Monitoring free for up to 100,000 events for unlimited projects and unlimited status pages.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

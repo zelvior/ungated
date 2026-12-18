@@ -1,0 +1,12 @@
+{
+  "id": "opensensemap",
+  "title": "openSenseMap",
+  "url": "https://api.opensensemap.org/",
+  "category": "APIs",
+  "description": "Data from Personal Weather Stations called senseBoxes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "haterpicks",
+  "title": "HaterPicks",
+  "url": "https://www.haterpicks.app/api",
+  "category": "APIs",
+  "description": "Australian sports odds and player props from every major Australian bookmaker, free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

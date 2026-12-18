@@ -1,0 +1,4094 @@
+[
+  {
+    "id": "delegation-tracker",
+    "title": "delegation-tracker",
+    "url": "https://skills.rest/skill/delegation-tracker-nearai",
+    "category": "Agentic Skills",
+    "description": "Track delegated commitments and generate overdue follow-up signals.",
+    "tags": [
+      "agentic-skills",
+      "product---management"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "feature-forge",
+    "title": "feature-forge",
+    "url": "https://skills.rest/skill/feature-forge",
+    "category": "Agentic Skills",
+    "description": "Clarify feature requirements and write EARS-format specifications with acceptance criteria.",
+    "tags": [
+      "agentic-skills",
+      "product---management"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "issues-deduplication",
+    "title": "issues-deduplication",
+    "url": "https://skills.rest/skill/issues-deduplication",
+    "category": "Agentic Skills",
+    "description": "Detect duplicate YouTrack issues and link them to a primary issue.",
+    "tags": [
+      "agentic-skills",
+      "product---management"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "create-plan",
+    "title": "create-plan",
+    "url": "https://skills.rest/skill/create-plan-documenso",
+    "category": "Agentic Skills",
+    "description": "Create Markdown plan files with unique three-word identifiers and frontmatter.",
+    "tags": [
+      "agentic-skills",
+      "product---management"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "skill",
+    "title": "skill",
+    "url": "https://skills.rest/skill/skill-andrewyng",
+    "category": "Agentic Skills",
+    "description": "Automate document parsing, structured data extraction, and classification via the LandingAI ADE API.",
+    "tags": [
+      "agentic-skills",
+      "product---management"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "clone",
+    "title": "clone",
+    "url": "https://skills.rest/skill/clone",
+    "category": "Agentic Skills",
+    "description": "Clone the current conversation into a new branched thread.",
+    "tags": [
+      "agentic-skills",
+      "product---management"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "dbs-benchmark",
+    "title": "dbs-benchmark",
+    "url": "https://skills.rest/skill/dbs-benchmark-dontbesilent2025",
+    "category": "Agentic Skills",
+    "description": "Apply five-filter analysis to candidate businesses for profitable benchmarks.",
+    "tags": [
+      "agentic-skills",
+      "product---management"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "goal-verifier",
+    "title": "goal-verifier",
+    "url": "https://skills.rest/skill/goal-verifier-cobusgreyling",
+    "category": "Agentic Skills",
+    "description": "Automate goal completion verification against defined criteria in project management.",
+    "tags": [
+      "agentic-skills",
+      "product---management"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "lifecycle-migrate-from-nextjs",
+    "title": "lifecycle/migrate-from-nextjs",
+    "url": "https://skills.rest/skill/lifecycle-migrate-from-nextjs",
+    "category": "Agentic Skills",
+    "description": "Migrate Next.js App Router projects to TanStack Start routes and server functions.",
+    "tags": [
+      "agentic-skills",
+      "software-engineering"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "bulk-operations",
+    "title": "bulk-operations",
+    "url": "https://skills.rest/skill/bulk-operations-dotnet",
+    "category": "Agentic Skills",
+    "description": "Automate bulk updates and deletes in EF Core via translated LINQ expressions.",
+    "tags": [
+      "agentic-skills",
+      "software-engineering"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "abp-ddd",
+    "title": "abp-ddd",
+    "url": "https://skills.rest/skill/abp-ddd",
+    "category": "Agentic Skills",
+    "description": "Implement Domain-Driven Design patterns within the ABP Framework.",
+    "tags": [
+      "agentic-skills",
+      "software-engineering"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "zod-4",
+    "title": "zod-4",
+    "url": "https://skills.rest/skill/zod-4-prowler-cloud",
+    "category": "Agentic Skills",
+    "description": "Migrate and validate data with Zod v4 schemas.",
+    "tags": [
+      "agentic-skills",
+      "software-engineering"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "run-parity",
+    "title": "run-parity",
+    "url": "https://skills.rest/skill/run-parity",
+    "category": "Agentic Skills",
+    "description": "Compare React Doctor NDJSON diagnostic reports between pull request heads and base branches.",
+    "tags": [
+      "agentic-skills",
+      "software-engineering"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "gsap-performance",
+    "title": "gsap-performance",
+    "url": "https://skills.rest/skill/gsap-performance-greensock",
+    "category": "Agentic Skills",
+    "description": "Optimize GSAP animations with transform properties, will-change, and batching.",
+    "tags": [
+      "agentic-skills",
+      "software-engineering"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "implement-universal",
+    "title": "implement-universal",
+    "url": "https://skills.rest/skill/implement-universal",
+    "category": "Agentic Skills",
+    "description": "Orchestrate ticket-driven SWE and Tester phases with hand-off evidence.",
+    "tags": [
+      "agentic-skills",
+      "software-engineering"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "n9e-create-alert-subscribe",
+    "title": "n9e-create-alert-subscribe",
+    "url": "https://skills.rest/skill/n9e-create-alert-subscribe",
+    "category": "Agentic Skills",
+    "description": "Create alert subscription rules in Nightingale using severity, tags, and business groups.",
+    "tags": [
+      "agentic-skills",
+      "software-engineering"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "gsap-scrolltrigger",
+    "title": "gsap-scrolltrigger",
+    "url": "https://skills.rest/skill/gsap-scrolltrigger-greensock",
+    "category": "Agentic Skills",
+    "description": "Create scroll-linked animations and parallax effects with GSAP ScrollTrigger.",
+    "tags": [
+      "agentic-skills",
+      "design---creative"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "gpui-layout-and-style",
+    "title": "gpui-layout-and-style",
+    "url": "https://skills.rest/skill/gpui-layout-and-style-longbridge",
+    "category": "Agentic Skills",
+    "description": "Style GPUI components with CSS-like properties in Rust.",
+    "tags": [
+      "agentic-skills",
+      "design---creative"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "creating-styled-wrappers",
+    "title": "creating-styled-wrappers",
+    "url": "https://skills.rest/skill/creating-styled-wrappers",
+    "category": "Agentic Skills",
+    "description": "Compose styled wrappers around base components using data-attributes for styling.",
+    "tags": [
+      "agentic-skills",
+      "design---creative"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ui-ux-pro-max",
+    "title": "ui-ux-pro-max",
+    "url": "https://skills.rest/skill/ui-ux-pro-max-maxrave-dev",
+    "category": "Agentic Skills",
+    "description": "Search a database of UI styles, palettes, fonts, and stack-specific best practices.",
+    "tags": [
+      "agentic-skills",
+      "design---creative"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "pixel-art",
+    "title": "pixel-art",
+    "url": "https://skills.rest/skill/pixel-art-wanshuiyin",
+    "category": "Agentic Skills",
+    "description": "Generate custom pixel art SVG illustrations from user descriptions.",
+    "tags": [
+      "agentic-skills",
+      "design---creative"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "web-design-engineer",
+    "title": "web-design-engineer",
+    "url": "https://skills.rest/skill/web-design-engineer",
+    "category": "Agentic Skills",
+    "description": "Generate web pages and UI components with HTML, CSS, JavaScript, and React.",
+    "tags": [
+      "agentic-skills",
+      "design---creative"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "gif-sticker-maker",
+    "title": "gif-sticker-maker",
+    "url": "https://skills.rest/skill/gif-sticker-maker",
+    "category": "Agentic Skills",
+    "description": "Convert user photos into four captioned Funko Pop-style animated GIF stickers.",
+    "tags": [
+      "agentic-skills",
+      "design---creative"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "init-workspace",
+    "title": "init-workspace",
+    "url": "https://skills.rest/skill/init-workspace-teamwiseflow",
+    "category": "Agentic Skills",
+    "description": "Create project-specific directory structures and brief templates for design tasks.",
+    "tags": [
+      "agentic-skills",
+      "design---creative"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "seo-schema",
+    "title": "seo-schema",
+    "url": "https://skills.rest/skill/seo-schema-agricidaniel",
+    "category": "Agentic Skills",
+    "description": "Analyze, validate, and generate Schema.org JSON-LD structured data.",
+    "tags": [
+      "agentic-skills",
+      "marketing---sales"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "geo-brand-mentions",
+    "title": "geo-brand-mentions",
+    "url": "https://skills.rest/skill/geo-brand-mentions-zubair-trabzada",
+    "category": "Agentic Skills",
+    "description": "Analyze brand mentions across YouTube, Reddit, Wikipedia, and LinkedIn to generate a Brand Authority Score.",
+    "tags": [
+      "agentic-skills",
+      "marketing---sales"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "wxwork-moments",
+    "title": "wxwork-moments",
+    "url": "https://skills.rest/skill/wxwork-moments",
+    "category": "Agentic Skills",
+    "description": "Publish text, images, videos, and links to WeChat Work customer moments.",
+    "tags": [
+      "agentic-skills",
+      "marketing---sales"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ads-plan",
+    "title": "ads-plan",
+    "url": "https://skills.rest/skill/ads-plan-agricidaniel",
+    "category": "Agentic Skills",
+    "description": "Generate strategic paid advertising plans from business objectives, audiences, and budgets.",
+    "tags": [
+      "agentic-skills",
+      "marketing---sales"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "twitter-post",
+    "title": "twitter-post",
+    "url": "https://skills.rest/skill/twitter-post-teamwiseflow",
+    "category": "Agentic Skills",
+    "description": "Publish Twitter/X posts with images, videos, or multi-tweet threads.",
+    "tags": [
+      "agentic-skills",
+      "marketing---sales"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "marketing-ideas",
+    "title": "marketing-ideas",
+    "url": "https://skills.rest/skill/marketing-ideas",
+    "category": "Agentic Skills",
+    "description": "Output categorized SaaS marketing ideas with execution notes and prioritized recommendations.",
+    "tags": [
+      "agentic-skills",
+      "marketing---sales"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "naver-shopping-search",
+    "title": "naver-shopping-search",
+    "url": "https://skills.rest/skill/naver-shopping-search",
+    "category": "Agentic Skills",
+    "description": "Search Naver Shopping for comparable products and pricing via Open API or public BFF endpoint.",
+    "tags": [
+      "agentic-skills",
+      "marketing---sales"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "deck-pitch",
+    "title": "deck-pitch",
+    "url": "https://skills.rest/skill/deck-pitch",
+    "category": "Agentic Skills",
+    "description": "Generate investor pitch decks from a structured 10-slide template.",
+    "tags": [
+      "agentic-skills",
+      "marketing---sales"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "n9e-query-alert-events",
+    "title": "n9e-query-alert-events",
+    "url": "https://skills.rest/skill/n9e-query-alert-events",
+    "category": "Agentic Skills",
+    "description": "Retrieve and filter Nightingale alarm events by severity, time range, and tags.",
+    "tags": [
+      "agentic-skills",
+      "data---analytics"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "vision-analysis",
+    "title": "vision-analysis",
+    "url": "https://skills.rest/skill/vision-analysis",
+    "category": "Agentic Skills",
+    "description": "Analyze images via MiniMax understand_image to extract subject, context, and details.",
+    "tags": [
+      "agentic-skills",
+      "data---analytics"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "network-rca",
+    "title": "network-rca",
+    "url": "https://skills.rest/skill/network-rca",
+    "category": "Agentic Skills",
+    "description": "Analyze Kubernetes network traffic snapshots with Kubeshark MCP to identify root causes.",
+    "tags": [
+      "agentic-skills",
+      "data---analytics"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "spark-engineer",
+    "title": "spark-engineer",
+    "url": "https://skills.rest/skill/spark-engineer",
+    "category": "Agentic Skills",
+    "description": "Diagnose and resolve performance bottlenecks in Spark data pipelines.",
+    "tags": [
+      "agentic-skills",
+      "data---analytics"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "hugging-face-model-trainer",
+    "title": "hugging-face-model-trainer",
+    "url": "https://skills.rest/skill/hugging-face-model-trainer-huggingface",
+    "category": "Agentic Skills",
+    "description": "Train and fine-tune language models on Hugging Face Jobs using TRL methods.",
+    "tags": [
+      "agentic-skills",
+      "data---analytics"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "pdf-extractor",
+    "title": "pdf-extractor",
+    "url": "https://skills.rest/skill/pdf-extractor-alibaba",
+    "category": "Agentic Skills",
+    "description": "Extract text, tables, and metadata from PDF documents into JSON.",
+    "tags": [
+      "agentic-skills",
+      "data---analytics"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "sentence-transformers",
+    "title": "sentence-transformers",
+    "url": "https://skills.rest/skill/sentence-transformers",
+    "category": "Agentic Skills",
+    "description": "Generate sentence, text, and image embeddings with pre-trained transformer models.",
+    "tags": [
+      "agentic-skills",
+      "data---analytics"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "kb-retriever",
+    "title": "kb-retriever",
+    "url": "https://skills.rest/skill/kb-retriever",
+    "category": "Agentic Skills",
+    "description": "Navigate hierarchical data_structure.md indices to retrieve answers from local knowledge bases.",
+    "tags": [
+      "agentic-skills",
+      "data---analytics"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "prowler",
+    "title": "prowler",
+    "url": "https://skills.rest/skill/prowler-prowler-cloud",
+    "category": "Agentic Skills",
+    "description": "Scan AWS, Azure, GCP, and Kubernetes for security misconfigurations.",
+    "tags": [
+      "agentic-skills",
+      "legal---compliance"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "launch-review",
+    "title": "launch-review",
+    "url": "https://skills.rest/skill/launch-review-anthropics",
+    "category": "Agentic Skills",
+    "description": "Generate a calibrated legal review memo for product launches.",
+    "tags": [
+      "agentic-skills",
+      "legal---compliance"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "nemo-guardrails",
+    "title": "nemo-guardrails",
+    "url": "https://skills.rest/skill/nemo-guardrails-orchestra-research",
+    "category": "Agentic Skills",
+    "description": "Implements programmable runtime safety rails for LLM applications using NVIDIA NeMo Guardrails.",
+    "tags": [
+      "agentic-skills",
+      "legal---compliance"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "semaphore-third-party-licenses",
+    "title": "semaphore-third-party-licenses",
+    "url": "https://skills.rest/skill/semaphore-third-party-licenses",
+    "category": "Agentic Skills",
+    "description": "Generate THIRD-PARTY-LICENSES.md from Go and npm dependencies.",
+    "tags": [
+      "agentic-skills",
+      "legal---compliance"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "sbom",
+    "title": "sbom",
+    "url": "https://skills.rest/skill/sbom-nvidia",
+    "category": "Agentic Skills",
+    "description": "Generate CycloneDX SBOMs with Syft, resolve licenses, and export CSV reports.",
+    "tags": [
+      "agentic-skills",
+      "legal---compliance"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "clawhub-content-rights-correspondence",
+    "title": "clawhub-content-rights-correspondence",
+    "url": "https://skills.rest/skill/clawhub-content-rights-correspondence",
+    "category": "Agentic Skills",
+    "description": "Draft, send, and record ClawHub content-rights correspondence via the admin CLI.",
+    "tags": [
+      "agentic-skills",
+      "legal---compliance"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "nts-business-registration",
+    "title": "nts-business-registration",
+    "url": "https://skills.rest/skill/nts-business-registration",
+    "category": "Agentic Skills",
+    "description": "Verifies Korean business registration authenticity and status via NTS public API proxy.",
+    "tags": [
+      "agentic-skills",
+      "legal---compliance"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "git-safety",
+    "title": "git-safety",
+    "url": "https://skills.rest/skill/git-safety-redis",
+    "category": "Agentic Skills",
+    "description": "Block unsafe Git operations on protected branches during commits, pushes, merges, rebases, resets, and deletions.",
+    "tags": [
+      "agentic-skills",
+      "legal---compliance"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "minimax-xlsx",
+    "title": "minimax-xlsx",
+    "url": "https://skills.rest/skill/minimax-xlsx-minimax-ai",
+    "category": "Agentic Skills",
+    "description": "Edit and validate Excel XML workbooks while preserving formulas and references without openpyxl.",
+    "tags": [
+      "agentic-skills",
+      "finance---accounting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "portfolio",
+    "title": "portfolio",
+    "url": "https://skills.rest/skill/portfolio-nearai",
+    "category": "Agentic Skills",
+    "description": "Scan cross-chain DeFi wallet positions and generate ranked rebalancing proposals with unsigned NEAR Intent bundles.",
+    "tags": [
+      "agentic-skills",
+      "finance---accounting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "gs-quant-backtesting",
+    "title": "gs-quant-backtesting",
+    "url": "https://skills.rest/skill/gs-quant-backtesting",
+    "category": "Agentic Skills",
+    "description": "Backtest quantitative trading strategies with GS Quant engines and triggers.",
+    "tags": [
+      "agentic-skills",
+      "finance---accounting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "financial-analysis",
+    "title": "financial-analysis",
+    "url": "https://skills.rest/skill/financial-analysis-kyegomez",
+    "category": "Agentic Skills",
+    "description": "Automate financial analysis from income statements, balance sheets, and cash flow data.",
+    "tags": [
+      "agentic-skills",
+      "finance---accounting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "used-car-price-search",
+    "title": "used-car-price-search",
+    "url": "https://skills.rest/skill/used-car-price-search",
+    "category": "Agentic Skills",
+    "description": "Query SK rent-a-car inventory snapshots for used-car prices and monthly rental fees by keyword.",
+    "tags": [
+      "agentic-skills",
+      "finance---accounting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "bear-research",
+    "title": "bear-research",
+    "url": "https://skills.rest/skill/bear-research",
+    "category": "Agentic Skills",
+    "description": "Compile technical patterns, fundamental risks, and sentiment signals into a bear thesis.",
+    "tags": [
+      "agentic-skills",
+      "finance---accounting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "crypto-derivatives",
+    "title": "crypto-derivatives",
+    "url": "https://skills.rest/skill/crypto-derivatives-charliedream1",
+    "category": "Agentic Skills",
+    "description": "Analyze BTC and ETH derivatives funding rates, term structure, and option volatility.",
+    "tags": [
+      "agentic-skills",
+      "finance---accounting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "trap-detector",
+    "title": "trap-detector",
+    "url": "https://skills.rest/skill/trap-detector",
+    "category": "Agentic Skills",
+    "description": "Scan investment recommendations for fraud indicators and return a risk rating.",
+    "tags": [
+      "agentic-skills",
+      "finance---accounting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "writing-guidelines",
+    "title": "writing-guidelines",
+    "url": "https://skills.rest/skill/writing-guidelines-millionco",
+    "category": "Agentic Skills",
+    "description": "Audit documentation and prose files against remote markdown style guides.",
+    "tags": [
+      "agentic-skills",
+      "content---communication"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "write-post",
+    "title": "write-post",
+    "url": "https://skills.rest/skill/write-post-arindam200",
+    "category": "Agentic Skills",
+    "description": "Convert guideline.md and research.md into LinkedIn post drafts via the LinkedIn Writer MCP server.",
+    "tags": [
+      "agentic-skills",
+      "content---communication"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "humanizer-zh",
+    "title": "humanizer-zh",
+    "url": "https://skills.rest/skill/humanizer-zh-op7418",
+    "category": "Agentic Skills",
+    "description": "Detect and correct 24 common AI writing patterns in text.",
+    "tags": [
+      "agentic-skills",
+      "content---communication"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "content-creator-setup",
+    "title": "content-creator-setup",
+    "url": "https://skills.rest/skill/content-creator-setup-nearai",
+    "category": "Agentic Skills",
+    "description": "Create a persistent content creator commitments workspace with pipeline tracking and memory-write confirmation rules.",
+    "tags": [
+      "agentic-skills",
+      "content---communication"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "create-justification",
+    "title": "create-justification",
+    "url": "https://skills.rest/skill/create-justification",
+    "category": "Agentic Skills",
+    "description": "Create justification files with unique IDs and frontmatter under .agents/justifications/.",
+    "tags": [
+      "agentic-skills",
+      "content---communication"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "feishu-notify",
+    "title": "feishu-notify",
+    "url": "https://skills.rest/skill/feishu-notify",
+    "category": "Agentic Skills",
+    "description": "Send Feishu/Lark notifications via webhook or interactive modes.",
+    "tags": [
+      "agentic-skills",
+      "content---communication"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "obsidian-markdown",
+    "title": "obsidian-markdown",
+    "url": "https://skills.rest/skill/obsidian-markdown-agricidaniel",
+    "category": "Agentic Skills",
+    "description": "Define Obsidian Flavored Markdown syntax rules for wikilinks, embeds, callouts, frontmatter, and tags.",
+    "tags": [
+      "agentic-skills",
+      "content---communication"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "gen-docs",
+    "title": "gen-docs",
+    "url": "https://skills.rest/skill/gen-docs-moonshotai",
+    "category": "Agentic Skills",
+    "description": "Update Kimi Code CLI documentation from commits and changelog changes.",
+    "tags": [
+      "agentic-skills",
+      "content---communication"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "proof-writer",
+    "title": "proof-writer",
+    "url": "https://skills.rest/skill/proof-writer",
+    "category": "Agentic Skills",
+    "description": "Generate rigorous mathematical proofs for ML/AI theory claims.",
+    "tags": [
+      "agentic-skills",
+      "education---research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "research",
+    "title": "research",
+    "url": "https://skills.rest/skill/research-arindam200",
+    "category": "Agentic Skills",
+    "description": "Orchestrates Deep Research server workflows to gather sources and compile research documents.",
+    "tags": [
+      "agentic-skills",
+      "education---research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "huggingface-papers",
+    "title": "huggingface-papers",
+    "url": "https://skills.rest/skill/huggingface-papers-huggingface",
+    "category": "Agentic Skills",
+    "description": "Fetch and process AI research papers from the Hugging Face Papers API.",
+    "tags": [
+      "agentic-skills",
+      "education---research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "long-context",
+    "title": "long-context",
+    "url": "https://skills.rest/skill/long-context-orchestra-research",
+    "category": "Agentic Skills",
+    "description": "Extend transformer context windows using RoPE, YaRN, ALiBi, and position interpolation techniques.",
+    "tags": [
+      "agentic-skills",
+      "education---research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "wiki-lint",
+    "title": "wiki-lint",
+    "url": "https://skills.rest/skill/wiki-lint-agricidaniel",
+    "category": "Agentic Skills",
+    "description": "Detect Obsidian wiki integrity issues across pages, wikilinks, claims, and frontmatter.",
+    "tags": [
+      "agentic-skills",
+      "education---research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "openspec-onboard",
+    "title": "openspec-onboard",
+    "url": "https://skills.rest/skill/openspec-onboard-studyzy",
+    "category": "Agentic Skills",
+    "description": "Guide teams through the OpenSpec lifecycle workflow with stage-by-stage templates.",
+    "tags": [
+      "agentic-skills",
+      "education---research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "llm-council",
+    "title": "llm-council",
+    "url": "https://skills.rest/skill/llm-council-nearai",
+    "category": "Agentic Skills",
+    "description": "Query multiple LLMs in parallel and synthesize consensus-based answers.",
+    "tags": [
+      "agentic-skills",
+      "education---research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "semester-handoff",
+    "title": "semester-handoff",
+    "url": "https://skills.rest/skill/semester-handoff",
+    "category": "Agentic Skills",
+    "description": "Generate end-of-semester case handoff memos and cohort transition summaries for legal clinics.",
+    "tags": [
+      "agentic-skills",
+      "education---research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "routine-advisor",
+    "title": "routine-advisor",
+    "url": "https://skills.rest/skill/routine-advisor-nearai",
+    "category": "Agentic Skills",
+    "description": "Suggest cron automation routines from recurring workflow patterns and create them after confirmation.",
+    "tags": [
+      "agentic-skills",
+      "personal---entrepreneur"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "wiki-mode",
+    "title": "wiki-mode",
+    "url": "https://skills.rest/skill/wiki-mode",
+    "category": "Agentic Skills",
+    "description": "Route new wiki content into methodology-specific folders based on .vault-meta/mode.json.",
+    "tags": [
+      "agentic-skills",
+      "personal---entrepreneur"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "dbs-action",
+    "title": "dbs-action",
+    "url": "https://skills.rest/skill/dbs-action-dontbesilent2025",
+    "category": "Agentic Skills",
+    "description": "Diagnose startup execution gaps by mapping behavior to Adlerian psychology.",
+    "tags": [
+      "agentic-skills",
+      "personal---entrepreneur"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "daangn-cars-search",
+    "title": "daangn-cars-search",
+    "url": "https://skills.rest/skill/daangn-cars-search",
+    "category": "Agentic Skills",
+    "description": "Search Daangn used-car listings via public Remix _data JSON endpoints.",
+    "tags": [
+      "agentic-skills",
+      "personal---entrepreneur"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "things-mac",
+    "title": "things-mac",
+    "url": "https://skills.rest/skill/things-mac-linuxhsj",
+    "category": "Agentic Skills",
+    "description": "Manage Things 3 tasks on macOS via the command-line interface.",
+    "tags": [
+      "agentic-skills",
+      "personal---entrepreneur"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "weather",
+    "title": "weather",
+    "url": "https://skills.rest/skill/weather-the-open-agent",
+    "category": "Agentic Skills",
+    "description": "Retrieve current weather and forecasts for specified locations via wttr.in.",
+    "tags": [
+      "agentic-skills",
+      "personal---entrepreneur"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "sn-image-resume",
+    "title": "sn-image-resume",
+    "url": "https://skills.rest/skill/sn-image-resume",
+    "category": "Agentic Skills",
+    "description": "Convert plain resume text into a styled portfolio image.",
+    "tags": [
+      "agentic-skills",
+      "personal---entrepreneur"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "hrbp-skill-recruit",
+    "title": "hrbp-skill-recruit",
+    "url": "https://skills.rest/skill/hrbp-skill-recruit",
+    "category": "Agentic Skills",
+    "description": "Instantiate external HRBP agent instances from templates and register them in openclaw.json.",
+    "tags": [
+      "agentic-skills",
+      "personal---entrepreneur"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "build-awwwards-quality-sites",
+    "title": "Build Awwwards-Quality Sites",
+    "url": "https://agenticskills.io/skills/build-awwwards-quality-sites",
+    "category": "Agentic Skills",
+    "description": "Art-directs and implements motion-rich marketing, editorial, and portfolio sites to Awwwards-level standards.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "find-skills",
+    "title": "Find Skills",
+    "url": "https://agenticskills.io/skills/find-skills",
+    "category": "Agentic Skills",
+    "description": "Discover and install agent skills from the ecosystem — the meta-skill for skill discovery.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "react-best-practices",
+    "title": "React Best Practices",
+    "url": "https://agenticskills.io/skills/react-best-practices",
+    "category": "Agentic Skills",
+    "description": "React best practices and patterns for AI agents, covering hooks, composition, and performance.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "frontend-design",
+    "title": "Frontend Design",
+    "url": "https://agenticskills.io/skills/frontend-design",
+    "category": "Agentic Skills",
+    "description": "Instructs agents to avoid generic AI aesthetics and make bold, intentional design decisions with React & Tailwind.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "taste-skill",
+    "title": "Taste Skill",
+    "url": "https://agenticskills.io/skills/taste-skill",
+    "category": "Agentic Skills",
+    "description": "Designs, builds or critiques websites, landing pages, portfolios and dashboards around the brief.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "emil-kowalski-s-design-skills",
+    "title": "Emil Kowalski's Design Skills",
+    "url": "https://agenticskills.io/skills/emilkowalski-skills",
+    "category": "Agentic Skills",
+    "description": "Twelve design and animation skills from the author of Sonner and Vaul, including Apple design and animation vocabulary.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "impeccable",
+    "title": "Impeccable",
+    "url": "https://agenticskills.io/skills/impeccable",
+    "category": "Agentic Skills",
+    "description": "A design language that pushes AI agents past safe, generic UI toward deliberate, production-grade craft.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "brainstorming",
+    "title": "Brainstorming",
+    "url": "https://agenticskills.io/skills/brainstorming",
+    "category": "Agentic Skills",
+    "description": "Socratic design refinement that transforms rough ideas into structured, actionable designs.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "marketing-skills",
+    "title": "Marketing Skills",
+    "url": "https://agenticskills.io/skills/marketing-skills",
+    "category": "Agentic Skills",
+    "description": "A marketing skills bundle for CRO, copywriting, SEO, analytics, paid ads, lifecycle email, and growth engineering.",
+    "tags": [
+      "agentic-skills",
+      "content---marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ui-ux-pro-max",
+    "title": "UI/UX Pro Max",
+    "url": "https://agenticskills.io/skills/ui-ux-pro-max",
+    "category": "Agentic Skills",
+    "description": "Comprehensive UI/UX design patterns, accessibility standards, and responsive design best practices.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "animate",
+    "title": "Animate",
+    "url": "https://agenticskills.io/skills/animate",
+    "category": "Agentic Skills",
+    "description": "Builds an animation from scratch by making the decisions in the order that determines whether it feels right.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "skill-creator",
+    "title": "Skill Creator",
+    "url": "https://agenticskills.io/skills/skill-creator",
+    "category": "Agentic Skills",
+    "description": "Interactive Q&A-driven tool that guides you through building new SKILL.md files from scratch.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "web-design-guidelines",
+    "title": "Web Design Guidelines",
+    "url": "https://agenticskills.io/skills/web-design-guidelines",
+    "category": "Agentic Skills",
+    "description": "Comprehensive web design guidelines and standards for building polished interfaces.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "imagegen",
+    "title": "ImageGen",
+    "url": "https://agenticskills.io/skills/imagegen",
+    "category": "Agentic Skills",
+    "description": "Generate and edit images using OpenAI's Image API for visual projects and prototyping.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml-development"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "claude-seo",
+    "title": "Claude SEO",
+    "url": "https://agenticskills.io/skills/claude-seo",
+    "category": "Agentic Skills",
+    "description": "SEO bundle for Claude Code: 30 sub-skills and 20 specialist agents covering technical SEO, content quality, schema.",
+    "tags": [
+      "agentic-skills",
+      "seo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "emil-design-engineering",
+    "title": "Emil Design Engineering",
+    "url": "https://agenticskills.io/skills/emil-design-eng",
+    "category": "Agentic Skills",
+    "description": "Emil Kowalski's philosophy on UI polish, component design, and the invisible details that make software feel good.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "social-media-skills",
+    "title": "Social Media Skills",
+    "url": "https://agenticskills.io/skills/social-media-skills",
+    "category": "Agentic Skills",
+    "description": "A 17-skill social content suite built on a voice-builder foundation.",
+    "tags": [
+      "agentic-skills",
+      "content---marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "mcp-builder",
+    "title": "MCP Builder",
+    "url": "https://agenticskills.io/skills/mcp-builder",
+    "category": "Agentic Skills",
+    "description": "Guide for creating high-quality MCP servers to integrate external APIs and services with AI agents.",
+    "tags": [
+      "agentic-skills",
+      "agent-architecture"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "static-analysis",
+    "title": "Static Analysis",
+    "url": "https://agenticskills.io/skills/static-analysis",
+    "category": "Agentic Skills",
+    "description": "Static analysis toolkit with CodeQL, Semgrep, and SARIF result processing for security auditing.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "claude-api",
+    "title": "Claude API",
+    "url": "https://agenticskills.io/skills/claude-api",
+    "category": "Agentic Skills",
+    "description": "Build, debug, and optimize Claude API / Anthropic SDK apps. Covers prompt caching, model migrations.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "docx",
+    "title": "DOCX",
+    "url": "https://agenticskills.io/skills/docx",
+    "category": "Agentic Skills",
+    "description": "Create, edit, and analyze Word documents with tracked changes and formatting.",
+    "tags": [
+      "agentic-skills",
+      "documents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "shadcn-ui",
+    "title": "shadcn/ui",
+    "url": "https://agenticskills.io/skills/shadcn",
+    "category": "Agentic Skills",
+    "description": "Official shadcn/ui skill — teaches agents the CLI v4, the registry system, component patterns, and Tailwind v4 config.",
+    "tags": [
+      "agentic-skills",
+      "design---ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "alibaba-cloud-developer-docs",
+    "title": "Alibaba Cloud Developer Docs",
+    "url": "https://agenticskills.io/skills/alibaba-cloud-developer-docs",
+    "category": "Agentic Skills",
+    "description": "Alibaba Cloud's official docs skill: answers product, pricing, quota, free-trial and OpenAPI questions.",
+    "tags": [
+      "agentic-skills",
+      "cloud"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "graphify",
+    "title": "Graphify",
+    "url": "https://agenticskills.io/skills/graphify",
+    "category": "Agentic Skills",
+    "description": "Turns a codebase, with its docs, into a knowledge graph your agent queries for connections, paths and explanations.",
+    "tags": [
+      "agentic-skills",
+      "coding"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "unslop",
+    "title": "Unslop",
+    "url": "https://agenticskills.io/skills/unslop",
+    "category": "Agentic Skills",
+    "description": "Audits an AI-looking interface, proposes a direction drawn from your product, then redesigns the screen pass by pass.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "tabretake",
+    "title": "TabRetake",
+    "url": "https://agenticskills.io/skills/tabretake",
+    "category": "Agentic Skills",
+    "description": "Records a walkthrough of your web app once, then replays it to remake README GIFs and portrait launch videos.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "cloudflare-security-audit",
+    "title": "Cloudflare Security Audit",
+    "url": "https://agenticskills.io/skills/cloudflare-security-audit",
+    "category": "Agentic Skills",
+    "description": "Cloudflare's security review skill: answers security questions, reviews a change before merge, or audits a codebase.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "stitch-skills",
+    "title": "Stitch Skills",
+    "url": "https://agenticskills.io/skills/stitch-skills",
+    "category": "Agentic Skills",
+    "description": "Google Labs' 16 skills for Google Stitch: generate and edit UI screens, turn existing frontend code into Stitch designs.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ponytail",
+    "title": "Ponytail",
+    "url": "https://agenticskills.io/skills/ponytail",
+    "category": "Agentic Skills",
+    "description": "Makes your agent write the smallest change that fully solves the task: reuse what the codebase, platform or standard provides.",
+    "tags": [
+      "agentic-skills",
+      "coding"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "generate-lut",
+    "title": "Generate LUT",
+    "url": "https://agenticskills.io/skills/generate-lut",
+    "category": "Agentic Skills",
+    "description": "Turns a color-grading request into a validated .cube LUT, with before/after previews on your photo.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "telegram-bot-ui",
+    "title": "Telegram Bot UI",
+    "url": "https://agenticskills.io/skills/telegram-bot-ui",
+    "category": "Agentic Skills",
+    "description": "Designs and builds what a Telegram bot shows and sends: menus, keyboards, streaming replies with Stop.",
+    "tags": [
+      "agentic-skills",
+      "ui-ux"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ghostpaw-affinity",
+    "title": "GhostPaw Affinity",
+    "url": "https://agenticskills.io/skills/ghostpaw-affinity",
+    "category": "Agentic Skills",
+    "description": "A local contacts and relationships memory for agents: people, identities, interactions, promises and recurring dates.",
+    "tags": [
+      "agentic-skills",
+      "memory"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "agent-ready",
+    "title": "agent-ready",
+    "url": "https://agenticskills.io/skills/agent-ready",
+    "category": "Agentic Skills",
+    "description": "Sets up a repository for coding agents: writes or updates AGENTS.md, a CLAUDE.md bridge, shared project memory.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "sigmastudioz-visualizer",
+    "title": "SigmaStudioz Visualizer",
+    "url": "https://agenticskills.io/skills/visualizer",
+    "category": "Agentic Skills",
+    "description": "Builds working visual explanations: interactive diagrams, data explorers, simulations, Three.js scenes.",
+    "tags": [
+      "agentic-skills",
+      "data-science"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "anthropic-design-plugin",
+    "title": "Anthropic Design Plugin",
+    "url": "https://agenticskills.io/skills/anthropic-design",
+    "category": "Agentic Skills",
+    "description": "Seven design skills from Anthropic in one plugin — critique, accessibility audits, design systems.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "agent-skills",
+    "title": "Agent Skills",
+    "url": "https://agenticskills.io/skills/addy-agent-skills",
+    "category": "Agentic Skills",
+    "description": "Twenty-five production engineering skills — TDD, code review, debugging, security hardening, performance.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "humanizer",
+    "title": "Humanizer",
+    "url": "https://agenticskills.io/skills/humanizer",
+    "category": "Agentic Skills",
+    "description": "Strips the tells out of AI-generated prose — the tricolons, the hedges, the 'it's not X, it's Y' cadence.",
+    "tags": [
+      "agentic-skills",
+      "writing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "planning-with-files",
+    "title": "Planning With Files",
+    "url": "https://agenticskills.io/skills/planning-with-files",
+    "category": "Agentic Skills",
+    "description": "Keeps a long task's plan in markdown on disk, so it survives /clear, compaction, and a crashed session.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "rea",
+    "title": "REA",
+    "url": "https://agenticskills.io/skills/rea",
+    "category": "Agentic Skills",
+    "description": "Reverse engineers shipped software with an agent: native binaries, Electron and JavaScript apps, packaged Python.",
+    "tags": [
+      "agentic-skills",
+      "reverse-engineering"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "last-30-days",
+    "title": "Last 30 Days",
+    "url": "https://agenticskills.io/skills/last30days",
+    "category": "Agentic Skills",
+    "description": "Researches a topic across Reddit, X, YouTube, HN and the web, then synthesizes a grounded summary with its sources.",
+    "tags": [
+      "agentic-skills",
+      "research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "apple-design",
+    "title": "Apple Design",
+    "url": "https://agenticskills.io/skills/apple-design",
+    "category": "Agentic Skills",
+    "description": "Apple's approach to fluid, physical interfaces from its WWDC design talks, translated for the web by Emil Kowalski.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "find-animation-opportunities",
+    "title": "Find Animation Opportunities",
+    "url": "https://agenticskills.io/skills/find-animation-opportunities",
+    "category": "Agentic Skills",
+    "description": "Sweeps a codebase for places that should animate but don't, rejects the ones that shouldn't, and proposes exact motion.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "landing-page-design",
+    "title": "Landing Page Design",
+    "url": "https://agenticskills.io/skills/landing-page-design",
+    "category": "Agentic Skills",
+    "description": "Complete system for high-converting landing pages: intake questions, structure, layout, conversion copy, SEO.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "web-design-engineer",
+    "title": "Web Design Engineer",
+    "url": "https://agenticskills.io/skills/web-design-engineer",
+    "category": "Agentic Skills",
+    "description": "Builds or redesigns polished browser-rendered artifacts — pages, dashboards, prototypes, decks, data visualization.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "interface-review",
+    "title": "Interface Review",
+    "url": "https://agenticskills.io/skills/interface-review",
+    "category": "Agentic Skills",
+    "description": "Reviews the interface quality of a change — uncommitted work, a branch, or a PR — rather than a single screen.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "jakub-krehel-s-interface-skills",
+    "title": "Jakub Krehel's Interface Skills",
+    "url": "https://agenticskills.io/skills/jakub-krehel-skills",
+    "category": "Agentic Skills",
+    "description": "Eleven interface skills split by concern — typography, color, layout, accessibility, writing.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "designer-skills-collection",
+    "title": "Designer Skills Collection",
+    "url": "https://agenticskills.io/skills/designer-skills",
+    "category": "Agentic Skills",
+    "description": "107 design skills organized by discipline — research, systems, UI, interaction, UX strategy, and visual critique.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "remotion-best-practices",
+    "title": "Remotion Best Practices",
+    "url": "https://agenticskills.io/skills/remotion-best-practices",
+    "category": "Agentic Skills",
+    "description": "Programmatic video creation with React using the Remotion framework.",
+    "tags": [
+      "agentic-skills",
+      "video"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "react-native-skills",
+    "title": "React Native Skills",
+    "url": "https://agenticskills.io/skills/react-native-skills",
+    "category": "Agentic Skills",
+    "description": "React Native and Expo best practices for building performant mobile apps: list performance, animations.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "audit-website",
+    "title": "Audit Website",
+    "url": "https://agenticskills.io/skills/audit-website",
+    "category": "Agentic Skills",
+    "description": "Audits a website with the squirrelscan CLI across SEO, performance, security, accessibility, content and more.",
+    "tags": [
+      "agentic-skills",
+      "seo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "seo-audit",
+    "title": "SEO Audit",
+    "url": "https://agenticskills.io/skills/seo-audit",
+    "category": "Agentic Skills",
+    "description": "Comprehensive SEO audit covering technical, on-page, and content optimization.",
+    "tags": [
+      "agentic-skills",
+      "seo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "geo-seo-skills",
+    "title": "GEO SEO Skills",
+    "url": "https://agenticskills.io/skills/geo-seo-claude",
+    "category": "Agentic Skills",
+    "description": "Generative Engine Optimization bundle — 15 skills + 5 agents covering GEO audits, citability, schema, and llms.txt.",
+    "tags": [
+      "agentic-skills",
+      "seo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "geo-optimizer",
+    "title": "GEO Optimizer",
+    "url": "https://agenticskills.io/skills/geo-optimizer",
+    "category": "Agentic Skills",
+    "description": "Research-backed GEO toolkit — a Python CLI plus MCP server for auditing and improving content for AI answer engines.",
+    "tags": [
+      "agentic-skills",
+      "seo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "firecrawl-cli",
+    "title": "Firecrawl CLI",
+    "url": "https://agenticskills.io/skills/firecrawl-cli",
+    "category": "Agentic Skills",
+    "description": "Scrape, crawl, search, and map the web from the CLI — clean, LLM-ready markdown with JS rendering.",
+    "tags": [
+      "agentic-skills",
+      "tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "content-research-writer",
+    "title": "Content Research Writer",
+    "url": "https://agenticskills.io/skills/content-research-writer",
+    "category": "Agentic Skills",
+    "description": "Enhances long-form writing with automated research, inline citations, and section-level feedback.",
+    "tags": [
+      "agentic-skills",
+      "writing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "deep-research",
+    "title": "Deep Research",
+    "url": "https://agenticskills.io/skills/deep-research",
+    "category": "Agentic Skills",
+    "description": "Autonomous multi-step research using a Gemini Deep Research agent — produces thorough, cited reports.",
+    "tags": [
+      "agentic-skills",
+      "research"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "seomator-seo-audit",
+    "title": "SEOmator SEO Audit",
+    "url": "https://agenticskills.io/skills/seomator-seo-audit",
+    "category": "Agentic Skills",
+    "description": "CLI-backed technical SEO audit skill — 251 rules across 20 categories, Playwright-driven Core Web Vitals.",
+    "tags": [
+      "agentic-skills",
+      "seo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "supabase-postgres-best-practices",
+    "title": "Supabase Postgres Best Practices",
+    "url": "https://agenticskills.io/skills/supabase-postgres",
+    "category": "Agentic Skills",
+    "description": "PostgreSQL optimization across 8 categories including indexing, RLS policies, and migrations.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "pdf",
+    "title": "PDF",
+    "url": "https://agenticskills.io/skills/pdf",
+    "category": "Agentic Skills",
+    "description": "Extract text/tables, create new PDFs, merge/split documents, handle forms and OCR.",
+    "tags": [
+      "agentic-skills",
+      "documents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "copywriting",
+    "title": "Copywriting",
+    "url": "https://agenticskills.io/skills/copywriting",
+    "category": "Agentic Skills",
+    "description": "Direct-response copywriting frameworks for landing pages, emails, and ads.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "systematic-debugging",
+    "title": "Systematic Debugging",
+    "url": "https://agenticskills.io/skills/systematic-debugging",
+    "category": "Agentic Skills",
+    "description": "Four-phase structured debugging methodology enforcing root cause analysis before applying fixes.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "better-auth-best-practices",
+    "title": "Better Auth Best Practices",
+    "url": "https://agenticskills.io/skills/better-auth",
+    "category": "Agentic Skills",
+    "description": "Best practices for implementing Better Auth authentication flows — OAuth, sessions, plugins.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "web-app-testing",
+    "title": "Web App Testing",
+    "url": "https://agenticskills.io/skills/webapp-testing",
+    "category": "Agentic Skills",
+    "description": "Test local web apps using Playwright for automated UI verification and debugging.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "test-driven-development",
+    "title": "Test-Driven Development",
+    "url": "https://agenticskills.io/skills/test-driven-development",
+    "category": "Agentic Skills",
+    "description": "RED-GREEN-REFACTOR cycle with testing anti-patterns reference for disciplined TDD.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "terraform-code-generation",
+    "title": "Terraform Code Generation",
+    "url": "https://agenticskills.io/skills/terraform-code-generation",
+    "category": "Agentic Skills",
+    "description": "Generate and validate Terraform HCL code following HashiCorp best practices.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "deploy-to-vercel",
+    "title": "Deploy to Vercel",
+    "url": "https://agenticskills.io/skills/deploy-to-vercel",
+    "category": "Agentic Skills",
+    "description": "Deploy apps and websites to Vercel instantly, auto-detects 40+ frameworks and returns preview URLs.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "loki-mode",
+    "title": "Loki Mode",
+    "url": "https://agenticskills.io/skills/loki-mode",
+    "category": "Agentic Skills",
+    "description": "Hands a task, issue or spec to the Loki engine, which builds and checks the change and opens a pull request.",
+    "tags": [
+      "agentic-skills",
+      "agents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "hugging-face-cli",
+    "title": "Hugging Face CLI",
+    "url": "https://agenticskills.io/skills/hugging-face-cli",
+    "category": "Agentic Skills",
+    "description": "HF Hub CLI for managing models, datasets, repos, and compute jobs on Hugging Face.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "hugging-face-datasets",
+    "title": "Hugging Face Datasets",
+    "url": "https://agenticskills.io/skills/hugging-face-datasets",
+    "category": "Agentic Skills",
+    "description": "Create and manage datasets with configs and SQL querying on the Hugging Face Hub.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "hugging-face-trackio",
+    "title": "Hugging Face TrackIO",
+    "url": "https://agenticskills.io/skills/hugging-face-trackio",
+    "category": "Agentic Skills",
+    "description": "Track ML experiments with real-time dashboards and metrics logging on Hugging Face.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ai-research-skills",
+    "title": "AI Research Skills",
+    "url": "https://agenticskills.io/skills/ai-research-skills",
+    "category": "Agentic Skills",
+    "description": "77 AI research skills across 20 categories covering training, inference, and MLOps workflows.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "composition-patterns",
+    "title": "Composition Patterns",
+    "url": "https://agenticskills.io/skills/composition-patterns",
+    "category": "Agentic Skills",
+    "description": "React composition patterns that scale — avoids boolean prop proliferation through compound components.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "react-view-transitions",
+    "title": "React View Transitions",
+    "url": "https://agenticskills.io/skills/react-view-transitions",
+    "category": "Agentic Skills",
+    "description": "Implement smooth, native-feeling animations using React's View Transition API.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "vercel-cli-with-tokens",
+    "title": "Vercel CLI with Tokens",
+    "url": "https://agenticskills.io/skills/vercel-cli-with-tokens",
+    "category": "Agentic Skills",
+    "description": "Deploy and manage Vercel projects using token-based authentication instead of interactive login.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "doc-co-authoring",
+    "title": "Doc Co-Authoring",
+    "url": "https://agenticskills.io/skills/doc-coauthoring",
+    "category": "Agentic Skills",
+    "description": "Structured workflow for co-authoring documentation: PRDs, design docs, RFCs, decision docs.",
+    "tags": [
+      "agentic-skills",
+      "documents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "slack-gif-creator",
+    "title": "Slack GIF Creator",
+    "url": "https://agenticskills.io/skills/slack-gif-creator",
+    "category": "Agentic Skills",
+    "description": "Generate animated GIFs optimized for Slack — handles dimension constraints (128x128 emoji, 480x480 messages).",
+    "tags": [
+      "agentic-skills",
+      "tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "web-artifacts-builder",
+    "title": "Web Artifacts Builder",
+    "url": "https://agenticskills.io/skills/web-artifacts-builder",
+    "category": "Agentic Skills",
+    "description": "Build complex HTML artifacts using React, Vite, Tailwind CSS, and shadcn/ui components.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "tailwind-design-system",
+    "title": "Tailwind Design System",
+    "url": "https://agenticskills.io/skills/tailwind-design-system",
+    "category": "Agentic Skills",
+    "description": "Tailwind CSS design system patterns and component architecture.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "three-js-skills",
+    "title": "Three.js Skills",
+    "url": "https://agenticskills.io/skills/threejs-skills",
+    "category": "Agentic Skills",
+    "description": "Three.js skills for creating 3D elements and interactive web experiences.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "frontend-slides",
+    "title": "Frontend Slides",
+    "url": "https://agenticskills.io/skills/frontend-slides",
+    "category": "Agentic Skills",
+    "description": "Generate animation-rich HTML presentations with visual style previews.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ui-skills",
+    "title": "UI Skills",
+    "url": "https://agenticskills.io/skills/ui-skills",
+    "category": "Agentic Skills",
+    "description": "ibelick's 14 UI skills: fast cleanup and accessibility, metadata and animation-performance fixes.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "wordpress-block-development",
+    "title": "WordPress Block Development",
+    "url": "https://agenticskills.io/skills/wordpress-block-development",
+    "category": "Agentic Skills",
+    "description": "Gutenberg blocks: block.json, attributes, rendering, and deprecations.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "wordpress-block-themes",
+    "title": "WordPress Block Themes",
+    "url": "https://agenticskills.io/skills/wordpress-block-themes",
+    "category": "Agentic Skills",
+    "description": "Block themes: theme.json, templates, patterns, and style variations.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "using-neon",
+    "title": "Using Neon",
+    "url": "https://agenticskills.io/skills/using-neon",
+    "category": "Agentic Skills",
+    "description": "Best practices for Neon Serverless Postgres including branching and connection pooling.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "sanity-best-practices",
+    "title": "Sanity Best Practices",
+    "url": "https://agenticskills.io/skills/sanity-best-practices",
+    "category": "Agentic Skills",
+    "description": "Best practices for Sanity Studio, GROQ queries, and content workflows.",
+    "tags": [
+      "agentic-skills",
+      "cms"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "tinybird-best-practices",
+    "title": "Tinybird Best Practices",
+    "url": "https://agenticskills.io/skills/tinybird-best-practices",
+    "category": "Agentic Skills",
+    "description": "Tinybird project guidelines for datasources, pipes, endpoints, and SQL.",
+    "tags": [
+      "agentic-skills",
+      "data"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "openai-docs",
+    "title": "OpenAI Docs",
+    "url": "https://agenticskills.io/skills/openai-docs",
+    "category": "Agentic Skills",
+    "description": "Authoritative guidance from OpenAI developer documentation for API integration.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "create-auth",
+    "title": "Create Auth",
+    "url": "https://agenticskills.io/skills/create-auth",
+    "category": "Agentic Skills",
+    "description": "Create full authentication setup with Better Auth including OAuth providers.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "cloudflare-wrangler",
+    "title": "Cloudflare Wrangler",
+    "url": "https://agenticskills.io/skills/cloudflare-wrangler",
+    "category": "Agentic Skills",
+    "description": "Run and troubleshoot Wrangler in existing Cloudflare projects that still use a Wrangler config.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "cloudflare-commands",
+    "title": "Cloudflare Commands",
+    "url": "https://agenticskills.io/skills/cloudflare-commands",
+    "category": "Agentic Skills",
+    "description": "Cloudflare's starting-point skill: helps an agent choose the right Cloudflare products for a job.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "cloudflare-durable-objects",
+    "title": "Cloudflare Durable Objects",
+    "url": "https://agenticskills.io/skills/cloudflare-durable-objects",
+    "category": "Agentic Skills",
+    "description": "Stateful coordination with RPC, SQLite, and WebSockets on Cloudflare's edge.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "cloudflare-web-perf",
+    "title": "Cloudflare Web Perf",
+    "url": "https://agenticskills.io/skills/cloudflare-web-perf",
+    "category": "Agentic Skills",
+    "description": "Audit Core Web Vitals and render-blocking resources for performance optimization.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "cloudflare-deploy",
+    "title": "Cloudflare Deploy",
+    "url": "https://agenticskills.io/skills/cloudflare-deploy",
+    "category": "Agentic Skills",
+    "description": "Deploy apps to Cloudflare using Workers, Pages, and platform services.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "netlify-deploy",
+    "title": "Netlify Deploy",
+    "url": "https://agenticskills.io/skills/netlify-deploy",
+    "category": "Agentic Skills",
+    "description": "Automate Netlify deployments with CLI auth, linking, and environment support.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "render-deploy",
+    "title": "Render Deploy",
+    "url": "https://agenticskills.io/skills/render-deploy",
+    "category": "Agentic Skills",
+    "description": "Deploy applications to Render's cloud platform using Git-backed services.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "terraform-module-generation",
+    "title": "Terraform Module Generation",
+    "url": "https://agenticskills.io/skills/terraform-module-generation",
+    "category": "Agentic Skills",
+    "description": "Create and refactor reusable Terraform modules with proper structure.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "terraform-provider-development",
+    "title": "Terraform Provider Development",
+    "url": "https://agenticskills.io/skills/terraform-provider-development",
+    "category": "Agentic Skills",
+    "description": "Develop custom Terraform providers with proper schema and CRUD operations.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-developer-cli-deployment",
+    "title": "Azure Developer CLI Deployment",
+    "url": "https://agenticskills.io/skills/azd-deployment",
+    "category": "Agentic Skills",
+    "description": "Azure Container Apps deployment with Azure Developer CLI (azd).",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "aws-skills",
+    "title": "AWS Skills",
+    "url": "https://agenticskills.io/skills/aws-skills",
+    "category": "Agentic Skills",
+    "description": "AWS development with CDK best practices, cost optimization, and serverless patterns.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "terraform-skill",
+    "title": "Terraform Skill",
+    "url": "https://agenticskills.io/skills/terraform-skill",
+    "category": "Agentic Skills",
+    "description": "Community Terraform infrastructure-as-code best practices and patterns.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "requesting-code-review",
+    "title": "Requesting Code Review",
+    "url": "https://agenticskills.io/skills/requesting-code-review",
+    "category": "Agentic Skills",
+    "description": "Pre-review checklist and structured approach to requesting code reviews.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "subagent-driven-development",
+    "title": "Subagent-Driven Development",
+    "url": "https://agenticskills.io/skills/subagent-driven-development",
+    "category": "Agentic Skills",
+    "description": "Fast iteration with two-stage review — spec compliance first, then code quality.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "verification-before-completion",
+    "title": "Verification Before Completion",
+    "url": "https://agenticskills.io/skills/verification-before-completion",
+    "category": "Agentic Skills",
+    "description": "Ensures fixes are verified before declaring tasks done — prevents false completions.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "receiving-code-review",
+    "title": "Receiving Code Review",
+    "url": "https://agenticskills.io/skills/receiving-code-review",
+    "category": "Agentic Skills",
+    "description": "Structured approach to responding to code review feedback constructively.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "code-review",
+    "title": "Code Review",
+    "url": "https://agenticskills.io/skills/code-review",
+    "category": "Agentic Skills",
+    "description": "Perform thorough code reviews with structured feedback.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "find-bugs",
+    "title": "Find Bugs",
+    "url": "https://agenticskills.io/skills/find-bugs",
+    "category": "Agentic Skills",
+    "description": "Systematic bug detection using static analysis patterns and code inspection.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "gh-fix-ci",
+    "title": "GH Fix CI",
+    "url": "https://agenticskills.io/skills/gh-fix-ci",
+    "category": "Agentic Skills",
+    "description": "Debug and fix failing GitHub Actions PR checks using log inspection and analysis.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "gh-address-comments",
+    "title": "GH Address Comments",
+    "url": "https://agenticskills.io/skills/gh-address-comments",
+    "category": "Agentic Skills",
+    "description": "Address review and issue comments on open GitHub PRs via CLI automation.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "playwright-skill",
+    "title": "Playwright Skill",
+    "url": "https://agenticskills.io/skills/playwright-skill",
+    "category": "Agentic Skills",
+    "description": "General-purpose browser automation using Playwright for testing and scraping.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "pypict-skill",
+    "title": "PyPICT Skill",
+    "url": "https://agenticskills.io/skills/pypict-skill",
+    "category": "Agentic Skills",
+    "description": "Pairwise Independent Combinatorial Testing for optimized, minimal test suites.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "modern-python",
+    "title": "Modern Python",
+    "url": "https://agenticskills.io/skills/modern-python",
+    "category": "Agentic Skills",
+    "description": "Modern Python tooling with uv, ruff, ty, and pytest best practices.",
+    "tags": [
+      "agentic-skills",
+      "python"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "variant-analysis",
+    "title": "Variant Analysis",
+    "url": "https://agenticskills.io/skills/variant-analysis",
+    "category": "Agentic Skills",
+    "description": "Find similar vulnerabilities across codebases via pattern-based analysis.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "semgrep-rule-creator",
+    "title": "Semgrep Rule Creator",
+    "url": "https://agenticskills.io/skills/semgrep-rule-creator",
+    "category": "Agentic Skills",
+    "description": "Create and refine custom Semgrep rules for automated vulnerability detection.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "building-secure-contracts",
+    "title": "Building Secure Contracts",
+    "url": "https://agenticskills.io/skills/building-secure-contracts",
+    "category": "Agentic Skills",
+    "description": "Smart contract security toolkit with vulnerability scanners for 6 blockchains.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "differential-review",
+    "title": "Differential Review",
+    "url": "https://agenticskills.io/skills/differential-review",
+    "category": "Agentic Skills",
+    "description": "Security-focused diff review with git history analysis for code changes.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "property-based-testing",
+    "title": "Property-Based Testing",
+    "url": "https://agenticskills.io/skills/property-based-testing",
+    "category": "Agentic Skills",
+    "description": "Property-based testing for multiple languages and smart contracts.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "security-best-practices",
+    "title": "Security Best Practices",
+    "url": "https://agenticskills.io/skills/security-best-practices",
+    "category": "Agentic Skills",
+    "description": "Review code for language-specific security vulnerabilities with automated checks.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "security-threat-model",
+    "title": "Security Threat Model",
+    "url": "https://agenticskills.io/skills/security-threat-model",
+    "category": "Agentic Skills",
+    "description": "Generate repo-specific threat models identifying trust boundaries and attack surfaces.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "clawsec",
+    "title": "ClawSec",
+    "url": "https://agenticskills.io/skills/clawsec",
+    "category": "Agentic Skills",
+    "description": "Security skill suite with drift detection, automated audits, and skill integrity verification.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "varlock",
+    "title": "Varlock",
+    "url": "https://agenticskills.io/skills/varlock-claude-skill",
+    "category": "Agentic Skills",
+    "description": "Secure environment variable management — secrets never appear in sessions, logs, or git.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "postgres",
+    "title": "Postgres",
+    "url": "https://agenticskills.io/skills/postgres",
+    "category": "Agentic Skills",
+    "description": "Execute safe read-only SQL queries against PostgreSQL with multi-connection support.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "clickhouse-agent-skills",
+    "title": "ClickHouse Agent Skills",
+    "url": "https://agenticskills.io/skills/clickhouse-agent-skills",
+    "category": "Agentic Skills",
+    "description": "Best practices for working with ClickHouse analytical databases.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "kreuzberg",
+    "title": "Kreuzberg",
+    "url": "https://agenticskills.io/skills/kreuzberg",
+    "category": "Agentic Skills",
+    "description": "Extract text, tables, and metadata from 107 document formats for data pipelines.",
+    "tags": [
+      "agentic-skills",
+      "data"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "sentry-skill",
+    "title": "Sentry Skill",
+    "url": "https://agenticskills.io/skills/sentry-skill",
+    "category": "Agentic Skills",
+    "description": "Inspect Sentry issues, summarize production errors, and pull application health data.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "marketing-psychology",
+    "title": "Marketing Psychology",
+    "url": "https://agenticskills.io/skills/marketing-psychology",
+    "category": "Agentic Skills",
+    "description": "Apply behavioral psychology principles to marketing copy and campaigns.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "content-strategy",
+    "title": "Content Strategy",
+    "url": "https://agenticskills.io/skills/content-strategy",
+    "category": "Agentic Skills",
+    "description": "Develop content calendars, topic clusters, and distribution strategies.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "product-marketing-context",
+    "title": "Product Marketing Context",
+    "url": "https://agenticskills.io/skills/product-marketing-context",
+    "category": "Agentic Skills",
+    "description": "Product positioning, messaging frameworks, and competitive differentiation.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "marketing-ideas",
+    "title": "Marketing Ideas",
+    "url": "https://agenticskills.io/skills/marketing-ideas",
+    "category": "Agentic Skills",
+    "description": "Generate creative marketing campaign ideas and growth experiments.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "social-content",
+    "title": "Social Content",
+    "url": "https://agenticskills.io/skills/social-content",
+    "category": "Agentic Skills",
+    "description": "Create platform-optimized social media content for Twitter, LinkedIn, and more.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "copy-editing",
+    "title": "Copy Editing",
+    "url": "https://agenticskills.io/skills/copy-editing",
+    "category": "Agentic Skills",
+    "description": "Professional copy editing with style guide adherence and tone consistency.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "launch-strategy",
+    "title": "Launch Strategy",
+    "url": "https://agenticskills.io/skills/launch-strategy",
+    "category": "Agentic Skills",
+    "description": "Product launch planning with timeline, channels, and messaging sequence.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "internal-comms",
+    "title": "Internal Comms",
+    "url": "https://agenticskills.io/skills/internal-comms",
+    "category": "Agentic Skills",
+    "description": "Write status reports, newsletters, FAQs, and incident reports for internal teams.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "email-marketing-bible",
+    "title": "Email Marketing Bible",
+    "url": "https://agenticskills.io/skills/email-marketing-bible",
+    "category": "Agentic Skills",
+    "description": "55K-word comprehensive email marketing guide as an installable AI skill.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "x-article-publisher",
+    "title": "X Article Publisher",
+    "url": "https://agenticskills.io/skills/x-article-publisher",
+    "category": "Agentic Skills",
+    "description": "Publish articles and threads directly to X/Twitter.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "beautiful-prose",
+    "title": "Beautiful Prose",
+    "url": "https://agenticskills.io/skills/beautiful-prose",
+    "category": "Agentic Skills",
+    "description": "Hard-edged writing style contract for producing timeless, polished English prose.",
+    "tags": [
+      "agentic-skills",
+      "writing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "programmatic-seo",
+    "title": "Programmatic SEO",
+    "url": "https://agenticskills.io/skills/programmatic-seo",
+    "category": "Agentic Skills",
+    "description": "Generate SEO-optimized pages at scale with template systems and data feeds.",
+    "tags": [
+      "agentic-skills",
+      "seo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "pricing-strategy",
+    "title": "Pricing Strategy",
+    "url": "https://agenticskills.io/skills/pricing-strategy",
+    "category": "Agentic Skills",
+    "description": "Pricing page optimization, A/B testing frameworks, and conversion analysis.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "competitor-profiling",
+    "title": "Competitor Profiling",
+    "url": "https://agenticskills.io/skills/competitor-profiling",
+    "category": "Agentic Skills",
+    "description": "Researches competitors into dated, side-by-side profiles of positioning, pricing, features and reviews.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "page-cro",
+    "title": "Page CRO",
+    "url": "https://agenticskills.io/skills/page-cro",
+    "category": "Agentic Skills",
+    "description": "Conversion rate optimization for landing pages with heatmap-style analysis.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "analytics-tracking",
+    "title": "Analytics Tracking",
+    "url": "https://agenticskills.io/skills/analytics-tracking",
+    "category": "Agentic Skills",
+    "description": "Set up and configure analytics tracking with proper event taxonomy.",
+    "tags": [
+      "agentic-skills",
+      "marketing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "schema-markup",
+    "title": "Schema Markup",
+    "url": "https://agenticskills.io/skills/schema-markup",
+    "category": "Agentic Skills",
+    "description": "Generate structured data (JSON-LD) for rich search results and knowledge panels.",
+    "tags": [
+      "agentic-skills",
+      "seo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "seo---aeo-best-practices",
+    "title": "SEO & AEO Best Practices",
+    "url": "https://agenticskills.io/skills/seo-aeo-best-practices",
+    "category": "Agentic Skills",
+    "description": "SEO and answer engine optimization patterns for content-driven sites.",
+    "tags": [
+      "agentic-skills",
+      "seo"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "canvas-design",
+    "title": "Canvas Design",
+    "url": "https://agenticskills.io/skills/canvas-design",
+    "category": "Agentic Skills",
+    "description": "Design visual art in PNG and PDF formats using sophisticated design philosophies.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "algorithmic-art",
+    "title": "Algorithmic Art",
+    "url": "https://agenticskills.io/skills/algorithmic-art",
+    "category": "Agentic Skills",
+    "description": "Create generative art using p5.js with seeded randomness, flow fields, and particles.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "theme-factory",
+    "title": "Theme Factory",
+    "url": "https://agenticskills.io/skills/theme-factory",
+    "category": "Agentic Skills",
+    "description": "Style artifacts with 10 pre-set professional themes or generate custom themes on-the-fly.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "brand-guidelines",
+    "title": "Brand Guidelines",
+    "url": "https://agenticskills.io/skills/brand-guidelines",
+    "category": "Agentic Skills",
+    "description": "Apply brand colors and typography consistently across all generated artifacts.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "figma-implement-design",
+    "title": "Figma Implement Design",
+    "url": "https://agenticskills.io/skills/figma-implement-design",
+    "category": "Agentic Skills",
+    "description": "Translate Figma designs into production-ready code with pixel-perfect accuracy.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "figma",
+    "title": "Figma",
+    "url": "https://agenticskills.io/skills/figma",
+    "category": "Agentic Skills",
+    "description": "Fetch design context, screenshots, and assets from Figma for implementation.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "platform-design-skills",
+    "title": "Platform Design Skills",
+    "url": "https://agenticskills.io/skills/platform-design-skills",
+    "category": "Agentic Skills",
+    "description": "300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "d3-js-visualizations",
+    "title": "D3.js Visualizations",
+    "url": "https://agenticskills.io/skills/claude-d3js-skill",
+    "category": "Agentic Skills",
+    "description": "Create data visualizations in D3.js with proper scales, axes, and transitions.",
+    "tags": [
+      "agentic-skills",
+      "data-science"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "scientific-skills",
+    "title": "Scientific Skills",
+    "url": "https://agenticskills.io/skills/claude-scientific-skills",
+    "category": "Agentic Skills",
+    "description": "Comprehensive collection of scientific skills for specialized libraries and databases.",
+    "tags": [
+      "agentic-skills",
+      "science"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "jupyter-notebook",
+    "title": "Jupyter Notebook",
+    "url": "https://agenticskills.io/skills/jupyter-notebook",
+    "category": "Agentic Skills",
+    "description": "Create clean, reproducible Jupyter notebooks for experiments and tutorials.",
+    "tags": [
+      "agentic-skills",
+      "data-science"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "writing-plans",
+    "title": "Writing Plans",
+    "url": "https://agenticskills.io/skills/writing-plans",
+    "category": "Agentic Skills",
+    "description": "Create detailed implementation plans with bite-sized tasks (2-5 min each) for structured execution.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "executing-plans",
+    "title": "Executing Plans",
+    "url": "https://agenticskills.io/skills/executing-plans",
+    "category": "Agentic Skills",
+    "description": "Batch execution of plans with human checkpoints and progress tracking for reliable delivery.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "dispatching-parallel-agents",
+    "title": "Dispatching Parallel Agents",
+    "url": "https://agenticskills.io/skills/dispatching-parallel-agents",
+    "category": "Agentic Skills",
+    "description": "Coordinate multiple simultaneous sub-agents for concurrent workflows and parallel task execution.",
+    "tags": [
+      "agentic-skills",
+      "agents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "using-git-worktrees",
+    "title": "Using Git Worktrees",
+    "url": "https://agenticskills.io/skills/using-git-worktrees",
+    "category": "Agentic Skills",
+    "description": "Manage multiple Git working trees for parallel development branches and concurrent feature work.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "linear",
+    "title": "Linear",
+    "url": "https://agenticskills.io/skills/linear",
+    "category": "Agentic Skills",
+    "description": "Manage issues, projects, and team workflows in Linear project management tool.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "notion-knowledge-capture",
+    "title": "Notion Knowledge Capture",
+    "url": "https://agenticskills.io/skills/notion-knowledge-capture",
+    "category": "Agentic Skills",
+    "description": "Convert conversations into structured, searchable Notion wiki entries for knowledge management.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "skill-seekers",
+    "title": "Skill Seekers",
+    "url": "https://agenticskills.io/skills/skill-seekers",
+    "category": "Agentic Skills",
+    "description": "Automatically converts any documentation website into an installable Claude AI skill.",
+    "tags": [
+      "agentic-skills",
+      "tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "pptx",
+    "title": "PPTX",
+    "url": "https://agenticskills.io/skills/pptx",
+    "category": "Agentic Skills",
+    "description": "Create, edit, and analyze PowerPoint presentations with layouts, templates, and charts.",
+    "tags": [
+      "agentic-skills",
+      "documents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "openai-pdf",
+    "title": "OpenAI PDF",
+    "url": "https://agenticskills.io/skills/openai-pdf",
+    "category": "Agentic Skills",
+    "description": "Read, create, and review PDFs with layout and visual formatting integrity.",
+    "tags": [
+      "agentic-skills",
+      "documents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "nanobanana-ppt-skills",
+    "title": "NanoBanana PPT Skills",
+    "url": "https://agenticskills.io/skills/nanobanana-ppt-skills",
+    "category": "Agentic Skills",
+    "description": "AI-powered PPT generation with document analysis and styled images for rich presentations.",
+    "tags": [
+      "agentic-skills",
+      "documents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "nutrient-agent-skill",
+    "title": "Nutrient Agent Skill",
+    "url": "https://agenticskills.io/skills/nutrient-agent-skill",
+    "category": "Agentic Skills",
+    "description": "Document processing: convert, extract, OCR, redact PII, watermark, and digital signatures.",
+    "tags": [
+      "agentic-skills",
+      "documents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "expo-app-design",
+    "title": "Expo App Design",
+    "url": "https://agenticskills.io/skills/expo-app-design",
+    "category": "Agentic Skills",
+    "description": "Build native-feeling Expo screens — Apple HIG styling, semantic colors, and native UI patterns.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "expo-deployment",
+    "title": "Expo Deployment",
+    "url": "https://agenticskills.io/skills/expo-deployment",
+    "category": "Agentic Skills",
+    "description": "Deploy Expo apps to production with EAS Build and app store submission workflows.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "upgrading-expo",
+    "title": "Upgrading Expo",
+    "url": "https://agenticskills.io/skills/upgrading-expo",
+    "category": "Agentic Skills",
+    "description": "Safely upgrade Expo SDK versions with migration guidance and breaking change resolution.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ios-simulator-skill",
+    "title": "iOS Simulator Skill",
+    "url": "https://agenticskills.io/skills/ios-simulator-skill",
+    "category": "Agentic Skills",
+    "description": "Control iOS Simulator for building, testing, and debugging iOS apps programmatically.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "swiftui-expert-skill",
+    "title": "SwiftUI Expert Skill",
+    "url": "https://agenticskills.io/skills/swiftui-expert-skill",
+    "category": "Agentic Skills",
+    "description": "Modern SwiftUI best practices including iOS 26+ Liquid Glass adoption and native patterns.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "react-native-best-practices",
+    "title": "React Native Best Practices",
+    "url": "https://agenticskills.io/skills/react-native-best-practices",
+    "category": "Agentic Skills",
+    "description": "React Native performance optimization from Callstack: FPS, TTI, bundle size, memory leaks.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "github-actions-for-react-native",
+    "title": "GitHub Actions for React Native",
+    "url": "https://agenticskills.io/skills/react-native-github-actions",
+    "category": "Agentic Skills",
+    "description": "GitHub Actions workflow patterns for React Native iOS simulator and Android emulator cloud builds.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "upgrading-react-native",
+    "title": "Upgrading React Native",
+    "url": "https://agenticskills.io/skills/upgrading-react-native",
+    "category": "Agentic Skills",
+    "description": "Upgrade React Native apps to newer versions: apply rn-diff-purge template diffs, update package.json.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "react-native-brownfield-migration",
+    "title": "React Native Brownfield Migration",
+    "url": "https://agenticskills.io/skills/react-native-brownfield-migration",
+    "category": "Agentic Skills",
+    "description": "Incremental migration strategy to adopt React Native or Expo in existing native iOS/Android apps.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "agents-sdk",
+    "title": "Agents SDK",
+    "url": "https://agenticskills.io/skills/agents-sdk",
+    "category": "Agentic Skills",
+    "description": "Build stateful AI agents with scheduling, RPC, and MCP servers on Cloudflare's platform.",
+    "tags": [
+      "agentic-skills",
+      "agents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "using-superpowers",
+    "title": "Using Superpowers",
+    "url": "https://agenticskills.io/skills/using-superpowers",
+    "category": "Agentic Skills",
+    "description": "Introduction to the obra skills system with mandatory skill invocation rules and best practices.",
+    "tags": [
+      "agentic-skills",
+      "agents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "recursive-decomposition",
+    "title": "Recursive Decomposition",
+    "url": "https://agenticskills.io/skills/recursive-decomposition",
+    "category": "Agentic Skills",
+    "description": "Handle 100+ file, 50K+ token tasks through recursive decomposition into manageable subtasks.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "microsoft-foundry",
+    "title": "Microsoft Foundry",
+    "url": "https://agenticskills.io/skills/microsoft-foundry",
+    "category": "Agentic Skills",
+    "description": "Expert guidance for Microsoft Foundry (Azure AI Foundry): building agents with Agent 365, MCP tools.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "microsoft-foundry-classic",
+    "title": "Microsoft Foundry Classic",
+    "url": "https://agenticskills.io/skills/microsoft-foundry-classic",
+    "category": "Agentic Skills",
+    "description": "Expert guidance for the classic Microsoft Foundry experience (legacy Azure AI Studio workflows).",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "microsoft-foundry-local",
+    "title": "Microsoft Foundry Local",
+    "url": "https://agenticskills.io/skills/microsoft-foundry-local",
+    "category": "Agentic Skills",
+    "description": "Run Microsoft Foundry locally for offline / on-device AI development.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "microsoft-foundry-tools",
+    "title": "Microsoft Foundry Tools",
+    "url": "https://agenticskills.io/skills/microsoft-foundry-tools",
+    "category": "Agentic Skills",
+    "description": "Tooling and CLI patterns for Microsoft Foundry: deployment helpers, scripts, and integration utilities.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-functions",
+    "title": "Azure Functions",
+    "url": "https://agenticskills.io/skills/azure-functions",
+    "category": "Agentic Skills",
+    "description": "Build HTTP/event-driven Functions, Durable workflows, Linux/container apps, VNet-secured endpoints.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-app-service",
+    "title": "Azure App Service",
+    "url": "https://agenticskills.io/skills/azure-app-service",
+    "category": "Agentic Skills",
+    "description": "Deploy and operate web apps on Azure App Service: Linux/Windows hosting, custom domains.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-kubernetes-service",
+    "title": "Azure Kubernetes Service",
+    "url": "https://agenticskills.io/skills/azure-kubernetes-service",
+    "category": "Agentic Skills",
+    "description": "Run production Kubernetes on Azure: cluster creation, node pools, networking, ingress.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-container-apps",
+    "title": "Azure Container Apps",
+    "url": "https://agenticskills.io/skills/azure-container-apps",
+    "category": "Agentic Skills",
+    "description": "Run containerized services and microservices on Azure Container Apps: KEDA scaling, Dapr, revisions.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-static-web-apps",
+    "title": "Azure Static Web Apps",
+    "url": "https://agenticskills.io/skills/azure-static-web-apps",
+    "category": "Agentic Skills",
+    "description": "Deploy static frontends + serverless APIs to Azure Static Web Apps: routing, auth providers.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-devops",
+    "title": "Azure DevOps",
+    "url": "https://agenticskills.io/skills/azure-devops",
+    "category": "Agentic Skills",
+    "description": "Work with Azure DevOps: Repos, Boards, Pipelines, Artifacts, Test Plans, and service connections.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-pipelines",
+    "title": "Azure Pipelines",
+    "url": "https://agenticskills.io/skills/azure-pipelines",
+    "category": "Agentic Skills",
+    "description": "Author and operate CI/CD pipelines on Azure: YAML pipelines, multi-stage builds, environments.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-cosmos-db",
+    "title": "Azure Cosmos DB",
+    "url": "https://agenticskills.io/skills/azure-cosmos-db",
+    "category": "Agentic Skills",
+    "description": "Build with Azure Cosmos DB: partition design, RU/s tuning, multi-region replication, change feed.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-sql-database",
+    "title": "Azure SQL Database",
+    "url": "https://agenticskills.io/skills/azure-sql-database",
+    "category": "Agentic Skills",
+    "description": "Operate managed SQL on Azure: provisioning, scaling tiers, performance tuning, security.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-blob-storage",
+    "title": "Azure Blob Storage",
+    "url": "https://agenticskills.io/skills/azure-blob-storage",
+    "category": "Agentic Skills",
+    "description": "Use Azure Blob Storage for object data: tiering, lifecycle policies, SAS tokens, private endpoints.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-key-vault",
+    "title": "Azure Key Vault",
+    "url": "https://agenticskills.io/skills/azure-key-vault",
+    "category": "Agentic Skills",
+    "description": "Manage secrets, keys, and certificates on Azure Key Vault: access policies vs RBAC, soft-delete.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-machine-learning",
+    "title": "Azure Machine Learning",
+    "url": "https://agenticskills.io/skills/azure-machine-learning",
+    "category": "Agentic Skills",
+    "description": "Train, deploy, and monitor ML models on Azure ML: workspaces, compute, pipelines.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-cognitive-search",
+    "title": "Azure Cognitive Search",
+    "url": "https://agenticskills.io/skills/azure-cognitive-search",
+    "category": "Agentic Skills",
+    "description": "Build search and RAG indexes on Azure Cognitive Search: vector + hybrid search, semantic ranking.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-databricks",
+    "title": "Azure Databricks",
+    "url": "https://agenticskills.io/skills/azure-databricks",
+    "category": "Agentic Skills",
+    "description": "Run Spark, Delta Lake, and ML workloads on Azure Databricks: workspaces, clusters, Unity Catalog.",
+    "tags": [
+      "agentic-skills",
+      "data-science"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "azure-monitor",
+    "title": "Azure Monitor",
+    "url": "https://agenticskills.io/skills/azure-monitor",
+    "category": "Agentic Skills",
+    "description": "Observe Azure workloads with Azure Monitor: Log Analytics, KQL queries, Application Insights.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-core-skills",
+    "title": ".NET Core Skills",
+    "url": "https://agenticskills.io/skills/dotnet",
+    "category": "Agentic Skills",
+    "description": "Common everyday C#/.NET coding skills useful to all .NET developers.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-ai",
+    "title": ".NET AI",
+    "url": "https://agenticskills.io/skills/dotnet-ai",
+    "category": "Agentic Skills",
+    "description": ".NET 8+ AI and ML skills: technology selection (ML.NET, Microsoft.Extensions.AI, Copilot SDK, etc.).",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "asp-net-core",
+    "title": "ASP.NET Core",
+    "url": "https://agenticskills.io/skills/dotnet-aspnet",
+    "category": "Agentic Skills",
+    "description": "ASP.NET Core skills from the .NET team: build Web API endpoints, and convert Blazor Server apps.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-data",
+    "title": ".NET Data",
+    "url": "https://agenticskills.io/skills/dotnet-data",
+    "category": "Agentic Skills",
+    "description": ".NET data access and Entity Framework patterns: querying, migrations, performance, and EF Core.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-diagnostics",
+    "title": ".NET Diagnostics",
+    "url": "https://agenticskills.io/skills/dotnet-diag",
+    "category": "Agentic Skills",
+    "description": ".NET performance investigations, debugging, and incident analysis: dump analysis, perf profiling.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-maui",
+    "title": ".NET MAUI",
+    "url": "https://agenticskills.io/skills/dotnet-maui",
+    "category": "Agentic Skills",
+    "description": ".NET MAUI development: environment setup, diagnostics, troubleshooting, navigation, data binding.",
+    "tags": [
+      "agentic-skills",
+      "mobile"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-msbuild",
+    "title": ".NET MSBuild",
+    "url": "https://agenticskills.io/skills/dotnet-msbuild",
+    "category": "Agentic Skills",
+    "description": "Comprehensive MSBuild and .NET build skills: failure diagnosis, performance optimization.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-nuget",
+    "title": ".NET NuGet",
+    "url": "https://agenticskills.io/skills/dotnet-nuget",
+    "category": "Agentic Skills",
+    "description": "NuGet and .NET package management: dependency management, version pinning, and modernization.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-template-engine",
+    "title": ".NET Template Engine",
+    "url": "https://agenticskills.io/skills/dotnet-template-engine",
+    "category": "Agentic Skills",
+    "description": ".NET Template Engine skills for dotnet new: create projects, discover templates, and publish custom templates.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-test",
+    "title": ".NET Test",
+    "url": "https://agenticskills.io/skills/dotnet-test",
+    "category": "Agentic Skills",
+    "description": "Run .NET tests, write or repair them, review their quality, and check that they catch changes made.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "-net-upgrade",
+    "title": ".NET Upgrade",
+    "url": "https://agenticskills.io/skills/dotnet-upgrade",
+    "category": "Agentic Skills",
+    "description": "Migrate and upgrade .NET projects across framework versions, language features, and compatibility targets.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "resend-agent-skills",
+    "title": "Resend Agent Skills",
+    "url": "https://agenticskills.io/skills/resend-skills",
+    "category": "Agentic Skills",
+    "description": "Official Resend skills for sending and receiving emails through AI agents.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "find-skills",
+    "title": "Find Skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "category": "Agentic Skills",
+    "description": "Discover and install agent skills from the ecosystem.",
+    "tags": [
+      "agentic-skills",
+      "productivity"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "design-mobile-apps",
+    "title": "Design Mobile Apps",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "category": "Agentic Skills",
+    "description": "Design mobile applications with AI assistance.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "agent-browser",
+    "title": "Agent Browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "category": "Agentic Skills",
+    "description": "Browse and interact with web content using AI agents.",
+    "tags": [
+      "agentic-skills",
+      "tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "hyperframes-cli",
+    "title": "HyperFrames CLI",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+    "category": "Agentic Skills",
+    "description": "Command-line interface for HyperFrames video generation.",
+    "tags": [
+      "agentic-skills",
+      "video"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "reddit-automation",
+    "title": "Reddit Automation",
+    "url": "https://www.skills.sh/flowkit-labs/skills/reddit-automation",
+    "category": "Agentic Skills",
+    "description": "Automate Reddit interactions and content generation.",
+    "tags": [
+      "agentic-skills",
+      "automation"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "grill-me",
+    "title": "Grill Me",
+    "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+    "category": "Agentic Skills",
+    "description": "Code review and improvement skill by Matt Pocock.",
+    "tags": [
+      "agentic-skills",
+      "code-review"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "react-best-practices",
+    "title": "React Best Practices",
+    "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+    "category": "Agentic Skills",
+    "description": "React best practices from Anthropic.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "web-design-guidelines",
+    "title": "Web Design Guidelines",
+    "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+    "category": "Agentic Skills",
+    "description": "Comprehensive web design guidelines for AI agents.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "remotion-best-practices",
+    "title": "Remotion Best Practices",
+    "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+    "category": "Agentic Skills",
+    "description": "Best practices for programmatic video creation with Remotion.",
+    "tags": [
+      "agentic-skills",
+      "video"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "tdd",
+    "title": "TDD",
+    "url": "https://www.skills.sh/mattpocock/skills/tdd",
+    "category": "Agentic Skills",
+    "description": "Test-driven development practices for AI agents.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "impeccable",
+    "title": "Impeccable",
+    "url": "https://www.skills.sh/pbakaus/impeccable/impeccable",
+    "category": "Agentic Skills",
+    "description": "Design language for production-grade UI craft.",
+    "tags": [
+      "agentic-skills",
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "prisma-client-api",
+    "title": "Prisma Client API",
+    "url": "https://www.skills.sh/prisma/skills/prisma-client-api",
+    "category": "Agentic Skills",
+    "description": "Best practices for Prisma Client API usage.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "graphify",
+    "title": "Graphify",
+    "url": "https://www.skills.sh/howell5/willhong-skills/graphify",
+    "category": "Agentic Skills",
+    "description": "Turn codebase into knowledge graph for agent queries.",
+    "tags": [
+      "agentic-skills",
+      "coding"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ponytail",
+    "title": "Ponytail",
+    "url": "https://www.skills.sh/skills/ponytail",
+    "category": "Agentic Skills",
+    "description": "Minimal change principle for AI agents.",
+    "tags": [
+      "agentic-skills",
+      "coding"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "mcp-server-skills",
+    "title": "MCP Server Skills",
+    "url": "https://www.skills.sh/netlify/context-and-tools/skill-creator",
+    "category": "Agentic Skills",
+    "description": "Create MCP servers for agent integrations.",
+    "tags": [
+      "agentic-skills",
+      "agent-architecture"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "autonomous-agent-skills",
+    "title": "Autonomous Agent Skills",
+    "url": "https://skilldb.dev/skills?category=Autonomous%20Agents",
+    "category": "Agentic Skills",
+    "description": "122 skills for building autonomous AI agents with planning, reasoning, and execution capabilities.",
+    "tags": [
+      "agentic-skills",
+      "autonomous-agents"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "llm-engineering-skills",
+    "title": "LLM Engineering Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=llm-engineering-skills",
+    "category": "Agentic Skills",
+    "description": "14 skills for LLM engineering, prompt optimization, and model integration.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ai-agent-orchestration",
+    "title": "AI Agent Orchestration",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=ai-agent-orchestration-skills",
+    "category": "Agentic Skills",
+    "description": "13 skills for orchestrating multiple AI agents in complex workflows.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "multi-agent-orchestration",
+    "title": "Multi-Agent Orchestration",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=multi-agent-orchestration-skills",
+    "category": "Agentic Skills",
+    "description": "4 skills for coordinating multiple agents in collaborative tasks.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "agent-memory-skills",
+    "title": "Agent Memory Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=agent-memory-skills",
+    "category": "Agentic Skills",
+    "description": "7 skills for implementing memory systems in AI agents.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "agentic-loops",
+    "title": "Agentic Loops",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=agentic-loops-skills",
+    "category": "Agentic Skills",
+    "description": "8 skills for building recursive agent loops and iterative workflows.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "vibe-coding-workflow",
+    "title": "Vibe Coding Workflow",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=vibe-coding-workflow-skills",
+    "category": "Agentic Skills",
+    "description": "8 skills for AI-assisted development workflows.",
+    "tags": [
+      "agentic-skills",
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "mcp-server-skills",
+    "title": "MCP Server Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=mcp-server-skills",
+    "category": "Agentic Skills",
+    "description": "14 skills for building and using Model Context Protocol servers.",
+    "tags": [
+      "agentic-skills",
+      "agent-architecture"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "rag-pipeline-skills",
+    "title": "RAG Pipeline Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=rag-pipeline-skills",
+    "category": "Agentic Skills",
+    "description": "10 skills for building Retrieval-Augmented Generation pipelines.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "llm-integration-skills",
+    "title": "LLM Integration Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=llm-integration-skills",
+    "category": "Agentic Skills",
+    "description": "9 skills for integrating LLMs into applications and workflows.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "prompt-engineering-skills",
+    "title": "Prompt Engineering Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=prompt-engineering-skills",
+    "category": "Agentic Skills",
+    "description": "10 skills for advanced prompt engineering techniques.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ai-testing---evals",
+    "title": "AI Testing & Evals",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=ai-testing-evals-skills",
+    "category": "Agentic Skills",
+    "description": "9 skills for testing and evaluating AI agent outputs.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "prompt-injection-defense",
+    "title": "Prompt Injection Defense",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=prompt-injection-defense-skills",
+    "category": "Agentic Skills",
+    "description": "4 skills for defending against prompt injection attacks.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "security-practices",
+    "title": "Security Practices",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=security-practices-skills",
+    "category": "Agentic Skills",
+    "description": "9 skills for security best practices in AI applications.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "devsecops-pipeline",
+    "title": "DevSecOps Pipeline",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=devsecops-pipeline-skills",
+    "category": "Agentic Skills",
+    "description": "5 skills for integrating security into CI/CD pipelines.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "clean-code-skills",
+    "title": "Clean Code Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=clean-code-skills",
+    "category": "Agentic Skills",
+    "description": "8 skills for writing maintainable, clean code with AI assistance.",
+    "tags": [
+      "agentic-skills",
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "system-design-skills",
+    "title": "System Design Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=system-design-skills",
+    "category": "Agentic Skills",
+    "description": "10 skills for system architecture and design with AI agents.",
+    "tags": [
+      "agentic-skills",
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "api-design-skills",
+    "title": "API Design Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=api-design-skills",
+    "category": "Agentic Skills",
+    "description": "10 skills for designing robust APIs with AI assistance.",
+    "tags": [
+      "agentic-skills",
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "react-patterns-skills",
+    "title": "React Patterns Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=react-patterns-skills",
+    "category": "Agentic Skills",
+    "description": "13 skills for React component patterns and best practices.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "typescript-patterns-skills",
+    "title": "TypeScript Patterns Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=typescript-patterns-skills",
+    "category": "Agentic Skills",
+    "description": "8 skills for TypeScript type patterns and advanced typing.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "next-js-skills",
+    "title": "Next.js Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=nextjs-skills",
+    "category": "Agentic Skills",
+    "description": "9 skills for Next.js framework development with AI.",
+    "tags": [
+      "agentic-skills",
+      "web-dev"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "python-patterns-skills",
+    "title": "Python Patterns Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=python-patterns-skills",
+    "category": "Agentic Skills",
+    "description": "12 skills for Python development patterns with AI.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "go-skills",
+    "title": "Go Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=go-skills",
+    "category": "Agentic Skills",
+    "description": "8 skills for Go language development with AI assistance.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "rust-skills",
+    "title": "Rust Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=rust-skills",
+    "category": "Agentic Skills",
+    "description": "11 skills for Rust systems programming with AI.",
+    "tags": [
+      "agentic-skills",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "database-engineering-skills",
+    "title": "Database Engineering Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=database-engineering-skills",
+    "category": "Agentic Skills",
+    "description": "21 skills for database design, optimization, and management.",
+    "tags": [
+      "agentic-skills",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "data-engineering-skills",
+    "title": "Data Engineering Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=data-engineering-skills",
+    "category": "Agentic Skills",
+    "description": "18 skills for building data pipelines and engineering workflows.",
+    "tags": [
+      "agentic-skills",
+      "data"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "mlops-infrastructure-skills",
+    "title": "MLOps Infrastructure Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=mlops-infrastructure-skills",
+    "category": "Agentic Skills",
+    "description": "14 skills for ML operations and infrastructure management.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "deep-learning-skills",
+    "title": "Deep Learning Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=deep-learning-skills",
+    "category": "Agentic Skills",
+    "description": "16 skills for deep learning model development and training.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ai-ml-skills",
+    "title": "AI/ML Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=ai-ml-skills",
+    "category": "Agentic Skills",
+    "description": "10 skills for general AI and machine learning development.",
+    "tags": [
+      "agentic-skills",
+      "ai-ml"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "devops-cloud-skills",
+    "title": "DevOps Cloud Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=devops-cloud-skills",
+    "category": "Agentic Skills",
+    "description": "13 skills for cloud DevOps practices with AI agents.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "cybersecurity-skills",
+    "title": "Cybersecurity Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=cybersecurity-skills",
+    "category": "Agentic Skills",
+    "description": "12 skills for cybersecurity practices and threat modeling.",
+    "tags": [
+      "agentic-skills",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "web-scraping-skills",
+    "title": "Web Scraping Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=web-scraping-skills",
+    "category": "Agentic Skills",
+    "description": "8 skills for web scraping and data extraction with AI.",
+    "tags": [
+      "agentic-skills",
+      "tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "browser-automation-skills",
+    "title": "Browser Automation Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=browser-automation-skills",
+    "category": "Agentic Skills",
+    "description": "9 skills for browser automation with Playwright and similar tools.",
+    "tags": [
+      "agentic-skills",
+      "testing"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "api-integration-skills",
+    "title": "API Integration Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=api-integration-skills",
+    "category": "Agentic Skills",
+    "description": "19 skills for API integration and third-party service connections.",
+    "tags": [
+      "agentic-skills",
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "git-workflow-skills",
+    "title": "Git Workflow Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=git-workflow-skills",
+    "category": "Agentic Skills",
+    "description": "9 skills for Git workflow management and best practices.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "containerization-skills",
+    "title": "Containerization Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=containerization-skills",
+    "category": "Agentic Skills",
+    "description": "9 skills for Docker and container orchestration.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "terraform-skills",
+    "title": "Terraform Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=terraform-skills",
+    "category": "Agentic Skills",
+    "description": "8 skills for infrastructure as code with Terraform.",
+    "tags": [
+      "agentic-skills",
+      "devops"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "aws-services-skills",
+    "title": "AWS Services Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=aws-services-skills",
+    "category": "Agentic Skills",
+    "description": "8 skills for AWS cloud services with AI assistance.",
+    "tags": [
+      "agentic-skills",
+      "cloud"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "web3-development-skills",
+    "title": "Web3 Development Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=web3-development-skills",
+    "category": "Agentic Skills",
+    "description": "28 skills for Web3 and blockchain development.",
+    "tags": [
+      "agentic-skills",
+      "crypto---web3"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "solana-ecosystem-skills",
+    "title": "Solana Ecosystem Skills",
+    "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=solana-ecosystem-skills",
+    "category": "Agentic Skills",
+    "description": "12 skills for Solana blockchain development.",
+    "tags": [
+      "agentic-skills",
+      "crypto---web3"
+    ],
+    "price": "Free"
+  }
+]

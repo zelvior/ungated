@@ -1,0 +1,12 @@
+{
+  "id": "aftership",
+  "title": "Aftership",
+  "url": "https://developers.aftership.com/reference/quick-start",
+  "category": "APIs",
+  "description": "API to update, manage and track shipment efficiently",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "newterm",
+  "title": "NewTerm",
+  "url": "https://github.com/hbang/NewTerm",
+  "category": "GitHub Repos",
+  "description": "Terminal emulator",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

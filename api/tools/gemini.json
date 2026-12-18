@@ -1,0 +1,12 @@
+{
+  "id": "gemini",
+  "title": "Gemini",
+  "url": "https://docs.gemini.com/rest-api/",
+  "category": "APIs",
+  "description": "Cryptocurrencies Exchange",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

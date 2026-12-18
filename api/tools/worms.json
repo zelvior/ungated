@@ -1,0 +1,12 @@
+{
+  "id": "worms",
+  "title": "WoRMS",
+  "url": "https://www.marinespecies.org/rest/",
+  "category": "APIs",
+  "description": "Marine species taxonomy, synonyms and distributions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

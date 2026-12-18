@@ -1,0 +1,12 @@
+{
+  "id": "l2calendar",
+  "title": "L2 Calendar",
+  "url": "https://l2calendar.com/api/servers",
+  "category": "APIs",
+  "description": "Lineage 2 private servers list with names, websites, chronicles, rates and opening dates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

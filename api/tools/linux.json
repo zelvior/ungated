@@ -1,0 +1,12 @@
+{
+  "id": "linux",
+  "title": "linux",
+  "url": "https://github.com/torvalds/linux",
+  "category": "GitHub Repos",
+  "description": "GitHub repository: torvalds/linux",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

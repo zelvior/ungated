@@ -1,0 +1,12 @@
+{
+  "id": "hackerearth",
+  "title": "Hackerearth",
+  "url": "https://www.hackerearth.com/docs/wiki/developers/v4/",
+  "category": "APIs",
+  "description": "For compiling and running code in several languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

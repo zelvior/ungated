@@ -1,0 +1,12 @@
+{
+  "id": "textkit",
+  "title": "TextKit",
+  "url": "https://jointextkit.com/docs",
+  "category": "APIs",
+  "description": "Send and receive SMS, verify phones and buy US and Canada numbers; free sandbox",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

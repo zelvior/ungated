@@ -1,0 +1,12 @@
+{
+  "id": "cloudflare-web-perf",
+  "title": "Cloudflare Web Perf",
+  "url": "https://agenticskills.io/skills/cloudflare-web-perf",
+  "category": "Agentic Skills",
+  "description": "Audit Core Web Vitals and render-blocking resources for performance optimization.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

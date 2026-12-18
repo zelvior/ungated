@@ -1,0 +1,12 @@
+{
+  "id": "googleslides",
+  "title": "Google Slides",
+  "url": "https://developers.google.com/slides/api/reference/rest",
+  "category": "APIs",
+  "description": "API to read, write, and format Google Slides presentations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

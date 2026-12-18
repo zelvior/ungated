@@ -1,0 +1,11 @@
+{
+  "id": "fizzy",
+  "title": "Fizzy",
+  "url": "https://www.fizzy.do/",
+  "category": "Productivity",
+  "description": "Kanban-based platform for project management and issue tracking. Create public boards, set up webhooks, use card stam…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

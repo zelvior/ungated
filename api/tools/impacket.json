@@ -1,0 +1,12 @@
+{
+  "id": "impacket",
+  "title": "Impacket",
+  "url": "https://github.com/fortra/impacket",
+  "category": "GitHub Repos",
+  "description": "A collection of Python classes for working with network protocols (SMB, MSRPC) - essential for Windows network hacking.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

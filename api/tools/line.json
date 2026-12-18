@@ -1,0 +1,12 @@
+{
+  "id": "line",
+  "title": "Line",
+  "url": "https://developers.line.biz/",
+  "category": "APIs",
+  "description": "Line Login, Share on Line, Social Plugins and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "theipapi",
+  "title": "The IP API",
+  "url": "https://theipapi.com/",
+  "category": "AI Tools",
+  "description": "IP Geolocation API with 1000 free requests / day. Provides information about the location of an IP address, including…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

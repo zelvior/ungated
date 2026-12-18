@@ -1,0 +1,12 @@
+{
+  "id": "paintcolorhq",
+  "title": "Paint Color HQ",
+  "url": "https://www.paintcolorhq.com/api",
+  "category": "APIs",
+  "description": "Closest real paint colors across 13 brands for any hex value, scored with CIEDE2000",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

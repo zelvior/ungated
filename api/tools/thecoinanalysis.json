@@ -1,0 +1,12 @@
+{
+  "id": "thecoinanalysis",
+  "title": "The Coin Analysis",
+  "url": "https://www.thecoinanalysis.com/developers",
+  "category": "APIs",
+  "description": "Live and historical cryptocurrency prices, market caps, volatility and drawdown",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

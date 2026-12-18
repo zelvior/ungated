@@ -1,0 +1,12 @@
+{
+  "id": "cooperhewitt",
+  "title": "Cooper Hewitt",
+  "url": "https://collection.cooperhewitt.org/api",
+  "category": "APIs",
+  "description": "Smithsonian Design Museum",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

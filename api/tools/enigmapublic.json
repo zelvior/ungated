@@ -1,0 +1,12 @@
+{
+  "id": "enigmapublic",
+  "title": "Enigma Public",
+  "url": "https://developers.enigma.com/docs",
+  "category": "APIs",
+  "description": "Broadest collection of public data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

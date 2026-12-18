@@ -1,0 +1,11 @@
+{
+  "id": "moesifapimonetization",
+  "title": "Moesif API Monetization",
+  "url": "https://www.moesif.com/",
+  "category": "Freebies",
+  "description": "Generate revenue from APIs via usage-based billing. Connect to Stripe, Chargebee, etc. The free tier offers 30,000 ev…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

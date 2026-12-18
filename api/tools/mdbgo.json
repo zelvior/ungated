@@ -1,0 +1,11 @@
+{
+  "id": "mdbgo",
+  "title": "MDB GO",
+  "url": "https://mdbgo.com/",
+  "category": "Cloud & Hosting",
+  "description": "Free hosting for one project with two weeks Container TTL, 500 MB RAM per project, SFTP - 1G disk space.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

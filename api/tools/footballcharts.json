@@ -1,0 +1,12 @@
+{
+  "id": "footballcharts",
+  "title": "Football Charts",
+  "url": "https://www.football-charts.com/developers",
+  "category": "APIs",
+  "description": "Tables, results, model probabilities and Monte Carlo season projections for 93 leagues",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

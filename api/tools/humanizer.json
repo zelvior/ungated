@@ -1,0 +1,12 @@
+{
+  "id": "humanizer",
+  "title": "Humanizer",
+  "url": "https://agenticskills.io/skills/humanizer",
+  "category": "Agentic Skills",
+  "description": "Strips the tells out of AI-generated prose — the tricolons, the hedges, the 'it's not X, it's Y' cadence.",
+  "tags": [
+    "agentic-skills",
+    "writing"
+  ],
+  "price": "Free"
+}

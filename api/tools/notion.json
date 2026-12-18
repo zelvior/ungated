@@ -1,0 +1,11 @@
+{
+  "id": "notion",
+  "title": "Notion",
+  "url": "https://www.notion.com/",
+  "category": "Productivity",
+  "description": "Notion is a note-taking and collaboration application with markdown support that integrates tasks, wikis, and databas…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

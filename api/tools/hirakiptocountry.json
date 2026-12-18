@@ -1,0 +1,12 @@
+{
+  "id": "hirakiptocountry",
+  "title": "Hirak IP to Country",
+  "url": "https://iplocation.hirak.site/",
+  "category": "APIs",
+  "description": "Ip to location with country code, currency code & currency name, fast response, unlimited requests",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "editalmd",
+  "title": "EditalMD",
+  "url": "https://editalmd.com/api/",
+  "category": "APIs",
+  "description": "Brazilian public procurement (PNCP) notices as Markdown with deadlines and requirements",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cryptingup",
+  "title": "CryptingUp",
+  "url": "https://www.cryptingup.com/apidoc/#introduction",
+  "category": "APIs",
+  "description": "Cryptocurrency data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

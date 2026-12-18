@@ -1,0 +1,12 @@
+{
+  "id": "telegrambot",
+  "title": "Telegram Bot",
+  "url": "https://core.telegram.org/bots/api",
+  "category": "APIs",
+  "description": "Simplified HTTP version of the MTProto API for bots",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

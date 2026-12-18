@@ -1,0 +1,12 @@
+{
+  "id": "scikitlearn",
+  "title": "scikit-learn",
+  "url": "https://github.com/scikit-learn/scikit-learn",
+  "category": "GitHub Repos",
+  "description": "Machine Learning in Python.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

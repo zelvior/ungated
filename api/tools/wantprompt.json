@@ -1,0 +1,12 @@
+{
+  "id": "wantprompt",
+  "title": "WantPrompt",
+  "url": "https://wantprompt.com",
+  "category": "APIs",
+  "description": "110 free AI prompts, 13 AI tools, 16 dev utilities via agent API and MCP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

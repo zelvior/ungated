@@ -1,0 +1,12 @@
+{
+  "id": "xrplto",
+  "title": "XRPL.to",
+  "url": "https://xrpl.to/docs",
+  "category": "APIs",
+  "description": "XRP Ledger token prices, holders, trades and NFT data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "json2video",
+  "title": "JSON2Video",
+  "url": "https://json2video.com",
+  "category": "AI Tools",
+  "description": "A video editing API to automate video marketing and social media videos, programmatically or with no code.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

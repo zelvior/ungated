@@ -1,0 +1,12 @@
+{
+  "id": "ripgrep",
+  "title": "ripgrep",
+  "url": "https://github.com/BurntSushi/ripgrep",
+  "category": "GitHub Repos",
+  "description": "Fast command-line search tool.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

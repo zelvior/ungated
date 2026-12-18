@@ -1,0 +1,12 @@
+{
+  "id": "photoroom",
+  "title": "PhotoRoom",
+  "url": "https://www.photoroom.com/api/",
+  "category": "APIs",
+  "description": "Remove background from images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

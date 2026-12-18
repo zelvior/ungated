@@ -1,0 +1,12 @@
+{
+  "id": "evilinsultgenerator",
+  "title": "Evil Insult Generator",
+  "url": "https://evilinsult.com/api",
+  "category": "APIs",
+  "description": "Evil Insults",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "degenscanintel",
+  "title": "Degenscan Intel",
+  "url": "https://intel.degenscan.io/carry",
+  "category": "APIs",
+  "description": "Hyperliquid funding on every dex (HIP-3 incl.), cross-dex spreads, event feed; free trial key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

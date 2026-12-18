@@ -1,0 +1,12 @@
+{
+  "id": "redditapis",
+  "title": "RedditAPIs",
+  "url": "https://www.redditapis.com/",
+  "category": "APIs",
+  "description": "Reddit data API: subreddit listings, post/comment/community/user search, comment trees, top posts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

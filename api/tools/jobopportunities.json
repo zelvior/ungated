@@ -1,0 +1,12 @@
+{
+  "id": "jobopportunities",
+  "title": "Job Opportunities",
+  "url": "https://jobopportunitiesapi.org/docs",
+  "category": "APIs",
+  "description": "Live jobs from employers' own career sites and ATSs, closed jobs re-checked daily",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

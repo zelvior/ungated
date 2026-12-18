@@ -1,0 +1,12 @@
+{
+  "id": "websitesecurityscanner",
+  "title": "Website Security Scanner",
+  "url": "https://rapidapi.com/Hitler-HlDevZDwP/api/website-security-scanner-api",
+  "category": "APIs",
+  "description": "Passive website security audit: TLS, security headers, exposed files and a 0-100 score",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

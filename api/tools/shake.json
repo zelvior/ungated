@@ -1,0 +1,11 @@
+{
+  "id": "shake",
+  "title": "Shake",
+  "url": "https://www.shakebugs.com/",
+  "category": "Freebies",
+  "description": "In-app bug reporting and feedback tool for mobile apps. Free plan, ten bug reports per app/month.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

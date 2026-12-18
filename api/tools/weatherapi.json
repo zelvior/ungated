@@ -1,0 +1,12 @@
+{
+  "id": "weatherapi",
+  "title": "WeatherAPI",
+  "url": "https://www.weatherapi.com/",
+  "category": "APIs",
+  "description": "Weather API with other stuff like Astronomy and Geolocation API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

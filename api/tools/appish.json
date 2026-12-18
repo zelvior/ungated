@@ -1,0 +1,11 @@
+{
+  "id": "appish",
+  "title": "Appish",
+  "url": "https://appi.sh/",
+  "category": "Freebies",
+  "description": "Host Docker containers for demos with just a docker push. Free tier includes 1 slot with 2-hour sessions.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

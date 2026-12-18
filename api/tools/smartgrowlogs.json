@@ -1,0 +1,11 @@
+{
+  "id": "smartgrowlogs",
+  "title": "Smart Grow Logs",
+  "url": "https://logs.smart-grow.app/",
+  "category": "Developer Tools",
+  "description": "Centralized log management platform with end-to-end encryption, real-time alerts, and multi-platform SDKs. Free tier …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

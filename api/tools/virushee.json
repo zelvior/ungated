@@ -1,0 +1,12 @@
+{
+  "id": "virushee",
+  "title": "Virushee",
+  "url": "https://api.virushee.com/",
+  "category": "APIs",
+  "description": "Virushee file/data scanning",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

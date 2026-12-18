@@ -1,0 +1,12 @@
+{
+  "id": "lcbo",
+  "title": "LCBO",
+  "url": "https://lcboapi.com/",
+  "category": "APIs",
+  "description": "Alcohol",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "level",
+  "title": "Level",
+  "url": "https://jobsbylevel.com/developers",
+  "category": "APIs",
+  "description": "Job listings rated by AI level, from Little AI to Builds AI; REST, RSS and MCP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

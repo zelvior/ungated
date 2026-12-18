@@ -1,0 +1,12 @@
+{
+  "id": "namegender",
+  "title": "NameGender",
+  "url": "https://namegender.com/docs",
+  "category": "APIs",
+  "description": "Gender from a first name, full name, email or username, with probability",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

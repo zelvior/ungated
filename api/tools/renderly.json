@@ -1,0 +1,12 @@
+{
+  "id": "renderly",
+  "title": "Renderly",
+  "url": "https://renderlyapi.com",
+  "category": "APIs",
+  "description": "HTML to PDF conversion API built on Chromium",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

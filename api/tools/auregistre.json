@@ -1,0 +1,12 @@
+{
+  "id": "auregistre",
+  "title": "Auregistre",
+  "url": "https://auregistre.fr/api",
+  "category": "APIs",
+  "description": "French company history from the official gazette (BODACC) since 2008, with insolvency counts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "lectotranslation",
+  "title": "Lecto Translation",
+  "url": "https://rapidapi.com/lecto-lecto-default/api/lecto-translation/",
+  "category": "APIs",
+  "description": "Translation API with free tier and reasonable prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

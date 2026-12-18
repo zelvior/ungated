@@ -1,0 +1,11 @@
+{
+  "id": "bootstrapcdncom",
+  "title": "bootstrapcdn.com",
+  "url": "https://www.bootstrapcdn.com/",
+  "category": "Cloud & Hosting",
+  "description": "CDN for bootstrap, bootswatch and fontawesome.io",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

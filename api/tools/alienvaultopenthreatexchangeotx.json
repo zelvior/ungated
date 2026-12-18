@@ -1,0 +1,12 @@
+{
+  "id": "alienvaultopenthreatexchangeotx",
+  "title": "AlienVault Open Threat Exchange (OTX)",
+  "url": "https://otx.alienvault.com/api",
+  "category": "APIs",
+  "description": "IP/domain/URL reputation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

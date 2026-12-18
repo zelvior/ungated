@@ -1,0 +1,12 @@
+{
+  "id": "funfacts",
+  "title": "Fun Facts",
+  "url": "https://asli-fun-fact-api.herokuapp.com/",
+  "category": "APIs",
+  "description": "Random Fun Facts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

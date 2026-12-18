@@ -1,0 +1,12 @@
+{
+  "id": "macvendorcheck",
+  "title": "MacVendorCheck",
+  "url": "https://macvendorcheck.com/mac-address-lookup-api",
+  "category": "APIs",
+  "description": "MAC address and OUI vendor lookup from the IEEE MA-L, MA-M and MA-S registries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

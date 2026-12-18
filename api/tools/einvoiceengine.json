@@ -1,0 +1,12 @@
+{
+  "id": "einvoiceengine",
+  "title": "EInvoice Engine",
+  "url": "https://einvoiceengine.com/docs/quickstart",
+  "category": "APIs",
+  "description": "Validate, parse, convert and create EU e-invoices (XRechnung, ZUGFeRD, Peppol, KSeF), free sandbox",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

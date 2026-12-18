@@ -1,0 +1,12 @@
+{
+  "id": "mygeneinfo",
+  "title": "MyGene.info",
+  "url": "https://docs.mygene.info/",
+  "category": "APIs",
+  "description": "Gene annotation queries and ID lookup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

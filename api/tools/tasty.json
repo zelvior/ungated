@@ -1,0 +1,12 @@
+{
+  "id": "tasty",
+  "title": "Tasty",
+  "url": "https://rapidapi.com/apidojo/api/tasty/",
+  "category": "APIs",
+  "description": "API to query data about recipe, plan, ingredients",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

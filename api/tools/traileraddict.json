@@ -1,0 +1,12 @@
+{
+  "id": "traileraddict",
+  "title": "TrailerAddict",
+  "url": "https://www.traileraddict.com/trailerapi",
+  "category": "APIs",
+  "description": "Easily embed trailers from TrailerAddict",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

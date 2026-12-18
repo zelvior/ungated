@@ -1,0 +1,12 @@
+{
+  "id": "qrcode",
+  "title": "QR code",
+  "url": "https://www.qrtag.net/api/",
+  "category": "APIs",
+  "description": "Create an easy to read QR code and URL shortener",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

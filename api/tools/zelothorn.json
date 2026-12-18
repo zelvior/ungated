@@ -1,0 +1,12 @@
+{
+  "id": "zelothorn",
+  "title": "Zelothorn",
+  "url": "https://zelothorn.com/developers",
+  "category": "APIs",
+  "description": "Plain-English explanations of US public companies with SEC filings and earnings data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

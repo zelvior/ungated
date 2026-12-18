@@ -1,0 +1,12 @@
+{
+  "id": "satnogs",
+  "title": "SatNOGS",
+  "url": "https://docs.satnogs.org/projects/satnogs-network/en/stable/api.html",
+  "category": "APIs",
+  "description": "Satellite observations from open ground stations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

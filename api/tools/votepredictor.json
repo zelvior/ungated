@@ -1,0 +1,12 @@
+{
+  "id": "votepredictor",
+  "title": "VotePredictor",
+  "url": "https://votepredictor.com/developers",
+  "category": "APIs",
+  "description": "US election forecasts, congressional voting records and forecaster accuracy ratings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

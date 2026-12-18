@@ -1,0 +1,12 @@
+{
+  "id": "sudoku100",
+  "title": "Sudoku100",
+  "url": "https://www.sudoku100.com/api",
+  "category": "APIs",
+  "description": "Free Sudoku puzzle generation and embedding with images, solver links and interactive games",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

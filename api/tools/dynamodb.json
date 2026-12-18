@@ -1,0 +1,11 @@
+{
+  "id": "dynamodb",
+  "title": "DynamoDB",
+  "url": "https://aws.amazon.com/dynamodb/",
+  "category": "Cloud & Hosting",
+  "description": "25GB NoSQL DB",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

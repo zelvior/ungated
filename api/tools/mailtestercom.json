@@ -1,0 +1,11 @@
+{
+  "id": "mailtestercom",
+  "title": "mail-tester.com",
+  "url": "https://www.mail-tester.com",
+  "category": "Productivity",
+  "description": "Test if the email's DNS/SPF/DKIM/DMARC settings are correct, 20 free/month.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

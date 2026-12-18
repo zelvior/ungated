@@ -1,0 +1,12 @@
+{
+  "id": "audit-website",
+  "title": "Audit Website",
+  "url": "https://agenticskills.io/skills/audit-website",
+  "category": "Agentic Skills",
+  "description": "Audits a website with the squirrelscan CLI across SEO, performance, security, accessibility, content and more.",
+  "tags": [
+    "agentic-skills",
+    "seo"
+  ],
+  "price": "Free"
+}

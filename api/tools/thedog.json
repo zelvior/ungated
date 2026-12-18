@@ -1,0 +1,12 @@
+{
+  "id": "thedog",
+  "title": "The Dog",
+  "url": "https://thedogapi.com/",
+  "category": "APIs",
+  "description": "A public service all about Dogs, free to use when making your fancy new App, Website or Service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

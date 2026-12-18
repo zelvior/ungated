@@ -1,0 +1,12 @@
+{
+  "id": "skill",
+  "title": "skill",
+  "url": "https://skills.rest/skill/skill-andrewyng",
+  "category": "Agentic Skills",
+  "description": "Automate document parsing, structured data extraction, and classification via the LandingAI ADE API.",
+  "tags": [
+    "agentic-skills",
+    "product---management"
+  ],
+  "price": "Free"
+}

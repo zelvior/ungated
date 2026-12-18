@@ -1,0 +1,11 @@
+{
+  "id": "thenetworktools",
+  "title": "The Network Tools",
+  "url": "https://thenetworktools.com",
+  "category": "Developer Tools",
+  "description": "Automated domain and network infrastructure monitoring: scheduled DNS health, SSL certificate expiry, and email secur…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

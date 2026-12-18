@@ -1,0 +1,12 @@
+{
+  "id": "aiform",
+  "title": "AI Form",
+  "url": "https://aiformapi.com/docs/quickstart",
+  "category": "APIs",
+  "description": "Create forms, share a link and read responses as JSON or CSV",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

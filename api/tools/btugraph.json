@@ -1,0 +1,12 @@
+{
+  "id": "btugraph",
+  "title": "BTU Graph",
+  "url": "https://btugraph.com/data/",
+  "category": "APIs",
+  "description": "Source-reviewed energy company knowledge graph and directory exports",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

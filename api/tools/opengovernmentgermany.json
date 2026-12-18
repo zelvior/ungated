@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentgermany",
+  "title": "Open Government, Germany",
+  "url": "https://www.govdata.de/daten/-/details/govdata-metadatenkatalog",
+  "category": "APIs",
+  "description": "Germany Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "firmsapi",
+  "title": "FIRMSapi",
+  "url": "https://docs.firmsapi.com/",
+  "category": "APIs",
+  "description": "Look up, search and validate US CBP FIRMS facility codes for ports, warehouses and FTZs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

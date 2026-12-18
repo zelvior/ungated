@@ -1,0 +1,11 @@
+{
+  "id": "deployhqcom",
+  "title": "deployhq.com",
+  "url": "https://www.deployhq.com/",
+  "category": "Developer Tools",
+  "description": "1 project with ten daily deployments (30 build minutes/month)",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

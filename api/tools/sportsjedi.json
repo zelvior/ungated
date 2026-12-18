@@ -1,0 +1,12 @@
+{
+  "id": "sportsjedi",
+  "title": "Sports Jedi",
+  "url": "https://api.sportsjedi.com/v1/docs",
+  "category": "APIs",
+  "description": "Model picks, confidence scores, win probabilities and parlay scoring for NFL, NCAAF, NBA and MLB",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

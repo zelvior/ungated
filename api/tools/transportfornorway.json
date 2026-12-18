@@ -1,0 +1,12 @@
+{
+  "id": "transportfornorway",
+  "title": "Transport for Norway",
+  "url": "https://developer.entur.org/",
+  "category": "APIs",
+  "description": "Transport APIs and dataset for Norway",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

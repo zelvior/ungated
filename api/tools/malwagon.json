@@ -1,0 +1,12 @@
+{
+  "id": "malwagon",
+  "title": "Malwagon",
+  "url": "https://malwagon.com/docs/api",
+  "category": "APIs",
+  "description": "Detonates files and URLs in instrumented VMs and returns behaviour, IOCs and ATT&CK",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

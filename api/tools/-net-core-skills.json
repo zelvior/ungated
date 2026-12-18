@@ -1,0 +1,12 @@
+{
+  "id": "-net-core-skills",
+  "title": ".NET Core Skills",
+  "url": "https://agenticskills.io/skills/dotnet",
+  "category": "Agentic Skills",
+  "description": "Common everyday C#/.NET coding skills useful to all .NET developers.",
+  "tags": [
+    "agentic-skills",
+    "backend"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "spanishrandomwords",
+  "title": "Spanish random words",
+  "url": "https://palabras-aleatorias-public-api.herokuapp.com",
+  "category": "APIs",
+  "description": "Generate spanish words randomly",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "macadress",
+  "title": "macadress",
+  "url": "https://macadress.com/mac-address-api",
+  "category": "APIs",
+  "description": "MAC address and OUI vendor lookup synced from IEEE, with randomized-MAC detection",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

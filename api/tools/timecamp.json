@@ -1,0 +1,11 @@
+{
+  "id": "timecamp",
+  "title": "TimeCamp",
+  "url": "https://www.timecamp.com/",
+  "category": "Productivity",
+  "description": "Free time tracking software for unlimited users. Easily integrates with PM tools like Jira, Trello, Asana, etc.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

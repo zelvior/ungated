@@ -1,0 +1,12 @@
+{
+  "id": "astroway",
+  "title": "AstroWay",
+  "url": "https://api.astroway.info/docs/",
+  "category": "APIs",
+  "description": "Astrology, natal charts, Human Design, Vedic and horoscopes on the Swiss Ephemeris",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

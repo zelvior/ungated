@@ -1,0 +1,12 @@
+{
+  "id": "fdarecalls",
+  "title": "FDA Recalls",
+  "url": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-fda-product-food-recalls",
+  "category": "APIs",
+  "description": "Latest FDA food, drug and product recall notices as JSON with keyword search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

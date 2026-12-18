@@ -1,0 +1,11 @@
+{
+  "id": "claix",
+  "title": "Claix",
+  "url": "https://www.claix.dev/",
+  "category": "AI Tools",
+  "description": "SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB,…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

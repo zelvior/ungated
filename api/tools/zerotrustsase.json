@@ -1,0 +1,11 @@
+{
+  "id": "zerotrustsase",
+  "title": "Zero Trust & SASE",
+  "url": "https://www.cloudflare.com/plans/zero-trust-services/",
+  "category": "Cloud & Hosting",
+  "description": "Up to 50 Users, 24 hours of activity logging, three network locations",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

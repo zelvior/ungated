@@ -1,0 +1,11 @@
+{
+  "id": "jetbrainscom",
+  "title": "jetbrains.com",
+  "url": "https://jetbrains.com/products.html",
+  "category": "Freebies",
+  "description": "Productivity tools, IDEs and deploy tools (aka IntelliJ IDEA, PyCharm, etc). Free license for students, teachers, Ope…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

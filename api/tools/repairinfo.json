@@ -1,0 +1,12 @@
+{
+  "id": "repairinfo",
+  "title": "repairinfo",
+  "url": "https://www.repairinfo.app/en/data-and-api/",
+  "category": "APIs",
+  "description": "Repairability class, update years and spare parts of phones, laptops and appliances from EU EPREL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

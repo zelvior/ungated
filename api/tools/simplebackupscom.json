@@ -1,0 +1,11 @@
+{
+  "id": "simplebackupscom",
+  "title": "SimpleBackups.com",
+  "url": "https://simplebackups.com/",
+  "category": "Freebies",
+  "description": "Backup automation service for servers and databases (MySQL, PostgreSQL, MongoDB) stored directly into cloud storage p…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

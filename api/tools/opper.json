@@ -1,0 +1,12 @@
+{
+  "id": "opper",
+  "title": "Opper",
+  "url": "https://docs.opper.ai/build/gateway/drop-in-sdks",
+  "category": "APIs",
+  "description": "EU-hosted OpenAI-compatible gateway to 700+ models from 50+ providers, with free models",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

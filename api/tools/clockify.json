@@ -1,0 +1,11 @@
+{
+  "id": "clockify",
+  "title": "Clockify",
+  "url": "https://clockify.me",
+  "category": "Freebies",
+  "description": "Time tracker and timesheet app that lets you track work hours across projects. Unlimited users, free forever.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

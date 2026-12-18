@@ -1,0 +1,11 @@
+{
+  "id": "sirvcom",
+  "title": "sirv.com",
+  "url": "https://sirv.com/",
+  "category": "Freebies",
+  "description": "Smart Image CDN with on-the-fly image optimization and resizing. The free tier includes 500 MB of storage and 2 GB of…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

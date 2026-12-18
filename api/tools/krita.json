@@ -1,0 +1,12 @@
+{
+  "id": "krita",
+  "title": "krita",
+  "url": "https://github.com/KDE/krita",
+  "category": "GitHub Repos",
+  "description": "Digital art/painting application",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

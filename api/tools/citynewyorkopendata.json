@@ -1,0 +1,12 @@
+{
+  "id": "citynewyorkopendata",
+  "title": "City, New York Open Data",
+  "url": "https://opendata.cityofnewyork.us/",
+  "category": "APIs",
+  "description": "New York (US) City Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

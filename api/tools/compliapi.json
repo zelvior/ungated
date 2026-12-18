@@ -1,0 +1,12 @@
+{
+  "id": "compliapi",
+  "title": "CompliAPI",
+  "url": "https://docs.compliapi.com",
+  "category": "APIs",
+  "description": "Screen crypto addresses, emails, websites, IDs and countries against OFAC, EU, UK sanctions lists",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

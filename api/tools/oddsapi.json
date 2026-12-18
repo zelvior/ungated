@@ -1,0 +1,12 @@
+{
+  "id": "oddsapi",
+  "title": "Odds-API",
+  "url": "https://docs.odds-api.io",
+  "category": "APIs",
+  "description": "Real-time sports betting odds from 450+ bookmakers across 34 sports via REST and WebSocket",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

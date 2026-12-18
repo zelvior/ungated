@@ -1,0 +1,12 @@
+{
+  "id": "ghcp",
+  "title": "gh-cp",
+  "url": "https://github.com/MohamedElashri/gh-cp",
+  "category": "GitHub Repos",
+  "description": "GitHub CLI extension to copy files without cloning",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "inspectordev",
+  "title": "inspector.dev",
+  "url": "https://www.inspector.dev",
+  "category": "Developer Tools",
+  "description": "A complete Real-Time monitoring dashboard in less than one minute with a free forever tier.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

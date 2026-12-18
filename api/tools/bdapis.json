@@ -1,0 +1,12 @@
+{
+  "id": "bdapis",
+  "title": "BdAPIs",
+  "url": "https://bdapis.com/",
+  "category": "APIs",
+  "description": "Get divisions, districts, and upazzilas of Bangladesh",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

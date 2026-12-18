@@ -1,0 +1,12 @@
+{
+  "id": "vagalume",
+  "title": "Vagalume",
+  "url": "https://api.vagalume.com.br/docs/",
+  "category": "APIs",
+  "description": "Crowdsourced lyrics and music knowledge",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

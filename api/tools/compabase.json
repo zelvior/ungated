@@ -1,0 +1,12 @@
+{
+  "id": "compabase",
+  "title": "Compabase",
+  "url": "https://compabase.com/docs/",
+  "category": "APIs",
+  "description": "Polish company data: 3M+ KRS and CEIDG entities with financial statements, people and rankings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

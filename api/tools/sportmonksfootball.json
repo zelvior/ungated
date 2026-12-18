@@ -1,0 +1,12 @@
+{
+  "id": "sportmonksfootball",
+  "title": "Sportmonks Football",
+  "url": "https://docs.sportmonks.com/football/",
+  "category": "APIs",
+  "description": "Football score/schedule, news api, tv channels, stats, history, display standing e.g. epl, la liga",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

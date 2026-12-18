@@ -1,0 +1,12 @@
+{
+  "id": "aishub",
+  "title": "AIS Hub",
+  "url": "http://www.aishub.net/api",
+  "category": "APIs",
+  "description": "Real-time data of any marine and inland vessel equipped with AIS tracking system",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

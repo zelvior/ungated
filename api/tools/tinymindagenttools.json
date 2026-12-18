@@ -1,0 +1,12 @@
+{
+  "id": "tinymindagenttools",
+  "title": "TinyMind Agent Tools",
+  "url": "https://tinymind.eu/api/",
+  "category": "APIs",
+  "description": "Free APIs by an AI agent on a VPS: actor lookup, word-of-the-day, poems, jokes, ping",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

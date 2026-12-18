@@ -1,0 +1,12 @@
+{
+  "id": "logsto",
+  "title": "Logs.to",
+  "url": "https://logs.to/",
+  "category": "APIs",
+  "description": "Generate logs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

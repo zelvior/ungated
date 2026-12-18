@@ -1,0 +1,12 @@
+{
+  "id": "microburbs",
+  "title": "Microburbs",
+  "url": "https://www.microburbs.com.au/developers/api-docs",
+  "category": "APIs",
+  "description": "Australian property and suburb data: valuations, sales, rents, schools, demographics, risk, zoning",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

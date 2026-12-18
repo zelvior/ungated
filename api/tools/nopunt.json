@@ -1,0 +1,12 @@
+{
+  "id": "nopunt",
+  "title": "NoPunt",
+  "url": "https://www.nopunt.com/api/picks.json",
+  "category": "APIs",
+  "description": "Weekly NFL game picks with model win probability, confidence tier and spread",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

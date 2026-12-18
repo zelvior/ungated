@@ -1,0 +1,12 @@
+{
+  "id": "transportforlisbonportugal",
+  "title": "Transport for Lisbon, Portugal",
+  "url": "https://emel.city-platform.com/opendata/",
+  "category": "APIs",
+  "description": "Data about buses routes, parking and traffic",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

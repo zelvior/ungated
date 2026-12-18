@@ -1,0 +1,12 @@
+{
+  "id": "arcsecondio",
+  "title": "arcsecond.io",
+  "url": "https://api.arcsecond.io/",
+  "category": "APIs",
+  "description": "Multiple astronomy data sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

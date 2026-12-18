@@ -1,0 +1,12 @@
+{
+  "id": "checkleaked",
+  "title": "CheckLeaked",
+  "url": "https://checkleaked.cc/developers",
+  "category": "APIs",
+  "description": "Data-breach search by email, username, phone or domain, plus free k-anonymity password checks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "chromeremotedesktop",
+  "title": "ChromeRemoteDesktop",
+  "url": "https://remotedesktop.google.com/",
+  "category": "Cloud & Hosting",
+  "description": "Free remote desktop app with practically no limit on the number of devices, owned by Google, so needs a Google account.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "randommer",
+  "title": "Randommer",
+  "url": "https://randommer.io/randommer-api",
+  "category": "APIs",
+  "description": "Random data generator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "compsapi",
+  "title": "CompsAPI",
+  "url": "https://compsapi.com/docs",
+  "category": "APIs",
+  "description": "Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

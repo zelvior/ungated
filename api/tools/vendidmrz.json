@@ -1,0 +1,12 @@
+{
+  "id": "vendidmrz",
+  "title": "VendID MRZ",
+  "url": "https://vend-id.com/sdk/docs",
+  "category": "APIs",
+  "description": "Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

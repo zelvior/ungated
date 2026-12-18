@@ -1,0 +1,12 @@
+{
+  "id": "scoopit",
+  "title": "Scoop.it",
+  "url": "http://www.scoop.it/dev",
+  "category": "APIs",
+  "description": "Content Curation Service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

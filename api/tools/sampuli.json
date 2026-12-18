@@ -1,0 +1,12 @@
+{
+  "id": "sampuli",
+  "title": "Sampuli",
+  "url": "https://sampuli.site/api",
+  "category": "APIs",
+  "description": "Format-true synthetic test data for 90 countries: IDs, IBANs, cards, addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

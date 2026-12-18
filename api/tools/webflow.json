@@ -1,0 +1,11 @@
+{
+  "id": "webflow",
+  "title": "Webflow",
+  "url": "https://webflow.com",
+  "category": "Freebies",
+  "description": "WYSIWYG website builder with animations and website hosting. Free for two projects.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

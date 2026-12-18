@@ -1,0 +1,12 @@
+{
+  "id": "bitcoincharts",
+  "title": "BitcoinCharts",
+  "url": "https://bitcoincharts.com/about/exchanges/",
+  "category": "APIs",
+  "description": "Financial and Technical Data related to the Bitcoin Network",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

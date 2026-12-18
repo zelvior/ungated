@@ -1,0 +1,12 @@
+{
+  "id": "postcodesio",
+  "title": "Postcodes.io",
+  "url": "https://postcodes.io",
+  "category": "APIs",
+  "description": "Postcode lookup & Geolocation for the UK",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

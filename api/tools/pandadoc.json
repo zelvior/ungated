@@ -1,0 +1,12 @@
+{
+  "id": "pandadoc",
+  "title": "PandaDoc",
+  "url": "https://developers.pandadoc.com",
+  "category": "APIs",
+  "description": "DocGen and eSignatures API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

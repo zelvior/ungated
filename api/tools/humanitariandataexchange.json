@@ -1,0 +1,12 @@
+{
+  "id": "humanitariandataexchange",
+  "title": "Humanitarian Data Exchange",
+  "url": "https://data.humdata.org/",
+  "category": "APIs",
+  "description": "Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

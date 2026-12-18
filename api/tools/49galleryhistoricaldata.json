@@ -1,0 +1,12 @@
+{
+  "id": "49galleryhistoricaldata",
+  "title": "49 Gallery Historical Data",
+  "url": "https://api.181649.com/docs",
+  "category": "APIs",
+  "description": "Normalized historical records and 25 daily-updated reference series",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "lsd",
+  "title": "lsd",
+  "url": "https://github.com/lsd-rs/lsd",
+  "category": "GitHub Repos",
+  "description": "ls with colors, formatting, icons, etc.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

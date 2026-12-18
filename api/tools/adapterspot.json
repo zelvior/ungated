@@ -1,0 +1,12 @@
+{
+  "id": "adapterspot",
+  "title": "AdapterSpot",
+  "url": "https://adapterspot.com/en/api/",
+  "category": "APIs",
+  "description": "Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

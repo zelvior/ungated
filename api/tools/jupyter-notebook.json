@@ -1,0 +1,12 @@
+{
+  "id": "jupyter-notebook",
+  "title": "Jupyter Notebook",
+  "url": "https://agenticskills.io/skills/jupyter-notebook",
+  "category": "Agentic Skills",
+  "description": "Create clean, reproducible Jupyter notebooks for experiments and tutorials.",
+  "tags": [
+    "agentic-skills",
+    "data-science"
+  ],
+  "price": "Free"
+}

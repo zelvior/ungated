@@ -1,0 +1,12 @@
+{
+  "id": "dribbble",
+  "title": "Dribbble",
+  "url": "https://developer.dribbble.com",
+  "category": "APIs",
+  "description": "Discover the world’s top designers & creatives",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

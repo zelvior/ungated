@@ -1,0 +1,12 @@
+{
+  "id": "datagov",
+  "title": "Data.gov",
+  "url": "https://api.data.gov/",
+  "category": "APIs",
+  "description": "US Government Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

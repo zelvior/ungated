@@ -1,0 +1,12 @@
+{
+  "id": "rendex",
+  "title": "Rendex",
+  "url": "https://rendex.dev",
+  "category": "APIs",
+  "description": "Render HTML, Markdown, or URLs to PNG/JPEG/WebP/PDF, with extraction and templating",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

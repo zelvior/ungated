@@ -1,0 +1,11 @@
+{
+  "id": "layerbase",
+  "title": "Layerbase",
+  "url": "https://layerbase.com/",
+  "category": "Cloud & Hosting",
+  "description": "2 free managed databases, pick from: Postgres, MariaDB, Redis, Valkey, DuckDB, SQLite, libSQL, and TypeDB. All with T…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

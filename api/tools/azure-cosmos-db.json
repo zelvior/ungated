@@ -1,0 +1,12 @@
+{
+  "id": "azure-cosmos-db",
+  "title": "Azure Cosmos DB",
+  "url": "https://agenticskills.io/skills/azure-cosmos-db",
+  "category": "Agentic Skills",
+  "description": "Build with Azure Cosmos DB: partition design, RU/s tuning, multi-region replication, change feed.",
+  "tags": [
+    "agentic-skills",
+    "database"
+  ],
+  "price": "Free"
+}

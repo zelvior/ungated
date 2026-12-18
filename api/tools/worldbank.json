@@ -1,0 +1,12 @@
+{
+  "id": "worldbank",
+  "title": "World Bank",
+  "url": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
+  "category": "APIs",
+  "description": "World Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

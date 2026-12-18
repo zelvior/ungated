@@ -1,0 +1,12 @@
+{
+  "id": "apizone",
+  "title": "APIzone",
+  "url": "https://apizone.io/api-docs",
+  "category": "APIs",
+  "description": "Independent uptime & status monitoring for 200+ popular APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

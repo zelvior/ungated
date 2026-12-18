@@ -1,0 +1,11 @@
+{
+  "id": "meterianio",
+  "title": "meterian.io",
+  "url": "https://www.meterian.io/",
+  "category": "Developer Tools",
+  "description": "Monitor Java, Javascript, .NET, Scala, Ruby, and NodeJS projects for security vulnerabilities in dependencies. Free f…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

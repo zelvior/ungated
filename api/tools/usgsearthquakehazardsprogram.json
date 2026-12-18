@@ -1,0 +1,12 @@
+{
+  "id": "usgsearthquakehazardsprogram",
+  "title": "USGS Earthquake Hazards Program",
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "category": "APIs",
+  "description": "Earthquakes data real-time",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

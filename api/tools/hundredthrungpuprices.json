@@ -1,0 +1,12 @@
+{
+  "id": "hundredthrungpuprices",
+  "title": "Hundredth Run GPU Prices",
+  "url": "https://hundredthrun-compute-desk.pages.dev/open-data",
+  "category": "APIs",
+  "description": "GPU rental prices from 25 cloud providers with source URLs, as static JSON and CSV, CC BY 4.0",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

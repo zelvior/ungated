@@ -1,0 +1,11 @@
+{
+  "id": "bleemeocom",
+  "title": "bleemeo.com",
+  "url": "https://bleemeo.com",
+  "category": "Developer Tools",
+  "description": "Free for 3 servers, 5 uptime monitors, unlimited users, unlimited dashboards, unlimited alerting rules.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

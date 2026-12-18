@@ -1,0 +1,12 @@
+{
+  "id": "schoolapi",
+  "title": "SchoolAPI",
+  "url": "https://schoolapi.org/docs",
+  "category": "APIs",
+  "description": "Every US public, charter and private school and district, with search and enrollment history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

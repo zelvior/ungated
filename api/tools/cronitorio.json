@@ -1,0 +1,11 @@
+{
+  "id": "cronitorio",
+  "title": "cronitor.io",
+  "url": "https://cronitor.io/",
+  "category": "Developer Tools",
+  "description": "Performance insights and uptime monitoring for cron jobs, websites, APIs and more. A free tier with five monitors.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

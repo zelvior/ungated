@@ -1,0 +1,12 @@
+{
+  "id": "waldrandavatar",
+  "title": "Waldrand Avatar",
+  "url": "https://avatar.waldrand.dev",
+  "category": "APIs",
+  "description": "Deterministic SVG/PNG/WebP avatars from any string, four styles",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

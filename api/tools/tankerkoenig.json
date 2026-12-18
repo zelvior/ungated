@@ -1,0 +1,12 @@
+{
+  "id": "tankerkoenig",
+  "title": "Tankerkoenig",
+  "url": "https://creativecommons.tankerkoenig.de/swagger/",
+  "category": "APIs",
+  "description": "German realtime gas/diesel prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

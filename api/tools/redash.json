@@ -1,0 +1,12 @@
+{
+  "id": "redash",
+  "title": "Redash",
+  "url": "https://redash.io/help/user-guide/integrations-and-api/api",
+  "category": "APIs",
+  "description": "Access your queries and dashboards on Redash",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

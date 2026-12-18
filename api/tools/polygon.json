@@ -1,0 +1,12 @@
+{
+  "id": "polygon",
+  "title": "Polygon",
+  "url": "https://polygon.io/",
+  "category": "APIs",
+  "description": "Historical stock market data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

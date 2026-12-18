@@ -1,0 +1,12 @@
+{
+  "id": "ip2whoisinformationlookup",
+  "title": "IP2WHOIS Information Lookup",
+  "url": "https://www.ip2whois.com/",
+  "category": "APIs",
+  "description": "WHOIS domain name lookup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

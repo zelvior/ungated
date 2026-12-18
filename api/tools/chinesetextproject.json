@@ -1,0 +1,12 @@
+{
+  "id": "chinesetextproject",
+  "title": "Chinese Text Project",
+  "url": "https://ctext.org/tools/api",
+  "category": "APIs",
+  "description": "Online open-access digital library for pre-modern Chinese texts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

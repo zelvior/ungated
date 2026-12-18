@@ -1,0 +1,12 @@
+{
+  "id": "siftsmithcompanyjobs",
+  "title": "Siftsmith Company Jobs",
+  "url": "https://apify.com/siftsmith/company-jobs/api",
+  "category": "APIs",
+  "description": "Open jobs from company career pages on Greenhouse, Lever, Ashby, Workday and more, as JSON or XML",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

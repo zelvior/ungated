@@ -1,0 +1,12 @@
+{
+  "id": "gh-fix-ci",
+  "title": "GH Fix CI",
+  "url": "https://agenticskills.io/skills/gh-fix-ci",
+  "category": "Agentic Skills",
+  "description": "Debug and fix failing GitHub Actions PR checks using log inspection and analysis.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

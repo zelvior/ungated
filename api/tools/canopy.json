@@ -1,0 +1,11 @@
+{
+  "id": "canopy",
+  "title": "Canopy",
+  "url": "https://www.canopyapi.co/",
+  "category": "AI Tools",
+  "description": "GraphQL API for Amazon.com product, search, and category data. The free plan includes 100 calls per month.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

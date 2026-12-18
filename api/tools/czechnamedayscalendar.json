@@ -1,0 +1,12 @@
+{
+  "id": "czechnamedayscalendar",
+  "title": "Czech Namedays Calendar",
+  "url": "https://svatky.adresa.info",
+  "category": "APIs",
+  "description": "Lookup for a name and returns nameday date",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

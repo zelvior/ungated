@@ -1,0 +1,11 @@
+{
+  "id": "braintrust",
+  "title": "Braintrust",
+  "url": "https://www.braintrustdata.com/",
+  "category": "AI Tools",
+  "description": "Evals, prompt playground, and data management for Gen AI. Free plan gives upto 1,000 private eval rows/week.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

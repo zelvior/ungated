@@ -1,0 +1,11 @@
+{
+  "id": "textbeedev",
+  "title": "textbee.dev",
+  "url": "https://textbee.dev",
+  "category": "Productivity",
+  "description": "Open-source Android SMS gateway. Send and receive SMS through your own Android device with a REST API and webhooks. F…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

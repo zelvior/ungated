@@ -1,0 +1,12 @@
+{
+  "id": "cubeyay",
+  "title": "Cubeyay",
+  "url": "https://cubeyay.com/cube-solver-api/",
+  "category": "APIs",
+  "description": "Solve a 3x3 puzzle cube from a scramble or facelets, with each move explained in plain words",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

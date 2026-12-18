@@ -1,0 +1,12 @@
+{
+  "id": "gasrent",
+  "title": "Gasrent",
+  "url": "https://gasrent.click/api.html",
+  "category": "APIs",
+  "description": "TRON energy and bandwidth rental aggregator with public price and health endpoints",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

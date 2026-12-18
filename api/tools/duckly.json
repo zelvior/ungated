@@ -1,0 +1,11 @@
+{
+  "id": "duckly",
+  "title": "Duckly",
+  "url": "https://duckly.com/",
+  "category": "Productivity",
+  "description": "Talk and collaborate in real time with your team. Pair programming with IDE, terminal sharing, voice, video, and scre…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

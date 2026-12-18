@@ -1,0 +1,11 @@
+{
+  "id": "surgesh",
+  "title": "surge.sh",
+  "url": "https://surge.sh/",
+  "category": "Cloud & Hosting",
+  "description": "Static web publishing for Front-End developers. Unlimited sites with custom domain support",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

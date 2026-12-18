@@ -1,0 +1,11 @@
+{
+  "id": "prefectcloud",
+  "title": "PrefectCloud",
+  "url": "https://www.prefect.io/cloud/",
+  "category": "AI Tools",
+  "description": "A complete platform for dataflow automation. Free plan includes 5 deployed workflows and 500 minutes of serverless co…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

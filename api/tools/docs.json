@@ -1,0 +1,11 @@
+{
+  "id": "docs",
+  "title": "Docs",
+  "url": "https://zoho.com/docs",
+  "category": "Cloud & Hosting",
+  "description": "Free for 5 users with 1 GB upload limit & 5GB storage. Zoho Office Suite (Writer, Sheets & Show) comes bundled.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

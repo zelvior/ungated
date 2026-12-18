@@ -1,0 +1,12 @@
+{
+  "id": "socialtap",
+  "title": "SocialTap",
+  "url": "https://socialtap.dev/docs/",
+  "category": "APIs",
+  "description": "Public profiles, posts, comments and transcripts from 35 social platforms in one schema",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

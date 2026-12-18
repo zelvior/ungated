@@ -1,0 +1,12 @@
+{
+  "id": "httpbin",
+  "title": "Httpbin",
+  "url": "https://httpbin.org/",
+  "category": "APIs",
+  "description": "A Simple HTTP Request & Response Service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

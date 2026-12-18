@@ -1,0 +1,12 @@
+{
+  "id": "uuidgenerator",
+  "title": "UUID Generator",
+  "url": "https://www.uuidtools.com/docs",
+  "category": "APIs",
+  "description": "Generate UUIDs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

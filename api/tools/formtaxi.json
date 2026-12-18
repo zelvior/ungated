@@ -1,0 +1,11 @@
+{
+  "id": "formtaxi",
+  "title": "Form.taxi",
+  "url": "https://form.taxi/",
+  "category": "Productivity",
+  "description": "Endpoint for HTML forms submissions. With notifications, spam blockers, and GDPR-compliant data processing. Free plan…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

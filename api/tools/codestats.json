@@ -1,0 +1,12 @@
+{
+  "id": "codestats",
+  "title": "Code::Stats",
+  "url": "https://codestats.net/api-docs",
+  "category": "APIs",
+  "description": "Automatic time tracking for programmers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

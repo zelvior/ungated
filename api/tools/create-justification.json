@@ -1,0 +1,12 @@
+{
+  "id": "create-justification",
+  "title": "create-justification",
+  "url": "https://skills.rest/skill/create-justification",
+  "category": "Agentic Skills",
+  "description": "Create justification files with unique IDs and frontmatter under .agents/justifications/.",
+  "tags": [
+    "agentic-skills",
+    "content---communication"
+  ],
+  "price": "Free"
+}

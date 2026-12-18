@@ -1,0 +1,12 @@
+{
+  "id": "korearealestate",
+  "title": "Korea Real Estate",
+  "url": "https://api.koreapropertydata.com/docs",
+  "category": "APIs",
+  "description": "South Korean property sale and lease records from the government (MOLIT), in English",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

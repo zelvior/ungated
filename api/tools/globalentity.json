@@ -1,0 +1,12 @@
+{
+  "id": "globalentity",
+  "title": "GlobalEntity",
+  "url": "https://www.globalentityapi.com/docs",
+  "category": "APIs",
+  "description": "Official company data from 56 European business registers as normalized JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

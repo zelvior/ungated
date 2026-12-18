@@ -1,0 +1,11 @@
+{
+  "id": "sweego",
+  "title": "Sweego",
+  "url": "https://www.sweego.io/",
+  "category": "Productivity",
+  "description": "European transactional emails API for developers. 100 emails/day free.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "golfcourse",
+  "title": "GolfCourse",
+  "url": "https://api.golfcourseapi.com/docs/api/",
+  "category": "APIs",
+  "description": "Data for 30,000+ golf courses: location, tee boxes, par, yardages, course rating and slope rating",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

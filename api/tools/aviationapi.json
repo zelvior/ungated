@@ -1,0 +1,12 @@
+{
+  "id": "aviationapi",
+  "title": "AviationAPI",
+  "url": "https://docs.aviationapi.com",
+  "category": "APIs",
+  "description": "FAA Aeronautical Charts and Publications, Airport Information, and Airport Weather",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "todoist",
+  "title": "Todoist",
+  "url": "https://developer.todoist.com",
+  "category": "APIs",
+  "description": "Todo Lists",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

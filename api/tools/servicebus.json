@@ -1,0 +1,11 @@
+{
+  "id": "servicebus",
+  "title": "Service Bus",
+  "url": "https://azure.microsoft.com/products/service-bus/",
+  "category": "Cloud & Hosting",
+  "description": "750 hours and 13 million operations Standard tier base unit (12mo)",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

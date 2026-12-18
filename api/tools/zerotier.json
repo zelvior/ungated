@@ -1,0 +1,11 @@
+{
+  "id": "zerotier",
+  "title": "ZeroTier",
+  "url": "https://www.zerotier.com",
+  "category": "Developer Tools",
+  "description": "FOSS managed virtual Ethernet as a service. Unlimited end-to-end encrypted networks of 25 clients on the free plan. C…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

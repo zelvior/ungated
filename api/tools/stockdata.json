@@ -1,0 +1,12 @@
+{
+  "id": "stockdata",
+  "title": "StockData",
+  "url": "https://www.StockData.org",
+  "category": "APIs",
+  "description": "Real-Time, Intraday & Historical Market Data, News and Sentiment API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

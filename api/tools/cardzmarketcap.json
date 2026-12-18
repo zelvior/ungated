@@ -1,0 +1,12 @@
+{
+  "id": "cardzmarketcap",
+  "title": "CardZ Marketcap",
+  "url": "https://cardzmarketcap.com/data",
+  "category": "APIs",
+  "description": "Daily PSA 10 market cap, prices and population for Pokémon and One Piece cards",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

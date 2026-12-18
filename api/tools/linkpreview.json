@@ -1,0 +1,12 @@
+{
+  "id": "linkpreview",
+  "title": "LinkPreview",
+  "url": "https://www.linkpreview.net",
+  "category": "APIs",
+  "description": "Get JSON formatted summary with title, description and preview image for any requested URL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

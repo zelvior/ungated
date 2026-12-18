@@ -1,0 +1,12 @@
+{
+  "id": "kiprioemailvalidate",
+  "title": "Kiprio Email Validate",
+  "url": "https://kiprio.com/v1/email-validate",
+  "category": "APIs",
+  "description": "Free email validation: MX check, disposable detection, syntax",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

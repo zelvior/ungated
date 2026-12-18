@@ -1,0 +1,12 @@
+{
+  "id": "metrolisboa",
+  "title": "Metro Lisboa",
+  "url": "http://app.metrolisboa.pt/status/getLinhas.php",
+  "category": "APIs",
+  "description": "Delays in subway lines",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

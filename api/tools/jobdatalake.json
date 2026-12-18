@@ -1,0 +1,12 @@
+{
+  "id": "jobdatalake",
+  "title": "JobDataLake",
+  "url": "https://www.jobdatalake.com/docs",
+  "category": "APIs",
+  "description": "1M+ enriched job listings from 20,000+ companies with salary, skills, seniority",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

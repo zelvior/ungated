@@ -1,0 +1,11 @@
+{
+  "id": "phpsandbox",
+  "title": "PHPSandbox",
+  "url": "https://phpsandbox.io/",
+  "category": "Freebies",
+  "description": "Online development environment for PHP",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

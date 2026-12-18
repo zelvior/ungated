@@ -1,0 +1,12 @@
+{
+  "id": "onyxbazaar",
+  "title": "Onyx Bazaar",
+  "url": "https://onyx-actions.onrender.com/bazaar",
+  "category": "APIs",
+  "description": "Free public leaderboard of x402 paid HTTP services indexed from Coinbase CDP discovery API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

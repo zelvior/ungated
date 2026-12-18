@@ -1,0 +1,12 @@
+{
+  "id": "kitsu",
+  "title": "Kitsu",
+  "url": "https://kitsu.docs.apiary.io/",
+  "category": "APIs",
+  "description": "Anime discovery platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

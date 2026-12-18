@@ -1,0 +1,11 @@
+{
+  "id": "borgbasecom",
+  "title": "borgbase.com",
+  "url": "https://www.borgbase.com/",
+  "category": "Freebies",
+  "description": "Simple and secure offsite backup hosting for Borg Backup. 10 GB free backup space and two repositories.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "detectlanguage",
+  "title": "Detect Language",
+  "url": "https://detectlanguage.com/",
+  "category": "APIs",
+  "description": "Detects text language",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

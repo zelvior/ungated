@@ -1,0 +1,12 @@
+{
+  "id": "brewpage",
+  "title": "BrewPage",
+  "url": "https://brewpage.app",
+  "category": "APIs",
+  "description": "Free hosting for HTML, JSON, key-value, files, multi-file sites with short URLs and TTL retention",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

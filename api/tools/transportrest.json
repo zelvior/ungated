@@ -1,0 +1,12 @@
+{
+  "id": "transportrest",
+  "title": "transport.rest",
+  "url": "https://transport.rest",
+  "category": "APIs",
+  "description": "Community maintained, developer-friendly public transport API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

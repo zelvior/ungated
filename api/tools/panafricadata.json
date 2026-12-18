@@ -1,0 +1,12 @@
+{
+  "id": "panafricadata",
+  "title": "Pan Africa Data",
+  "url": "https://panafricadata.com",
+  "category": "APIs",
+  "description": "Macroeconomic and subnational income distribution data for all 54 African countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

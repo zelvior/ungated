@@ -1,0 +1,12 @@
+{
+  "id": "hearthstone",
+  "title": "Hearthstone",
+  "url": "http://hearthstoneapi.com/",
+  "category": "APIs",
+  "description": "Hearthstone Cards Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

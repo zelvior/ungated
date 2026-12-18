@@ -1,0 +1,12 @@
+{
+  "id": "write-post",
+  "title": "write-post",
+  "url": "https://skills.rest/skill/write-post-arindam200",
+  "category": "Agentic Skills",
+  "description": "Convert guideline.md and research.md into LinkedIn post drafts via the LinkedIn Writer MCP server.",
+  "tags": [
+    "agentic-skills",
+    "content---communication"
+  ],
+  "price": "Free"
+}

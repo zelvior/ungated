@@ -1,0 +1,12 @@
+{
+  "id": "kegg",
+  "title": "KEGG",
+  "url": "https://www.kegg.jp/kegg/rest/keggapi.html",
+  "category": "APIs",
+  "description": "Genes, pathways, compounds and reactions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

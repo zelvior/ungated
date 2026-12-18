@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentbelgium",
+  "title": "Open Government, Belgium",
+  "url": "https://data.gov.be/",
+  "category": "APIs",
+  "description": "Belgium Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

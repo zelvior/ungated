@@ -1,0 +1,12 @@
+{
+  "id": "wecantrack",
+  "title": "WeCanTrack",
+  "url": "https://docs.wecantrack.com",
+  "category": "APIs",
+  "description": "Automatically place subids in affiliate links to attribute affiliate conversions to click data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

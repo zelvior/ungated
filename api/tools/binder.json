@@ -1,0 +1,11 @@
+{
+  "id": "binder",
+  "title": "Binder",
+  "url": "https://mybinder.org/",
+  "category": "Freebies",
+  "description": "Turn a Git repo into a collection of interactive notebooks. It is a free public service.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

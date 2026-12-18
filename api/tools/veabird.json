@@ -1,0 +1,12 @@
+{
+  "id": "veabird",
+  "title": "Veabird",
+  "url": "https://veabird.com/api/v1",
+  "category": "APIs",
+  "description": "Beach (sargassum, waves, hurricanes) and ski snow forecasts for 1,900+ resorts, no key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gankdat",
+  "title": "gankdat",
+  "url": "https://gankdat.com/docs",
+  "category": "APIs",
+  "description": "UK & EU tenders, UK planning, UK sanctions, US exclusions, UK insolvency and incorporations as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

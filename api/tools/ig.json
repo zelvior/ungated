@@ -1,0 +1,12 @@
+{
+  "id": "ig",
+  "title": "IG",
+  "url": "https://labs.ig.com/gettingstarted",
+  "category": "APIs",
+  "description": "Spreadbetting and CFD Market Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

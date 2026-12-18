@@ -1,0 +1,12 @@
+{
+  "id": "devsecops-pipeline",
+  "title": "DevSecOps Pipeline",
+  "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=devsecops-pipeline-skills",
+  "category": "Agentic Skills",
+  "description": "5 skills for integrating security into CI/CD pipelines.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

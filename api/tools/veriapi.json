@@ -1,0 +1,12 @@
+{
+  "id": "veriapi",
+  "title": "VeriApi",
+  "url": "https://veriapi.pro/dokumantasyon",
+  "category": "APIs",
+  "description": "Turkish exchange rates, gold prices, prayer times, earthquakes and holidays",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

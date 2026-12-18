@@ -1,0 +1,11 @@
+{
+  "id": "insomnia",
+  "title": "Insomnia",
+  "url": "https://insomnia.rest",
+  "category": "Developer Tools",
+  "description": "Open-source API client for designing and testing APIs, it supports REST and GraphQL",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Free"
+}

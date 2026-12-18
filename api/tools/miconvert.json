@@ -1,0 +1,12 @@
+{
+  "id": "miconvert",
+  "title": "MiConvert",
+  "url": "https://miconvert.com/en/api-docs#marketplace",
+  "category": "APIs",
+  "description": "File conversion for 140+ formats incl. 3D/CAD (STEP, IGES, STL), OFD to PDF and WEM; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

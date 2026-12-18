@@ -1,0 +1,11 @@
+{
+  "id": "jitpackio",
+  "title": "jitpack.io",
+  "url": "https://jitpack.io/",
+  "category": "Cloud & Hosting",
+  "description": "Maven repository for JVM and Android projects on GitHub, free for public projects.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

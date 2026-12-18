@@ -1,0 +1,12 @@
+{
+  "id": "vocaflareclips",
+  "title": "VocaFlare Clips",
+  "url": "https://clips.vocaflare.com/",
+  "category": "APIs",
+  "description": "YouTube clips where a word is spoken, with the exact second and transcript line",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "finlight",
+  "title": "finlight",
+  "url": "https://finlight.me",
+  "category": "AI Tools",
+  "description": "Real-time financial news API with entity resolution (tickers, ISIN) and sentiment tagging, available over REST, WebSo…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

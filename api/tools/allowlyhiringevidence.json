@@ -1,0 +1,12 @@
+{
+  "id": "allowlyhiringevidence",
+  "title": "Allowly Hiring Evidence",
+  "url": "https://allowly.ai/docs/solutions/hiring/api/",
+  "category": "APIs",
+  "description": "Deterministic hiring policy decisions and signed evidence records",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

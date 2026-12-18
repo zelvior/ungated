@@ -1,0 +1,12 @@
+{
+  "id": "uber",
+  "title": "Uber",
+  "url": "https://developer.uber.com/products",
+  "category": "APIs",
+  "description": "Uber ride requests and price estimation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

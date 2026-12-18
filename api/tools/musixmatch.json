@@ -1,0 +1,12 @@
+{
+  "id": "musixmatch",
+  "title": "Musixmatch",
+  "url": "https://developer.musixmatch.com/",
+  "category": "APIs",
+  "description": "Music",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

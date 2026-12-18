@@ -1,0 +1,12 @@
+{
+  "id": "waifuim",
+  "title": "Waifu.im",
+  "url": "https://waifu.im/docs",
+  "category": "APIs",
+  "description": "Get waifu pictures from an archive of over 4000 images and multiple tags",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "airportsapi",
+  "title": "airportsapi",
+  "url": "https://airport-web.appspot.com/api/docs/",
+  "category": "APIs",
+  "description": "Get name and website-URL for airports by ICAO code",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

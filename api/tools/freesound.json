@@ -1,0 +1,12 @@
+{
+  "id": "freesound",
+  "title": "Freesound",
+  "url": "https://freesound.org/docs/api/",
+  "category": "APIs",
+  "description": "Music Samples",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

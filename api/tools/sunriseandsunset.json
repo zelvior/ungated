@@ -1,0 +1,11 @@
+{
+  "id": "sunriseandsunset",
+  "title": "Sunrise and Sunset",
+  "url": "https://sunrisesunset.io/api/",
+  "category": "Freebies",
+  "description": "Get sunrise and sunset times for a given longitude and latitude.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

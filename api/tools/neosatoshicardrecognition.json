@@ -1,0 +1,12 @@
+{
+  "id": "neosatoshicardrecognition",
+  "title": "NeoSatoshi Card Recognition",
+  "url": "https://neosatoshi.com/developers/detection-api",
+  "category": "APIs",
+  "description": "Recognize Pokémon, One Piece, Lorcana, Yu-Gi-Oh! and Magic cards from photos",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

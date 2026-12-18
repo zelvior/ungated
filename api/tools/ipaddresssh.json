@@ -1,0 +1,11 @@
+{
+  "id": "ipaddresssh",
+  "title": "ipaddress.sh",
+  "url": "https://ipaddress.sh",
+  "category": "AI Tools",
+  "description": "Simple service to get a public IP address in different formats.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

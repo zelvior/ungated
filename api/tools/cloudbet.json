@@ -1,0 +1,12 @@
+{
+  "id": "cloudbet",
+  "title": "Cloudbet",
+  "url": "https://www.cloudbet.com/api/",
+  "category": "APIs",
+  "description": "Official Cloudbet API provides real-time sports odds and betting API to place bets programmatically",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

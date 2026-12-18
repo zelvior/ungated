@@ -1,0 +1,12 @@
+{
+  "id": "directus",
+  "title": "Directus",
+  "url": "https://github.com/directus/directus",
+  "category": "GitHub Repos",
+  "description": "The modern data platform that turns any SQL database into an API and Admin UI.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

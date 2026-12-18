@@ -1,0 +1,12 @@
+{
+  "id": "sochain",
+  "title": "SoChain",
+  "url": "https://sochain.com/docs",
+  "category": "APIs",
+  "description": "Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

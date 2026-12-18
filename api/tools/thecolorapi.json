@@ -1,0 +1,12 @@
+{
+  "id": "thecolorapi",
+  "title": "The Color API",
+  "url": "https://www.thecolorapi.com",
+  "category": "APIs",
+  "description": "Convert and generate color schemes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

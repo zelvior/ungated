@@ -1,0 +1,11 @@
+{
+  "id": "ravenstash",
+  "title": "Ravenstash",
+  "url": "https://ravenstash.com",
+  "category": "Cloud & Hosting",
+  "description": "Private registry for PyPI, npm, Maven, Docker images, and Helm charts, with a protected mirror that blocks known malw…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

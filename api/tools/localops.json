@@ -1,0 +1,11 @@
+{
+  "id": "localops",
+  "title": "LocalOps",
+  "url": "https://localops.co/",
+  "category": "Developer Tools",
+  "description": "Deploy your app on AWS/GCP/Azure in under 30 minutes. Setup standardised app environments on any cloud, which come wi…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

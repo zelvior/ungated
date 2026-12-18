@@ -1,0 +1,12 @@
+{
+  "id": "whitebit",
+  "title": "WhiteBIT",
+  "url": "https://docs.whitebit.com",
+  "category": "APIs",
+  "description": "European cryptocurrency exchange",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

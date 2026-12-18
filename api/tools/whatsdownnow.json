@@ -1,0 +1,12 @@
+{
+  "id": "whatsdownnow",
+  "title": "WhatsDownNow",
+  "url": "https://whatsdownnow.com/developers",
+  "category": "APIs",
+  "description": "Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

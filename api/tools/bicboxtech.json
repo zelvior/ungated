@@ -1,0 +1,12 @@
+{
+  "id": "bicboxtech",
+  "title": "BIC-Boxtech",
+  "url": "https://docs.bic-boxtech.org/",
+  "category": "APIs",
+  "description": "Container technical detail for the global container fleet",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

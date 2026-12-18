@@ -1,0 +1,12 @@
+{
+  "id": "icanhazdadjoke",
+  "title": "icanhazdadjoke",
+  "url": "https://icanhazdadjoke.com/api",
+  "category": "APIs",
+  "description": "The largest selection of dad jokes on the internet",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

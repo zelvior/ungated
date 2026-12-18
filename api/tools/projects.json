@@ -1,0 +1,11 @@
+{
+  "id": "projects",
+  "title": "Projects",
+  "url": "https://zoho.com/projects",
+  "category": "Cloud & Hosting",
+  "description": "Free for 3 users, 2 projects & 10 MB attachment limit. The same plan applies to Bugtracker.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

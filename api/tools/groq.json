@@ -1,0 +1,12 @@
+{
+  "id": "groq",
+  "title": "Groq",
+  "url": "https://console.groq.com/docs/quickstart",
+  "category": "APIs",
+  "description": "Fast AI inference API with free tier, supports Llama, Mixtral, Gemma models",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

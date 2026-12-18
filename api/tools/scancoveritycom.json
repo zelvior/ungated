@@ -1,0 +1,11 @@
+{
+  "id": "scancoveritycom",
+  "title": "scan.coverity.com",
+  "url": "https://scan.coverity.com/",
+  "category": "Developer Tools",
+  "description": "Static code analysis for Java, C/C++, C# and JavaScript, free for Open Source",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

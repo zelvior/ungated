@@ -1,0 +1,12 @@
+{
+  "id": "gitui",
+  "title": "gitui",
+  "url": "https://github.com/extrawurst/gitui",
+  "category": "GitHub Repos",
+  "description": "TUI for git",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

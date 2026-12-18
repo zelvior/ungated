@@ -1,0 +1,12 @@
+{
+  "id": "azure-monitor",
+  "title": "Azure Monitor",
+  "url": "https://agenticskills.io/skills/azure-monitor",
+  "category": "Agentic Skills",
+  "description": "Observe Azure workloads with Azure Monitor: Log Analytics, KQL queries, Application Insights.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

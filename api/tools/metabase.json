@@ -1,0 +1,12 @@
+{
+  "id": "metabase",
+  "title": "Metabase",
+  "url": "https://www.metabase.com/",
+  "category": "APIs",
+  "description": "An open source Business Intelligence server to share data and analytics inside your company",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

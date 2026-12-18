@@ -1,0 +1,12 @@
+{
+  "id": "blockfrostcardano",
+  "title": "blockfrost Cardano",
+  "url": "https://blockfrost.io/",
+  "category": "APIs",
+  "description": "Interaction with the Cardano mainnet and several testnets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

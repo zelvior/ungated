@@ -1,0 +1,11 @@
+{
+  "id": "rawgithackcom",
+  "title": "raw.githack.com",
+  "url": "https://raw.githack.com/",
+  "category": "Cloud & Hosting",
+  "description": "A modern replacement of rawgit.com which simply hosts file using Cloudflare",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

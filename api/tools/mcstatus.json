@@ -1,0 +1,12 @@
+{
+  "id": "mcstatus",
+  "title": "MC-Status",
+  "url": "https://www.mc-status.com/en/api-docs",
+  "category": "APIs",
+  "description": "Live Minecraft Java & Bedrock server status, players, MOTD, latency and 30-day uptime",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

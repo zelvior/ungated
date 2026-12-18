@@ -1,0 +1,12 @@
+{
+  "id": "toolsfoxutils",
+  "title": "ToolsFox Utils",
+  "url": "https://cf-workers-demo.pianfox345.workers.dev",
+  "category": "APIs",
+  "description": "Free developer utility API: UUID, timestamps, SHA-256, Base64, URL encode/decode, random strings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

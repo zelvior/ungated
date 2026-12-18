@@ -1,0 +1,11 @@
+{
+  "id": "usercheck",
+  "title": "UserCheck",
+  "url": "https://www.usercheck.com",
+  "category": "Productivity",
+  "description": "Prevent users to sign up with temporary email addresses, 120 requests/hour (~86,400 per month)",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dungeonsanddragons",
+  "title": "Dungeons and Dragons",
+  "url": "https://www.dnd5eapi.co/docs/",
+  "category": "APIs",
+  "description": "Reference for 5th edition spells, classes, monsters, and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "solarsystemopendata",
+  "title": "Solar System OpenData",
+  "url": "https://api.le-systeme-solaire.net",
+  "category": "APIs",
+  "description": "Data and facts on solar system bodies and planets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

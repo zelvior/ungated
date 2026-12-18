@@ -1,0 +1,12 @@
+{
+  "id": "swapigraphql",
+  "title": "SWAPI GraphQL",
+  "url": "https://graphql.org/swapi-graphql",
+  "category": "APIs",
+  "description": "Star Wars GraphQL API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

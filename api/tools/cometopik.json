@@ -1,0 +1,11 @@
+{
+  "id": "cometopik",
+  "title": "Comet Opik",
+  "url": "https://www.comet.com/site/products/opik/",
+  "category": "AI Tools",
+  "description": "Evaluate, test, and ship LLM applications across your dev and production lifecycles. #opensource",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cosmic",
+  "title": "Cosmic",
+  "url": "https://www.cosmicjs.com/",
+  "category": "Productivity",
+  "description": "Headless CMS and API toolkit. Free personal plans for developers.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

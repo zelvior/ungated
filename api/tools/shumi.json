@@ -1,0 +1,12 @@
+{
+  "id": "shumi",
+  "title": "Shumi",
+  "url": "https://docs.shumi.ai/api-reference/introduction",
+  "category": "APIs",
+  "description": "Crypto market data: prices, trends, funding rates, sentiment, narratives and market regime",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

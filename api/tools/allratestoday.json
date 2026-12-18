@@ -1,0 +1,11 @@
+{
+  "id": "allratestoday",
+  "title": "AllRatesToday",
+  "url": "https://allratestoday.com",
+  "category": "Freebies",
+  "description": "Real-time mid-market exchange rates for 150+ currencies with official JavaScript, Python, and PHP SDKs. Free tier inc…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

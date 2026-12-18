@@ -1,0 +1,12 @@
+{
+  "id": "opengeocoding",
+  "title": "OpenGeocoding",
+  "url": "https://opengeocoding.com/docs",
+  "category": "APIs",
+  "description": "Forward and reverse geocoding and address autocomplete on open data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

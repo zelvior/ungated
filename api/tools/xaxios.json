@@ -1,0 +1,12 @@
+{
+  "id": "xaxios",
+  "title": "xAxios",
+  "url": "https://xaxios.com/docs/stream",
+  "category": "APIs",
+  "description": "Live Solana and Robinhood Chain token prices, trades and launches over a public WebSocket",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

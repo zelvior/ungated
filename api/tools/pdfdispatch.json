@@ -1,0 +1,12 @@
+{
+  "id": "pdfdispatch",
+  "title": "PDFDispatch",
+  "url": "https://docs.pdfdispatch.com/",
+  "category": "APIs",
+  "description": "HTML, URLs, Markdown and Office files to PDF, plus merge, split and PDF/A. EU-hosted, free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

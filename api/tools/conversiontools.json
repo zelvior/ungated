@@ -1,0 +1,11 @@
+{
+  "id": "conversiontools",
+  "title": "Conversion Tools",
+  "url": "https://conversiontools.io/",
+  "category": "AI Tools",
+  "description": "Online File Converter for documents, images, video, audio, and eBooks. REST API is available. Libraries for Node.js, …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

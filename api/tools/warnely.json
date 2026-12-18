@@ -1,0 +1,12 @@
+{
+  "id": "warnely",
+  "title": "Warnely",
+  "url": "https://warnely.com/developers",
+  "category": "APIs",
+  "description": "Composite travel-safety scores for 180 countries (FCDO + US State + GPI + WGI + live incident wire), OpenAPI 3.1 spec, CC BY 4.0",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

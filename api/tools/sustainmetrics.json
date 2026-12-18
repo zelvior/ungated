@@ -1,0 +1,12 @@
+{
+  "id": "sustainmetrics",
+  "title": "SustainMetrics",
+  "url": "https://www.sustainmetrics.net/api",
+  "category": "APIs",
+  "description": "18,000+ GHG emission factors from DEFRA, EPA, ADEME, Ember",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "patentsview",
+  "title": "PatentsView ",
+  "url": "https://patentsview.org/apis/purpose",
+  "category": "APIs",
+  "description": "API is intended to explore and visualize trends/patterns across the US innovation landscape",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "loadbalancer",
+  "title": "Load Balancer",
+  "url": "https://azure.microsoft.com/services/load-balancer/",
+  "category": "Cloud & Hosting",
+  "description": "750 hours, 15GB data processing and 5 rules (12mo)",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

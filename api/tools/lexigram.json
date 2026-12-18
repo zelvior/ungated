@@ -1,0 +1,12 @@
+{
+  "id": "lexigram",
+  "title": "Lexigram",
+  "url": "https://docs.lexigram.io/",
+  "category": "APIs",
+  "description": "NLP that extracts mentions of clinical concepts from text, gives access to clinical ontology",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

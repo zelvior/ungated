@@ -1,0 +1,12 @@
+{
+  "id": "helium",
+  "title": "Helium",
+  "url": "https://docs.helium.com/api/blockchain/introduction/",
+  "category": "APIs",
+  "description": "Helium is a global, distributed network of Hotspots that create public, long-range wireless coverage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

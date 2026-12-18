@@ -1,0 +1,12 @@
+{
+  "id": "mailgw",
+  "title": "mail.gw",
+  "url": "https://docs.mail.gw",
+  "category": "APIs",
+  "description": "10 Minute Mail",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

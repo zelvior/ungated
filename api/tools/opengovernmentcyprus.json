@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentcyprus",
+  "title": "Open Government, Cyprus",
+  "url": "https://data.gov.cy/?language=en",
+  "category": "APIs",
+  "description": "Cyprus Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

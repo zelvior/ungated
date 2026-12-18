@@ -1,0 +1,12 @@
+{
+  "id": "kucoin",
+  "title": "KuCoin",
+  "url": "https://docs.kucoin.com/",
+  "category": "APIs",
+  "description": "Cryptocurrency Trading Platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

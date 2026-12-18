@@ -1,0 +1,12 @@
+{
+  "id": "modio",
+  "title": "mod.io",
+  "url": "https://docs.mod.io",
+  "category": "APIs",
+  "description": "Cross Platform Mod API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

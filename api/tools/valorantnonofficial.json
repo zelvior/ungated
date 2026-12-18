@@ -1,0 +1,12 @@
+{
+  "id": "valorantnonofficial",
+  "title": "Valorant (non-official)",
+  "url": "https://valorant-api.com",
+  "category": "APIs",
+  "description": "An extensive API containing data of most Valorant in-game items, assets and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

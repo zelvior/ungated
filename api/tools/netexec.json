@@ -1,0 +1,12 @@
+{
+  "id": "netexec",
+  "title": "NetExec",
+  "url": "https://github.com/Pennyw0rth/NetExec",
+  "category": "GitHub Repos",
+  "description": "The successor to CrackMapExec; a multi-tool for automated network assessment and credential harvesting.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

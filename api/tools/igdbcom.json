@@ -1,0 +1,12 @@
+{
+  "id": "igdbcom",
+  "title": "IGDB.com",
+  "url": "https://api-docs.igdb.com",
+  "category": "APIs",
+  "description": "Video Game Database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

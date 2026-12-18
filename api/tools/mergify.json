@@ -1,0 +1,11 @@
+{
+  "id": "mergify",
+  "title": "Mergify",
+  "url": "https://mergify.com",
+  "category": "Developer Tools",
+  "description": "workflow automation and merge queue for GitHub - Free for public GitHub repositories",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

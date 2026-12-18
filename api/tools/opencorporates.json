@@ -1,0 +1,12 @@
+{
+  "id": "opencorporates",
+  "title": "OpenCorporates",
+  "url": "http://api.opencorporates.com/documentation/API-Reference",
+  "category": "APIs",
+  "description": "Data on corporate entities and directors in many countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

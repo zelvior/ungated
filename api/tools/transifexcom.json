@@ -1,0 +1,11 @@
+{
+  "id": "transifexcom",
+  "title": "transifex.com",
+  "url": "https://www.transifex.com/",
+  "category": "Productivity",
+  "description": "Free for Open Source",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

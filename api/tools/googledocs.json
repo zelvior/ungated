@@ -1,0 +1,12 @@
+{
+  "id": "googledocs",
+  "title": "Google Docs",
+  "url": "https://developers.google.com/docs/api/reference/rest",
+  "category": "APIs",
+  "description": "API to read, write, and format Google Docs documents",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

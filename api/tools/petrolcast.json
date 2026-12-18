@@ -1,0 +1,12 @@
+{
+  "id": "petrolcast",
+  "title": "PetrolCast",
+  "url": "https://petrolcast.com/developers",
+  "category": "APIs",
+  "description": "Official fuel prices by country, with history, forecasts and their accuracy record",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

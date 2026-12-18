@@ -1,0 +1,12 @@
+{
+  "id": "gitfetch",
+  "title": "gitfetch",
+  "url": "https://github.com/FabricSoul/gitfetch",
+  "category": "GitHub Repos",
+  "description": "neofetch but for git contributions",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "last-30-days",
+  "title": "Last 30 Days",
+  "url": "https://agenticskills.io/skills/last30days",
+  "category": "Agentic Skills",
+  "description": "Researches a topic across Reddit, X, YouTube, HN and the web, then synthesizes a grounded summary with its sources.",
+  "tags": [
+    "agentic-skills",
+    "research"
+  ],
+  "price": "Free"
+}

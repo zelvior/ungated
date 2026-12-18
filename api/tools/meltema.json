@@ -1,0 +1,12 @@
+{
+  "id": "meltema",
+  "title": "Meltema",
+  "url": "https://meltema.com/docs",
+  "category": "APIs",
+  "description": "Multi-model weather: GFS, ECMWF AIFS/IFS and a 31-member GEFS ensemble, keyless point forecasts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

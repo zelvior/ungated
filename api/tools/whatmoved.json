@@ -1,0 +1,12 @@
+{
+  "id": "whatmoved",
+  "title": "WhatMoved",
+  "url": "https://api.whatmoved.co.uk/docs",
+  "category": "APIs",
+  "description": "Daily changes to UK food businesses and hygiene ratings: openings, takeovers, closures",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

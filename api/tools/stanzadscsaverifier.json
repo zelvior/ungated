@@ -1,0 +1,12 @@
+{
+  "id": "stanzadscsaverifier",
+  "title": "Stanza DSCSA Verifier",
+  "url": "https://stanzaapi.com/tools/pharma-dscsa",
+  "category": "APIs",
+  "description": "Verify FDA DSCSA and EU FMD pharmaceutical serialization barcodes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

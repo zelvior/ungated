@@ -1,0 +1,12 @@
+{
+  "id": "langgraph",
+  "title": "LangGraph",
+  "url": "https://github.com/langchain-ai/langgraph",
+  "category": "GitHub Repos",
+  "description": "Build resilient, multi-step AI applications with state management and human-in-the-loop.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

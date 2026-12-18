@@ -1,0 +1,12 @@
+{
+  "id": "xkcd",
+  "title": "xkcd",
+  "url": "https://xkcd.com/json.html",
+  "category": "APIs",
+  "description": "Retrieve xkcd comics as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

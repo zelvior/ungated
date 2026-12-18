@@ -1,0 +1,12 @@
+{
+  "id": "nasapower",
+  "title": "NASA POWER",
+  "url": "https://power.larc.nasa.gov/docs/",
+  "category": "APIs",
+  "description": "Global solar and weather data for energy and agriculture",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

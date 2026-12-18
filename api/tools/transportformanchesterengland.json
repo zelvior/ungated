@@ -1,0 +1,12 @@
+{
+  "id": "transportformanchesterengland",
+  "title": "Transport for Manchester, England",
+  "url": "https://developer.tfgm.com/",
+  "category": "APIs",
+  "description": "TfGM transport network data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rubygems",
+  "title": "RubyGems",
+  "url": "https://guides.rubygems.org/rubygems-org-api/",
+  "category": "APIs",
+  "description": "Ruby gem metadata, versions, dependencies and search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

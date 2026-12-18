@@ -1,0 +1,12 @@
+{
+  "id": "coincap",
+  "title": "CoinCap",
+  "url": "https://docs.coincap.io/",
+  "category": "APIs",
+  "description": "Real time Cryptocurrency prices through a RESTful API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "vaadin",
+  "title": "Vaadin",
+  "url": "https://vaadin.com",
+  "category": "Developer Tools",
+  "description": "Build scalable UIs in Java or TypeScript, and use the integrated tooling, components, and design system to iterate fa…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

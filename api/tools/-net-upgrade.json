@@ -1,0 +1,12 @@
+{
+  "id": "-net-upgrade",
+  "title": ".NET Upgrade",
+  "url": "https://agenticskills.io/skills/dotnet-upgrade",
+  "category": "Agentic Skills",
+  "description": "Migrate and upgrade .NET projects across framework versions, language features, and compatibility targets.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

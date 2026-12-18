@@ -1,0 +1,11 @@
+{
+  "id": "kaimail",
+  "title": "KaiMail",
+  "url": "https://kaimail.net",
+  "category": "Productivity",
+  "description": "Email forwarding for custom domains with ARC/DKIM signing. Free plan includes 1 domain, 1 mailbox, 300 emails/month, …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

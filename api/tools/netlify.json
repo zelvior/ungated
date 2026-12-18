@@ -1,0 +1,11 @@
+{
+  "id": "netlify",
+  "title": "Netlify",
+  "url": "https://www.netlify.com/",
+  "category": "Cloud & Hosting",
+  "description": "Host static sites and serverless functions with free SSL, CI/CD, and generous bandwidth.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

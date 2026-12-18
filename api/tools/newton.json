@@ -1,0 +1,12 @@
+{
+  "id": "newton",
+  "title": "Newton",
+  "url": "https://newton.vercel.app",
+  "category": "APIs",
+  "description": "Symbolic and Arithmetic Math Calculator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

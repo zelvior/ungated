@@ -1,0 +1,12 @@
+{
+  "id": "railwaytransportforfrance",
+  "title": "Railway Transport for France",
+  "url": "https://www.digital.sncf.com/startup/api",
+  "category": "APIs",
+  "description": "SNCF public API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

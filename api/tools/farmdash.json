@@ -1,0 +1,12 @@
+{
+  "id": "farmdash",
+  "title": "FarmDash",
+  "url": "https://www.farmdash.one/agents",
+  "category": "APIs",
+  "description": "DeFi intelligence, protocol risk, yield simulation plus 84 MCP agent tools, free Scout tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

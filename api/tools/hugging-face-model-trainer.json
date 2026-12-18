@@ -1,0 +1,12 @@
+{
+  "id": "hugging-face-model-trainer",
+  "title": "hugging-face-model-trainer",
+  "url": "https://skills.rest/skill/hugging-face-model-trainer-huggingface",
+  "category": "Agentic Skills",
+  "description": "Train and fine-tune language models on Hugging Face Jobs using TRL methods.",
+  "tags": [
+    "agentic-skills",
+    "data---analytics"
+  ],
+  "price": "Free"
+}

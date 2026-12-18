@@ -1,0 +1,11 @@
+{
+  "id": "filebasecom",
+  "title": "filebase.com",
+  "url": "https://filebase.com/",
+  "category": "Cloud & Hosting",
+  "description": "S3 Compatible Object Storage Powered by Blockchain. 5 GB free storage for an unlimited duration.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

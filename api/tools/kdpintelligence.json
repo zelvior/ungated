@@ -1,0 +1,12 @@
+{
+  "id": "kdpintelligence",
+  "title": "KDP Intelligence",
+  "url": "https://kdp-intelligence-api.vercel.app/docs",
+  "category": "APIs",
+  "description": "KDP niche demand scores, competition analysis and revenue estimates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

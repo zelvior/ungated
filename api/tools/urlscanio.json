@@ -1,0 +1,12 @@
+{
+  "id": "urlscanio",
+  "title": "URLScan.io",
+  "url": "https://urlscan.io/about-api/",
+  "category": "APIs",
+  "description": "Scan and Analyse URLs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "vimeo",
+  "title": "Vimeo",
+  "url": "https://developer.vimeo.com/",
+  "category": "APIs",
+  "description": "Vimeo Developer API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

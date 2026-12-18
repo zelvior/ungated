@@ -1,0 +1,12 @@
+{
+  "id": "localstack",
+  "title": "LocalStack",
+  "url": "https://github.com/localstack/localstack",
+  "category": "GitHub Repos",
+  "description": "A fully functional local AWS cloud stack.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

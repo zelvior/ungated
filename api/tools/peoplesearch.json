@@ -1,0 +1,12 @@
+{
+  "id": "peoplesearch",
+  "title": "PeopleSearch",
+  "url": "https://peoplesearch.im/developers",
+  "category": "APIs",
+  "description": "People and company search in plain English, with verified work emails and email verification",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

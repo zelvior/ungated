@@ -1,0 +1,12 @@
+{
+  "id": "medlineplusgenetics",
+  "title": "MedlinePlus Genetics",
+  "url": "https://medlineplus.gov/about/developers/geneticsdatafilesapi/",
+  "category": "APIs",
+  "description": "Genetic conditions, genes, chromosomes and mtDNA data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

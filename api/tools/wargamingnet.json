@@ -1,0 +1,12 @@
+{
+  "id": "wargamingnet",
+  "title": "Wargaming.net",
+  "url": "https://developers.wargaming.net/",
+  "category": "APIs",
+  "description": "Wargaming.net info and stats",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dnsexit",
+  "title": "DNSExit",
+  "url": "https://dnsexit.com/",
+  "category": "Productivity",
+  "description": "Up to 2 Email addresses under your domain for free with 100MB of storage space. IMAP, POP3, SMTP, SPF/DKIM support.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

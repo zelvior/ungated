@@ -1,0 +1,12 @@
+{
+  "id": "temsor",
+  "title": "Temsor",
+  "url": "https://api.temsor.com/docs",
+  "category": "APIs",
+  "description": "Validates Turkish national ID, tax number, IBAN, phone, plate and parses addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

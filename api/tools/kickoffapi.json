@@ -1,0 +1,12 @@
+{
+  "id": "kickoffapi",
+  "title": "KickoffAPI",
+  "url": "https://kickoffapi.com",
+  "category": "APIs",
+  "description": "Football data API for live scores, fixtures, odds, and predictive xG models",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

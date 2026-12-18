@@ -1,0 +1,12 @@
+{
+  "id": "catchtheshow",
+  "title": "Catch The Show",
+  "url": "https://catchtheshow.herokuapp.com/api/documentation",
+  "category": "APIs",
+  "description": "REST API for next-episode.net",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

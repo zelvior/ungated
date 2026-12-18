@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentslovenia",
+  "title": "Open Government, Slovenia",
+  "url": "https://podatki.gov.si/",
+  "category": "APIs",
+  "description": "Slovenia Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

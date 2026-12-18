@@ -1,0 +1,12 @@
+{
+  "id": "trendsagi",
+  "title": "TrendsAGI",
+  "url": "https://trendsagi.com/api-docs",
+  "category": "APIs",
+  "description": "Trending topic volume, velocity and growth with AI insights; free plan of 100 calls/day",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

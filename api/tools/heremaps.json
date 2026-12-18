@@ -1,0 +1,12 @@
+{
+  "id": "heremaps",
+  "title": "HERE Maps",
+  "url": "https://developer.here.com",
+  "category": "APIs",
+  "description": "Create/customize digital maps based on HERE Maps data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nobelprize",
+  "title": "Nobel Prize",
+  "url": "https://www.nobelprize.org/about/developer-zone-2/",
+  "category": "APIs",
+  "description": "Open data about nobel prizes and events",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

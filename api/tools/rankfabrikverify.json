@@ -1,0 +1,12 @@
+{
+  "id": "rankfabrikverify",
+  "title": "RankFabrik Verify",
+  "url": "https://rankfabrik.com/produits/verification",
+  "category": "APIs",
+  "description": "Validate email addresses for deliverability, syntax and disposable detection",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

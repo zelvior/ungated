@@ -1,0 +1,12 @@
+{
+  "id": "meetupcom",
+  "title": "Meetup.com",
+  "url": "https://www.meetup.com/api/guide",
+  "category": "APIs",
+  "description": "Data about Meetups from Meetup.com",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

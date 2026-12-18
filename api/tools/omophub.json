@@ -1,0 +1,12 @@
+{
+  "id": "omophub",
+  "title": "OMOPHub",
+  "url": "https://docs.omophub.com",
+  "category": "APIs",
+  "description": "Search and map OHDSI OMOP medical vocabularies (SNOMED CT, ICD-10, LOINC, RxNorm)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

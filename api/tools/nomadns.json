@@ -1,0 +1,11 @@
+{
+  "id": "nomadns",
+  "title": "Nomadns",
+  "url": "https://nomadns.net",
+  "category": "Cloud & Hosting",
+  "description": "Free and open-source DDNS service. 3 subdomains per account, up to 10 device hostnames per subdomain, IPv4/IPv6, HTTP…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

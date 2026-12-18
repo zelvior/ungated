@@ -1,0 +1,12 @@
+{
+  "id": "hytaleone",
+  "title": "HytaleONE",
+  "url": "https://hytale.one/developers",
+  "category": "APIs",
+  "description": "Hytale server search, live player counts and uptime history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "weir",
+  "title": "Weir",
+  "url": "https://docs.weirapp.io",
+  "category": "APIs",
+  "description": "Public Reddit and X (Twitter) data: search, posts, comment threads, profiles and followers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

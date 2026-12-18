@@ -1,0 +1,12 @@
+{
+  "id": "zmok",
+  "title": "ZMOK",
+  "url": "https://zmok.io",
+  "category": "APIs",
+  "description": "Ethereum JSON RPC API and Web3 provider",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "complianceassessmenttool",
+  "title": "Compliance Assessment Tool",
+  "url": "https://banks.complianceassessmenttool.com/docs",
+  "category": "APIs",
+  "description": "PCI DSS self-assessment for merchants: picks the SAQ type, returns filled SAQ + AoC PDFs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

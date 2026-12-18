@@ -1,0 +1,12 @@
+{
+  "id": "songkick",
+  "title": "Songkick",
+  "url": "https://www.songkick.com/developer/",
+  "category": "APIs",
+  "description": "Music Events",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

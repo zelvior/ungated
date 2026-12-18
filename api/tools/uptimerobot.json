@@ -1,0 +1,11 @@
+{
+  "id": "uptimerobot",
+  "title": "UptimeRobot",
+  "url": "https://uptimerobot.com/",
+  "category": "Developer Tools",
+  "description": "Free uptime monitoring for hobby projects. Includes 50 monitors with 5-minute check intervals, supports HTTP, ping, p…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "azure-key-vault",
+  "title": "Azure Key Vault",
+  "url": "https://agenticskills.io/skills/azure-key-vault",
+  "category": "Agentic Skills",
+  "description": "Manage secrets, keys, and certificates on Azure Key Vault: access policies vs RBAC, soft-delete.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

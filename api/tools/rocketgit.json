@@ -1,0 +1,11 @@
+{
+  "id": "rocketgit",
+  "title": "RocketGit",
+  "url": "https://rocketgit.com",
+  "category": "Developer Tools",
+  "description": "Repository Hosting based on Git. Unlimited Public and private repositories.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

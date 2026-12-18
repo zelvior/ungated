@@ -1,0 +1,12 @@
+{
+  "id": "claude-api",
+  "title": "Claude API",
+  "url": "https://agenticskills.io/skills/claude-api",
+  "category": "Agentic Skills",
+  "description": "Build, debug, and optimize Claude API / Anthropic SDK apps. Covers prompt caching, model migrations.",
+  "tags": [
+    "agentic-skills",
+    "ai-ml"
+  ],
+  "price": "Free"
+}

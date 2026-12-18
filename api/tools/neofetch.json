@@ -1,0 +1,12 @@
+{
+  "id": "neofetch",
+  "title": "Neofetch",
+  "url": "https://github.com/dylanaraps/neofetch",
+  "category": "GitHub Repos",
+  "description": "A command-line system information tool.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

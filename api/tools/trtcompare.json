@@ -1,0 +1,12 @@
+{
+  "id": "trtcompare",
+  "title": "TRTcompare",
+  "url": "https://trtcompare.co/data",
+  "category": "APIs",
+  "description": "US online testosterone (TRT) clinic cash prices, first-year costs and public records",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "postalcodes",
+  "title": "PostalCodes",
+  "url": "https://postalcodes.info/api",
+  "category": "APIs",
+  "description": "Postal code search, country exports, and address validation data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

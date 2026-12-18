@@ -1,0 +1,11 @@
+{
+  "id": "jam",
+  "title": "Jam",
+  "url": "https://jam.dev",
+  "category": "Developer Tools",
+  "description": "Developer friendly bug reports in one click. Free plan with unlimited jams.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

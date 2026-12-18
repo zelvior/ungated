@@ -1,0 +1,12 @@
+{
+  "id": "trustlookup",
+  "title": "TrustLookup",
+  "url": "https://trustlookup.io/docs",
+  "category": "APIs",
+  "description": "Verify email syntax, MX and live mailbox; detect disposable, role and catch-all addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

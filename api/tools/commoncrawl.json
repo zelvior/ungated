@@ -1,0 +1,12 @@
+{
+  "id": "commoncrawl",
+  "title": "Common Crawl",
+  "url": "https://index.commoncrawl.org/",
+  "category": "APIs",
+  "description": "Query petabytes of web crawl data by URL across monthly crawl indexes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

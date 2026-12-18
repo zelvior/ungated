@@ -1,0 +1,12 @@
+{
+  "id": "closeknit",
+  "title": "Close Knit",
+  "url": "https://getcloseknit.com/openapi.json",
+  "category": "APIs",
+  "description": "Neighbourhoods and homes in London and England: sale prices, rents, crime, schools, flood risk",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

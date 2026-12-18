@@ -1,0 +1,11 @@
+{
+  "id": "faablecom",
+  "title": "faable.com",
+  "url": "https://faable.com/",
+  "category": "Cloud & Hosting",
+  "description": "Deploy apps with framework auto-detection for Python and Node.js. The free tier includes one 0.5 CPU / 1 GB RAM insta…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

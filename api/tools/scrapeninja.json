@@ -1,0 +1,12 @@
+{
+  "id": "scrapeninja",
+  "title": "ScrapeNinja",
+  "url": "https://scrapeninja.net",
+  "category": "APIs",
+  "description": "Scraping API with Chrome fingerprint and residential proxies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "leverageceiling",
+  "title": "Leverage Ceiling",
+  "url": "https://signalcheckerhq.org/leverage-ceiling/",
+  "category": "APIs",
+  "description": "Daily highest leverage that 99% of real entries survived, 12 coins",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "spaceflightnews",
+  "title": "Spaceflight News",
+  "url": "https://spaceflightnewsapi.net",
+  "category": "APIs",
+  "description": "Spaceflight related news 🚀",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

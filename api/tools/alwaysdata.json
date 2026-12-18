@@ -1,0 +1,11 @@
+{
+  "id": "alwaysdata",
+  "title": "Alwaysdata",
+  "url": "https://www.alwaysdata.com/",
+  "category": "Cloud & Hosting",
+  "description": "1 GB free web hosting with support for MySQL, PostgreSQL, RabbitMQ, .NET, Deno, Elixir, Go, Java, Lua, Node.js, PHP, …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

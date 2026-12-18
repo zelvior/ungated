@@ -1,0 +1,12 @@
+{
+  "id": "saidit",
+  "title": "Saidit",
+  "url": "https://www.saidit.net/dev/api",
+  "category": "APIs",
+  "description": "Open Source Reddit Clone",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

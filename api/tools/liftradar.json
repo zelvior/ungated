@@ -1,0 +1,12 @@
+{
+  "id": "liftradar",
+  "title": "LiftRadar",
+  "url": "https://liftradar.eu/api",
+  "category": "APIs",
+  "description": "Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

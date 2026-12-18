@@ -1,0 +1,12 @@
+{
+  "id": "nprone",
+  "title": "NPR One",
+  "url": "http://dev.npr.org/api/",
+  "category": "APIs",
+  "description": "Personalized news listening experience from NPR",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

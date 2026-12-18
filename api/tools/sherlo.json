@@ -1,0 +1,11 @@
+{
+  "id": "sherlo",
+  "title": "Sherlo",
+  "url": "https://sherlo.io",
+  "category": "Developer Tools",
+  "description": "Visual regression testing for React Native apps. Free plan: 1,000 snapshots/month, iOS & Android simulators.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

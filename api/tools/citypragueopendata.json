@@ -1,0 +1,12 @@
+{
+  "id": "citypragueopendata",
+  "title": "City, Prague Open Data",
+  "url": "http://opendata.praha.eu/en",
+  "category": "APIs",
+  "description": "Prague(CZ) City Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

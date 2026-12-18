@@ -1,0 +1,12 @@
+{
+  "id": "cruisefeed",
+  "title": "CruiseFeed",
+  "url": "https://cruisefeed.io",
+  "category": "APIs",
+  "description": "Normalized cruise line inventory: ships, sailings, itineraries, ports and lead-in fares",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

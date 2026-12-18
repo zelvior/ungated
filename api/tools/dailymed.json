@@ -1,0 +1,12 @@
+{
+  "id": "dailymed",
+  "title": "DailyMed",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm",
+  "category": "APIs",
+  "description": "FDA drug labeling and package insert information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

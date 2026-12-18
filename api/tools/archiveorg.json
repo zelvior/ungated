@@ -1,0 +1,12 @@
+{
+  "id": "archiveorg",
+  "title": "Archive.org",
+  "url": "https://archive.readme.io/docs",
+  "category": "APIs",
+  "description": "The Internet Archive",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

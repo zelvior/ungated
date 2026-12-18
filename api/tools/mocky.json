@@ -1,0 +1,12 @@
+{
+  "id": "mocky",
+  "title": "Mocky",
+  "url": "https://designer.mocky.io/",
+  "category": "APIs",
+  "description": "Mock user defined test JSON for REST API endpoints",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

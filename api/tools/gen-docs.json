@@ -1,0 +1,12 @@
+{
+  "id": "gen-docs",
+  "title": "gen-docs",
+  "url": "https://skills.rest/skill/gen-docs-moonshotai",
+  "category": "Agentic Skills",
+  "description": "Update Kimi Code CLI documentation from commits and changelog changes.",
+  "tags": [
+    "agentic-skills",
+    "content---communication"
+  ],
+  "price": "Free"
+}

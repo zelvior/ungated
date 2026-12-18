@@ -1,0 +1,12 @@
+{
+  "id": "lianex",
+  "title": "Lianex",
+  "url": "https://lianex.ai/developers",
+  "category": "APIs",
+  "description": "Australian product prices compared across eBay, Amazon, JB Hi-Fi and more, as read-only JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "sendstreak",
+  "title": "SendStreak",
+  "url": "https://www.sendstreak.com/",
+  "category": "Productivity",
+  "description": "Email framework as a service, that adds templates, automations, history, etc to your own SMTP server (E.g. AWS, Maile…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

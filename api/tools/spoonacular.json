@@ -1,0 +1,12 @@
+{
+  "id": "spoonacular",
+  "title": "Spoonacular",
+  "url": "https://spoonacular.com/food-api",
+  "category": "APIs",
+  "description": "Recipes, Food Products, and Meal Planning",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

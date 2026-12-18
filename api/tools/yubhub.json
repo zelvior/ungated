@@ -1,0 +1,12 @@
+{
+  "id": "yubhub",
+  "title": "YubHub",
+  "url": "https://yubhub.co/developers/api-reference/",
+  "category": "APIs",
+  "description": "Job listings read from employers' careers pages, with salary, skills and hiring statistics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

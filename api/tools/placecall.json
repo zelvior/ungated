@@ -1,0 +1,12 @@
+{
+  "id": "placecall",
+  "title": "PlaceCall",
+  "url": "https://api.voygr.tech/docs",
+  "category": "APIs",
+  "description": "AI agent places phone calls to US businesses and returns the outcome, transcript and recording",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rankfabrikjobs",
+  "title": "RankFabrik Jobs",
+  "url": "https://rankfabrik.com/produits/emplois",
+  "category": "APIs",
+  "description": "Aggregated job postings search, deduplicated on identifier, with coverage per segment",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

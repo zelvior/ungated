@@ -1,0 +1,12 @@
+{
+  "id": "sellerfee",
+  "title": "Seller Fee",
+  "url": "https://seller-fee-api.narwhalapis.workers.dev",
+  "category": "APIs",
+  "description": "Marketplace and payment fees for Gumroad, Etsy, Stripe and PayPal with net payout breakdowns",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

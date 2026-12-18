@@ -1,0 +1,12 @@
+{
+  "id": "opentargets",
+  "title": "Open Targets",
+  "url": "https://platform-docs.opentargets.org/",
+  "category": "APIs",
+  "description": "Gene-disease-drug target associations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

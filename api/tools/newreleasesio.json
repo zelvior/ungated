@@ -1,0 +1,11 @@
+{
+  "id": "newreleasesio",
+  "title": "newreleases.io",
+  "url": "https://newreleases.io/",
+  "category": "Freebies",
+  "description": "Receive notifications on email, Slack, Telegram, Discord, and custom webhooks for new releases from GitHub, GitLab, B…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dailydev",
+  "title": "daily.dev",
+  "url": "https://docs.daily.dev/public-api/",
+  "category": "APIs",
+  "description": "Developer news feeds, posts, bookmarks, tags and search from daily.dev",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

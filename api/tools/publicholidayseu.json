@@ -1,0 +1,12 @@
+{
+  "id": "publicholidayseu",
+  "title": "PublicHolidaysEU",
+  "url": "https://www.publicholidayseu.com/sources#api",
+  "category": "APIs",
+  "description": "Public holidays for 27 European countries, 2025-2028, from primary government sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

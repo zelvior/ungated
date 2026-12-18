@@ -1,0 +1,11 @@
+{
+  "id": "currencyfreaks",
+  "title": "CurrencyFreaks",
+  "url": "https://currencyfreaks.com/",
+  "category": "Freebies",
+  "description": "Provides current and historical currency exchange rates. Free DEVELOPER plan available with 1000 requests/month.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

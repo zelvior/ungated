@@ -1,0 +1,12 @@
+{
+  "id": "packagist",
+  "title": "Packagist",
+  "url": "https://packagist.org/apidoc",
+  "category": "APIs",
+  "description": "PHP Composer package versions and dist metadata",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

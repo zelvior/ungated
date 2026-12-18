@@ -1,0 +1,11 @@
+{
+  "id": "nasdisksdrivedataapi",
+  "title": "NASdisks Drive Data API",
+  "url": "https://www.nasdisks.com/data/",
+  "category": "AI Tools",
+  "description": "Free, no-key, CORS-enabled API for NAS HDD/SSD specifications, per-model CMR/SMR classification, and annualized failu…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

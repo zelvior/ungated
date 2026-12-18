@@ -1,0 +1,11 @@
+{
+  "id": "backupdrill",
+  "title": "BackupDrill",
+  "url": "https://backupdrill.com",
+  "category": "Cloud & Hosting",
+  "description": "Backs up Supabase projects to your own S3/R2/B2 bucket, then runs scheduled restore drills to prove backups restore. …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

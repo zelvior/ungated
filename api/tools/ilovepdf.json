@@ -1,0 +1,12 @@
+{
+  "id": "ilovepdf",
+  "title": "iLovePDF",
+  "url": "https://developer.ilovepdf.com/",
+  "category": "APIs",
+  "description": "Convert, merge, split, extract text and add page numbers for PDFs. Free for 250 documents/month",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

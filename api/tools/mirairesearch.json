@@ -1,0 +1,12 @@
+{
+  "id": "mirairesearch",
+  "title": "Mirai (Research)",
+  "url": "https://github.com/jgamblin/Mirai-Source-Code",
+  "category": "GitHub Repos",
+  "description": "The infamous IoT botnet source code (for research and defense signature building).",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

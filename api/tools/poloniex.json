@@ -1,0 +1,12 @@
+{
+  "id": "poloniex",
+  "title": "Poloniex",
+  "url": "https://docs.poloniex.com",
+  "category": "APIs",
+  "description": "US based digital asset exchange",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

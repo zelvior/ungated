@@ -1,0 +1,12 @@
+{
+  "id": "zahabtoday",
+  "title": "Zahab Today",
+  "url": "https://www.zahabtoday.com/api-docs",
+  "category": "APIs",
+  "description": "Live gold price per gram (24k, 22k, 21k, 18k) in the six Gulf states, Egypt and Jordan",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

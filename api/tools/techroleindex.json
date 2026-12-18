@@ -1,0 +1,12 @@
+{
+  "id": "techroleindex",
+  "title": "TechRole Index",
+  "url": "https://techrole.ru/open-data-daily",
+  "category": "APIs",
+  "description": "Russian IT profession, vacancy publication and salary aggregates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

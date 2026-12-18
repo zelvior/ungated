@@ -1,0 +1,12 @@
+{
+  "id": "openbrewerydb",
+  "title": "Open Brewery DB",
+  "url": "https://www.openbrewerydb.org",
+  "category": "APIs",
+  "description": "Breweries, Cideries and Craft Beer Bottle Shops",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

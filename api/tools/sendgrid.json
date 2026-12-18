@@ -1,0 +1,12 @@
+{
+  "id": "sendgrid",
+  "title": "Sendgrid",
+  "url": "https://docs.sendgrid.com/api-reference/",
+  "category": "APIs",
+  "description": "A cloud-based SMTP provider that allows you to send emails without having to maintain email servers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

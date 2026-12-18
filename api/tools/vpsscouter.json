@@ -1,0 +1,12 @@
+{
+  "id": "vpsscouter",
+  "title": "VPS Scouter",
+  "url": "https://vpsscouter.com/data",
+  "category": "APIs",
+  "description": "Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tensorfeed",
+  "title": "TensorFeed",
+  "url": "https://tensorfeed.ai/developers",
+  "category": "APIs",
+  "description": "Real-time AI news, model pricing, service status, and agent activity feeds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

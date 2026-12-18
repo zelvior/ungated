@@ -1,0 +1,12 @@
+{
+  "id": "etsy",
+  "title": "Etsy",
+  "url": "https://www.etsy.com/developers/documentation/getting_started/api_basics",
+  "category": "APIs",
+  "description": "Manage shop and interact with listings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

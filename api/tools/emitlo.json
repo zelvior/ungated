@@ -1,0 +1,11 @@
+{
+  "id": "emitlo",
+  "title": "Emitlo",
+  "url": "https://emitlo.com",
+  "category": "Productivity",
+  "description": "free 12,000 emails/month, Email API and SMTP, SPF/DKIM/DMARC support, No Credit Cards are required.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

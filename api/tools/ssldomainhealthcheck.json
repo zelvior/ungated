@@ -1,0 +1,12 @@
+{
+  "id": "ssldomainhealthcheck",
+  "title": "SSL Domain Health Check",
+  "url": "https://rapidapi.com/goktugbk/api/ssl-domain-health-check",
+  "category": "APIs",
+  "description": "SSL certificate validity, domain WHOIS status, and DNS record checks for any domain",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

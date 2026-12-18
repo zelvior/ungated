@@ -1,0 +1,11 @@
+{
+  "id": "deplexo",
+  "title": "Deplexo",
+  "url": "https://deplexo.com/",
+  "category": "Cloud & Hosting",
+  "description": "Developer-focused PaaS for deploying and hosting applications with Git-based deployments, custom domains, automatic H…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

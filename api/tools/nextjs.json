@@ -1,0 +1,12 @@
+{
+  "id": "nextjs",
+  "title": "next.js",
+  "url": "https://github.com/vercel/next.js",
+  "category": "GitHub Repos",
+  "description": "The React framework for production.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

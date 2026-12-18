@@ -1,0 +1,13 @@
+{
+  "id": "ittools-hash",
+  "title": "IT-Tools Hash Generator",
+  "url": "https://it-tools.tech/hash-generator",
+  "category": "Developer Tools",
+  "description": "Generate MD5, SHA-1, SHA-256, SHA-512, and bcrypt hashes directly in your browser.",
+  "tags": [
+    "crypto",
+    "hash",
+    "security"
+  ],
+  "price": "Free"
+}

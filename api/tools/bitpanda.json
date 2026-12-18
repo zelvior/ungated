@@ -1,0 +1,12 @@
+{
+  "id": "bitpanda",
+  "title": "BitPanda",
+  "url": "https://developers.bitpanda.com",
+  "category": "APIs",
+  "description": "Cryptocurrency Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

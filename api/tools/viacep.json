@@ -1,0 +1,12 @@
+{
+  "id": "viacep",
+  "title": "ViaCep",
+  "url": "https://viacep.com.br",
+  "category": "APIs",
+  "description": "Brazil RESTful zip codes API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

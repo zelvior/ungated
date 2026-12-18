@@ -1,0 +1,12 @@
+{
+  "id": "covidtrackingproject",
+  "title": "Covid Tracking Project",
+  "url": "https://covidtracking.com/data/api/version-2",
+  "category": "APIs",
+  "description": "Covid-19  data for the US",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

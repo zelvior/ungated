@@ -1,0 +1,12 @@
+{
+  "id": "cruiseitinerary",
+  "title": "Cruise Itinerary",
+  "url": "https://cruise-itinerary.com/docs",
+  "category": "APIs",
+  "description": "Cruise sailings, day-by-day itineraries, weekly fare history, port traffic and a cruise price index",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

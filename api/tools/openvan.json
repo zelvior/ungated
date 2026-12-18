@@ -1,0 +1,12 @@
+{
+  "id": "openvan",
+  "title": "OpenVan",
+  "url": "https://openvan.camp/docs",
+  "category": "APIs",
+  "description": "Fuel prices for 121 countries, food cost index & vanlife weather scores for RV travel",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

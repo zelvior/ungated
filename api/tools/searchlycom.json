@@ -1,0 +1,11 @@
+{
+  "id": "searchlycom",
+  "title": "searchly.com",
+  "url": "https://www.searchly.com/",
+  "category": "Developer Tools",
+  "description": "Free 2 indices and 20 MB storage",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

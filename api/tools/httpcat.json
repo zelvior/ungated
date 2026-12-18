@@ -1,0 +1,12 @@
+{
+  "id": "httpcat",
+  "title": "HTTP Cat",
+  "url": "https://http.cat/",
+  "category": "APIs",
+  "description": "Cat for every HTTP Status",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

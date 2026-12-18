@@ -1,0 +1,12 @@
+{
+  "id": "myiprightnow",
+  "title": "MyIPRightNow",
+  "url": "https://myiprightnow.com",
+  "category": "APIs",
+  "description": "Public IP address with network, location, and connection details",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

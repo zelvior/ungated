@@ -1,0 +1,12 @@
+{
+  "id": "loripsum",
+  "title": "Loripsum",
+  "url": "http://loripsum.net/",
+  "category": "APIs",
+  "description": "The \"lorem ipsum\" generator that doesn't suck",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

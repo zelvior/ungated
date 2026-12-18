@@ -1,0 +1,11 @@
+{
+  "id": "emailqoemailinfrastructuregrader",
+  "title": "EmailQo Email Infrastructure Grader",
+  "url": "https://emailqo.com/email-grader",
+  "category": "Productivity",
+  "description": "Free email infrastructure grader that checks SPF, DKIM, DMARC and mail server configuration. Scores any domain out of…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

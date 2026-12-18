@@ -1,0 +1,12 @@
+{
+  "id": "blocklottos",
+  "title": "Block Lottos",
+  "url": "https://blocklottos.com/openapi.json",
+  "category": "APIs",
+  "description": "On-chain lottery, draw history, jackpot and advertising endpoints",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

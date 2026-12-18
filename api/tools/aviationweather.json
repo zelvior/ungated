@@ -1,0 +1,12 @@
+{
+  "id": "aviationweather",
+  "title": "AviationWeather",
+  "url": "https://www.aviationweather.gov/dataserver",
+  "category": "APIs",
+  "description": "NOAA aviation weather forecasts and observations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

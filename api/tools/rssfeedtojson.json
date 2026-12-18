@@ -1,0 +1,12 @@
+{
+  "id": "rssfeedtojson",
+  "title": "RSS feed to JSON",
+  "url": "https://rss-to-json-serverless-api.vercel.app",
+  "category": "APIs",
+  "description": "Returns RSS feed in JSON format using feed URL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

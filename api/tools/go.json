@@ -1,0 +1,12 @@
+{
+  "id": "go",
+  "title": "go",
+  "url": "https://github.com/golang/go",
+  "category": "GitHub Repos",
+  "description": "GitHub repository: golang/go",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

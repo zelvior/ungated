@@ -1,0 +1,12 @@
+{
+  "id": "makeup",
+  "title": "Makeup",
+  "url": "http://makeup-api.herokuapp.com/",
+  "category": "APIs",
+  "description": "Makeup Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

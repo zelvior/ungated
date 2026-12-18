@@ -1,0 +1,12 @@
+{
+  "id": "inferindex",
+  "title": "InferIndex",
+  "url": "https://inferindex.dev/en/api",
+  "category": "APIs",
+  "description": "LLM API prices by provider with conditions, price history and cost estimates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

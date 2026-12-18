@@ -1,0 +1,12 @@
+{
+  "id": "africacompliancedata",
+  "title": "Africa Compliance Data",
+  "url": "https://africacompliancedata.com/docs",
+  "category": "APIs",
+  "description": "Public holidays and business days for African countries, with sources and per-country coverage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

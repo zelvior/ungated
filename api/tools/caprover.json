@@ -1,0 +1,12 @@
+{
+  "id": "caprover",
+  "title": "CapRover",
+  "url": "https://github.com/caprover/caprover",
+  "category": "GitHub Repos",
+  "description": "Self-hosted PaaS with a one-click app installer and easy Docker deployment.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

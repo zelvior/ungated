@@ -1,0 +1,12 @@
+{
+  "id": "lectserve",
+  "title": "LectServe",
+  "url": "http://www.lectserve.com",
+  "category": "APIs",
+  "description": "Protestant liturgical calendar",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "killercoda",
+  "title": "Killer Coda",
+  "url": "https://killercoda.com/",
+  "category": "Freebies",
+  "description": "Interactive playground in your browser to study Linux, Kubernetes, Containers, Programming, DevOps, Networking",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

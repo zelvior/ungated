@@ -1,0 +1,12 @@
+{
+  "id": "airtelip",
+  "title": "Airtel IP",
+  "url": "https://sys.airtel.lv/ip2country/1.1.1.1/?full=true",
+  "category": "APIs",
+  "description": "IP Geolocation API. Collecting data from multiple sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

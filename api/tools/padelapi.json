@@ -1,0 +1,12 @@
+{
+  "id": "padelapi",
+  "title": "PadelAPI",
+  "url": "https://padelapi.org/docs",
+  "category": "APIs",
+  "description": "Query professional padel tournament data, player stats, and live match results",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

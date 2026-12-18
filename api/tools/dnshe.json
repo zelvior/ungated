@@ -1,0 +1,11 @@
+{
+  "id": "dnshe",
+  "title": "DNSHE",
+  "url": "https://www.dnshe.com/",
+  "category": "Cloud & Hosting",
+  "description": "Free subdomain registration across multiple domain suffixes, with custom nameserver support.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

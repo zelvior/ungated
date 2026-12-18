@@ -1,0 +1,12 @@
+{
+  "id": "everyversion",
+  "title": "Everyversion",
+  "url": "https://everyversion.net/api/",
+  "category": "APIs",
+  "description": "Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

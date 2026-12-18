@@ -1,0 +1,12 @@
+{
+  "id": "dify",
+  "title": "Dify",
+  "url": "https://github.com/langgenius/dify",
+  "category": "GitHub Repos",
+  "description": "Open-source platform for building and deploying LLM apps visually.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

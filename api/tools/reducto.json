@@ -1,0 +1,11 @@
+{
+  "id": "reducto",
+  "title": "Reducto",
+  "url": "https://reducto.ai",
+  "category": "AI Tools",
+  "description": "Turn any unstructured documents (PDF, XLSX, JPG, PPTX, etc.) into structured JSON data. Parse, extract data, and edit…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

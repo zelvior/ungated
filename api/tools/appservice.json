@@ -1,0 +1,11 @@
+{
+  "id": "appservice",
+  "title": "App Service",
+  "url": "https://azure.microsoft.com/services/app-service/",
+  "category": "Cloud & Hosting",
+  "description": "10 web, mobile, or API apps (60 CPU minutes/day)",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

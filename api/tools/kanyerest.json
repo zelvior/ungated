@@ -1,0 +1,12 @@
+{
+  "id": "kanyerest",
+  "title": "kanye.rest",
+  "url": "https://kanye.rest",
+  "category": "APIs",
+  "description": "REST API for random Kanye West quotes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

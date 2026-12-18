@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentusa",
+  "title": "Open Government, USA",
+  "url": "https://www.data.gov/",
+  "category": "APIs",
+  "description": "United States Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

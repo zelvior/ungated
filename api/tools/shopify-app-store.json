@@ -1,0 +1,12 @@
+{
+  "id": "shopify-app-store",
+  "title": "Shopify App Store",
+  "url": "https://apps.shopify.com",
+  "category": "Freebies",
+  "description": "Customize your online store with Shopify-approved apps for marketing, design, fulfillment.",
+  "tags": [
+    "freebies",
+    "ecommerce"
+  ],
+  "price": "Freemium"
+}

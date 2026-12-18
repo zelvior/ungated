@@ -1,0 +1,12 @@
+{
+  "id": "serverroam",
+  "title": "ServerRoam",
+  "url": "https://serverroam.com/developers/api",
+  "category": "APIs",
+  "description": "Live player counts, votes and tags of Minecraft, FiveM and RedM servers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

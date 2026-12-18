@@ -1,0 +1,11 @@
+{
+  "id": "quickchart",
+  "title": "QuickChart",
+  "url": "https://quickchart.io",
+  "category": "Freebies",
+  "description": "Generate embeddable image charts, graphs, and QR codes",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

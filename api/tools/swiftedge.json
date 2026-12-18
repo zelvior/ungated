@@ -1,0 +1,12 @@
+{
+  "id": "swiftedge",
+  "title": "Swiftedge",
+  "url": "https://swiftedge.uk/developers",
+  "category": "APIs",
+  "description": "Live order book walls, resting liquidity, funding, open interest and large trades for 9 markets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

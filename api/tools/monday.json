@@ -1,0 +1,12 @@
+{
+  "id": "monday",
+  "title": "Monday",
+  "url": "https://api.developer.monday.com/docs",
+  "category": "APIs",
+  "description": "Programmatically access and update data inside a monday.com account",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

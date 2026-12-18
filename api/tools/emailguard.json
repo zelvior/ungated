@@ -1,0 +1,11 @@
+{
+  "id": "emailguard",
+  "title": "EmailGuard",
+  "url": "https://emailguard.lazrek.com/",
+  "category": "Productivity",
+  "description": "Block disposable emails, catch typos, and validate MX records via a simple API. 100 free requests/month.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

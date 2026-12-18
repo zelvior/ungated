@@ -1,0 +1,12 @@
+{
+  "id": "namedayscalendar",
+  "title": "Namedays Calendar",
+  "url": "https://nameday.abalin.net",
+  "category": "APIs",
+  "description": "Provides namedays for multiple countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

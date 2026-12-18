@@ -1,0 +1,12 @@
+{
+  "id": "geoscore",
+  "title": "GeoScore",
+  "url": "https://geoscoreapi.com",
+  "category": "APIs",
+  "description": "Score content for AI search citation readiness with a 0-100 GEO score and 8 structural metrics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

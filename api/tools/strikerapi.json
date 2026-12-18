@@ -1,0 +1,12 @@
+{
+  "id": "strikerapi",
+  "title": "StrikerAPI",
+  "url": "https://strikerapi.com/docs",
+  "category": "APIs",
+  "description": "Football from 16 leagues incl. Premier League and MLS: lineups, shot maps, xG and odds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

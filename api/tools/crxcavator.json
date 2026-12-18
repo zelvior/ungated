@@ -1,0 +1,12 @@
+{
+  "id": "crxcavator",
+  "title": "CRXcavator",
+  "url": "https://crxcavator.io/apidocs",
+  "category": "APIs",
+  "description": "Chrome extension risk scoring",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "websitecarbon",
+  "title": "Website Carbon",
+  "url": "https://api.websitecarbon.com/",
+  "category": "APIs",
+  "description": "API to estimate the carbon footprint of loading web pages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

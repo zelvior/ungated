@@ -1,0 +1,12 @@
+{
+  "id": "mercadopago",
+  "title": "MercadoPago",
+  "url": "https://www.mercadopago.com.br/developers/es/reference",
+  "category": "APIs",
+  "description": "Mercado Pago API reference - all the information you need to develop your integrations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

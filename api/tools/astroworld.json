@@ -1,0 +1,12 @@
+{
+  "id": "astroworld",
+  "title": "Astroworld",
+  "url": "https://api.astroworldmc.com",
+  "category": "APIs",
+  "description": "Free Minecraft data: mobs, biomes, items, enchantments, structures, commands, versions, achievements, trades",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

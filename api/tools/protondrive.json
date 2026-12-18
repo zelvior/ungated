@@ -1,0 +1,11 @@
+{
+  "id": "protondrive",
+  "title": "Proton Drive",
+  "url": "https://proton.me/drive",
+  "category": "Freebies",
+  "description": "Ultra-secure cloud storage for files and key documents. Free plan offers 5gb of storage space.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "floorguard",
+  "title": "FloorGuard",
+  "url": "https://floorguard-kappa.vercel.app/api/",
+  "category": "APIs",
+  "description": "Sourced prop firm daily-loss and max-drawdown rules, plus a drawdown-room check",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

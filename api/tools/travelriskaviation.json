@@ -1,0 +1,12 @@
+{
+  "id": "travelriskaviation",
+  "title": "Travel Risk Aviation",
+  "url": "https://api.travelriskapi.com/ext/reference/",
+  "category": "APIs",
+  "description": "Flight status, airports, airlines, airline safety and in-flight Wi-Fi data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

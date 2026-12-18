@@ -1,0 +1,11 @@
+{
+  "id": "clerk",
+  "title": "Clerk",
+  "url": "https://clerk.com",
+  "category": "Productivity",
+  "description": "User management, authentication, 2FA/MFA, prebuilt UI components for sign-in, sign-up, user profiles, and more. Free …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

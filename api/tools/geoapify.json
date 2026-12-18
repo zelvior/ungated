@@ -1,0 +1,12 @@
+{
+  "id": "geoapify",
+  "title": "Geoapify",
+  "url": "https://www.geoapify.com/api/geocoding-api/",
+  "category": "APIs",
+  "description": "Forward and reverse geocoding, address autocomplete",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

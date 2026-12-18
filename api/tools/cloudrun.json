@@ -1,0 +1,11 @@
+{
+  "id": "cloudrun",
+  "title": "Cloud Run",
+  "url": "https://cloud.google.com/run",
+  "category": "Cloud & Hosting",
+  "description": "2 million requests per month, 360,000 GB-seconds memory, 180,000 vCPU-seconds of compute time, 1 GB network egress fr…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

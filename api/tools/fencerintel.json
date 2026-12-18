@@ -1,0 +1,12 @@
+{
+  "id": "fencerintel",
+  "title": "Fencer Intel",
+  "url": "https://intel.fencer.dev/docs",
+  "category": "APIs",
+  "description": "Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

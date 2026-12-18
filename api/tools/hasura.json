@@ -1,0 +1,12 @@
+{
+  "id": "hasura",
+  "title": "Hasura",
+  "url": "https://hasura.io/opensource/",
+  "category": "APIs",
+  "description": "GraphQL and REST API Engine with built in Authorization",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

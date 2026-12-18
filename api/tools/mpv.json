@@ -1,0 +1,12 @@
+{
+  "id": "mpv",
+  "title": "mpv",
+  "url": "https://github.com/mpv-player/mpv",
+  "category": "GitHub Repos",
+  "description": "Extensive media player",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

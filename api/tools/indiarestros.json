@@ -1,0 +1,12 @@
+{
+  "id": "indiarestros",
+  "title": "IndiaRestros",
+  "url": "https://indiarestros.com/api/docs",
+  "category": "APIs",
+  "description": "Indian restaurants, menus with rupee prices, dish search and timings across 9,000+ cities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

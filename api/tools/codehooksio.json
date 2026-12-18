@@ -1,0 +1,11 @@
+{
+  "id": "codehooksio",
+  "title": "codehooks.io",
+  "url": "https://codehooks.io/",
+  "category": "Cloud & Hosting",
+  "description": "Easy to use JavaScript serverless API/backend and NoSQL database service with functions, Mongdb-ish queries, key/valu…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kreuzberg",
+  "title": "Kreuzberg",
+  "url": "https://agenticskills.io/skills/kreuzberg",
+  "category": "Agentic Skills",
+  "description": "Extract text, tables, and metadata from 107 document formats for data pipelines.",
+  "tags": [
+    "agentic-skills",
+    "data"
+  ],
+  "price": "Free"
+}

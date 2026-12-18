@@ -1,0 +1,12 @@
+{
+  "id": "imdbapi",
+  "title": "IMDb-API",
+  "url": "https://imdb-api.com/",
+  "category": "APIs",
+  "description": "API for receiving movie, serial and cast information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

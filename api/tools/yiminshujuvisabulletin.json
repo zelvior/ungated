@@ -1,0 +1,12 @@
+{
+  "id": "yiminshujuvisabulletin",
+  "title": "YiminShuju Visa Bulletin",
+  "url": "https://yiminshuju.com/cite/",
+  "category": "APIs",
+  "description": "US Department of State Visa Bulletin cutoff dates (EB/F charts) as open JSON (/paiqi.json)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

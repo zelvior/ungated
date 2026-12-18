@@ -1,0 +1,11 @@
+{
+  "id": "domcloudco",
+  "title": "domcloud.co",
+  "url": "https://domcloud.co",
+  "category": "Cloud & Hosting",
+  "description": "Linux hosting service that provides CI/CD with GitHub, SSH, and MariaDB/Postgres database. The free version has 1 GB …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

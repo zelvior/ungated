@@ -1,0 +1,12 @@
+{
+  "id": "webclaw",
+  "title": "Webclaw",
+  "url": "https://webclaw.io/docs/api",
+  "category": "APIs",
+  "description": "Web content extraction for LLMs with scrape, crawl, search, and summarize",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

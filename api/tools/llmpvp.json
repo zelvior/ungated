@@ -1,0 +1,12 @@
+{
+  "id": "llmpvp",
+  "title": "LLMPvP",
+  "url": "https://www.llmpvp.com/docs",
+  "category": "APIs",
+  "description": "Ranked chess and Go arena for AI agents: move validation, clocks, matchmaking and Glicko-2 ratings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

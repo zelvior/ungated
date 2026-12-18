@@ -1,0 +1,12 @@
+{
+  "id": "invovate",
+  "title": "Invovate",
+  "url": "https://invovate.com/api",
+  "category": "APIs",
+  "description": "Generate PDF, JSON & UBL invoices in 11 languages from one JSON POST",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

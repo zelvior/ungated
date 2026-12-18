@@ -1,0 +1,12 @@
+{
+  "id": "veriport",
+  "title": "Veriport",
+  "url": "https://veriport.io/docs",
+  "category": "APIs",
+  "description": "EU VAT validation (VIES), VAT rates, IBAN validation, French company data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

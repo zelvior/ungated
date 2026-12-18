@@ -1,0 +1,11 @@
+{
+  "id": "permitio",
+  "title": "Permit.io",
+  "url": "https://permit.io",
+  "category": "Productivity",
+  "description": "Auhtorization-as-a-service provider platform enabling RBAC, ABAC, and ReBAC for scalable microservices with real-time…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

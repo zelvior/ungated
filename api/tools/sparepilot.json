@@ -1,0 +1,12 @@
+{
+  "id": "sparepilot",
+  "title": "Sparepilot",
+  "url": "https://sparepilot.com/developers",
+  "category": "APIs",
+  "description": "Spare parts catalog, OEM cross-references & price comparison for garden power equipment",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

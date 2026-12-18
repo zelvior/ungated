@@ -1,0 +1,12 @@
+{
+  "id": "walltime",
+  "title": "Walltime",
+  "url": "https://walltime.info/api.html",
+  "category": "APIs",
+  "description": "To retrieve Walltime's market info",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

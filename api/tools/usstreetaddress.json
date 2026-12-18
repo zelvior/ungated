@@ -1,0 +1,12 @@
+{
+  "id": "usstreetaddress",
+  "title": "US Street Address",
+  "url": "https://www.smarty.com/docs/cloud/us-street-api",
+  "category": "APIs",
+  "description": "Validate and append data for any US postal address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

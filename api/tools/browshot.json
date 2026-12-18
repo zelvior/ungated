@@ -1,0 +1,12 @@
+{
+  "id": "browshot",
+  "title": "Browshot",
+  "url": "https://browshot.com/api/documentation",
+  "category": "APIs",
+  "description": "Easily make screenshots of web pages in any screen size, as any device",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

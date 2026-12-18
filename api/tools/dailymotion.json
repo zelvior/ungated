@@ -1,0 +1,12 @@
+{
+  "id": "dailymotion",
+  "title": "Dailymotion",
+  "url": "https://developer.dailymotion.com/",
+  "category": "APIs",
+  "description": "Dailymotion Developer API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

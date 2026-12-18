@@ -1,0 +1,12 @@
+{
+  "id": "englishrandomwords",
+  "title": "English Random Words",
+  "url": "https://random-words-api.vercel.app/word",
+  "category": "APIs",
+  "description": "Generate English Random Words with Pronunciation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

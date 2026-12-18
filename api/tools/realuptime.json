@@ -1,0 +1,11 @@
+{
+  "id": "realuptime",
+  "title": "RealUptime",
+  "url": "https://realuptime.io",
+  "category": "Developer Tools",
+  "description": "Uptime checks from 4 regions every 3 minutes, a public status page with 100 subscribers, and API, CLI, Terraform and …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

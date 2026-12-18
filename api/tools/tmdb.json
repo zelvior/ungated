@@ -1,0 +1,12 @@
+{
+  "id": "tmdb",
+  "title": "TMDb",
+  "url": "https://www.themoviedb.org/documentation/api",
+  "category": "APIs",
+  "description": "Community-based movie data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

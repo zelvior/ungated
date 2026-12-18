@@ -1,0 +1,11 @@
+{
+  "id": "postmark",
+  "title": "Postmark",
+  "url": "https://postmarkapp.com/",
+  "category": "Productivity",
+  "description": "100 emails/month free, unlimited DMARC weekly digests.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

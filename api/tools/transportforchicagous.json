@@ -1,0 +1,12 @@
+{
+  "id": "transportforchicagous",
+  "title": "Transport for Chicago, US",
+  "url": "http://www.transitchicago.com/developers/",
+  "category": "APIs",
+  "description": "Chicago Transit Authority (CTA)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

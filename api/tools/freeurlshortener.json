@@ -1,0 +1,12 @@
+{
+  "id": "freeurlshortener",
+  "title": "Free Url Shortener",
+  "url": "https://ulvis.net/developer.html",
+  "category": "APIs",
+  "description": "Free URL Shortener offers a powerful API to interact with other sites",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

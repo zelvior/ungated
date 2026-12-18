@@ -1,0 +1,12 @@
+{
+  "id": "better-auth",
+  "title": "Better Auth",
+  "url": "https://better-auth.com",
+  "category": "Developer Tools",
+  "description": "Most comprehensive authentication framework.",
+  "tags": [
+    "developer-tools",
+    "auth"
+  ],
+  "price": "Free"
+}

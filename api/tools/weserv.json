@@ -1,0 +1,11 @@
+{
+  "id": "weserv",
+  "title": "weserv",
+  "url": "https://images.weserv.nl/",
+  "category": "Cloud & Hosting",
+  "description": "An image cache & resize service. Manipulate images on the fly with a worldwide cache.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

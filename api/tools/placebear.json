@@ -1,0 +1,12 @@
+{
+  "id": "placebear",
+  "title": "PlaceBear",
+  "url": "https://placebear.com/",
+  "category": "APIs",
+  "description": "Placeholder bear pictures",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

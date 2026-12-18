@@ -1,0 +1,12 @@
+{
+  "id": "kontoros",
+  "title": "Kontoros",
+  "url": "https://www.kontoros.lt/api",
+  "category": "APIs",
+  "description": "Lithuanian company register: search by name or code, VAT codes, addresses, employees, financials",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

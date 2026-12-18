@@ -1,0 +1,12 @@
+{
+  "id": "snoopscan",
+  "title": "SnoopScan",
+  "url": "https://snoopscan.com/docs",
+  "category": "APIs",
+  "description": "Scrape, crawl, map and search the web as clean markdown or JSON, with a free monthly tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

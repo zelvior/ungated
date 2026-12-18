@@ -1,0 +1,12 @@
+{
+  "id": "unpaywall",
+  "title": "Unpaywall",
+  "url": "https://unpaywall.org/products/api",
+  "category": "APIs",
+  "description": "Open-access status and legal full-text links for scholarly articles",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

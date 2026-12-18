@@ -1,0 +1,11 @@
+{
+  "id": "simplerestore",
+  "title": "SimpleRestore",
+  "url": "https://simplerestore.io",
+  "category": "Freebies",
+  "description": "Hassle-free MySQL backup restoration. Restore MySQL backups to any remote database without code or a server.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "thronesapi",
+  "title": "ThronesApi",
+  "url": "https://thronesapi.com/",
+  "category": "APIs",
+  "description": "Game Of Thrones Characters Data with imagery",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

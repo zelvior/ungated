@@ -1,0 +1,12 @@
+{
+  "id": "openapihub",
+  "title": "OpenAPIHub",
+  "url": "https://hub.openapihub.com/",
+  "category": "APIs",
+  "description": "The All-in-one API Platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

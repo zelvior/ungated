@@ -1,0 +1,11 @@
+{
+  "id": "harvisdev",
+  "title": "Harvis.dev",
+  "url": "https://harvis.dev",
+  "category": "Cloud & Hosting",
+  "description": "Static site hosting via CLI (npx harvis) with no config files or build step. Includes free subdomain, free form submi…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

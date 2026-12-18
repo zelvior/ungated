@@ -1,0 +1,12 @@
+{
+  "id": "whatthecommit",
+  "title": "What The Commit",
+  "url": "http://whatthecommit.com/index.txt",
+  "category": "APIs",
+  "description": "Random commit message generator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

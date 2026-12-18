@@ -1,0 +1,12 @@
+{
+  "id": "redlisten",
+  "title": "Redlisten",
+  "url": "https://redlisten.com",
+  "category": "APIs",
+  "description": "Public Reddit posts and comments: search, live feeds, keyword alerts and trends",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

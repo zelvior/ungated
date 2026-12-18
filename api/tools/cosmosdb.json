@@ -1,0 +1,11 @@
+{
+  "id": "cosmosdb",
+  "title": "Cosmos DB",
+  "url": "https://azure.microsoft.com/services/cosmos-db/",
+  "category": "Cloud & Hosting",
+  "description": "25GB storage and 1000 RUs of provisioned throughput",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

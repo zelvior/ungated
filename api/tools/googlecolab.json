@@ -1,0 +1,11 @@
+{
+  "id": "googlecolab",
+  "title": "Google Colab",
+  "url": "https://colab.research.google.com/",
+  "category": "AI Tools",
+  "description": "Free Jupyter Notebooks development environment.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Free"
+}

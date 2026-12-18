@@ -1,0 +1,11 @@
+{
+  "id": "shipstatic",
+  "title": "ShipStatic",
+  "url": "https://shipstatic.com",
+  "category": "Cloud & Hosting",
+  "description": "Static hosting your AI agent can drive itself: npx @shipstatic/ship ./dist and the site is live, with no install, no …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

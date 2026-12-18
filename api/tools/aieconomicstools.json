@@ -1,0 +1,12 @@
+{
+  "id": "aieconomicstools",
+  "title": "AI Economics Tools",
+  "url": "https://piszczek.pl/tools/api",
+  "category": "APIs",
+  "description": "Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

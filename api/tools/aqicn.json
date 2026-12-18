@@ -1,0 +1,12 @@
+{
+  "id": "aqicn",
+  "title": "AQICN",
+  "url": "https://aqicn.org/api/",
+  "category": "APIs",
+  "description": "Air Quality Index Data for over 1000 cities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

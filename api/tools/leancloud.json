@@ -1,0 +1,11 @@
+{
+  "id": "leancloud",
+  "title": "LeanCloud",
+  "url": "https://leancloud.app/",
+  "category": "Cloud & Hosting",
+  "description": "Mobile backend. 1GB of data storage, 256MB instance, 3K API requests/day, and 10K pushes/day are free. (API is very s…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

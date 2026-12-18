@@ -1,0 +1,12 @@
+{
+  "id": "faturapdf",
+  "title": "FaturaPDF",
+  "url": "https://rapidapi.com/leosanchees2014/api/brazilian-invoice-receipt-pdf-api-cpf-cnpj",
+  "category": "APIs",
+  "description": "Generate Brazilian invoice/receipt PDFs with checksum-validated CPF/CNPJ and PIX QR",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

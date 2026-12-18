@@ -1,0 +1,11 @@
+{
+  "id": "appaigateway",
+  "title": "App AI Gateway",
+  "url": "https://appaigateway.com/",
+  "category": "AI Tools",
+  "description": "Gateway/proxy for calling AI providers from iOS applications without shipping provider keys or building your own back…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

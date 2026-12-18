@@ -1,0 +1,11 @@
+{
+  "id": "houndcicom",
+  "title": "houndci.com",
+  "url": "https://houndci.com/",
+  "category": "Developer Tools",
+  "description": "Comments on GitHub commits about code quality, free for Open Source",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

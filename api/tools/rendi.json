@@ -1,0 +1,11 @@
+{
+  "id": "rendi",
+  "title": "Rendi",
+  "url": "https://rendi.dev",
+  "category": "AI Tools",
+  "description": "FFmpeg API - A REST API for FFmpeg, run FFmpeg online without handling the infrastructure. Free tier with monthly pro…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

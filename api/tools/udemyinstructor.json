@@ -1,0 +1,12 @@
+{
+  "id": "udemyinstructor",
+  "title": "Udemy(instructor)",
+  "url": "https://www.udemy.com/developers/instructor/",
+  "category": "APIs",
+  "description": "API for instructors on Udemy",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

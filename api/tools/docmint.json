@@ -1,0 +1,12 @@
+{
+  "id": "docmint",
+  "title": "DocMint",
+  "url": "https://docmint.app.mintapis.com/docs",
+  "category": "APIs",
+  "description": "Fill Word, Excel and PowerPoint templates from JSON and get the Office file or a PDF back; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

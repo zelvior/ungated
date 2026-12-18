@@ -1,0 +1,12 @@
+{
+  "id": "vatcomplycom",
+  "title": "VATComply.com",
+  "url": "https://www.vatcomply.com/documentation",
+  "category": "APIs",
+  "description": "Exchange rates, geolocation and VAT number validation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

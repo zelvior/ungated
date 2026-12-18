@@ -1,0 +1,12 @@
+{
+  "id": "statlyte",
+  "title": "Statlyte",
+  "url": "https://statlyte.com/api",
+  "category": "APIs",
+  "description": "Live pricing, context windows and model ids for major LLM APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

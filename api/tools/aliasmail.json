@@ -1,0 +1,11 @@
+{
+  "id": "aliasmail",
+  "title": "AliasMail",
+  "url": "https://aliasmail.space/",
+  "category": "Productivity",
+  "description": "Privacy-preserving email forwarding and alias service with HMAC-SHA256 signed webhooks and custom alias handles. Free…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

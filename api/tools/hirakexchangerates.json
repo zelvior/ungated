@@ -1,0 +1,12 @@
+{
+  "id": "hirakexchangerates",
+  "title": "Hirak Exchange Rates",
+  "url": "https://rates.hirak.site/",
+  "category": "APIs",
+  "description": "Exchange rates between 162 currency & 300 crypto currency update each 5 min, accurate, no limits",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

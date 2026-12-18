@@ -1,0 +1,12 @@
+{
+  "id": "theriver",
+  "title": "The River",
+  "url": "https://app.theriver.markets/docs?s=public-apis",
+  "category": "APIs",
+  "description": "Tokenized US stock prices across issuers on Base and Robinhood Chain, plus unsigned trade builds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

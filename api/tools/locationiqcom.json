@@ -1,0 +1,11 @@
+{
+  "id": "locationiqcom",
+  "title": "locationiq.com",
+  "url": "https://locationiq.com/",
+  "category": "Freebies",
+  "description": "Geocoding, Maps, and Routing APIs. Five thousand requests/day for free.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

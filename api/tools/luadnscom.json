@@ -1,0 +1,11 @@
+{
+  "id": "luadnscom",
+  "title": "luadns.com",
+  "url": "https://www.luadns.com/",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS hosting, three domains, all features with reasonable limits",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

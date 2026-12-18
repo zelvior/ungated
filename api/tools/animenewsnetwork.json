@@ -1,0 +1,12 @@
+{
+  "id": "animenewsnetwork",
+  "title": "AnimeNewsNetwork",
+  "url": "https://www.animenewsnetwork.com/encyclopedia/api.php",
+  "category": "APIs",
+  "description": "Anime industry news",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

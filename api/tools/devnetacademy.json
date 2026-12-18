@@ -1,0 +1,11 @@
+{
+  "id": "devnetacademy",
+  "title": "DevNet Academy",
+  "url": "https://devnet-academy.com/",
+  "category": "Productivity",
+  "description": "Free, self-paced training for the Cisco DevNet Expert / CCIE Automation certification. Covers Python Click and Flask-…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

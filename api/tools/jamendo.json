@@ -1,0 +1,12 @@
+{
+  "id": "jamendo",
+  "title": "Jamendo",
+  "url": "https://developer.jamendo.com/v3.0/docs",
+  "category": "APIs",
+  "description": "Music",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

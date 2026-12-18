@@ -1,0 +1,12 @@
+{
+  "id": "cryptocycleindex",
+  "title": "Crypto Cycle Index",
+  "url": "https://cryptocycleindex.com/data/",
+  "category": "APIs",
+  "description": "Daily Bitcoin market-cycle index (0–100) with phase history and Hash Ribbons series, CSV/JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

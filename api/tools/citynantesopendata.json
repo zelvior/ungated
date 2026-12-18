@@ -1,0 +1,12 @@
+{
+  "id": "citynantesopendata",
+  "title": "City, Nantes Open Data",
+  "url": "https://data.nantesmetropole.fr/pages/home/",
+  "category": "APIs",
+  "description": "Nantes(FR) City Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentgreece",
+  "title": "Open Government, Greece",
+  "url": "https://data.gov.gr/",
+  "category": "APIs",
+  "description": "Greece Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

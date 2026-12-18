@@ -1,0 +1,11 @@
+{
+  "id": "mockerito",
+  "title": "Mockerito",
+  "url": "https://mockerito.com/",
+  "category": "AI Tools",
+  "description": "Free mock REST API service providing realistic data across 9 domains (e-commerce, finance, healthcare, education, rec…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

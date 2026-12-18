@@ -1,0 +1,12 @@
+{
+  "id": "assinafy",
+  "title": "Assinafy",
+  "url": "https://api.assinafy.com.br/v1/docs",
+  "category": "APIs",
+  "description": "Brazilian e-signature API with a free plan",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

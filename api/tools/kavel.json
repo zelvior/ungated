@@ -1,0 +1,12 @@
+{
+  "id": "kavel",
+  "title": "Kavel",
+  "url": "https://kavel.readthedocs.io/",
+  "category": "APIs",
+  "description": "Generate and edit images with AI, no key or account required",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

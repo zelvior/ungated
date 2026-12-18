@@ -1,0 +1,12 @@
+{
+  "id": "datamuse",
+  "title": "Datamuse",
+  "url": "https://www.datamuse.com/api/",
+  "category": "APIs",
+  "description": "Word-finding query engine",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

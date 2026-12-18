@@ -1,0 +1,12 @@
+{
+  "id": "studioghibli",
+  "title": "Studio Ghibli",
+  "url": "https://ghibliapi.vercel.app",
+  "category": "APIs",
+  "description": "Resources from Studio Ghibli films",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "mercadobitcoin",
+  "title": "MercadoBitcoin",
+  "url": "https://www.mercadobitcoin.com.br/api-doc/",
+  "category": "APIs",
+  "description": "Brazilian Cryptocurrency Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

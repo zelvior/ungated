@@ -1,0 +1,11 @@
+{
+  "id": "geocodio",
+  "title": "geocod.io",
+  "url": "https://www.geocod.io/",
+  "category": "Freebies",
+  "description": "Geocoding via API or CSV Upload. Two thousand five hundred free queries/day.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

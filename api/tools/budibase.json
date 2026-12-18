@@ -1,0 +1,11 @@
+{
+  "id": "budibase",
+  "title": "BudiBase",
+  "url": "https://budibase.com/",
+  "category": "Cloud & Hosting",
+  "description": "Budibase is an open-source low-code platform for creating internal apps in minutes. Supports PostgreSQL, MySQL, MSSQL…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

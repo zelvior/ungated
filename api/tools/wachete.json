@@ -1,0 +1,11 @@
+{
+  "id": "wachete",
+  "title": "Wachete",
+  "url": "https://www.wachete.com",
+  "category": "Developer Tools",
+  "description": "monitor five pages, checks every 24 hours.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

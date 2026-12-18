@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentcanada",
+  "title": "Open Government, Canada",
+  "url": "http://open.canada.ca/en",
+  "category": "APIs",
+  "description": "Canadian Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

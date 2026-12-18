@@ -1,0 +1,12 @@
+{
+  "id": "whogothacked",
+  "title": "Who Got Hacked",
+  "url": "https://whogothacked.com/developers",
+  "category": "APIs",
+  "description": "Breach records from US regulator filings and Have I Been Pwned, by organization or domain",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

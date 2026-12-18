@@ -1,0 +1,12 @@
+{
+  "id": "openafrica",
+  "title": "openAFRICA",
+  "url": "https://africaopendata.org/",
+  "category": "APIs",
+  "description": "Large datasets repository of African open data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

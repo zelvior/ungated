@@ -1,0 +1,12 @@
+{
+  "id": "batchdata",
+  "title": "BatchData",
+  "url": "https://developer.batchdata.com",
+  "category": "APIs",
+  "description": "Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

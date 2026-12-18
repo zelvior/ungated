@@ -1,0 +1,11 @@
+{
+  "id": "hamachi",
+  "title": "Hamachi",
+  "url": "https://www.vpn.net/",
+  "category": "Developer Tools",
+  "description": "LogMeIn Hamachi is a hosted VPN service that lets you securely extend LAN-like networks to distributed teams with a f…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

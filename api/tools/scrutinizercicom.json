@@ -1,0 +1,11 @@
+{
+  "id": "scrutinizercicom",
+  "title": "scrutinizer-ci.com",
+  "url": "https://scrutinizer-ci.com/",
+  "category": "Developer Tools",
+  "description": "Continuous inspection platform, free for Open Source",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "inferdo",
+  "title": "Inferdo",
+  "url": "https://rapidapi.com/user/inferdo",
+  "category": "APIs",
+  "description": "Computer Vision services like Facial detection, Image labeling, NSFW classification",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

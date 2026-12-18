@@ -1,0 +1,12 @@
+{
+  "id": "httpdog",
+  "title": "HTTP Dog",
+  "url": "https://http.dog/",
+  "category": "APIs",
+  "description": "Dogs for every HTTP response status code",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "indianmspbenchmarks",
+  "title": "Indian MSP Benchmarks",
+  "url": "https://msp-benchmarks-api.vercel.app/docs",
+  "category": "APIs",
+  "description": "Statutory Minimum Support Prices and CACP production cost benchmarks across 28 Indian crops",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

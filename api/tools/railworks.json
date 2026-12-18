@@ -1,0 +1,12 @@
+{
+  "id": "railworks",
+  "title": "Railworks",
+  "url": "https://railworks.paddez.com/docs",
+  "category": "APIs",
+  "description": "Irish Rail planned engineering works: affected stations, DART closures, change log and ICS feeds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

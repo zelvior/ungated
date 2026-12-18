@@ -1,0 +1,11 @@
+{
+  "id": "newsapi",
+  "title": "News API",
+  "url": "https://newsapi.org",
+  "category": "AI Tools",
+  "description": "Search news on the web with code, and get JSON results. Developers get 100 queries free each day. Articles have a 24 …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

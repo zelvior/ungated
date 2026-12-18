@@ -1,0 +1,12 @@
+{
+  "id": "interface-review",
+  "title": "Interface Review",
+  "url": "https://agenticskills.io/skills/interface-review",
+  "category": "Agentic Skills",
+  "description": "Reviews the interface quality of a change — uncommitted work, a branch, or a PR — rather than a single screen.",
+  "tags": [
+    "agentic-skills",
+    "design"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "jsoning",
+  "title": "JSONing",
+  "url": "https://jsoning.com/api/",
+  "category": "AI Tools",
+  "description": "Create a fake REST API from a JSON object, and customize HTTP status codes, headers, and response bodies.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

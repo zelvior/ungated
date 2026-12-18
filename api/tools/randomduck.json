@@ -1,0 +1,12 @@
+{
+  "id": "randomduck",
+  "title": "RandomDuck",
+  "url": "https://random-d.uk/api",
+  "category": "APIs",
+  "description": "Random pictures of ducks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

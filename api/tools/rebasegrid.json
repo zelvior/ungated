@@ -1,0 +1,12 @@
+{
+  "id": "rebasegrid",
+  "title": "Rebase Grid",
+  "url": "https://grid.rebase.energy/docs/v1",
+  "category": "APIs",
+  "description": "European electricity prices, load, generation, forecasts and cross-border flows",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

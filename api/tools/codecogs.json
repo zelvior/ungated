@@ -1,0 +1,12 @@
+{
+  "id": "codecogs",
+  "title": "CodeCogs",
+  "url": "https://editor.codecogs.com/docs/4-LaTeX_rendering.php",
+  "category": "APIs",
+  "description": "Render LaTeX equations in PNG, GIF, SVG, EMF, PDF, JSON, or download formats with styling options",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

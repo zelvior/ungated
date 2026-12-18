@@ -1,0 +1,12 @@
+{
+  "id": "gristcore",
+  "title": "grist-core",
+  "url": "https://github.com/gristlabs/grist-core",
+  "category": "GitHub Repos",
+  "description": "Modern relational spreadsheets",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

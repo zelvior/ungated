@@ -1,0 +1,12 @@
+{
+  "id": "clarifai",
+  "title": "Clarifai",
+  "url": "https://docs.clarifai.com/api-guide/api-overview",
+  "category": "APIs",
+  "description": "Computer Vision",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

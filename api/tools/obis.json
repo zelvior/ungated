@@ -1,0 +1,12 @@
+{
+  "id": "obis",
+  "title": "OBIS",
+  "url": "https://manual.obis.org/access",
+  "category": "APIs",
+  "description": "Global marine species occurrence and distribution data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

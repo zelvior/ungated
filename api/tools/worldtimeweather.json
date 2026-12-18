@@ -1,0 +1,12 @@
+{
+  "id": "worldtimeweather",
+  "title": "World Time & Weather",
+  "url": "https://worldtimeweather.com/api.html",
+  "category": "APIs",
+  "description": "Current weather, local time, UTC offset and DST rules for 400 cities as static JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "routine-advisor",
+  "title": "routine-advisor",
+  "url": "https://skills.rest/skill/routine-advisor-nearai",
+  "category": "Agentic Skills",
+  "description": "Suggest cron automation routines from recurring workflow patterns and create them after confirmation.",
+  "tags": [
+    "agentic-skills",
+    "personal---entrepreneur"
+  ],
+  "price": "Free"
+}

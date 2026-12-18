@@ -1,0 +1,11 @@
+{
+  "id": "protonmail",
+  "title": "Proton Mail",
+  "url": "https://proton.me/mail",
+  "category": "Productivity",
+  "description": "Free secure email account service provider with built-in end-to-end encryption. Free 1GB storage.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

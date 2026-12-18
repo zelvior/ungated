@@ -1,0 +1,12 @@
+{
+  "id": "nownodes",
+  "title": "Nownodes",
+  "url": "https://nownodes.io/",
+  "category": "APIs",
+  "description": "Blockchain-as-a-service solution that provides high-quality connection via API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

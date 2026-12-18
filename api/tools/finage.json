@@ -1,0 +1,12 @@
+{
+  "id": "finage",
+  "title": "Finage",
+  "url": "https://finage.co.uk",
+  "category": "APIs",
+  "description": "Finage is a stock, currency, cryptocurrency, indices, and ETFs real-time & historical data provider",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "indianmandiprices",
+  "title": "Indian Mandi Prices",
+  "url": "https://mandi-api.vercel.app/docs",
+  "category": "APIs",
+  "description": "Free, keyless daily wholesale mandi prices for 5 Indian states, sourced from data.gov.in",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

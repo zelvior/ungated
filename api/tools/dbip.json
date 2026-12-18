@@ -1,0 +1,11 @@
+{
+  "id": "dbip",
+  "title": "DB-IP",
+  "url": "https://db-ip.com/api/free",
+  "category": "AI Tools",
+  "description": "Free IP geolocation API with 1k request per IP per day.lite database under the CC-BY 4.0 License is free too.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

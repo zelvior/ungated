@@ -1,0 +1,12 @@
+{
+  "id": "uklegislationchanges",
+  "title": "UK Legislation Changes",
+  "url": "https://uk-legal-changes.pages.dev/docs",
+  "category": "APIs",
+  "description": "Point-in-time amendment history for UK law",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

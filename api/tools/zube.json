@@ -1,0 +1,11 @@
+{
+  "id": "zube",
+  "title": "Zube",
+  "url": "https://zube.io",
+  "category": "Freebies",
+  "description": "Project management with free plan for 4 Projects & 4 users. GitHub integration is available.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

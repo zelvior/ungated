@@ -1,0 +1,12 @@
+{
+  "id": "bng2latlong",
+  "title": "bng2latlong",
+  "url": "https://www.getthedata.com/bng2latlong",
+  "category": "APIs",
+  "description": "Convert British OSGB36 easting and northing (British National Grid) to WGS84 latitude and longitude",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

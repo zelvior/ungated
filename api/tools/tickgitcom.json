@@ -1,0 +1,11 @@
+{
+  "id": "tickgitcom",
+  "title": "tickgit.com",
+  "url": "https://www.tickgit.com/",
+  "category": "Developer Tools",
+  "description": "Surfaces TODO comments (and other markers) to identify areas of code worth returning to for improvement.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

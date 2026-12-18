@@ -1,0 +1,12 @@
+{
+  "id": "loginradius",
+  "title": "LoginRadius",
+  "url": "https://www.loginradius.com/docs/",
+  "category": "APIs",
+  "description": "Managed User Authentication Service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

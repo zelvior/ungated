@@ -1,0 +1,12 @@
+{
+  "id": "cloudflare-durable-objects",
+  "title": "Cloudflare Durable Objects",
+  "url": "https://agenticskills.io/skills/cloudflare-durable-objects",
+  "category": "Agentic Skills",
+  "description": "Stateful coordination with RPC, SQLite, and WebSockets on Cloudflare's edge.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

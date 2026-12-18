@@ -1,0 +1,12 @@
+{
+  "id": "yadm",
+  "title": "yadm",
+  "url": "https://github.com/TheLocehiliosan/yadm",
+  "category": "GitHub Repos",
+  "description": "Git-based dotfiles manager",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

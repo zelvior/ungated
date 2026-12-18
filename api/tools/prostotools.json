@@ -1,0 +1,12 @@
+{
+  "id": "prostotools",
+  "title": "Prosto Tools",
+  "url": "https://tools.prostoi.net/en/api",
+  "category": "APIs",
+  "description": "Live internet and service outage status in Russia",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

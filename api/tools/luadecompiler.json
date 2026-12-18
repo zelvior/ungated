@@ -1,0 +1,12 @@
+{
+  "id": "luadecompiler",
+  "title": "Lua Decompiler",
+  "url": "https://lua-decompiler.ferib.dev/",
+  "category": "APIs",
+  "description": "Online Lua 5.1 Decompiler",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

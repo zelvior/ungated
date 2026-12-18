@@ -1,0 +1,12 @@
+{
+  "id": "agifyio",
+  "title": "Agify.io",
+  "url": "https://agify.io",
+  "category": "APIs",
+  "description": "Estimates the age from a first name",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "unblockmasterip",
+  "title": "Unblock Master IP",
+  "url": "https://www.unblockmaster.com/free-ip-api/",
+  "category": "APIs",
+  "description": "IP geolocation plus datacenter and VPN detection for any IPv4 or IPv6 address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

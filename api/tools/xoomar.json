@@ -1,0 +1,12 @@
+{
+  "id": "xoomar",
+  "title": "XOOMAR",
+  "url": "https://xoomar.com/markets/api",
+  "category": "APIs",
+  "description": "US market data from SEC, FINRA, CFTC and the Fed: filings, insiders, earnings dates, short interest",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

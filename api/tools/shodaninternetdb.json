@@ -1,0 +1,12 @@
+{
+  "id": "shodaninternetdb",
+  "title": "Shodan InternetDB",
+  "url": "https://internetdb.shodan.io/docs",
+  "category": "APIs",
+  "description": "Open ports, hostnames, CPEs, tags and known vulnerabilities for an IP address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "wger",
+  "title": "Wger",
+  "url": "https://wger.de/en/software/api",
+  "category": "APIs",
+  "description": "Workout manager data as exercises, muscles or equipment",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

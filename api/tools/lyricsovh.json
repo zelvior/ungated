@@ -1,0 +1,12 @@
+{
+  "id": "lyricsovh",
+  "title": "Lyrics.ovh",
+  "url": "https://lyricsovh.docs.apiary.io",
+  "category": "APIs",
+  "description": "Simple API to retrieve the lyrics of a song",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

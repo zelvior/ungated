@@ -1,0 +1,12 @@
+{
+  "id": "finnhub",
+  "title": "Finnhub",
+  "url": "https://finnhub.io/docs/api",
+  "category": "APIs",
+  "description": "Real-Time RESTful APIs and Websocket for Stocks, Currencies, and Crypto",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

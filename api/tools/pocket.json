@@ -1,0 +1,12 @@
+{
+  "id": "pocket",
+  "title": "Pocket",
+  "url": "https://getpocket.com/developer/",
+  "category": "APIs",
+  "description": "Bookmarking service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "screenshotengine",
+  "title": "ScreenshotEngine",
+  "url": "https://www.screenshotengine.com",
+  "category": "Freebies",
+  "description": "A different Screenshot API that returns image, scrolling video, PDF or auto-updating screenshots from a single GET re…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

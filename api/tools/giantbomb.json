@@ -1,0 +1,12 @@
+{
+  "id": "giantbomb",
+  "title": "Giant Bomb",
+  "url": "https://www.giantbomb.com/api/documentation",
+  "category": "APIs",
+  "description": "Video Games",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

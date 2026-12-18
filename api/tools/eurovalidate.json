@@ -1,0 +1,12 @@
+{
+  "id": "eurovalidate",
+  "title": "EuroValidate",
+  "url": "https://eurovalidate.com",
+  "category": "APIs",
+  "description": "EU VAT (VIES), IBAN and EORI validation with company name & address lookup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

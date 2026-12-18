@@ -1,0 +1,12 @@
+{
+  "id": "kite",
+  "title": "Kite",
+  "url": "https://platform.kite.sa/docs",
+  "category": "APIs",
+  "description": "Saudi Arabia property listings for rent and sale, neighborhood prices, rental yield and projects",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "marketplacefeedata",
+  "title": "Marketplace Fee Data",
+  "url": "https://www.sellerscalc.com/data",
+  "category": "APIs",
+  "description": "Seller fee schedules for 21 e-commerce marketplaces and payment processors as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

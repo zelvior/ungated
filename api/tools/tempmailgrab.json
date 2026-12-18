@@ -1,0 +1,12 @@
+{
+  "id": "tempmailgrab",
+  "title": "TempMailGrab",
+  "url": "https://tempmailgrab.com/api-docs",
+  "category": "APIs",
+  "description": "Disposable inboxes for email testing with OTP extraction and webhooks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

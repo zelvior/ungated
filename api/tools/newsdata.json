@@ -1,0 +1,12 @@
+{
+  "id": "newsdata",
+  "title": "NewsData",
+  "url": "https://newsdata.io/docs",
+  "category": "APIs",
+  "description": "News data API for live-breaking news and headlines from reputed  news sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

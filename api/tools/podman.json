@@ -1,0 +1,12 @@
+{
+  "id": "podman",
+  "title": "Podman",
+  "url": "https://github.com/containers/podman",
+  "category": "GitHub Repos",
+  "description": "Daemonless OCI container engine, a drop-in Docker alternative.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

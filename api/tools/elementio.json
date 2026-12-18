@@ -1,0 +1,11 @@
+{
+  "id": "elementio",
+  "title": "element.io",
+  "url": "https://element.io/",
+  "category": "Productivity",
+  "description": "A decentralized and open-source communication tool built on Matrix. Group chats, direct messaging, encrypted file tra…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

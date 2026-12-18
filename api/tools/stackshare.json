@@ -1,0 +1,12 @@
+{
+  "id": "stackshare",
+  "title": "StackShare",
+  "url": "https://stackshare.io",
+  "category": "Freebies",
+  "description": "Discover and compare tech stacks.",
+  "tags": [
+    "freebies",
+    "tech-stack"
+  ],
+  "price": "Freemium"
+}

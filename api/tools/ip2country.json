@@ -1,0 +1,12 @@
+{
+  "id": "ip2country",
+  "title": "IP 2 Country",
+  "url": "https://ip2country.info",
+  "category": "APIs",
+  "description": "Map an IP to a country",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

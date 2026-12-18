@@ -1,0 +1,12 @@
+{
+  "id": "thecocktaildb",
+  "title": "TheCocktailDB",
+  "url": "https://www.thecocktaildb.com/api.php",
+  "category": "APIs",
+  "description": "Cocktail Recipes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "arxiv",
+  "title": "arXiv",
+  "url": "https://info.arxiv.org/help/api/user-manual.html",
+  "category": "APIs",
+  "description": "Curated research-sharing platform: physics, mathematics, quantitative finance, and economics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "featureflip",
+  "title": "Featureflip",
+  "url": "https://featureflip.io/",
+  "category": "Developer Tools",
+  "description": "Featureflip is a full featured feature flag platform that removes its own dead flags by submitting its own pull reque…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

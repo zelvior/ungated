@@ -1,0 +1,12 @@
+{
+  "id": "openfda",
+  "title": "openFDA",
+  "url": "https://open.fda.gov",
+  "category": "APIs",
+  "description": "Public FDA data about drugs, devices and foods",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

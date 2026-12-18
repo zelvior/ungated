@@ -1,0 +1,12 @@
+{
+  "id": "keyvalue",
+  "title": "Keyvalue",
+  "url": "https://keyvalue.immanuel.co/",
+  "category": "APIs",
+  "description": "Simple key-value storage REST API for quick prototyping",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

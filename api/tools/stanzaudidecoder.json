@@ -1,0 +1,12 @@
+{
+  "id": "stanzaudidecoder",
+  "title": "Stanza UDI Decoder",
+  "url": "https://stanzaapi.com/tools/udi-decoder",
+  "category": "APIs",
+  "description": "Decode and validate FDA GUDID and EU MDR medical device UDI barcodes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

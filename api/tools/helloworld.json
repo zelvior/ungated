@@ -1,0 +1,12 @@
+{
+  "id": "helloworld",
+  "title": "Hello World",
+  "url": "https://vorodev.com/api/helloworld",
+  "category": "APIs",
+  "description": "Multi-language \"Hello World\" greetings in JSON with typographic variants",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

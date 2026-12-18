@@ -1,0 +1,12 @@
+{
+  "id": "nasdaqdatalink",
+  "title": "Nasdaq Data Link",
+  "url": "https://data.nasdaq.com/",
+  "category": "APIs",
+  "description": "Stock market data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

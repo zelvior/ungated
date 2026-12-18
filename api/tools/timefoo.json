@@ -1,0 +1,12 @@
+{
+  "id": "timefoo",
+  "title": "TimeFoo",
+  "url": "https://time.foo/api/",
+  "category": "APIs",
+  "description": "Current time, timestamp format conversion and IANA time zone conversion, no key needed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

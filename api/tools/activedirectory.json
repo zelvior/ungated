@@ -1,0 +1,11 @@
+{
+  "id": "activedirectory",
+  "title": "Active Directory",
+  "url": "https://azure.microsoft.com/services/active-directory/",
+  "category": "Cloud & Hosting",
+  "description": "500,000 objects",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

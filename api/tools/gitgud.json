@@ -1,0 +1,11 @@
+{
+  "id": "gitgud",
+  "title": "GitGud",
+  "url": "https://gitgud.io",
+  "category": "Developer Tools",
+  "description": "Unlimited private and public repositories. Free forever. Powered by GitLab & Sapphire. Includes CI/CD, Static Hosting…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

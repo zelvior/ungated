@@ -1,0 +1,11 @@
+{
+  "id": "showtime",
+  "title": "Showtime",
+  "url": "https://zoho.com/showtime",
+  "category": "Cloud & Hosting",
+  "description": "Yet another Meeting software for training for a remote session of up to 5 attendees.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

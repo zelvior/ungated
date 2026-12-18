@@ -1,0 +1,12 @@
+{
+  "id": "deploy-to-vercel",
+  "title": "Deploy to Vercel",
+  "url": "https://agenticskills.io/skills/deploy-to-vercel",
+  "category": "Agentic Skills",
+  "description": "Deploy apps and websites to Vercel instantly, auto-detects 40+ frameworks and returns preview URLs.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

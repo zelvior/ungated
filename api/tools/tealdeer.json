@@ -1,0 +1,12 @@
+{
+  "id": "tealdeer",
+  "title": "tealdeer",
+  "url": "https://github.com/tealdeer-rs/tealdeer",
+  "category": "GitHub Repos",
+  "description": "tldr client in Rust",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

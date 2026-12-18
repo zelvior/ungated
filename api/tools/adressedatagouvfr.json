@@ -1,0 +1,12 @@
+{
+  "id": "adressedatagouvfr",
+  "title": "adresse.data.gouv.fr",
+  "url": "https://adresse.data.gouv.fr",
+  "category": "APIs",
+  "description": "Address database of France, geocoding and reverse",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

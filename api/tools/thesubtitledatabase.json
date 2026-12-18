@@ -1,0 +1,12 @@
+{
+  "id": "thesubtitledatabase",
+  "title": "The Subtitle Database",
+  "url": "https://thesubtitledb.org/developer/api",
+  "category": "APIs",
+  "description": "Subtitles for movies and TV episodes by IMDb or TMDB id",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

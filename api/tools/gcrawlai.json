@@ -1,0 +1,12 @@
+{
+  "id": "gcrawlai",
+  "title": "GcrawlAI",
+  "url": "https://gcrawlai.com",
+  "category": "APIs",
+  "description": "Web scraping, SERP API, screenshots, URL to Markdown and prebuilt extractors",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

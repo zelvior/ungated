@@ -1,0 +1,12 @@
+{
+  "id": "untappd",
+  "title": "Untappd",
+  "url": "https://untappd.com/api/docs",
+  "category": "APIs",
+  "description": "Social beer sharing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

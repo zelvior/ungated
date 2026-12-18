@@ -1,0 +1,12 @@
+{
+  "id": "country",
+  "title": "Country",
+  "url": "http://country.is/",
+  "category": "APIs",
+  "description": "Get your visitor's country from their IP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

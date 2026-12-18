@@ -1,0 +1,12 @@
+{
+  "id": "vidsmaller",
+  "title": "VidSmaller",
+  "url": "https://vidsmaller.com/api-docs",
+  "category": "APIs",
+  "description": "Compress videos to an exact target file size, with estimates and async jobs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

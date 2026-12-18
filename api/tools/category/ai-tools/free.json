@@ -1,0 +1,82 @@
+[
+  {
+    "id": "googlecolab",
+    "title": "Google Colab",
+    "url": "https://colab.research.google.com/",
+    "category": "AI Tools",
+    "description": "Free Jupyter Notebooks development environment.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "kaggle",
+    "title": "Kaggle",
+    "url": "https://www.kaggle.com/",
+    "category": "AI Tools",
+    "description": "Notebook compute with 4 CPU cores and 30 GB RAM, free weekly limits, and public datasets.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "googleaistudio",
+    "title": "Google AI Studio",
+    "url": "https://aistudio.google.com/",
+    "category": "AI Tools",
+    "description": "Get free access to Gemini 3.5 Flash, Gemini 3 Flash and Gemma 4 models. The free tier for Flash offers 5 requests per…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "huggingfaceco",
+    "title": "huggingface.co",
+    "url": "https://huggingface.co",
+    "category": "AI Tools",
+    "description": "Community hub for open models, datasets, and inference APIs — home of the transformers ecosystem.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "taaft",
+    "title": "There's An AI For That",
+    "url": "https://taaft.com",
+    "category": "AI Tools",
+    "description": "Discover AI tools for any use case.",
+    "tags": [
+      "ai-tools",
+      "directory"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "futuretools",
+    "title": "Future Tools",
+    "url": "https://futuretools.io",
+    "category": "AI Tools",
+    "description": "The pulse of AI - latest AI news, expert commentary, top tools, interviews.",
+    "tags": [
+      "ai-tools",
+      "news"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "llmharbor",
+    "title": "LLM Harbor",
+    "url": "https://llmharbor.vercel.app",
+    "category": "AI Tools",
+    "description": "LLM playground by Zelvior.",
+    "tags": [
+      "ai-tools",
+      "playground"
+    ],
+    "price": "Free"
+  }
+]

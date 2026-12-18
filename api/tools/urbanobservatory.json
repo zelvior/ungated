@@ -1,0 +1,12 @@
+{
+  "id": "urbanobservatory",
+  "title": "Urban Observatory",
+  "url": "https://urbanobservatory.ac.uk",
+  "category": "APIs",
+  "description": "The largest set of publicly available real time urban data in the UK",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

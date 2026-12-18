@@ -1,0 +1,12 @@
+{
+  "id": "azure-devops",
+  "title": "Azure DevOps",
+  "url": "https://agenticskills.io/skills/azure-devops",
+  "category": "Agentic Skills",
+  "description": "Work with Azure DevOps: Repos, Boards, Pipelines, Artifacts, Test Plans, and service connections.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

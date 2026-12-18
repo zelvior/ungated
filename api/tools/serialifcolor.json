@@ -1,0 +1,12 @@
+{
+  "id": "serialifcolor",
+  "title": "Serialif Color",
+  "url": "https://color.serialif.com/",
+  "category": "APIs",
+  "description": "Color conversion, complementary, grayscale and contrasted text",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

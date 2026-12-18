@@ -1,0 +1,12 @@
+{
+  "id": "telize",
+  "title": "Telize",
+  "url": "https://rapidapi.com/fcambus/api/telize/",
+  "category": "APIs",
+  "description": "Telize offers location information from any IP address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

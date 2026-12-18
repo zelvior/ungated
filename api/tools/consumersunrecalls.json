@@ -1,0 +1,12 @@
+{
+  "id": "consumersunrecalls",
+  "title": "ConsumerSun Recalls",
+  "url": "https://consumersun.com/data/recalls.json",
+  "category": "APIs",
+  "description": "US product, food, drug, device and vehicle recalls from CPSC, FDA and NHTSA",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "agent-ready",
+  "title": "agent-ready",
+  "url": "https://agenticskills.io/skills/agent-ready",
+  "category": "Agentic Skills",
+  "description": "Sets up a repository for coding agents: writes or updates AGENTS.md, a CLAUDE.md bridge, shared project memory.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

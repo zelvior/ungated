@@ -1,0 +1,11 @@
+{
+  "id": "gigalixircom",
+  "title": "gigalixir.com",
+  "url": "https://gigalixir.com/",
+  "category": "Cloud & Hosting",
+  "description": "Gigalixir provides one free instance that never sleeps and a free-tier PostgreSQL database limited to 2 connections, …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

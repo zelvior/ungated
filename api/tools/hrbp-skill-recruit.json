@@ -1,0 +1,12 @@
+{
+  "id": "hrbp-skill-recruit",
+  "title": "hrbp-skill-recruit",
+  "url": "https://skills.rest/skill/hrbp-skill-recruit",
+  "category": "Agentic Skills",
+  "description": "Instantiate external HRBP agent instances from templates and register them in openclaw.json.",
+  "tags": [
+    "agentic-skills",
+    "personal---entrepreneur"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "whisper",
+  "title": "Whisper",
+  "url": "https://github.com/openai/whisper",
+  "category": "GitHub Repos",
+  "description": "Open-source speech recognition (speech-to-text) model by OpenAI.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

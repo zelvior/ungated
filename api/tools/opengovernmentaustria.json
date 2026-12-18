@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentaustria",
+  "title": "Open Government, Austria",
+  "url": "https://www.data.gv.at/",
+  "category": "APIs",
+  "description": "Austria Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

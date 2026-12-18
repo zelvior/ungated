@@ -1,0 +1,12 @@
+{
+  "id": "bibleapi",
+  "title": "Bible-api",
+  "url": "https://bible-api.com/",
+  "category": "APIs",
+  "description": "Free Bible API with multiple languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

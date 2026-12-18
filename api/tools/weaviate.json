@@ -1,0 +1,12 @@
+{
+  "id": "weaviate",
+  "title": "Weaviate",
+  "url": "https://github.com/weaviate/weaviate",
+  "category": "GitHub Repos",
+  "description": "Open-source vector database for ML-powered search and similarity.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

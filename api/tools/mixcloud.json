@@ -1,0 +1,12 @@
+{
+  "id": "mixcloud",
+  "title": "Mixcloud",
+  "url": "https://www.mixcloud.com/developers/",
+  "category": "APIs",
+  "description": "Music",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

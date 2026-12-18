@@ -1,0 +1,12 @@
+{
+  "id": "netlify-deploy",
+  "title": "Netlify Deploy",
+  "url": "https://agenticskills.io/skills/netlify-deploy",
+  "category": "Agentic Skills",
+  "description": "Automate Netlify deployments with CLI auth, linking, and environment support.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

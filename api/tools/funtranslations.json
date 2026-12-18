@@ -1,0 +1,12 @@
+{
+  "id": "funtranslations",
+  "title": "FunTranslations",
+  "url": "https://api.funtranslations.com/",
+  "category": "APIs",
+  "description": "Translate Text into funny languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

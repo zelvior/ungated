@@ -1,0 +1,12 @@
+{
+  "id": "thenetworkery",
+  "title": "The Networkery",
+  "url": "https://thenetworkery.com/api",
+  "category": "APIs",
+  "description": "DNS, email authentication, TLS, BGP/RPKI, WHOIS and subnet checks with plain-English findings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "vllm",
+  "title": "vLLM",
+  "url": "https://github.com/vllm-project/vllm",
+  "category": "GitHub Repos",
+  "description": "High-throughput LLM inference and serving engine.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

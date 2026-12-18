@@ -1,0 +1,12 @@
+{
+  "id": "razorpayifsc",
+  "title": "Razorpay IFSC",
+  "url": "https://razorpay.com/docs/",
+  "category": "APIs",
+  "description": "Indian Financial Systems Code (Bank Branch Codes)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

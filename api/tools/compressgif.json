@@ -1,0 +1,12 @@
+{
+  "id": "compressgif",
+  "title": "CompressGIF",
+  "url": "https://compressgif.net/docs",
+  "category": "APIs",
+  "description": "Compress GIF files or HTTPS URLs with asynchronous jobs and target-size controls",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

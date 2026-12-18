@@ -1,0 +1,12 @@
+{
+  "id": "sportmonkscricket",
+  "title": "Sportmonks Cricket",
+  "url": "https://docs.sportmonks.com/cricket/",
+  "category": "APIs",
+  "description": "Live cricket score, player statistics and fantasy API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

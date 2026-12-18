@@ -1,0 +1,12 @@
+{
+  "id": "searchpincode",
+  "title": "SearchPinCode",
+  "url": "https://searchpincode.in/api",
+  "category": "APIs",
+  "description": "Indian postal PIN code lookup, post office locator and district data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

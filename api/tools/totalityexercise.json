@@ -1,0 +1,12 @@
+{
+  "id": "totalityexercise",
+  "title": "Totality Exercise",
+  "url": "https://totality360.com.au/api.html",
+  "category": "APIs",
+  "description": "Gym exercises with setup steps, coaching cues, muscles, equipment and animated videos",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

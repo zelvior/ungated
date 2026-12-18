@@ -1,0 +1,12 @@
+{
+  "id": "freecad",
+  "title": "FreeCAD",
+  "url": "https://github.com/FreeCAD/FreeCAD",
+  "category": "GitHub Repos",
+  "description": "Cross-platform 3D modeler",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

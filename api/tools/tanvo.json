@@ -1,0 +1,12 @@
+{
+  "id": "tanvo",
+  "title": "Tanvo",
+  "url": "https://tanvo.ai/developers/api",
+  "category": "APIs",
+  "description": "Image, video and song generation on 30 AI models (Nano Banana, Kling, Veo, Suno), with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

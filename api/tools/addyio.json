@@ -1,0 +1,11 @@
+{
+  "id": "addyio",
+  "title": "addy.io",
+  "url": "https://addy.io",
+  "category": "Productivity",
+  "description": "Open-source anonymous email forwarding, create unlimited email aliases for free",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

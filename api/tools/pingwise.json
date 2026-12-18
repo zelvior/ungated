@@ -1,0 +1,11 @@
+{
+  "id": "pingwise",
+  "title": "PingWise",
+  "url": "https://pingwise.com/",
+  "category": "Developer Tools",
+  "description": "Quorum-based uptime monitoring, using 15 probes in 6 different continents. Pricing is credit based, offering 650,000 …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

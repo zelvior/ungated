@@ -1,0 +1,12 @@
+{
+  "id": "prcexamschedule",
+  "title": "PRC Exam Schedule",
+  "url": "https://api.whenisthenextboardexam.com/docs/",
+  "category": "APIs",
+  "description": "Unofficial Philippine Professional Regulation Commission's examination schedule",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "monitorthesituation",
+  "title": "Monitor the Situation",
+  "url": "https://monitor-the-situation.com/developers",
+  "category": "APIs",
+  "description": "Live world events geolocated from news, agencies and X posts, with severity and sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "flickr",
+  "title": "Flickr",
+  "url": "https://www.flickr.com/services/api/",
+  "category": "APIs",
+  "description": "Flickr Services",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

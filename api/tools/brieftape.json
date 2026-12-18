@@ -1,0 +1,12 @@
+{
+  "id": "brieftape",
+  "title": "BriefTape",
+  "url": "https://brieftape.com",
+  "category": "APIs",
+  "description": "Real-time AI-summarized SEC filings, Fed, FDA and BLS data, ticker-tagged",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

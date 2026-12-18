@@ -1,0 +1,12 @@
+{
+  "id": "mycryptosignal",
+  "title": "MyCryptoSignal",
+  "url": "https://mycryptosignal.com/api/",
+  "category": "APIs",
+  "description": "Crypto market data: daily direction signals, prices, on-chain and news snapshots",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

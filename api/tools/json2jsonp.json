@@ -1,0 +1,12 @@
+{
+  "id": "json2jsonp",
+  "title": "JSON 2 JSONP",
+  "url": "https://json2jsonp.com/",
+  "category": "APIs",
+  "description": "Convert JSON to JSONP (on-the-fly) for easy cross-domain data requests using client-side JavaScript",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "immoanalyse",
+  "title": "ImmoAnalyse",
+  "url": "https://immoanalyse.pro/api-docs",
+  "category": "APIs",
+  "description": "German property valuations (ImmoWertV), address geocoding and asking rents for all municipalities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

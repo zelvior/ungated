@@ -1,0 +1,12 @@
+{
+  "id": "ffmpegmicro",
+  "title": "FFmpeg Micro",
+  "url": "https://www.ffmpeg-micro.com/docs",
+  "category": "APIs",
+  "description": "Hosted FFmpeg over REST: transcode, compress, trim and caption video, audio and images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

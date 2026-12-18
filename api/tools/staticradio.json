@@ -1,0 +1,12 @@
+{
+  "id": "staticradio",
+  "title": "Static Radio",
+  "url": "https://staticradio.app/developers",
+  "category": "APIs",
+  "description": "Live schedule and listener counts for nine radio stations of independent podcasts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

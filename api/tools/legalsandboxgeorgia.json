@@ -1,0 +1,12 @@
+{
+  "id": "legalsandboxgeorgia",
+  "title": "Legal Sandbox Georgia",
+  "url": "https://legal.ge/api/openapi.json",
+  "category": "APIs",
+  "description": "Find verified legal specialists in Georgia from natural-language queries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

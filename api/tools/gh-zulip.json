@@ -1,0 +1,12 @@
+{
+  "id": "gh-zulip",
+  "title": "Zulip",
+  "url": "https://github.com/zulip/zulip",
+  "category": "GitHub Repos",
+  "description": "Powerful threaded open source group chat, great for remote teams.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

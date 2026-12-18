@@ -1,0 +1,12 @@
+{
+  "id": "cheetaho",
+  "title": "CheetahO",
+  "url": "https://cheetaho.com/docs/getting-started/",
+  "category": "APIs",
+  "description": "Photo optimization and resize",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

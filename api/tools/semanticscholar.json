@@ -1,0 +1,12 @@
+{
+  "id": "semanticscholar",
+  "title": "Semantic Scholar",
+  "url": "https://api.semanticscholar.org/",
+  "category": "APIs",
+  "description": "Academic search engine for papers, authors, and citations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

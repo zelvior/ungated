@@ -1,0 +1,12 @@
+{
+  "id": "apicagent",
+  "title": "ApicAgent",
+  "url": "https://www.apicagent.com",
+  "category": "APIs",
+  "description": "Extract device details from user-agent string",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

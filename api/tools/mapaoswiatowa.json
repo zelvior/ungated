@@ -1,0 +1,12 @@
+{
+  "id": "mapaoswiatowa",
+  "title": "Mapa Oswiatowa",
+  "url": "https://mapaoswiatowa.pl/dla-deweloperow",
+  "category": "APIs",
+  "description": "Polish schools, preschools, nurseries and universities from public registers, with exam results",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

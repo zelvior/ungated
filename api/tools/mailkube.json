@@ -1,0 +1,11 @@
+{
+  "id": "mailkube",
+  "title": "Mailkube",
+  "url": "https://mailkube.com/",
+  "category": "Productivity",
+  "description": "Email infrastructure for developers, 4,000 emails/month free, unlimited domains included",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

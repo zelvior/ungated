@@ -1,0 +1,12 @@
+{
+  "id": "tisane",
+  "title": "Tisane",
+  "url": "https://tisane.ai/",
+  "category": "APIs",
+  "description": "Text Analytics with focus on detection of abusive content and law enforcement applications",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

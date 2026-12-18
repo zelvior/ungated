@@ -1,0 +1,12 @@
+{
+  "id": "aquanode",
+  "title": "Aquanode",
+  "url": "https://docs.aquanode.io/docs/api/marketplace",
+  "category": "APIs",
+  "description": "Live GPU rental prices and availability across nine cloud providers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

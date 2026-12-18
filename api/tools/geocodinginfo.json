@@ -1,0 +1,12 @@
+{
+  "id": "geocodinginfo",
+  "title": "Geocoding Info",
+  "url": "https://geocoding.info/geocoding-api.aspx",
+  "category": "APIs",
+  "description": "Forward and reverse geocoding based on OpenStreetMap data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

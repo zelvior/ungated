@@ -1,0 +1,12 @@
+{
+  "id": "optiic",
+  "title": "Optiic",
+  "url": "https://optiic.dev",
+  "category": "APIs",
+  "description": "OCR that extracts text from images and PDFs, with optional translation of the result",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

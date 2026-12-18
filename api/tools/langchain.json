@@ -1,0 +1,12 @@
+{
+  "id": "langchain",
+  "title": "LangChain",
+  "url": "https://github.com/langchain-ai/langchain",
+  "category": "GitHub Repos",
+  "description": "The standard framework for building LLM-powered applications.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

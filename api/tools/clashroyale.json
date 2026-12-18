@@ -1,0 +1,12 @@
+{
+  "id": "clashroyale",
+  "title": "Clash Royale",
+  "url": "https://developer.clashroyale.com",
+  "category": "APIs",
+  "description": "Clash Royale Game Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

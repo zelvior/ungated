@@ -1,0 +1,11 @@
+{
+  "id": "tempmailio",
+  "title": "temp-mail.io",
+  "url": "https://temp-mail.io",
+  "category": "Productivity",
+  "description": "Free disposable temporary email service with multiple emails at once and forwarding",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

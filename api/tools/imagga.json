@@ -1,0 +1,12 @@
+{
+  "id": "imagga",
+  "title": "Imagga",
+  "url": "https://imagga.com/",
+  "category": "APIs",
+  "description": "Image Recognition Solutions like Tagging, Visual Search, NSFW moderation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

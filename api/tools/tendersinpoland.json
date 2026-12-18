@@ -1,0 +1,12 @@
+{
+  "id": "tendersinpoland",
+  "title": "Tenders in Poland",
+  "url": "https://tenders.guru/pl/api",
+  "category": "APIs",
+  "description": "Get data for procurements in Poland in JSON format",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

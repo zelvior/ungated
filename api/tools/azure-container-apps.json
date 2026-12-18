@@ -1,0 +1,12 @@
+{
+  "id": "azure-container-apps",
+  "title": "Azure Container Apps",
+  "url": "https://agenticskills.io/skills/azure-container-apps",
+  "category": "Agentic Skills",
+  "description": "Run containerized services and microservices on Azure Container Apps: KEDA scaling, Dapr, revisions.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

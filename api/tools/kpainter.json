@@ -1,0 +1,12 @@
+{
+  "id": "kpainter",
+  "title": "KPainter",
+  "url": "https://api.kpainter.ai/openapi/v1/docs",
+  "category": "APIs",
+  "description": "Create video, image, and interactive app outputs from prompts or source files",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

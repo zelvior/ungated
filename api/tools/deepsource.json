@@ -1,0 +1,11 @@
+{
+  "id": "deepsource",
+  "title": "DeepSource",
+  "url": "https://deepsource.com/",
+  "category": "Developer Tools",
+  "description": "DeepSource continuously analyzes source code changes, finding and fixing issues categorized under security, performan…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

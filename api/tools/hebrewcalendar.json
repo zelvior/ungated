@@ -1,0 +1,12 @@
+{
+  "id": "hebrewcalendar",
+  "title": "Hebrew Calendar",
+  "url": "https://www.hebcal.com/home/developer-apis",
+  "category": "APIs",
+  "description": "Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

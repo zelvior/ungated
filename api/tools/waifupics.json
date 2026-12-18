@@ -1,0 +1,12 @@
+{
+  "id": "waifupics",
+  "title": "Waifu.pics",
+  "url": "https://waifu.pics/docs",
+  "category": "APIs",
+  "description": "Image sharing platform for anime images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

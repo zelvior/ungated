@@ -1,0 +1,12 @@
+{
+  "id": "peptidelibrary",
+  "title": "Peptide Library",
+  "url": "https://peptidelibrary.app/developers/docs",
+  "category": "APIs",
+  "description": "Peptide research profiles, cited studies and regulatory status; vendor prices with a free key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

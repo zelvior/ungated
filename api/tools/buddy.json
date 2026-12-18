@@ -1,0 +1,12 @@
+{
+  "id": "buddy",
+  "title": "Buddy",
+  "url": "https://buddy.works/docs/api/getting-started/overview",
+  "category": "APIs",
+  "description": "The fastest continuous integration and continuous delivery platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ibananalyzer",
+  "title": "IBAN Analyzer",
+  "url": "https://iban-analyzer.com/free-iban-api",
+  "category": "APIs",
+  "description": "Resolve an IBAN to its bank name, BIC, city and address for 60+ countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

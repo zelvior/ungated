@@ -1,0 +1,12 @@
+{
+  "id": "opennotify",
+  "title": "Open Notify",
+  "url": "http://open-notify.org/Open-Notify-API/",
+  "category": "APIs",
+  "description": "ISS astronauts, current location, etc",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

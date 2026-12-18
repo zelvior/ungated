@@ -1,0 +1,11 @@
+{
+  "id": "langwatch",
+  "title": "LangWatch",
+  "url": "https://langwatch.ai",
+  "category": "AI Tools",
+  "description": "A LLMOps platform helping AI teams measure, monitor, and optimize LLM applications for reliability, cost-efficiency, …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

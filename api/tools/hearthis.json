@@ -1,0 +1,12 @@
+{
+  "id": "hearthis",
+  "title": "Hearthis",
+  "url": "https://hearthis.at/api/",
+  "category": "APIs",
+  "description": "Music and DJ mixes: tracks, profiles, sets, groups, genres and search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

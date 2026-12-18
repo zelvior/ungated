@@ -1,0 +1,12 @@
+{
+  "id": "vidwords",
+  "title": "VidWords",
+  "url": "https://vidwords.com/api-docs",
+  "category": "APIs",
+  "description": "YouTube transcripts and subtitles as TXT, SRT, VTT or DOCX, plus AI video analysis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

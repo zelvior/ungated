@@ -1,0 +1,11 @@
+{
+  "id": "simpleobservability",
+  "title": "Simple Observability",
+  "url": "https://simpleobservability.com",
+  "category": "Developer Tools",
+  "description": "Powerful server monitoring in a unified platform for metrics and logs, with no setup complexity. Free for one server.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

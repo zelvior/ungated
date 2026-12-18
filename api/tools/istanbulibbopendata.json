@@ -1,0 +1,12 @@
+{
+  "id": "istanbulibbopendata",
+  "title": "Istanbul (İBB) Open Data",
+  "url": "https://data.ibb.gov.tr",
+  "category": "APIs",
+  "description": "Data sets from the İstanbul Metropolitan Municipality (İBB)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

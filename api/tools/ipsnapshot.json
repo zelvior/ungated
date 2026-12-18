@@ -1,0 +1,12 @@
+{
+  "id": "ipsnapshot",
+  "title": "IPSnapshot",
+  "url": "https://ipsnapshot.com/ip-lookup-api",
+  "category": "APIs",
+  "description": "IP geolocation, ASN and ISP, plus VPN, datacenter and Tor detection for IPv4 and IPv6",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

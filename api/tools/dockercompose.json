@@ -1,0 +1,12 @@
+{
+  "id": "dockercompose",
+  "title": "Docker Compose",
+  "url": "https://github.com/docker/compose",
+  "category": "GitHub Repos",
+  "description": "Define and run multi-container Docker applications.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

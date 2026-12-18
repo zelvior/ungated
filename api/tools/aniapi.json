@@ -1,0 +1,12 @@
+{
+  "id": "aniapi",
+  "title": "AniAPI",
+  "url": "https://aniapi.com/docs/",
+  "category": "APIs",
+  "description": "Anime discovery, streaming & syncing with trackers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

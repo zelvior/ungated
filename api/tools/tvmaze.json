@@ -1,0 +1,12 @@
+{
+  "id": "tvmaze",
+  "title": "TVMaze",
+  "url": "http://www.tvmaze.com/api",
+  "category": "APIs",
+  "description": "TV Show Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

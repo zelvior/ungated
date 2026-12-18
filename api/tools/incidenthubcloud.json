@@ -1,0 +1,11 @@
+{
+  "id": "incidenthubcloud",
+  "title": "incidenthub.cloud",
+  "url": "https://incidenthub.cloud/",
+  "category": "Developer Tools",
+  "description": "Cloud and SaaS status page aggregator - 20 monitors and 2 notification channels (Slack and Discord) are free forever.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

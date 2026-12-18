@@ -1,0 +1,11 @@
+{
+  "id": "namecheapcom",
+  "title": "namecheap.com",
+  "url": "https://www.namecheap.com/domains/freedns/",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS. No limit on the number of domains",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

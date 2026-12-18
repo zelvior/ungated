@@ -1,0 +1,12 @@
+{
+  "id": "mandateguard",
+  "title": "MandateGuard",
+  "url": "https://mandateguard.getingeniousai.com/openapi.json",
+  "category": "APIs",
+  "description": "Spending-policy layer for AI agents with signed mandate receipts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

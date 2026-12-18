@@ -1,0 +1,11 @@
+{
+  "id": "imgix",
+  "title": "imgix",
+  "url": "https://www.imgix.com/",
+  "category": "Freebies",
+  "description": "Image Caching, management and CDN. Free plan includes 1000 origin images, infinite transformations and 100 GB bandwidth",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

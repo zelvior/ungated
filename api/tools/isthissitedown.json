@@ -1,0 +1,12 @@
+{
+  "id": "isthissitedown",
+  "title": "Is This Site Down?",
+  "url": "https://downforjustmeoreveryone.com/api",
+  "category": "APIs",
+  "description": "Check if any website is down, from two continents; live status, uptime history and TLS expiry",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

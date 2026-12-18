@@ -1,0 +1,12 @@
+{
+  "id": "getfreecarcheck",
+  "title": "GetFreeCarCheck",
+  "url": "https://getfreecarcheck.co.uk/developers/docs",
+  "category": "APIs",
+  "description": "UK car reliability, MOT faults, mileage norms, recalls and CO2 by model from DVSA MOT tests",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bankingaccessindex",
+  "title": "Banking Access Index",
+  "url": "https://www.globalsolo.global/data/banking-access-index",
+  "category": "APIs",
+  "description": "Which US business banking providers accept founders by country of residence, with sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

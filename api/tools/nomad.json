@@ -1,0 +1,12 @@
+{
+  "id": "nomad",
+  "title": "Nomad",
+  "url": "https://github.com/hashicorp/nomad",
+  "category": "GitHub Repos",
+  "description": "Flexible, simple workload orchestrator (an alternative to Kubernetes).",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

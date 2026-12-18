@@ -1,0 +1,13 @@
+{
+  "id": "ittools",
+  "title": "IT-Tools",
+  "url": "https://it-tools.tech",
+  "category": "Developer Tools",
+  "description": "Handy online tools for developers: JWT decoders, hash generators, regex testers, formatters — all run locally in your browser.",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "offline"
+  ],
+  "price": "Free"
+}

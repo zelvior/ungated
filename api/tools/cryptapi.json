@@ -1,0 +1,12 @@
+{
+  "id": "cryptapi",
+  "title": "CryptAPI",
+  "url": "https://docs.cryptapi.io/",
+  "category": "APIs",
+  "description": "Cryptocurrency Payment Processor",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

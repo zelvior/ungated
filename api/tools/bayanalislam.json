@@ -1,0 +1,12 @@
+{
+  "id": "bayanalislam",
+  "title": "Bayan Al-Islam",
+  "url": "https://www.byenah.com/swagger/index.html",
+  "category": "APIs",
+  "description": "Multilingual educational content and resources about Islam",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "microsoftsecurityresponsecenterm",
+  "title": "Microsoft Security Response Center (MSRC)",
+  "url": "https://msrc.microsoft.com/report/developer",
+  "category": "APIs",
+  "description": "Programmatic interfaces to engage with the Microsoft Security Response Center (MSRC)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

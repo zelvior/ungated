@@ -1,0 +1,12 @@
+{
+  "id": "superduperbundle",
+  "title": "SuperDuperBundle",
+  "url": "https://superduperbundle.com/tools/api/",
+  "category": "APIs",
+  "description": "Lowest listed PC game key prices across official and key stores, by name or Steam app ID",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

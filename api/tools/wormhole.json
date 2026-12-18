@@ -1,0 +1,11 @@
+{
+  "id": "wormhole",
+  "title": "Wormhole",
+  "url": "https://wormhole.app/",
+  "category": "Productivity",
+  "description": "Share files up to 5GB with end-to-end encryption for up to 24hours. For files larger than 5 GB, it uses peer-to-peer …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

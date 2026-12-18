@@ -1,0 +1,12 @@
+{
+  "id": "clipcloud",
+  "title": "ClipCloud",
+  "url": "https://clipcloud.cliplabs.top/docs/",
+  "category": "APIs",
+  "description": "Text-to-image generation in 35 styles, prompts in any language, 25 free images a day",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

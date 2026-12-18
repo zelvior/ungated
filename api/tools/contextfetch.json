@@ -1,0 +1,12 @@
+{
+  "id": "contextfetch",
+  "title": "ContextFetch",
+  "url": "https://contextfetch.dev/docs",
+  "category": "APIs",
+  "description": "Web search for AI agents, each result as Markdown pruned to the passages relevant to the query",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

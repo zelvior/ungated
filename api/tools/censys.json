@@ -1,0 +1,12 @@
+{
+  "id": "censys",
+  "title": "Censys",
+  "url": "https://search.censys.io/api",
+  "category": "APIs",
+  "description": "Search engine for Internet connected host and devices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

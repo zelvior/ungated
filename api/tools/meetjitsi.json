@@ -1,0 +1,11 @@
+{
+  "id": "meetjitsi",
+  "title": "meet.jit.si",
+  "url": "https://meet.jit.si/",
+  "category": "Productivity",
+  "description": "One-click video conversations, and screen sharing, for free",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

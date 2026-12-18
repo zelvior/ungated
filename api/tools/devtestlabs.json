@@ -1,0 +1,11 @@
+{
+  "id": "devtestlabs",
+  "title": "DevTest Labs",
+  "url": "https://azure.microsoft.com/services/devtest-lab/",
+  "category": "Cloud & Hosting",
+  "description": "Enable fast, easy, and lean dev-test environments",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

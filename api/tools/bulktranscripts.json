@@ -1,0 +1,12 @@
+{
+  "id": "bulktranscripts",
+  "title": "BulkTranscripts",
+  "url": "https://bulktranscripts.co/docs",
+  "category": "APIs",
+  "description": "YouTube transcripts for a video, a whole channel or a playlist, plus YouTube search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

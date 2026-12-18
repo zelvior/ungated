@@ -1,0 +1,11 @@
+{
+  "id": "alertkick",
+  "title": "AlertKick",
+  "url": "https://www.alertkick.com",
+  "category": "Developer Tools",
+  "description": "server security (eBPF agent for Linux), uptime monitoring, on-call alerting/status pages in one product. Free tier in…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

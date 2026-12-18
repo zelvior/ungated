@@ -1,0 +1,12 @@
+{
+  "id": "openmeteo",
+  "title": "Open-Meteo",
+  "url": "https://open-meteo.com/",
+  "category": "APIs",
+  "description": "Free weather API for non-commercial use",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

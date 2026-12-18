@@ -1,0 +1,12 @@
+{
+  "id": "stitch-skills",
+  "title": "Stitch Skills",
+  "url": "https://agenticskills.io/skills/stitch-skills",
+  "category": "Agentic Skills",
+  "description": "Google Labs' 16 skills for Google Stitch: generate and edit UI screens, turn existing frontend code into Stitch designs.",
+  "tags": [
+    "agentic-skills",
+    "design"
+  ],
+  "price": "Free"
+}

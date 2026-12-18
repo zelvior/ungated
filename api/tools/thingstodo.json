@@ -1,0 +1,12 @@
+{
+  "id": "thingstodo",
+  "title": "Things To Do",
+  "url": "https://thingstodoapi.com/docs/",
+  "category": "APIs",
+  "description": "Local events in plain words: concerts, pop-ups, markets, classes, gallery nights",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

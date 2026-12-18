@@ -1,0 +1,12 @@
+{
+  "id": "fzf",
+  "title": "fzf",
+  "url": "https://github.com/junegunn/fzf",
+  "category": "GitHub Repos",
+  "description": "A command-line fuzzy finder.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

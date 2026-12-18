@@ -1,0 +1,12 @@
+{
+  "id": "blockscout",
+  "title": "Blockscout",
+  "url": "https://dev.blockscout.com/",
+  "category": "APIs",
+  "description": "Multichain block explorer REST API (with Etherscan-compatible JSON-RPC)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

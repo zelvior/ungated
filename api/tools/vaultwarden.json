@@ -1,0 +1,12 @@
+{
+  "id": "vaultwarden",
+  "title": "vaultwarden",
+  "url": "https://github.com/dani-garcia/vaultwarden",
+  "category": "GitHub Repos",
+  "description": "Alternate Bitwarden server",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

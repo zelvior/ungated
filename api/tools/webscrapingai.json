@@ -1,0 +1,11 @@
+{
+  "id": "webscrapingai",
+  "title": "WebScraping.AI",
+  "url": "https://webscraping.ai",
+  "category": "AI Tools",
+  "description": "Simple Web Scraping API with built-in parsing, Chrome rendering, and proxies. Two thousand free API calls per month.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

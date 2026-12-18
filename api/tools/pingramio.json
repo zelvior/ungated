@@ -1,0 +1,11 @@
+{
+  "id": "pingramio",
+  "title": "Pingram.io",
+  "url": "https://www.pingram.io/",
+  "category": "Productivity",
+  "description": "Communication infrastructure in 5 minutes. Free tier includes: 100 SMS and calls, 3000 Emails, Push, Slack, MS Teams,…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

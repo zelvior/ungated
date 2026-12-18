@@ -1,0 +1,12 @@
+{
+  "id": "randomlexicon",
+  "title": "Random Lexicon",
+  "url": "https://randomlexicon.com/api-reference",
+  "category": "APIs",
+  "description": "Random words and definitions using optional filters",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

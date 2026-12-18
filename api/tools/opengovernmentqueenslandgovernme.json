@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentqueenslandgovernme",
+  "title": "Open Government, Queensland Government",
+  "url": "https://www.data.qld.gov.au/",
+  "category": "APIs",
+  "description": "Queensland Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

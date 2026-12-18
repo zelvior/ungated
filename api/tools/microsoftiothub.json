@@ -1,0 +1,11 @@
+{
+  "id": "microsoftiothub",
+  "title": "Microsoft IoT Hub",
+  "url": "https://azure.microsoft.com/services/iot-hub/",
+  "category": "Cloud & Hosting",
+  "description": "8,000 messages per day",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

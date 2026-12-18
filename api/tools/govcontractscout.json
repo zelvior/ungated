@@ -1,0 +1,12 @@
+{
+  "id": "govcontractscout",
+  "title": "GovContractScout",
+  "url": "https://scout.govbidportals.com",
+  "category": "APIs",
+  "description": "US state & local government contracts: search, details, NAICS lookup and AI match scoring",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

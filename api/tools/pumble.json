@@ -1,0 +1,11 @@
+{
+  "id": "pumble",
+  "title": "Pumble",
+  "url": "https://pumble.com",
+  "category": "Productivity",
+  "description": "Free team chat app. Unlimited users and message history, free forever.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

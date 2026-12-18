@@ -1,0 +1,11 @@
+{
+  "id": "tinyfish",
+  "title": "Tinyfish",
+  "url": "https://www.tinyfish.ai",
+  "category": "AI Tools",
+  "description": "Free web search and fetch API with rate limits.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

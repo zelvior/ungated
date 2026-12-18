@@ -1,0 +1,12 @@
+{
+  "id": "sportscore",
+  "title": "SportScore",
+  "url": "https://sportscore.com/developers/",
+  "category": "APIs",
+  "description": "Live scores, fixtures, standings and stats for football, basketball, cricket and tennis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

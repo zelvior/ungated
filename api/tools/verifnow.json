@@ -1,0 +1,12 @@
+{
+  "id": "verifnow",
+  "title": "VerifNow",
+  "url": "https://docs.verifnow.io",
+  "category": "APIs",
+  "description": "Validates email, phone, IBAN, EU VAT against VIES, and Canadian, Spanish and US national IDs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

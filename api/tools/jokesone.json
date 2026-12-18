@@ -1,0 +1,12 @@
+{
+  "id": "jokesone",
+  "title": "Jokes One",
+  "url": "https://jokes.one/api/joke/",
+  "category": "APIs",
+  "description": "Joke of the day and large category of jokes accessible via REST API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "citylviv",
+  "title": "City, Lviv",
+  "url": "https://opendata.city-adm.lviv.ua/",
+  "category": "APIs",
+  "description": "Lviv(UA) City Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

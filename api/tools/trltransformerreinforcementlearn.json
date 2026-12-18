@@ -1,0 +1,12 @@
+{
+  "id": "trltransformerreinforcementlearn",
+  "title": "TRL (Transformer Reinforcement Learning)",
+  "url": "https://github.com/huggingface/trl",
+  "category": "GitHub Repos",
+  "description": "Tools for RLHF-style post-training of language models.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

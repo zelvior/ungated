@@ -1,0 +1,12 @@
+{
+  "id": "linguarobot",
+  "title": "Lingua Robot",
+  "url": "https://www.linguarobot.io",
+  "category": "APIs",
+  "description": "Word definitions, pronunciations, synonyms, antonyms and others",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

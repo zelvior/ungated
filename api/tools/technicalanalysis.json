@@ -1,0 +1,12 @@
+{
+  "id": "technicalanalysis",
+  "title": "Technical Analysis",
+  "url": "https://technical-analysis-api.com",
+  "category": "APIs",
+  "description": "Cryptocurrency prices and technical analysis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

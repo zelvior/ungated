@@ -1,0 +1,12 @@
+{
+  "id": "locationiq",
+  "title": "LocationIQ",
+  "url": "https://locationiq.org/docs/",
+  "category": "APIs",
+  "description": "Provides forward/reverse geocoding and batch geocoding",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

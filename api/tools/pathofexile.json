@@ -1,0 +1,12 @@
+{
+  "id": "pathofexile",
+  "title": "Path of Exile",
+  "url": "https://www.pathofexile.com/developer/docs",
+  "category": "APIs",
+  "description": "Path of Exile Game Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

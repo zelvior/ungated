@@ -1,0 +1,12 @@
+{
+  "id": "rawgio",
+  "title": "RAWG.io",
+  "url": "https://rawg.io/apidocs",
+  "category": "APIs",
+  "description": "500,000+ games for 50 platforms including mobiles",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

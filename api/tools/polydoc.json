@@ -1,0 +1,11 @@
+{
+  "id": "polydoc",
+  "title": "PolyDoc",
+  "url": "https://polydoc.tech",
+  "category": "AI Tools",
+  "description": "REST API for HTML to PDF and screenshot generation. Including templates, PDF/A and PDF/UA output, privacy-focused, an…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

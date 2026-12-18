@@ -1,0 +1,11 @@
+{
+  "id": "conveyorcloud",
+  "title": "conveyor.cloud",
+  "url": "https://conveyor.cloud/",
+  "category": "Developer Tools",
+  "description": "Visual Studio extension to expose IIS Express to the local network or over a tunnel to a public URL.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

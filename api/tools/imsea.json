@@ -1,0 +1,12 @@
+{
+  "id": "imsea",
+  "title": "Imsea",
+  "url": "https://imsea.herokuapp.com/",
+  "category": "APIs",
+  "description": "Free image search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

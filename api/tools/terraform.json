@@ -1,0 +1,12 @@
+{
+  "id": "terraform",
+  "title": "terraform",
+  "url": "https://github.com/hashicorp/terraform",
+  "category": "GitHub Repos",
+  "description": "Infrastructure as Code.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

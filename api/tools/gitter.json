@@ -1,0 +1,12 @@
+{
+  "id": "gitter",
+  "title": "Gitter",
+  "url": "https://developer.gitter.im/docs/welcome",
+  "category": "APIs",
+  "description": "Chat for Developers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rogueagentdefense",
+  "title": "Rogue-Agent Defense",
+  "url": "https://rogue-defense.getingeniousai.com/openapi.json",
+  "category": "APIs",
+  "description": "Runtime defense for AI agents: injection guards & egress control",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

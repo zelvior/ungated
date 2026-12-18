@@ -1,0 +1,11 @@
+{
+  "id": "reviewableio",
+  "title": "reviewable.io",
+  "url": "https://reviewable.io/",
+  "category": "Developer Tools",
+  "description": "Code review for GitHub repositories, free for public or personal repos.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

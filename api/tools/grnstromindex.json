@@ -1,0 +1,12 @@
+{
+  "id": "grnstromindex",
+  "title": "GrünstromIndex",
+  "url": "https://gruenstromindex.de/",
+  "category": "APIs",
+  "description": "Green Power Index for Germany (Grünstromindex/GSI)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

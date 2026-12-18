@@ -1,0 +1,11 @@
+{
+  "id": "prismapostgres",
+  "title": "Prisma Postgres",
+  "url": "https://prisma.io/postgres",
+  "category": "Cloud & Hosting",
+  "description": "Super fast hosted Postgres (PostgreSQL 17) built on unikernels and running on bare metal, with zero cold starts. Free…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

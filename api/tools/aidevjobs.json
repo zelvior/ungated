@@ -1,0 +1,12 @@
+{
+  "id": "aidevjobs",
+  "title": "AI Dev Jobs",
+  "url": "https://aidevboard.com/openapi.yaml",
+  "category": "APIs",
+  "description": "AI/ML engineering job aggregator with REST, RSS, and MCP endpoints",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

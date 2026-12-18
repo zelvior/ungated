@@ -1,0 +1,12 @@
+{
+  "id": "spanishrandomnames",
+  "title": "Spanish random names",
+  "url": "https://random-names-api.herokuapp.com/public",
+  "category": "APIs",
+  "description": "Generate spanish names (with gender) randomly",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

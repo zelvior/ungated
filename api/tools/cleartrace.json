@@ -1,0 +1,12 @@
+{
+  "id": "cleartrace",
+  "title": "ClearTrace",
+  "url": "https://cleartracedata.com/docs",
+  "category": "APIs",
+  "description": "Cross-frontend DEX attribution and execution quality data across Ethereum and L2s",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

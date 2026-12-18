@@ -1,0 +1,12 @@
+{
+  "id": "binaryedge",
+  "title": "BinaryEdge",
+  "url": "https://docs.binaryedge.io/api-v2.html",
+  "category": "APIs",
+  "description": "Provide access to BinaryEdge 40fy scanning platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

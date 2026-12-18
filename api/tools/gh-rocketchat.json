@@ -1,0 +1,12 @@
+{
+  "id": "gh-rocketchat",
+  "title": "Rocket.Chat",
+  "url": "https://github.com/RocketChat/Rocket.Chat",
+  "category": "GitHub Repos",
+  "description": "The leading open source team chat platform, Slack alternative, with rich integrations and self-hosting.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

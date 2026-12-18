@@ -1,0 +1,12 @@
+{
+  "id": "epss",
+  "title": "EPSS",
+  "url": "https://api.first.org/epss/",
+  "category": "APIs",
+  "description": "Exploit Prediction Scoring System scores for CVEs, published daily by FIRST",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

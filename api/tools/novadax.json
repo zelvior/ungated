@@ -1,0 +1,12 @@
+{
+  "id": "novadax",
+  "title": "NovaDax",
+  "url": "https://doc.novadax.com/en-US/#introduction",
+  "category": "APIs",
+  "description": "NovaDAX API to access all market data, trading management endpoints",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

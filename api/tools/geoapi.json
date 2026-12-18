@@ -1,0 +1,12 @@
+{
+  "id": "geoapi",
+  "title": "GeoApi",
+  "url": "https://api.gouv.fr/api/geoapi.html",
+  "category": "APIs",
+  "description": "French geographical data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "devseed",
+  "title": "DevSeed",
+  "url": "https://www.devseedapi.com/",
+  "category": "APIs",
+  "description": "Mock users, e-commerce and SaaS data with relations, simulated writes and error simulation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

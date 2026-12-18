@@ -1,0 +1,12 @@
+{
+  "id": "dropmail",
+  "title": "DropMail",
+  "url": "https://dropmail.me/api/#live-demo",
+  "category": "APIs",
+  "description": "GraphQL API for creating and managing ephemeral e-mail inboxes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "appveyorcom",
+  "title": "appveyor.com",
+  "url": "https://www.appveyor.com/",
+  "category": "Developer Tools",
+  "description": "CD service for Windows, free for Open Source",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

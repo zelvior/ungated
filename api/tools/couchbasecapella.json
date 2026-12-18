@@ -1,0 +1,11 @@
+{
+  "id": "couchbasecapella",
+  "title": "Couchbase Capella",
+  "url": "https://www.couchbase.com/products/capella/",
+  "category": "Cloud & Hosting",
+  "description": "deploy a forever free tier fully managed database cluster with 1 node and 8GB storage, built for developers to create…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

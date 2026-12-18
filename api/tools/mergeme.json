@@ -1,0 +1,11 @@
+{
+  "id": "mergeme",
+  "title": "MergeMe",
+  "url": "https://mergeme.dev/",
+  "category": "Productivity",
+  "description": "MergeMe brings GitHub/GitLab PRs/MRs directly into Slack as 1 constantly updating card. It adds CI status, mirrored c…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

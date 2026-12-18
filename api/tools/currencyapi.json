@@ -1,0 +1,11 @@
+{
+  "id": "currencyapi",
+  "title": "Currencyapi",
+  "url": "https://currencyapi.com",
+  "category": "Freebies",
+  "description": "Free currency conversion and exchange rate data API. Free 300 requests per month, 10 requests per minute for private …",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "stream",
+  "title": "Stream",
+  "url": "https://api.stream.cz/graphiql",
+  "category": "APIs",
+  "description": "Czech internet television, films, series and online videos for free",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

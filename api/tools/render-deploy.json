@@ -1,0 +1,12 @@
+{
+  "id": "render-deploy",
+  "title": "Render Deploy",
+  "url": "https://agenticskills.io/skills/render-deploy",
+  "category": "Agentic Skills",
+  "description": "Deploy applications to Render's cloud platform using Git-backed services.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "clone",
+  "title": "clone",
+  "url": "https://skills.rest/skill/clone",
+  "category": "Agentic Skills",
+  "description": "Clone the current conversation into a new branched thread.",
+  "tags": [
+    "agentic-skills",
+    "product---management"
+  ],
+  "price": "Free"
+}

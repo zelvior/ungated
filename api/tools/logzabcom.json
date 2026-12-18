@@ -1,0 +1,11 @@
+{
+  "id": "logzabcom",
+  "title": "logzab.com",
+  "url": "https://logzab.com/",
+  "category": "Developer Tools",
+  "description": "Audit trail management system. Free 1,000 user activity logs per month, 1-month retention, for up to 5 projects.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

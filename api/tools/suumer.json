@@ -1,0 +1,12 @@
+{
+  "id": "suumer",
+  "title": "Suumer",
+  "url": "https://suumer.com/api",
+  "category": "APIs",
+  "description": "Local US events by town and date (trivia, live music, karaoke), each checked at its source",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

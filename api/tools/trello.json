@@ -1,0 +1,12 @@
+{
+  "id": "trello",
+  "title": "Trello",
+  "url": "https://developers.trello.com/",
+  "category": "APIs",
+  "description": "Boards, lists and cards to help you organize and prioritize your projects",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

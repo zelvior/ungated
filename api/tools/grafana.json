@@ -1,0 +1,12 @@
+{
+  "id": "grafana",
+  "title": "Grafana",
+  "url": "https://github.com/grafana/grafana",
+  "category": "GitHub Repos",
+  "description": "The open observability platform for analytics and monitoring.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

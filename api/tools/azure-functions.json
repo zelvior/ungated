@@ -1,0 +1,12 @@
+{
+  "id": "azure-functions",
+  "title": "Azure Functions",
+  "url": "https://agenticskills.io/skills/azure-functions",
+  "category": "Agentic Skills",
+  "description": "Build HTTP/event-driven Functions, Durable workflows, Linux/container apps, VNet-secured endpoints.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

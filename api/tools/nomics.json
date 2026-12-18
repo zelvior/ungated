@@ -1,0 +1,12 @@
+{
+  "id": "nomics",
+  "title": "Nomics",
+  "url": "https://nomics.com/docs/",
+  "category": "APIs",
+  "description": "Historical and realtime cryptocurrency prices and market data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

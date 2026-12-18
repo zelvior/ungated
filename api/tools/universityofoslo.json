@@ -1,0 +1,12 @@
+{
+  "id": "universityofoslo",
+  "title": "University of Oslo",
+  "url": "https://data.uio.no/",
+  "category": "APIs",
+  "description": "Courses, lecture videos, detailed information for courses etc. for the University of Oslo (Norway)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "chroma",
+  "title": "Chroma",
+  "url": "https://github.com/chroma-core/chroma",
+  "category": "GitHub Repos",
+  "description": "AI-native embedding/vector database for building RAG and semantic search.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "besttempmail",
+  "title": "Best Temp Mail",
+  "url": "https://best-tempmail.com/api",
+  "category": "APIs",
+  "description": "Disposable inboxes for automated email testing, with OTP extraction",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

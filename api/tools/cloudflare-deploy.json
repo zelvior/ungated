@@ -1,0 +1,12 @@
+{
+  "id": "cloudflare-deploy",
+  "title": "Cloudflare Deploy",
+  "url": "https://agenticskills.io/skills/cloudflare-deploy",
+  "category": "Agentic Skills",
+  "description": "Deploy apps to Cloudflare using Workers, Pages, and platform services.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

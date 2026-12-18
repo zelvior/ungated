@@ -1,0 +1,12 @@
+{
+  "id": "voxellforge",
+  "title": "Voxell Forge",
+  "url": "https://voxell.ai/docs/#forge",
+  "category": "APIs",
+  "description": "OpenAI-compatible text embeddings API, free-forever model with no credit card required",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

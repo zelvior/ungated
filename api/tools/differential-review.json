@@ -1,0 +1,12 @@
+{
+  "id": "differential-review",
+  "title": "Differential Review",
+  "url": "https://agenticskills.io/skills/differential-review",
+  "category": "Agentic Skills",
+  "description": "Security-focused diff review with git history analysis for code changes.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

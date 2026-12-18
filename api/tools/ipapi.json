@@ -1,0 +1,11 @@
+{
+  "id": "ipapi",
+  "title": "ip-api",
+  "url": "https://ip-api.com",
+  "category": "AI Tools",
+  "description": "IP Geolocation API, Free for non-commercial use, no API key required, limited to 45 req/minute from the same IP addre…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nationalizeio",
+  "title": "Nationalize.io",
+  "url": "https://nationalize.io",
+  "category": "APIs",
+  "description": "Estimate the nationality of a first name",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

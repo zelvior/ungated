@@ -1,0 +1,12 @@
+{
+  "id": "gutenberg",
+  "title": "Project Gutenberg",
+  "url": "http://gutenberg.org",
+  "category": "Freebies",
+  "description": "60,000+ free eBooks in public domain.",
+  "tags": [
+    "freebies",
+    "ebook"
+  ],
+  "price": "Free"
+}

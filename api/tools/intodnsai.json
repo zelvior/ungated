@@ -1,0 +1,11 @@
+{
+  "id": "intodnsai",
+  "title": "IntoDNS.ai",
+  "url": "https://intodns.ai",
+  "category": "Developer Tools",
+  "description": "DNS and email security analyzer that checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS, and 40+ blacklists with AI-power…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "neovide",
+  "title": "neovide",
+  "url": "https://github.com/neovide/neovide",
+  "category": "GitHub Repos",
+  "description": "GUI for Neovim",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pastesh",
+  "title": "paste.sh",
+  "url": "https://paste.sh/",
+  "category": "Productivity",
+  "description": "This is a JavaScript and the Crypto based simple paste site.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

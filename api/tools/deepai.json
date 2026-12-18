@@ -1,0 +1,12 @@
+{
+  "id": "deepai",
+  "title": "DeepAI",
+  "url": "https://deepai.org/",
+  "category": "APIs",
+  "description": "Provides AI-powered APIs for text generation, image processing, and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

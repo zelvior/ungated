@@ -1,0 +1,12 @@
+{
+  "id": "coreutils",
+  "title": "coreutils",
+  "url": "https://github.com/uutils/coreutils",
+  "category": "GitHub Repos",
+  "description": "Rust rewrite of GNU coreutils",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

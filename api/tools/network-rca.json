@@ -1,0 +1,12 @@
+{
+  "id": "network-rca",
+  "title": "network-rca",
+  "url": "https://skills.rest/skill/network-rca",
+  "category": "Agentic Skills",
+  "description": "Analyze Kubernetes network traffic snapshots with Kubeshark MCP to identify root causes.",
+  "tags": [
+    "agentic-skills",
+    "data---analytics"
+  ],
+  "price": "Free"
+}

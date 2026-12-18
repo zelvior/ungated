@@ -1,0 +1,12 @@
+{
+  "id": "serply",
+  "title": "Serply",
+  "url": "https://serply.io/docs",
+  "category": "APIs",
+  "description": "Google, Bing, News, Scholar and Maps search results and page scraping as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

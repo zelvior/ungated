@@ -1,0 +1,12 @@
+{
+  "id": "tradoshi",
+  "title": "Tradoshi",
+  "url": "https://tradoshi.com/en/developers",
+  "category": "APIs",
+  "description": "Rankings of trading schools and prop firms, every criterion with its source",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

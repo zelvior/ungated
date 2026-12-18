@@ -1,0 +1,11 @@
+{
+  "id": "chainguard",
+  "title": "Chainguard",
+  "url": "https://www.chainguard.dev/",
+  "category": "Developer Tools",
+  "description": "Hardened, minimal container images and a software supply chain security platform. The Starter plan is free with no cr…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "salvagealert",
+  "title": "SalvageAlert",
+  "url": "https://salvagealert.com/developers/docs",
+  "category": "APIs",
+  "description": "IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

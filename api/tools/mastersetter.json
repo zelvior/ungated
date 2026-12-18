@@ -1,0 +1,12 @@
+{
+  "id": "mastersetter",
+  "title": "Master Setter",
+  "url": "https://api.master-setter.com",
+  "category": "APIs",
+  "description": "Pokémon TCG cards and sets in 14 languages, with every printing and variant",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

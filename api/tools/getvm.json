@@ -1,0 +1,11 @@
+{
+  "id": "getvm",
+  "title": "GetVM",
+  "url": "https://getvm.io",
+  "category": "Freebies",
+  "description": "Instant free Linux and IDEs chrome sidebar. The free tier includes 5 VMs per day.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

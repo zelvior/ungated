@@ -1,0 +1,11 @@
+{
+  "id": "youtrack",
+  "title": "YouTrack",
+  "url": "https://www.jetbrains.com/youtrack/buy/#edition=incloud",
+  "category": "Freebies",
+  "description": "Free hosted YouTrack (InCloud) for FOSS projects and private projects (free for three users). Includes time tracking …",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

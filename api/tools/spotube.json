@@ -1,0 +1,12 @@
+{
+  "id": "spotube",
+  "title": "spotube",
+  "url": "https://github.com/KRTirtho/spotube",
+  "category": "GitHub Repos",
+  "description": "Cross-platform Spotify client that doesn't require Premium",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

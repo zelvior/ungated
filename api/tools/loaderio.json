@@ -1,0 +1,11 @@
+{
+  "id": "loaderio",
+  "title": "loader.io",
+  "url": "https://loader.io/",
+  "category": "Developer Tools",
+  "description": "Free load testing tools with limitations",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

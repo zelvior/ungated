@@ -1,0 +1,12 @@
+{
+  "id": "cloverly",
+  "title": "Cloverly",
+  "url": "https://www.cloverly.com/carbon-offset-documentation",
+  "category": "APIs",
+  "description": "API calculates the impact of common carbon-intensive activities in real time",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

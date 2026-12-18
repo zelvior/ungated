@@ -1,0 +1,12 @@
+{
+  "id": "ciscospark",
+  "title": "Cisco Spark",
+  "url": "https://developer.ciscospark.com",
+  "category": "APIs",
+  "description": "Team Collaboration Software",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

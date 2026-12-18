@@ -1,0 +1,12 @@
+{
+  "id": "reddit",
+  "title": "Reddit",
+  "url": "https://www.reddit.com/dev/api",
+  "category": "APIs",
+  "description": "Homepage of the internet",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

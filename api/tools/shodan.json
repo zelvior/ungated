@@ -1,0 +1,12 @@
+{
+  "id": "shodan",
+  "title": "Shodan",
+  "url": "https://developer.shodan.io/",
+  "category": "APIs",
+  "description": "Search engine for Internet connected devices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

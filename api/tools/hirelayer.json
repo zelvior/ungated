@@ -1,0 +1,12 @@
+{
+  "id": "hirelayer",
+  "title": "HireLayer",
+  "url": "https://hirelayer.co/api-docs",
+  "category": "APIs",
+  "description": "Parse resumes and job descriptions, normalize skills, match and rank candidates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "suped",
+  "title": "Suped",
+  "url": "https://www.suped.com/",
+  "category": "Productivity",
+  "description": "A user-friendly DMARC monitoring platform. The free plan covers one domain with up to 1,000 emails per month.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

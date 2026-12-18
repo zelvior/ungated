@@ -1,0 +1,12 @@
+{
+  "id": "parcelgps",
+  "title": "ParcelGPS",
+  "url": "https://www.parcelgps.com/en/developers",
+  "category": "APIs",
+  "description": "European cadastral parcels by reference or point: coordinates, area, land use and geometry",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

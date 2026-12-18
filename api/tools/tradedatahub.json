@@ -1,0 +1,12 @@
+{
+  "id": "tradedatahub",
+  "title": "TradeDataHub",
+  "url": "https://www.tradedatahub.net",
+  "category": "APIs",
+  "description": "U.S. contractor datasets with a free discovery API for coverage, pricing and masked previews",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

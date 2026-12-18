@@ -1,0 +1,12 @@
+{
+  "id": "gazettedatauk",
+  "title": "Gazette Data, UK",
+  "url": "https://www.thegazette.co.uk/data",
+  "category": "APIs",
+  "description": "UK official public record API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

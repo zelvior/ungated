@@ -1,0 +1,12 @@
+{
+  "id": "openfoodfacts",
+  "title": "Open Food Facts",
+  "url": "https://world.openfoodfacts.org/data",
+  "category": "APIs",
+  "description": "Food Products Database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

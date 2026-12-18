@@ -1,0 +1,11 @@
+{
+  "id": "couriercom",
+  "title": "courier.com",
+  "url": "https://www.courier.com/",
+  "category": "Productivity",
+  "description": "Single API for push, in-app, email, chat, SMS, and other messaging channels with template management and other featur…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

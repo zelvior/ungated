@@ -1,0 +1,12 @@
+{
+  "id": "citedby",
+  "title": "CitedBy",
+  "url": "https://citedby.eu/ai-access-api",
+  "category": "APIs",
+  "description": "Which AI crawlers can read a site: robots.txt and server answer for each",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

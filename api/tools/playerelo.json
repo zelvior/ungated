@@ -1,0 +1,12 @@
+{
+  "id": "playerelo",
+  "title": "PlayerElo",
+  "url": "https://playerelo.football/api-access",
+  "category": "APIs",
+  "description": "Player-level Elo ratings, predictions and history for 176 football leagues",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

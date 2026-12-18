@@ -1,0 +1,11 @@
+{
+  "id": "holisticdev",
+  "title": "holistic.dev",
+  "url": "https://holistic.dev/",
+  "category": "Developer Tools",
+  "description": "The #1 static code analyzer for Postgresql optimization. Performance, security, and architect database issues automat…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

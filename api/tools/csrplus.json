@@ -1,0 +1,12 @@
+{
+  "id": "csrplus",
+  "title": "CSR.plus",
+  "url": "https://csr.plus/docs/api",
+  "category": "APIs",
+  "description": "Generate certificate signing requests and private keys without OpenSSL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

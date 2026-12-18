@@ -1,0 +1,12 @@
+{
+  "id": "cleanuri",
+  "title": "CleanURI",
+  "url": "https://cleanuri.com/docs",
+  "category": "APIs",
+  "description": "URL shortener service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

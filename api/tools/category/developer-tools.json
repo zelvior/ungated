@@ -1,0 +1,3344 @@
+[
+  {
+    "id": "bitbucket",
+    "title": "Bitbucket",
+    "url": "https://bitbucket.org/",
+    "category": "Developer Tools",
+    "description": "Unlimited public and private Git repos for up to 5 users with Pipelines for CI/CD",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codeberg",
+    "title": "Codeberg",
+    "url": "https://codeberg.org/",
+    "category": "Developer Tools",
+    "description": "Unlimited public and private Git repos for free and open-source projects (with unlimited collaborators). Powered by F…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "framagitorg",
+    "title": "framagit.org",
+    "url": "https://framagit.org/",
+    "category": "Developer Tools",
+    "description": "Framagit is the software forge of Framasoft based on the Gitlab software includes CI, Static Pages, Project pages and…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gitgud",
+    "title": "GitGud",
+    "url": "https://gitgud.io",
+    "category": "Developer Tools",
+    "description": "Unlimited private and public repositories. Free forever. Powered by GitLab & Sapphire. Includes CI/CD, Static Hosting…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gitlabcom",
+    "title": "gitlab.com",
+    "url": "https://about.gitlab.com/",
+    "category": "Developer Tools",
+    "description": "Unlimited public and private Git repos with up to 5 collaborators. Includes CI/CD, Static Hosting, Container Registry…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "heptapodnet",
+    "title": "heptapod.net",
+    "url": "https://foss.heptapod.net/",
+    "category": "Developer Tools",
+    "description": "Heptapod is a friendly fork of GitLab Community Edition providing support for Mercurial",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pijulcom",
+    "title": "pijul.com",
+    "url": "https://pijul.com/",
+    "category": "Developer Tools",
+    "description": "Unlimited free and open source distributed version control system. Its distinctive feature is based on a sound theory…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "projectlockercom",
+    "title": "projectlocker.com",
+    "url": "https://projectlocker.com",
+    "category": "Developer Tools",
+    "description": "One free private project (Git and Subversion) with 50 MB of space",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rocketgit",
+    "title": "RocketGit",
+    "url": "https://rocketgit.com",
+    "category": "Developer Tools",
+    "description": "Repository Hosting based on Git. Unlimited Public and private repositories.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "savannahgnuorg",
+    "title": "savannah.gnu.org",
+    "url": "https://savannah.gnu.org/",
+    "category": "Developer Tools",
+    "description": "Serves as a collaborative software development management system for free Software projects (for GNU Projects)",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "savannahnongnuorg",
+    "title": "savannah.nongnu.org",
+    "url": "https://savannah.nongnu.org/",
+    "category": "Developer Tools",
+    "description": "Serves as a collaborative software development management system for free Software projects (for non-GNU projects)",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "upstream",
+    "title": "Upstream",
+    "url": "https://upstream.codes/",
+    "category": "Developer Tools",
+    "description": "Over 10,000 pushes/sec, the fastest Git host. 100 free repos, public or private, with LFS, merge checks, semantic cod…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hoppscotch",
+    "title": "Hoppscotch",
+    "url": "https://hoppscotch.io",
+    "category": "Developer Tools",
+    "description": "A free, fast, and beautiful API request builder.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "insomnia",
+    "title": "Insomnia",
+    "url": "https://insomnia.rest",
+    "category": "Developer Tools",
+    "description": "Open-source API client for designing and testing APIs, it supports REST and GraphQL",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "postman",
+    "title": "Postman",
+    "url": "https://postman.com",
+    "category": "Developer Tools",
+    "description": "Simplify workflows and create better APIs - faster - with Postman, a collaboration platform for API development. Use …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appinvento",
+    "title": "Appinvento",
+    "url": "https://appinvento.io/",
+    "category": "Developer Tools",
+    "description": "A free no-code app builder. It provides complete access to the automatically generated backend source code and allows…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dhiwise",
+    "title": "DhiWise",
+    "url": "https://www.dhiwise.com/",
+    "category": "Developer Tools",
+    "description": "Converts Figma designs into dynamic Flutter and React applications. Its code generation technology is designed to opt…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "metalama",
+    "title": "Metalama",
+    "url": "https://www.postsharp.net/metalama",
+    "category": "Developer Tools",
+    "description": "A C#-specific tool that generates boilerplate code on the fly during compilation to keep source code clean. It is fre…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "supermaven",
+    "title": "Supermaven",
+    "url": "https://www.supermaven.com/",
+    "category": "Developer Tools",
+    "description": "A high-speed AI code completion plugin for VS Code, JetBrains, and Neovim. The free tier provides unlimited inline co…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "v0",
+    "title": "v0",
+    "url": "https://v0.app/",
+    "category": "Developer Tools",
+    "description": "Created by Vercel, v0 generates copy-and-paste friendly React code using shadcn/ui and Tailwind CSS. The free plan in…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "beanstalkappcom",
+    "title": "beanstalkapp.com",
+    "url": "https://beanstalkapp.com/",
+    "category": "Developer Tools",
+    "description": "A complete workflow to write, review, and deploy code), a free account for one user, and one repository with 100 MB o…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codacycom",
+    "title": "codacy.com",
+    "url": "https://www.codacy.com/",
+    "category": "Developer Tools",
+    "description": "Automated code reviews for PHP, Python, Ruby, Java, JavaScript, Scala, CSS, and CoffeeScript, free for unlimited publ…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codeacio",
+    "title": "Codeac.io",
+    "url": "https://www.codeac.io/infrastructure-as-code.html?ref=free-for-dev",
+    "category": "Developer Tools",
+    "description": "Automated Infrastructure as Code review tool for DevOps integrates with GitHub, Bitbucket, and GitLab (even self-host…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codecovio",
+    "title": "codecov.io",
+    "url": "https://codecov.io/",
+    "category": "Developer Tools",
+    "description": "Code coverage tool (SaaS), free for Open Source and one free private repo",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codefactor",
+    "title": "CodeFactor",
+    "url": "https://www.codefactor.io",
+    "category": "Developer Tools",
+    "description": "Automated Code Review for Git. The free version includes unlimited users, public repositories, and one private repo.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codepeel",
+    "title": "CodePeel",
+    "url": "https://www.codepeel.com",
+    "category": "Developer Tools",
+    "description": "Automated code reviews for GitHub pull requests that catch bugs and open fix PRs. Free forever for unlimited public a…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "coderabbitai",
+    "title": "coderabbit.ai",
+    "url": "https://coderabbit.ai",
+    "category": "Developer Tools",
+    "description": "AI-powered code review tool that integrates with GitHub/GitLab. Free tier includes 200 files/hour, 3 reviews per hour…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codspeed",
+    "title": "CodSpeed",
+    "url": "https://codspeed.io",
+    "category": "Developer Tools",
+    "description": "Automate performance tracking in your CI pipelines. Catch performance regressions before deployment, thanks to precis…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "coverallsio",
+    "title": "coveralls.io",
+    "url": "https://coveralls.io/",
+    "category": "Developer Tools",
+    "description": "Display test coverage reports, free for Open Source",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deepscanio",
+    "title": "deepscan.io",
+    "url": "https://deepscan.io",
+    "category": "Developer Tools",
+    "description": "Advanced static analysis for automatically finding runtime errors in JavaScript code, free for Open Source",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deepsource",
+    "title": "DeepSource",
+    "url": "https://deepsource.com/",
+    "category": "Developer Tools",
+    "description": "DeepSource continuously analyzes source code changes, finding and fixing issues categorized under security, performan…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "difftext",
+    "title": "DiffText",
+    "url": "https://difftext.com",
+    "category": "Developer Tools",
+    "description": "Instantly find the differences between two blocks of code. Completely free to use.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "eversqlcom",
+    "title": "eversql.com",
+    "url": "https://www.eversql.com/",
+    "category": "Developer Tools",
+    "description": "EverSQL - The #1 platform for database optimization. Gain critical insights into your database and SQL queries automa…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gerrithubio",
+    "title": "gerrithub.io",
+    "url": "https://review.gerrithub.io/",
+    "category": "Developer Tools",
+    "description": "Gerrit code review for GitHub repositories for free",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "goreportcardcom",
+    "title": "goreportcard.com",
+    "url": "https://goreportcard.com/",
+    "category": "Developer Tools",
+    "description": "Code Quality for Go projects, free for Open Source",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gtmetrixcom",
+    "title": "gtmetrix.com",
+    "url": "https://gtmetrix.com/",
+    "category": "Developer Tools",
+    "description": "Reports and thorough recommendations to optimize websites",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "heydeer",
+    "title": "HeyDeer",
+    "url": "https://heydeer.ai/",
+    "category": "Developer Tools",
+    "description": "AI code review for GitHub pull requests. Free plan includes 1,000 credits in the first month and 300 credits monthly …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "holisticdev",
+    "title": "holistic.dev",
+    "url": "https://holistic.dev/",
+    "category": "Developer Tools",
+    "description": "The #1 static code analyzer for Postgresql optimization. Performance, security, and architect database issues automat…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "houndcicom",
+    "title": "houndci.com",
+    "url": "https://houndci.com/",
+    "category": "Developer Tools",
+    "description": "Comments on GitHub commits about code quality, free for Open Source",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "prooflinesh",
+    "title": "proofline.sh",
+    "url": "https://proofline.sh/",
+    "category": "Developer Tools",
+    "description": "AI code review for GitHub pull requests, with infrastructure-aware checks when connected to a deployment environment.…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "prquorumcom",
+    "title": "prquorum.com",
+    "url": "https://prquorum.com",
+    "category": "Developer Tools",
+    "description": "ai code review github app, free 50 reviews/month on 2 repos",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "reviewableio",
+    "title": "reviewable.io",
+    "url": "https://reviewable.io/",
+    "category": "Developer Tools",
+    "description": "Code review for GitHub repositories, free for public or personal repos.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "scancoveritycom",
+    "title": "scan.coverity.com",
+    "url": "https://scan.coverity.com/",
+    "category": "Developer Tools",
+    "description": "Static code analysis for Java, C/C++, C# and JavaScript, free for Open Source",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "scrutinizercicom",
+    "title": "scrutinizer-ci.com",
+    "url": "https://scrutinizer-ci.com/",
+    "category": "Developer Tools",
+    "description": "Continuous inspection platform, free for Open Source",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "semanticdiffcom",
+    "title": "semanticdiff.com",
+    "url": "https://app.semanticdiff.com/",
+    "category": "Developer Tools",
+    "description": "Programming language aware diff for GitHub pull requests and commits, free for public repositories",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shieldsio",
+    "title": "shields.io",
+    "url": "https://shields.io",
+    "category": "Developer Tools",
+    "description": "Quality metadata badges for open source projects",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "sonarqubecloud",
+    "title": "SonarQube Cloud",
+    "url": "https://sonarsource.com",
+    "category": "Developer Tools",
+    "description": "Automated source code analysis for Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy and e…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tomosuai",
+    "title": "tomosu.ai",
+    "url": "https://tomosu.ai/",
+    "category": "Developer Tools",
+    "description": "Scores a repository or pull request with a 0-100 Production Reliability Index, plus fix suggestions and a merge verdi…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codekeep",
+    "title": "CodeKeep",
+    "url": "https://codekeep.io",
+    "category": "Developer Tools",
+    "description": "Google Keep for Code Snippets. Organize, Discover, and share code snippets, featuring a powerful code screenshot tool…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "librariesio",
+    "title": "libraries.io",
+    "url": "https://libraries.io/",
+    "category": "Developer Tools",
+    "description": "Search and dependency update notifications for 32 different package managers, free for open source",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "namae",
+    "title": "Namae",
+    "url": "https://namae.dev/",
+    "category": "Developer Tools",
+    "description": "Search various websites like GitHub, Gitlab, Heroku, Netlify, and many more for the availability of your project name.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tickgitcom",
+    "title": "tickgit.com",
+    "url": "https://www.tickgit.com/",
+    "category": "Developer Tools",
+    "description": "Surfaces TODO comments (and other markers) to identify areas of code worth returning to for improvement.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appcircleio",
+    "title": "appcircle.io",
+    "url": "https://appcircle.io",
+    "category": "Developer Tools",
+    "description": "An enterprise-grade mobile DevOps platform that automates the build, test, and publish store of mobile apps for faste…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appveyorcom",
+    "title": "appveyor.com",
+    "url": "https://www.appveyor.com/",
+    "category": "Developer Tools",
+    "description": "CD service for Windows, free for Open Source",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bitriseio",
+    "title": "bitrise.io",
+    "url": "https://www.bitrise.io/",
+    "category": "Developer Tools",
+    "description": "A CI/CD for mobile apps, native or hybrid. With 200 free builds/month 10 min build time and two team members. OSS pro…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "buildkite",
+    "title": "Buildkite",
+    "url": "https://buildkite.com",
+    "category": "Developer Tools",
+    "description": "CI Pipelines free for 3 users and 5k job minutes/month. Test Analytics free",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "buildpulse",
+    "title": "BuildPulse",
+    "url": "https://buildpulse.io/products/runners",
+    "category": "Developer Tools",
+    "description": "Faster runners for GitHub Actions, CircleCI and Semaphore. 3,000 free minutes every month, no credit card required.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bytebasecom",
+    "title": "bytebase.com",
+    "url": "https://www.bytebase.com/",
+    "category": "Developer Tools",
+    "description": "Database CI/CD and DevOps. Free under 20 users and ten database instances",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "circleci",
+    "title": "CircleCI",
+    "url": "https://circleci.com/",
+    "category": "Developer Tools",
+    "description": "Comprehensive free plan with all features included in a hosted CI/CD service for GitHub, GitLab, and BitBucket reposi…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cirunio",
+    "title": "cirun.io",
+    "url": "https://cirun.io",
+    "category": "Developer Tools",
+    "description": "Free for public GitHub repositories",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codemagicio",
+    "title": "codemagic.io",
+    "url": "https://codemagic.io/",
+    "category": "Developer Tools",
+    "description": "Free 500 build minutes/month",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deployhqcom",
+    "title": "deployhq.com",
+    "url": "https://www.deployhq.com/",
+    "category": "Developer Tools",
+    "description": "1 project with ten daily deployments (30 build minutes/month)",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localops",
+    "title": "LocalOps",
+    "url": "https://localops.co/",
+    "category": "Developer Tools",
+    "description": "Deploy your app on AWS/GCP/Azure in under 30 minutes. Setup standardised app environments on any cloud, which come wi…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "make",
+    "title": "Make",
+    "url": "https://www.make.com/en",
+    "category": "Developer Tools",
+    "description": "The workflow automation tool lets you connect apps and automate workflows using UI. It supports many apps and the mos…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mergify",
+    "title": "Mergify",
+    "url": "https://mergify.com",
+    "category": "Developer Tools",
+    "description": "workflow automation and merge queue for GitHub - Free for public GitHub repositories",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nxcloud",
+    "title": "Nx Cloud",
+    "url": "https://nx.dev/ci",
+    "category": "Developer Tools",
+    "description": "Nx Cloud speeds up your monorepos on CI with features such as remote caching, distribution of tasks across machines a…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "runmyjob",
+    "title": "RunMyJob",
+    "url": "https://runmyjob.io",
+    "category": "Developer Tools",
+    "description": "Run GitHub Actions and GitLab CI pipelines smarter with real-time scaling Spike Instances. Free tier includes 400 vCP…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shipfox",
+    "title": "Shipfox",
+    "url": "https://www.shipfox.io/",
+    "category": "Developer Tools",
+    "description": "Run your GitHub actions 2x faster, 3.000 build minutes free each month.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "spacelift",
+    "title": "Spacelift",
+    "url": "https://spacelift.io/",
+    "category": "Developer Tools",
+    "description": "Management platform for Infrastructure as Code. Free plan features: IaC collaboration, Terraform module registry, Cha…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "terramate",
+    "title": "Terramate",
+    "url": "https://terramate.io/",
+    "category": "Developer Tools",
+    "description": "Terramate is an orchestration and management platform for Infrastructure as Code (IaC) tools such as Terraform, OpenT…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stategraph",
+    "title": "Stategraph",
+    "url": "https://stategraph.com",
+    "category": "Developer Tools",
+    "description": "GitOps-first Terraform automation with pull request-driven workflows, project isolation via self-hosted runners, and …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "triggerdev",
+    "title": "Trigger.dev",
+    "url": "https://trigger.dev",
+    "category": "Developer Tools",
+    "description": "Open-source background jobs and AI agent platform with durable tasks, no timeouts, and realtime. Free plan includes $…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appetize",
+    "title": "Appetize",
+    "url": "https://appetize.io",
+    "category": "Developer Tools",
+    "description": "Test your Android & iOS apps on this Cloud Based Android Phone / Tablets emulator and iPhone/iPad simulators directly…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "argos",
+    "title": "Argos",
+    "url": "https://argos-ci.com",
+    "category": "Developer Tools",
+    "description": "Open Source visual testing for developers. Unlimitedprojects, with 5,000 screenshots per month. Free for open-source …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bencher",
+    "title": "Bencher",
+    "url": "https://bencher.dev/",
+    "category": "Developer Tools",
+    "description": "A continuous benchmarking tool suite to catch CI performance regressions. Free for all public projects.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bugbug",
+    "title": "BugBug",
+    "url": "https://bugbug.io/",
+    "category": "Developer Tools",
+    "description": "Lightweight test automation tool for web applications. It is easy to learn and doesn't require coding. You can run un…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "checkbotio",
+    "title": "checkbot.io",
+    "url": "https://www.checkbot.io/",
+    "category": "Developer Tools",
+    "description": "Browser extension that tests if your website follows 50+ SEO, speed and security best practices. Free tier for smalle…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "checkly",
+    "title": "Checkly",
+    "url": "https://checklyhq.com",
+    "category": "Developer Tools",
+    "description": "Code-first synthetic monitoring for modern DevOps. Monitor your APIs and apps at a fraction of the price of legacy pr…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "corstester",
+    "title": "CORS-Tester",
+    "url": "https://cors-error.dev/cors-tester/",
+    "category": "Developer Tools",
+    "description": "A free tool for developers and API testers to check if an API is CORS-enabled for a given domain and identify gaps. G…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cypressio",
+    "title": "cypress.io",
+    "url": "https://www.cypress.io/",
+    "category": "Developer Tools",
+    "description": "Fast, easy and reliable testing for anything that runs in a browser. Cypress Test Runner is always free and open-sour…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "defectlyai",
+    "title": "defectly.ai",
+    "url": "https://defectly.ai",
+    "category": "Developer Tools",
+    "description": "AI browser tester for staging or any lower environment, which you own and pull request preview deployments, with a pa…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emuly",
+    "title": "Emuly",
+    "url": "https://emuly.xyz",
+    "category": "Developer Tools",
+    "description": "Run an Android emulator for free in the cloud. It uses your free GitHub Codespaces allowance.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "everystepautomationcom",
+    "title": "everystep-automation.com",
+    "url": "https://www.everystep-automation.com/",
+    "category": "Developer Tools",
+    "description": "Records and replays all steps made in a web browser and creates scripts, free with fewer options",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gridlasticcom",
+    "title": "gridlastic.com",
+    "url": "https://www.gridlastic.com/",
+    "category": "Developer Tools",
+    "description": "Selenium Grid testing with a free plan of up to 4 simultaneous selenium nodes/10 grid starts/4,000 test minutes/month",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kataloncom",
+    "title": "katalon.com",
+    "url": "https://katalon.com",
+    "category": "Developer Tools",
+    "description": "Provides a testing platform that can help teams of all sizes at different levels of testing maturity, including  Kata…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "keploy",
+    "title": "Keploy",
+    "url": "https://keploy.io/",
+    "category": "Developer Tools",
+    "description": "Keploy is a functional testing toolkit for developers. Recording API calls generates E2E tests for APIs (KTests) and …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lastest",
+    "title": "Lastest",
+    "url": "https://lastest.cloud",
+    "category": "Developer Tools",
+    "description": "Ship fast. Don't break things. AI-supported visual verification and tests you can actually trust. Free forever plan: …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "loadmillcom",
+    "title": "loadmill.com",
+    "url": "https://www.loadmill.com/",
+    "category": "Developer Tools",
+    "description": "Automatically create API and load tests by analyzing network traffic. Simulate up to 50 concurrent users for up to 60…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lostpixelcom",
+    "title": "lost-pixel.com",
+    "url": "https://lost-pixel.com",
+    "category": "Developer Tools",
+    "description": "holistic visual regression testing for your Storybook, Ladle, Histoire stories and Web Apps. Unlimited team members, …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "openwebhook",
+    "title": "OpenWebhook",
+    "url": "https://openwebhook.co",
+    "category": "Developer Tools",
+    "description": "Temporary webhook URL and live inspector. No signup. Event history stays in the browser. Custom slugs and remote forw…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pagegymcom",
+    "title": "pagegym.com",
+    "url": "https://pagegym.com",
+    "category": "Developer Tools",
+    "description": "Load behaviour and page speed analysis and optimization tool. The free plan provides 10 tests per day, 5 experiments …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "percyio",
+    "title": "percy.io",
+    "url": "https://percy.io",
+    "category": "Developer Tools",
+    "description": "Add visual testing to any web app, static site, style guide, or component library.  Unlimited team members, Demo app,…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "qaseio",
+    "title": "qase.io",
+    "url": "https://qase.io",
+    "category": "Developer Tools",
+    "description": "Test management system for Dev and QA teams. Manage test cases, compose test runs, perform tests, track defects, and …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "repeato",
+    "title": "Repeato",
+    "url": "https://repeato.app/",
+    "category": "Developer Tools",
+    "description": "No-code mobile app test automation tool built on top of computer vision and AI.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "requestly",
+    "title": "Requestly",
+    "url": "https://requestly.com/",
+    "category": "Developer Tools",
+    "description": "Open-source Chrome Extension to Intercept, Redirect and Mock HTTP Requests.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "samplefiles",
+    "title": "Sample Files",
+    "url": "https://mzeeshan.me/tools/sample-files",
+    "category": "Developer Tools",
+    "description": "Collection of free test files across video, audio, document and archive formats, useful for testing and QA.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "seotestme",
+    "title": "seotest.me",
+    "url": "https://seotest.me/",
+    "category": "Developer Tools",
+    "description": "Free on-page SEO website tester. 10 free website crawls per day. Useful SEO learning resources and recommendations on…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sherlo",
+    "title": "Sherlo",
+    "url": "https://sherlo.io",
+    "category": "Developer Tools",
+    "description": "Visual regression testing for React Native apps. Free plan: 1,000 snapshots/month, iOS & Android simulators.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "snippetsuiliciouscom",
+    "title": "snippets.uilicious.com",
+    "url": "https://snippets.uilicious.com",
+    "category": "Developer Tools",
+    "description": "It's like CodePen but for cross-browser testing. UI-licious lets you write tests like user stories and offers a free …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ssrserversiderenderingchecker",
+    "title": "SSR (Server-side Rendering) Checker",
+    "url": "https://www.crawlably.com/ssr-checker/",
+    "category": "Developer Tools",
+    "description": "Check SSR (server-side rendering) for any URL by visually comparing the server rendered version of the page with the …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stateofpixel",
+    "title": "stateofpixel",
+    "url": "https://stateofpixel.com",
+    "category": "Developer Tools",
+    "description": "Catch UI regressions before they merge. Your CI takes the screenshots with Playwright, Storybook or any tool that wri…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "testingbotcom",
+    "title": "testingbot.com",
+    "url": "https://testingbot.com/",
+    "category": "Developer Tools",
+    "description": "Selenium Browser and Device Testing, free for Open Source",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "testspacecom",
+    "title": "Testspace.com",
+    "url": "https://testspace.com/",
+    "category": "Developer Tools",
+    "description": "A Dashboard for publishing automated test results and a Framework for implementing manual tests as code using GitHub.…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tesultscom",
+    "title": "tesults.com",
+    "url": "https://www.tesults.com",
+    "category": "Developer Tools",
+    "description": "Test results reporting, release records and test case management, with an MCP server for AI agents. Free plan with un…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "uiverify",
+    "title": "UI Verify",
+    "url": "https://uiverify.ai",
+    "category": "Developer Tools",
+    "description": "Visual regression testing for Storybook, Playwright and Vitest, built for coding agents. 10,000 snapshots per month f…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "usewebhookcom",
+    "title": "UseWebhook.com",
+    "url": "https://usewebhook.com",
+    "category": "Developer Tools",
+    "description": "Capture and inspect webhooks from your browser. Forward to localhost, or replay from history. Free to use.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vaadin",
+    "title": "Vaadin",
+    "url": "https://vaadin.com",
+    "category": "Developer Tools",
+    "description": "Build scalable UIs in Java or TypeScript, and use the integrated tooling, components, and design system to iterate fa…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vibeview",
+    "title": "VibeView",
+    "url": "https://vibeview.io",
+    "category": "Developer Tools",
+    "description": "Browser-based iOS, Android, Apple TV and Android TV simulators with AI-powered test automation from a recorded flow o…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "visualci",
+    "title": "VisualCI",
+    "url": "https://visualci.com",
+    "category": "Developer Tools",
+    "description": "Visual regression and snapshot testing for PDFs, screenshots, JSON, HTML and text; your coding agent reviews each cha…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webhooksite",
+    "title": "webhook.site",
+    "url": "https://webhook.site",
+    "category": "Developer Tools",
+    "description": "Verify webhooks, outbound HTTP requests, or emails with a custom URL. A temporary URL and email address are always free.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "websitepulsecom",
+    "title": "websitepulse.com",
+    "url": "https://www.websitepulse.com/tools/",
+    "category": "Developer Tools",
+    "description": "Various free network and server tools.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kogiqa",
+    "title": "kogiQA",
+    "url": "https://kogiqa.com",
+    "category": "Developer Tools",
+    "description": "A web UI automation tool that functions without the need for selectors. Every developer gets 500 actions per month fo…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "aikidodev",
+    "title": "aikido.dev",
+    "url": "https://www.aikido.dev",
+    "category": "Developer Tools",
+    "description": "All-in-one appsec platform covering SCA, SAST, CSPM, DAST, Secrets, IaC, Malware, Container scanning, EOL,... Free pl…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "certavert",
+    "title": "CertAvert",
+    "url": "https://certavert.com/monitoring",
+    "category": "Developer Tools",
+    "description": "Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 25 domain…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "certkit",
+    "title": "CertKit",
+    "url": "https://www.certkit.io/certificate-management",
+    "category": "Developer Tools",
+    "description": "Manage SSL Certificate issuance, renewal, and monitoring. Search the Certificate Transparency Logs. Free for 3 certif…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "certobserverctsearch",
+    "title": "CertObserver CT Search",
+    "url": "https://certobserver.com/ct-search",
+    "category": "Developer Tools",
+    "description": "Find public SSL/TLS certificates recorded in Certificate Transparency logs. CT search is free but CT monitoring is not.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "certpost",
+    "title": "CertPost",
+    "url": "https://www.certpost.ai",
+    "category": "Developer Tools",
+    "description": "Live SSL/TLS certificate monitoring on port 443 or custom ports (SMTP/IMAP). Reads the served certificate on the wire…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "chainguard",
+    "title": "Chainguard",
+    "url": "https://www.chainguard.dev/",
+    "category": "Developer Tools",
+    "description": "Hardened, minimal container images and a software supply chain security platform. The Starter plan is free with no cr…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "corgea",
+    "title": "Corgea",
+    "url": "https://corgea.com/",
+    "category": "Developer Tools",
+    "description": "Free autonomous security platform that finds, validates and fixes insecure code and packages across +20 languages and…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "crypteroncom",
+    "title": "crypteron.com",
+    "url": "https://www.crypteron.com/",
+    "category": "Developer Tools",
+    "description": "Cloud-first, developer-friendly security platform prevents data breaches in .NET and Java applications",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ctlogsdev",
+    "title": "ctlogs.dev",
+    "url": "https://ctlogs.dev/",
+    "category": "Developer Tools",
+    "description": "Search the public Certificate Transparency record for TLS certificates by domain, subdomain, organization, IP address…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cyberchef",
+    "title": "CyberChef",
+    "url": "https://gchq.github.io/CyberChef/",
+    "category": "Developer Tools",
+    "description": "A simple, intuitive web app for analyzing and decoding/encoding data without dealing with complex tools or programmin…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cybershieldstudio",
+    "title": "CyberShield Studio",
+    "url": "https://cybershieldstudio.com/",
+    "category": "Developer Tools",
+    "description": "Security monitoring for e-commerce store operators and developers. Weekly scans for JavaScript changes or injection, …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "djcheckup",
+    "title": "DJ Checkup",
+    "url": "https://djcheckup.com",
+    "category": "Developer Tools",
+    "description": "Scan your Django site for security flaws with this free, automated checkup tool. Forked from the Pony Checkup site.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "doppler",
+    "title": "Doppler",
+    "url": "https://doppler.com/",
+    "category": "Developer Tools",
+    "description": "Universal Secrets Manager for application secrets and config, with support for syncing to various cloud providers. Fr…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dotenv",
+    "title": "Dotenv",
+    "url": "https://dotenv.org/",
+    "category": "Developer Tools",
+    "description": "Sync your .env files, quickly & securely. Stop sharing your .env files over insecure channels like Slack and email, a…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gitguardian",
+    "title": "GitGuardian",
+    "url": "https://www.gitguardian.com",
+    "category": "Developer Tools",
+    "description": "Keep secrets out of your source code with automated secrets detection and remediation. Scan your git repos for 350+ t…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hasmysecretleaked",
+    "title": "HasMySecretLeaked",
+    "url": "https://gitguardian.com/hasmysecretleaked",
+    "category": "Developer Tools",
+    "description": "Search across 20 million exposed secrets in public GitHub repositories, gists, issues,and comments for Free",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "haveibeenpwned",
+    "title": "Have I been pwned?",
+    "url": "https://haveibeenpwned.com",
+    "category": "Developer Tools",
+    "description": "REST API for fetching the information on the breaches.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "himitsushell",
+    "title": "HimitsuShell",
+    "url": "https://himitsushell.com",
+    "category": "Developer Tools",
+    "description": "A shell script DRM compiler that converts shell scripts into obfuscated binaries using an embedded shell interpreter …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hostedscancom",
+    "title": "hostedscan.com",
+    "url": "https://hostedscan.com",
+    "category": "Developer Tools",
+    "description": "Online vulnerability scanner for web applications, servers, and networks. Ten free scans per month.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "infisical",
+    "title": "Infisical",
+    "url": "https://infisical.com/",
+    "category": "Developer Tools",
+    "description": "Open source platform that lets you manage developer secrets across your team and infrastructure: everywhere from loca…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "inspectsoftware",
+    "title": "inspect.software",
+    "url": "https://inspect.software/",
+    "category": "Developer Tools",
+    "description": "Public record of automated open-source repository audits: security posture, maintainability, dependency health, and m…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "internetnl",
+    "title": "Internet.nl",
+    "url": "https://internet.nl",
+    "category": "Developer Tools",
+    "description": "Test for modern Internet Standards like IPv6, DNSSEC, HTTPS, DMARC, STARTTLS and DANE",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "intodnsai",
+    "title": "IntoDNS.ai",
+    "url": "https://intodns.ai",
+    "category": "Developer Tools",
+    "description": "DNS and email security analyzer that checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS, and 40+ blacklists with AI-power…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "letsencryptorg",
+    "title": "letsencrypt.org",
+    "url": "https://letsencrypt.org/",
+    "category": "Developer Tools",
+    "description": "Free SSL Certificate Authority with certs trusted by all major browsers",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "meterianio",
+    "title": "meterian.io",
+    "url": "https://www.meterian.io/",
+    "category": "Developer Tools",
+    "description": "Monitor Java, Javascript, .NET, Scala, Ruby, and NodeJS projects for security vulnerabilities in dependencies. Free f…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mozillaobservatory",
+    "title": "Mozilla Observatory",
+    "url": "https://observatory.mozilla.org/",
+    "category": "Developer Tools",
+    "description": "Find and fix security vulnerabilities in your site.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "otterwatch",
+    "title": "Otterwatch",
+    "url": "https://otterwatch.dev/",
+    "category": "Developer Tools",
+    "description": "Daily SSL/TLS certificate monitoring: expiry alerts (30/7/1 day), chain and OCSP revocation checks, and certificate t…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pkgscandev",
+    "title": "pkgscan.dev",
+    "url": "https://pkgscan.dev",
+    "category": "Developer Tools",
+    "description": "Multi-engine supply chain scanner for npm, PyPI, VS Code extensions, Cargo, Maven, NuGet, RubyGems, Go and AI agent s…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "protectumus",
+    "title": "Protectumus",
+    "url": "https://protectumus.com",
+    "category": "Developer Tools",
+    "description": "Free website security check, site antivirus, and server firewall (WAF) for PHP. Email notifications for registered us…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "publiccloudthreatintelligence",
+    "title": "Public Cloud Threat Intelligence",
+    "url": "https://cloudintel.himanshuanand.com/",
+    "category": "Developer Tools",
+    "description": "High confidence Indicator of Compromise(IOC) targeting public cloud infrastructure, A portion is available on github …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "safety",
+    "title": "Safety",
+    "url": "https://www.getsafety.com/",
+    "category": "Developer Tools",
+    "description": "Software supply chain security for Python, JavaScript and Docker dependencies. The free plan covers one codebase and …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "qualyscom",
+    "title": "qualys.com",
+    "url": "https://www.qualys.com/community-edition",
+    "category": "Developer Tools",
+    "description": "Find web app vulnerabilities, audit for OWASP Risks",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sikkerkey",
+    "title": "SikkerKey",
+    "url": "https://sikkerkey.com",
+    "category": "Developer Tools",
+    "description": "Machine authenticated secrets manager, includes 2 projects, 2 bootstrapped machines, 20 secrets and 7 days audit log …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "smartgrowvault",
+    "title": "Smart Grow Vault",
+    "url": "https://vault.smart-grow.app/",
+    "category": "Developer Tools",
+    "description": "Secure Enterprise-grade platform for managing environment variables and secrets. Free tier includes up to 3 applicati…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "socket",
+    "title": "Socket",
+    "url": "https://socket.dev",
+    "category": "Developer Tools",
+    "description": "Free supply chain security for individual developers, small teams, and open source projects. Includes a free app and …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ssllabscom",
+    "title": "ssllabs.com",
+    "url": "https://www.ssllabs.com/ssltest/",
+    "category": "Developer Tools",
+    "description": "Intense analysis of the configuration of any SSL web server",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "subdomainwatch",
+    "title": "SubdomainWatch",
+    "url": "https://www.subdomainwatch.com/",
+    "category": "Developer Tools",
+    "description": "Attack surface monitoring and CI/CD takeover guard. Free standalone DNS scanner, GitHub Action with SARIF export, and…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sucurisitecheck",
+    "title": "Sucuri SiteCheck",
+    "url": "https://sitecheck.sucuri.net",
+    "category": "Developer Tools",
+    "description": "Free website security check and malware scanner",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "testtlscom",
+    "title": "TestTLS.com",
+    "url": "https://testtls.com",
+    "category": "Developer Tools",
+    "description": "Test an SSL/TLS service for secure server configuration, certificates, chains, etc. Not limited to HTTPS.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "topscanme",
+    "title": "Topscan.me",
+    "url": "https://topscan.me/free-plan",
+    "category": "Developer Tools",
+    "description": "SaaS vulnerability scanning platform. Free: a full infrastructure scan of one host every week, Discovery and Attack S…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tridentstackcom",
+    "title": "tridentstack.com",
+    "url": "https://tridentstack.com",
+    "category": "Developer Tools",
+    "description": "Patch, vulnerability and compliance management for Windows, macOS and Linux endpoints. Free forever for up to 200 end…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "virgilsecurity",
+    "title": "Virgil Security",
+    "url": "https://virgilsecurity.com/",
+    "category": "Developer Tools",
+    "description": "Tools and services for implementing end-to-end encryption, database protection, IoT security, and more in your digita…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "semgrep",
+    "title": "semgrep",
+    "url": "https://semgrep.dev",
+    "category": "Developer Tools",
+    "description": "Scan code for security issues and vulnerable dependencies with SAST and SCA. Free tier includes up to 10 contributors…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "snapenv",
+    "title": "SnapEnv",
+    "url": "https://snapenv.io/",
+    "category": "Developer Tools",
+    "description": "Secure environment variable manager for dev teams. AES-256-GCM encryption at rest, CLI, Kubernetes operator, and audi…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bugfendercom",
+    "title": "bugfender.com",
+    "url": "https://bugfender.com/",
+    "category": "Developer Tools",
+    "description": "Free up to 100k log lines/day with 24 hours retention",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "logdog",
+    "title": "log.dog",
+    "url": "https://log.dog/",
+    "category": "Developer Tools",
+    "description": "LogDog is a remote debugging/logging SDK (iOS and Android) with a web ui. Captures all logs, requests and events in r…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "logflareapp",
+    "title": "logflare.app",
+    "url": "https://logflare.app/",
+    "category": "Developer Tools",
+    "description": "Free for up to 12,960,000 entries per app per month, 3 days retention",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "betterstacklogs",
+    "title": "Better Stack Logs",
+    "url": "https://betterstack.com/log-management",
+    "category": "Developer Tools",
+    "description": "ClickHouse-based SQL-compatible log management. The free plan includes 3 GB of logs retained for three days.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "logzabcom",
+    "title": "logzab.com",
+    "url": "https://logzab.com/",
+    "category": "Developer Tools",
+    "description": "Audit trail management system. Free 1,000 user activity logs per month, 1-month retention, for up to 5 projects.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "manageenginelog360cloud",
+    "title": "ManageEngine Log360 Cloud",
+    "url": "https://www.manageengine.com/cloud-siem/",
+    "category": "Developer Tools",
+    "description": "Log Management service powered by Manage Engine. Free Plan offers 50 GB storage with 15 days Storage Retention and 7 …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "openobserveai",
+    "title": "openobserve.ai",
+    "url": "https://openobserve.ai/",
+    "category": "Developer Tools",
+    "description": "200 GB Ingestion/month free, 15 Days Retention",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "smartgrowlogs",
+    "title": "Smart Grow Logs",
+    "url": "https://logs.smart-grow.app/",
+    "category": "Developer Tools",
+    "description": "Centralized log management platform with end-to-end encryption, real-time alerts, and multi-platform SDKs. Free tier …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "12happy",
+    "title": "12happy",
+    "url": "https://www.12hpy.com/",
+    "category": "Developer Tools",
+    "description": "Free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Sl…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "uptimeify",
+    "title": "Uptimeify",
+    "url": "https://uptimeify.io/status-pages",
+    "category": "Developer Tools",
+    "description": "Permament free status pages including custom domain, subscribers (mail, slack, teams, webhook and rss) and maintenanc…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pingzen",
+    "title": "Pingzen",
+    "url": "https://pingzen.dev",
+    "category": "Developer Tools",
+    "description": "Free uptime and API monitoring with up to 55 monitors, 1-minute check intervals, and instant alerts.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pingzo",
+    "title": "Pingzo",
+    "url": "https://www.pingzoapp.com",
+    "category": "Developer Tools",
+    "description": "Free tier offers 1 uptime/API monitor with 15-minute check intervals and instant email alerts.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "accessertypulse",
+    "title": "Accesserty Pulse",
+    "url": "https://accesserty.com/en/pulse",
+    "category": "Developer Tools",
+    "description": "Accesserty Pulse monitors interaction signals and detectable accessibility risks on live websites. Free plans for eve…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "alertkick",
+    "title": "AlertKick",
+    "url": "https://www.alertkick.com",
+    "category": "Developer Tools",
+    "description": "server security (eBPF agent for Linux), uptime monitoring, on-call alerting/status pages in one product. Free tier in…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "assertiblecom",
+    "title": "assertible.com",
+    "url": "https://assertible.com",
+    "category": "Developer Tools",
+    "description": "Automated API testing and monitoring. Free plans for teams and individuals.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "betterstack",
+    "title": "Better Stack",
+    "url": "https://betterstack.com/better-uptime",
+    "category": "Developer Tools",
+    "description": "Uptime monitoring, incident management, on-call scheduling/alerting, and status pages in a single product. The free p…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bleemeocom",
+    "title": "bleemeo.com",
+    "url": "https://bleemeo.com",
+    "category": "Developer Tools",
+    "description": "Free for 3 servers, 5 uptime monitors, unlimited users, unlimited dashboards, unlimited alerting rules.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "checkmeup",
+    "title": "Checkmeup",
+    "url": "https://checkmeup.net",
+    "category": "Developer Tools",
+    "description": "Cron, uptime, SSL, domain, port and DNS monitoring with status pages. Free for 10 monitors with 5-minute checks, no c…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "corewebvitalshistory",
+    "title": "Core Web Vitals History",
+    "url": "https://punits.dev/core-web-vitals-historical/",
+    "category": "Developer Tools",
+    "description": "Find Core Web Vitals history for a url or a website.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cronalivecom",
+    "title": "cronalive.com",
+    "url": "https://cronalive.com",
+    "category": "Developer Tools",
+    "description": "Heartbeat monitoring for cron jobs, plus HTTP uptime and TLS expiry checks, and a Laravel package that creates checks…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cronitorio",
+    "title": "cronitor.io",
+    "url": "https://cronitor.io/",
+    "category": "Developer Tools",
+    "description": "Performance insights and uptime monitoring for cron jobs, websites, APIs and more. A free tier with five monitors.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "watchcroncom",
+    "title": "watchcron.com",
+    "url": "https://watchcron.com",
+    "category": "Developer Tools",
+    "description": "Cron job monitoring with heartbeat pings and alerts. Free tier with up to 5 monitors and email notifications.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "datadoghqcom",
+    "title": "datadoghq.com",
+    "url": "https://www.datadoghq.com/",
+    "category": "Developer Tools",
+    "description": "Free for up to 5 nodes",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deadbro",
+    "title": "DeadBro",
+    "url": "https://www.deadbro.com",
+    "category": "Developer Tools",
+    "description": "Rails APM with request-based pricing: live traces, slow SQL, N+1 detection, and error tracking. Free forever for 50k …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deadmanssnitchcom",
+    "title": "deadmanssnitch.com",
+    "url": "https://deadmanssnitch.com/",
+    "category": "Developer Tools",
+    "description": "Monitoring for cron jobs. One free snitch (monitor), more if you refer others to sign up",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "downtimemonkeycom",
+    "title": "downtimemonkey.com",
+    "url": "https://downtimemonkey.com/",
+    "category": "Developer Tools",
+    "description": "60 uptime monitors, 5-minute interval. Email, Slack alerts.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "drumbeatsio",
+    "title": "drumbeats.io",
+    "url": "https://drumbeats.io/",
+    "category": "Developer Tools",
+    "description": "Cron, heartbeat, and uptime monitoring with incident management and status pages. Free for up to 50 monitors with 1-m…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "economizecloud",
+    "title": "economize.cloud",
+    "url": "https://economize.cloud",
+    "category": "Developer Tools",
+    "description": "Economize helps demystify cloud infrastructure costs by organizing cloud resources to optimize and report the same. F…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fiveninesio",
+    "title": "fivenines.io",
+    "url": "https://fivenines.io/",
+    "category": "Developer Tools",
+    "description": "Linux server monitoring with real‑time dashboards and alerting - free forever for up to 5 monitored servers at 60-sec…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flarewarden",
+    "title": "FlareWarden",
+    "url": "https://flarewarden.com",
+    "category": "Developer Tools",
+    "description": "Uptime, content, dependency, and SSL monitoring with multi-region verification and status pages. Free plan includes 1…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gair",
+    "title": "Gairė",
+    "url": "https://gaire.lt/en",
+    "category": "Developer Tools",
+    "description": "Web Change monitoring for research, price changes, out-of/in stock monitoring. Free plan up to 10 pages checked every…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "grafanacloud",
+    "title": "Grafana Cloud",
+    "url": "https://grafana.com/products/cloud/",
+    "category": "Developer Tools",
+    "description": "Grafana Cloud is a composable observability platform that integrates metrics and logs with Grafana. Free: 3 users, te…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "healthchecksio",
+    "title": "healthchecks.io",
+    "url": "https://healthchecks.io",
+    "category": "Developer Tools",
+    "description": "Monitor your cron jobs and background tasks. Free for up to 20 checks.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hypermonitorscom",
+    "title": "hypermonitors.com",
+    "url": "https://hypermonitors.com",
+    "category": "Developer Tools",
+    "description": "Monitors your infrastructure from three different locations (ZH - NYC - SG) with every outage checked from a 2nd loca…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "incidenthubcloud",
+    "title": "incidenthub.cloud",
+    "url": "https://incidenthub.cloud/",
+    "category": "Developer Tools",
+    "description": "Cloud and SaaS status page aggregator - 20 monitors and 2 notification channels (Slack and Discord) are free forever.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "inspectordev",
+    "title": "inspector.dev",
+    "url": "https://www.inspector.dev",
+    "category": "Developer Tools",
+    "description": "A complete Real-Time monitoring dashboard in less than one minute with a free forever tier.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "instatuscom",
+    "title": "instatus.com",
+    "url": "https://instatus.com",
+    "category": "Developer Tools",
+    "description": "Get a beautiful status page in 10 seconds. Free forever with unlimited subs and unlimited teams.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lastping",
+    "title": "LastPing",
+    "url": "https://lastping.dev",
+    "category": "Developer Tools",
+    "description": "Dead man's switch for AI agents, cron jobs and CI. Free for individuals with unlimited monitors and destinations. Let…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "linkokcom",
+    "title": "linkok.com",
+    "url": "https://linkok.com",
+    "category": "Developer Tools",
+    "description": "Online broken link checker, free for small websites up to 100 pages, completely free for open-source projects.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "loaderio",
+    "title": "loader.io",
+    "url": "https://loader.io/",
+    "category": "Developer Tools",
+    "description": "Free load testing tools with limitations",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "logfunnel",
+    "title": "LogFunnel",
+    "url": "https://logfunnel.com",
+    "category": "Developer Tools",
+    "description": "Event tracking and alerts for apps and background jobs. Free plan: 3,000 events/month, 7 days of history, 1 alert cha…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "marionetteopscom",
+    "title": "MarionetteOps.com",
+    "url": "https://www.marionetteops.com/",
+    "category": "Developer Tools",
+    "description": "Server monitoring, public status pages, and service uptime monitoring.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "middlewareio",
+    "title": "Middleware.io",
+    "url": "https://middleware.io/",
+    "category": "Developer Tools",
+    "description": "Middleware observability platform provides complete visibility into your apps & stack, so you can monitor & diagnose …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "monitorable",
+    "title": "Monitorable",
+    "url": "https://monitorable.io",
+    "category": "Developer Tools",
+    "description": "Server health monitoring for Linux (bare metal, VMs, LXC): host and Docker metrics, systemd services and SMART disk h…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "monitormonk",
+    "title": "MonitorMonk",
+    "url": "https://monitormonk.com",
+    "category": "Developer Tools",
+    "description": "Minimalist uptime monitoring with beautiful status pages. The Forever Free plan offers HTTPS, Keyword, SSL and Respon…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "netdatacloud",
+    "title": "netdata.cloud",
+    "url": "https://www.netdata.cloud/",
+    "category": "Developer Tools",
+    "description": "Netdata is an open-source tool to collect real-time metrics. It's a growing product and can also be found on GitHub!",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "newreliccom",
+    "title": "newrelic.com",
+    "url": "https://www.newrelic.com",
+    "category": "Developer Tools",
+    "description": "New Relic observability platform built to help engineers create more perfect software. From monoliths to serverless, …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "onlineornotcom",
+    "title": "OnlineOrNot.com",
+    "url": "https://onlineornot.com/",
+    "category": "Developer Tools",
+    "description": "OnlineOrNot provides uptime monitoring for websites and APIs, monitoring for cron jobs and scheduled tasks. Also prov…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ontarionetcacntest",
+    "title": "OntarioNet.ca CN Test",
+    "url": "https://cntest.ontarionet.ca",
+    "category": "Developer Tools",
+    "description": "Check if a website is blocked in China by the Great Firewall. It identifies DNS pollution by comparing DNS results an…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "openuptime",
+    "title": "OpenUptime",
+    "url": "https://openuptime.app",
+    "category": "Developer Tools",
+    "description": "Hosted uptime monitoring and status pages. Free tier includes 3 active monitors with 5-minute check intervals, 26,000…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pagecrawlio",
+    "title": "pagecrawl.io",
+    "url": "https://pagecrawl.io/",
+    "category": "Developer Tools",
+    "description": "Monitor website changes, free for up to 6 monitors with daily checks.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pagertreecom",
+    "title": "pagertree.com",
+    "url": "https://pagertree.com/",
+    "category": "Developer Tools",
+    "description": "Simple interface for alerting and on-call management. Free up to 5 users.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "phareio",
+    "title": "phare.io",
+    "url": "https://phare.io/",
+    "category": "Developer Tools",
+    "description": "Uptime Monitoring free for up to 100,000 events for unlimited projects and unlimited status pages.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pingbreakcom",
+    "title": "pingbreak.com",
+    "url": "https://pingbreak.com/",
+    "category": "Developer Tools",
+    "description": "Modern uptime monitoring service. Check unlimited URLs and get downtime notifications via Discord, Slack, or email.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pingmetercom",
+    "title": "Pingmeter.com",
+    "url": "https://pingmeter.com/",
+    "category": "Developer Tools",
+    "description": "5 uptime monitors with 10-minute interval. Monitor SSH, HTTP, HTTPS, and any custom TCP ports.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pingpongone",
+    "title": "pingpong.one",
+    "url": "https://pingpong.one/",
+    "category": "Developer Tools",
+    "description": "Advanced status page platform with monitoring. The free tier includes one public customizable status page with an SSL…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pingwise",
+    "title": "PingWise",
+    "url": "https://pingwise.com/",
+    "category": "Developer Tools",
+    "description": "Quorum-based uptime monitoring, using 15 probes in 6 different continents. Pricing is credit based, offering 650,000 …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "prismix",
+    "title": "Prismix",
+    "url": "https://prismix.dev",
+    "category": "Developer Tools",
+    "description": "Free REST API (GET /api/v1/statuses) returning real-time operational status for 75+ AI services including OpenAI, Ant…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pulsetic",
+    "title": "Pulsetic",
+    "url": "https://pulsetic.com",
+    "category": "Developer Tools",
+    "description": "10 monitors, 6 Months of historical Uptime/Logs, unlimited status pages, and custom domains included! For infinite ti…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "realuptime",
+    "title": "RealUptime",
+    "url": "https://realuptime.io",
+    "category": "Developer Tools",
+    "description": "Uptime checks from 4 regions every 3 minutes, a public status page with 100 subscribers, and API, CLI, Terraform and …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "relvato",
+    "title": "Relvato",
+    "url": "https://www.relvato.com",
+    "category": "Developer Tools",
+    "description": "Continuous website monitoring - Relvato rechecks all your site vitals (performance, critical user journeys, visual de…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "robustadev",
+    "title": "robusta.dev",
+    "url": "https://home.robusta.dev/",
+    "category": "Developer Tools",
+    "description": "Powerful Kubernetes monitoring based on Prometheus. Bring your own Prometheus or install the all-in-one bundle. The f…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "runframe",
+    "title": "Runframe",
+    "url": "https://runframe.io/",
+    "category": "Developer Tools",
+    "description": "On-call alerting, incident management, and public/private status pages. The free plan includes up to 5 users, 1 team,…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "searchvitals",
+    "title": "SearchVitals",
+    "url": "https://searchvitals.com",
+    "category": "Developer Tools",
+    "description": "Real-time Core Web Vitals (INP/LCP/CLS) diagnostics, uptime monitoring, and crawler access testing. Free plan include…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "servervana",
+    "title": "Servervana",
+    "url": "https://servervana.com",
+    "category": "Developer Tools",
+    "description": "Advanced uptime monitoring with support for large projects and teams. Provides HTTP monitoring, Browser based monitor…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "simpleobservability",
+    "title": "Simple Observability",
+    "url": "https://simpleobservability.com",
+    "category": "Developer Tools",
+    "description": "Powerful server monitoring in a unified platform for metrics and logs, with no setup complexity. Free for one server.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sitesurenet",
+    "title": "sitesure.net",
+    "url": "https://sitesure.net",
+    "category": "Developer Tools",
+    "description": "Website and cron monitoring - 2 monitors free",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "skylightio",
+    "title": "skylight.io",
+    "url": "https://www.skylight.io/",
+    "category": "Developer Tools",
+    "description": "Free for first 100,000 requests (Rails only)",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "statuscakecom",
+    "title": "statuscake.com",
+    "url": "https://www.statuscake.com/",
+    "category": "Developer Tools",
+    "description": "Website monitoring, unlimited tests free with limitations",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "statusgatorcom",
+    "title": "statusgator.com",
+    "url": "https://statusgator.com/",
+    "category": "Developer Tools",
+    "description": "Status page monitoring, 3 monitors free",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "superlogsh",
+    "title": "superlog.sh",
+    "url": "https://superlog.sh/",
+    "category": "Developer Tools",
+    "description": "Open-source OpenTelemetry observability (traces, logs, and metrics) with AI-agent incident investigation. The free ti…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sweetuptime",
+    "title": "SweetUptime",
+    "url": "https://dicloud.net/sweetuptime-server-uptime-monitoring/",
+    "category": "Developer Tools",
+    "description": "Server monitoring, uptime monitoring, DNS & domain monitoring. Monitor 10 server, 10 uptime, and 10 domain for free.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "syagentcom",
+    "title": "syagent.com",
+    "url": "https://syagent.com/",
+    "category": "Developer Tools",
+    "description": "Noncommercial free server monitoring service, alerts and metrics.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "thenetworktools",
+    "title": "The Network Tools",
+    "url": "https://thenetworktools.com",
+    "category": "Developer Tools",
+    "description": "Automated domain and network infrastructure monitoring: scheduled DNS health, SSL certificate expiry, and email secur…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "uptimeobservercom",
+    "title": "UptimeObserver.com",
+    "url": "https://uptimeobserver.com",
+    "category": "Developer Tools",
+    "description": "Get 20 uptime monitors with 5-minute intervals and a customizable status page-even for commercial use. Enjoy unlimite…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "uptimetoolboxcom",
+    "title": "uptimetoolbox.com",
+    "url": "https://uptimetoolbox.com/",
+    "category": "Developer Tools",
+    "description": "Free monitoring for five websites, 3-minute intervals, public statuspage.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wachete",
+    "title": "Wachete",
+    "url": "https://www.wachete.com",
+    "category": "Developer Tools",
+    "description": "monitor five pages, checks every 24 hours.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "watchgoose",
+    "title": "Watchgoose",
+    "url": "https://watchgoose.com",
+    "category": "Developer Tools",
+    "description": "Cron job and heartbeat monitoring and status pages for scheduled tasks, backups and background jobs, MCP server avail…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "xitoringcom",
+    "title": "Xitoring.com",
+    "url": "https://xitoring.com/",
+    "category": "Developer Tools",
+    "description": "Uptime monitoring: 20 free, Linux and Windows Server monitoring: 5 free, Status page: 1 free - Mobile app, multiple n…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "uptimerobot",
+    "title": "UptimeRobot",
+    "url": "https://uptimerobot.com/",
+    "category": "Developer Tools",
+    "description": "Free uptime monitoring for hobby projects. Includes 50 monitors with 5-minute check intervals, supports HTTP, ping, p…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pingaroo",
+    "title": "Pingaroo",
+    "url": "https://pingaroo.dev/",
+    "category": "Developer Tools",
+    "description": "1 website, 2 URLs, uptime check with 15 minutes interval, SSL/DNS/domain checks, email alerts, no credit card needed.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "viewmend",
+    "title": "ViewMend",
+    "url": "https://viewmend.com/",
+    "category": "Developer Tools",
+    "description": "Website change monitoring: checks your pages on a schedule and shows what changed in the text, layout and SEO fields,…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "axiom",
+    "title": "Axiom",
+    "url": "https://axiom.co/",
+    "category": "Developer Tools",
+    "description": "Store up to 0.5 TB of logs with 30-day retention. Includes integrations with platforms like Vercel and advanced data …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bugsink",
+    "title": "Bugsink",
+    "url": "https://www.bugsink.com/",
+    "category": "Developer Tools",
+    "description": "Error tracking with Sentry SDKs. Free hosted plan for one user and up to 15,000 incoming errors/month. Also free to s…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bugsnagcom",
+    "title": "bugsnag.com",
+    "url": "https://www.bugsnag.com/",
+    "category": "Developer Tools",
+    "description": "Free for up to 2,000 errors/month after the initial trial",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "catchjscom",
+    "title": "CatchJS.com",
+    "url": "https://catchjs.com/",
+    "category": "Developer Tools",
+    "description": "JavaScript error tracking with screenshots and click trails. Free for open-source projects.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "elmahio",
+    "title": "elmah.io",
+    "url": "https://elmah.io/",
+    "category": "Developer Tools",
+    "description": "Error logging and uptime monitoring for web developers. Free Small Business subscription for open-source projects.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "embrace",
+    "title": "Embrace",
+    "url": "https://embrace.io/",
+    "category": "Developer Tools",
+    "description": "Mobile app monitoring. Free for small teams with up to 1 million user sessions per year.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "everframe",
+    "title": "Everframe",
+    "url": "https://everframe.dev/",
+    "category": "Developer Tools",
+    "description": "Everframe is bug tracking, crash collection tool with AI triage, reporter conversations and boards all in one platfor…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "exceptionless",
+    "title": "exceptionless",
+    "url": "https://exceptionless.com",
+    "category": "Developer Tools",
+    "description": "Real-time error, feature, log reporting, and more. Free for 3k events per month/1 user. Open source and easy to self-…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "glitchtip",
+    "title": "GlitchTip",
+    "url": "https://glitchtip.com/",
+    "category": "Developer Tools",
+    "description": "Simple, open-source error tracking. Compatible with open-source Sentry SDKs. 1000 events per month for free, or can s…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "honeybadgerio",
+    "title": "honeybadger.io",
+    "url": "https://www.honeybadger.io",
+    "category": "Developer Tools",
+    "description": "Exception, uptime, and cron monitoring. Free for small teams and open-source projects (12,000 errors/month).",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jam",
+    "title": "Jam",
+    "url": "https://jam.dev",
+    "category": "Developer Tools",
+    "description": "Developer friendly bug reports in one click. Free plan with unlimited jams.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "measuresh",
+    "title": "measure.sh",
+    "url": "https://measure.sh/",
+    "category": "Developer Tools",
+    "description": "Mobile app monitoring with errors, performance tracking and session replays. 5 GB data per month free. No limits if s…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "memfaultcom",
+    "title": "memfault.com",
+    "url": "https://memfault.com",
+    "category": "Developer Tools",
+    "description": "Cloud device observability and debugging platform. 100 devices free for Nordic, NXP, and Laird devices.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "realuptimeerrors",
+    "title": "RealUptime Errors",
+    "url": "https://realuptime.io/errors",
+    "category": "Developer Tools",
+    "description": "Error tracking that works with Sentry SDKs. Free for 10,000 events a month with 14-day retention; past the cap, event…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rollbarcom",
+    "title": "rollbar.com",
+    "url": "https://rollbar.com/",
+    "category": "Developer Tools",
+    "description": "Exception and error monitoring, free plan with 5,000 errors/month, unlimited users, 30 days retention",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "semaphr",
+    "title": "Semaphr",
+    "url": "https://semaphr.com",
+    "category": "Developer Tools",
+    "description": "Free all-in-one kill switch for your mobile apps.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sentryio",
+    "title": "sentry.io",
+    "url": "https://sentry.io/",
+    "category": "Developer Tools",
+    "description": "Sentry tracks app exceptions in real-time and has a small free plan. Free for 5k errors per month/ 1 user, unrestrict…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vinktar",
+    "title": "Vinktar",
+    "url": "https://vinktar.com/",
+    "category": "Developer Tools",
+    "description": "Error tracking and product analytics in one tool, set up and queried by your coding agent over MCP. Free for 1M event…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "algoliacom",
+    "title": "algolia.com",
+    "url": "https://www.algolia.com/",
+    "category": "Developer Tools",
+    "description": "Hosted search solution with typo-tolerance, relevance, and UI libraries to easily create search experiences. The free…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bonsaiio",
+    "title": "bonsai.io",
+    "url": "https://bonsai.io/",
+    "category": "Developer Tools",
+    "description": "Free 1 GB memory and 1 GB storage",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "searchlycom",
+    "title": "searchly.com",
+    "url": "https://www.searchly.com/",
+    "category": "Developer Tools",
+    "description": "Free 2 indices and 20 MB storage",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "abby",
+    "title": "Abby",
+    "url": "https://www.tryabby.com",
+    "category": "Developer Tools",
+    "description": "Open-Source feature flags & A/B testing. Configuration as Code & Fully Typed Typescript SDKs. Strong integration with…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "configcat",
+    "title": "ConfigCat",
+    "url": "https://configcat.com",
+    "category": "Developer Tools",
+    "description": "ConfigCat is a developer-centric feature flag service with unlimited team size, excellent support, and a reasonable p…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "featureflip",
+    "title": "Featureflip",
+    "url": "https://featureflip.io/",
+    "category": "Developer Tools",
+    "description": "Featureflip is a full featured feature flag platform that removes its own dead flags by submitting its own pull reque…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flagpool",
+    "title": "Flagpool",
+    "url": "https://www.flagpool.io/en/",
+    "category": "Developer Tools",
+    "description": "Feature flag management platform with a focus on simplicity and ease of use. Free plan includes creating up to 10 new…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flagsmith",
+    "title": "Flagsmith",
+    "url": "https://flagsmith.com",
+    "category": "Developer Tools",
+    "description": "Release features with confidence; manage feature flags across web, mobile, and server-side applications. Use our host…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "growthbook",
+    "title": "GrowthBook",
+    "url": "https://growthbook.io",
+    "category": "Developer Tools",
+    "description": "Open source feature flag and A/B testing provider with built-in Bayesian statistical analysis engine. Free for up to …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rollgate",
+    "title": "Rollgate",
+    "url": "https://rollgate.io",
+    "category": "Developer Tools",
+    "description": "EU-hosted feature flag management with scheduled releases, instant rollback, and A/B testing. 12 SDKs included. Free …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "statsig",
+    "title": "Statsig",
+    "url": "https://www.statsig.com",
+    "category": "Developer Tools",
+    "description": "A robust platform for feature management, A/B testing, analytics, and more. Its generous free plan offers unlimited s…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cnamedev",
+    "title": "cname.dev",
+    "url": "https://cname.dev/",
+    "category": "Developer Tools",
+    "description": "Free and secure dynamic reverse proxy service.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "conveyorcloud",
+    "title": "conveyor.cloud",
+    "url": "https://conveyor.cloud/",
+    "category": "Developer Tools",
+    "description": "Visual Studio extension to expose IIS Express to the local network or over a tunnel to a public URL.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "expose",
+    "title": "Expose",
+    "url": "https://expose.dev/",
+    "category": "Developer Tools",
+    "description": "Expose local sites via secure tunnels. The free plan includes an EU Server, Random subdomains, and Single users.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hamachi",
+    "title": "Hamachi",
+    "url": "https://www.vpn.net/",
+    "category": "Developer Tools",
+    "description": "LogMeIn Hamachi is a hosted VPN service that lets you securely extend LAN-like networks to distributed teams with a f…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hookdeck",
+    "title": "Hookdeck",
+    "url": "https://hookdeck.com/pricing",
+    "category": "Developer Tools",
+    "description": "Develop, test, and monitor your webhooks from anywhere. 100K requests and 100K attempts per month with three days ret…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localhostrun",
+    "title": "localhost.run",
+    "url": "https://localhost.run/",
+    "category": "Developer Tools",
+    "description": "Expose locally running servers over a tunnel to a public URL.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localtonet",
+    "title": "localtonet",
+    "url": "https://localtonet.com/",
+    "category": "Developer Tools",
+    "description": "Multi-protocol tunneling for HTTP, TLS, TCP, UDP, File Server (Default, SFTP, WebDAV), and Proxy Tunnel (HTTP, SOCKS5…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localtunnel",
+    "title": "localtunnel",
+    "url": "https://theboroer.github.io/localtunnel-www/",
+    "category": "Developer Tools",
+    "description": "Expose locally running servers over a tunnel to a public URL. Free hosted version, and open source.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localxpose",
+    "title": "LocalXpose",
+    "url": "https://localxpose.io",
+    "category": "Developer Tools",
+    "description": "Reverse proxy that enables you to expose your localhost servers to the internet. The free plan has 15 minutes tunnel …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ngrokcom",
+    "title": "ngrok.com",
+    "url": "https://ngrok.com/",
+    "category": "Developer Tools",
+    "description": "Expose locally running servers over a tunnel to a public URL.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pinggy",
+    "title": "Pinggy",
+    "url": "https://pinggy.io",
+    "category": "Developer Tools",
+    "description": "Public URLs for localhost with a single command, no downloads required. HTTPS / TCP / TLS tunnels. The free plan has …",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "radminvpn",
+    "title": "Radmin VPN",
+    "url": "https://www.radmin-vpn.com/",
+    "category": "Developer Tools",
+    "description": "Connect multiple computers together via a VPN-enabling LAN-like network. Unlimited peers. (Hamachi alternative)",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "serveo",
+    "title": "serveo",
+    "url": "https://serveo.net/",
+    "category": "Developer Tools",
+    "description": "Expose local servers to the internet. No installation, no signup. Free subdomain, no limits.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tailscale",
+    "title": "Tailscale",
+    "url": "https://tailscale.com/",
+    "category": "Developer Tools",
+    "description": "Zero config VPN, using the open-source WireGuard protocol. Installs on MacOS, iOS, Windows, Linux, and Android device…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webhookrelaycom",
+    "title": "webhookrelay.com",
+    "url": "https://webhookrelay.com",
+    "category": "Developer Tools",
+    "description": "Manage, debug, fan-out, and proxy all your webhooks to public or internal (i.e. localhost) destinations. Also, expose…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "xirsys",
+    "title": "Xirsys",
+    "url": "https://www.xirsys.com/pricing/",
+    "category": "Developer Tools",
+    "description": "Unlimited STUN usage + 500 MB monthly TURN bandwidth, capped bandwidth, single geographic region.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zerotier",
+    "title": "ZeroTier",
+    "url": "https://www.zerotier.com",
+    "category": "Developer Tools",
+    "description": "FOSS managed virtual Ethernet as a service. Unlimited end-to-end encrypted networks of 25 clients on the free plan. C…",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ittools",
+    "title": "IT-Tools",
+    "url": "https://it-tools.tech",
+    "category": "Developer Tools",
+    "description": "Handy online tools for developers: JWT decoders, hash generators, regex testers, formatters — all run locally in your browser.",
+    "tags": [
+      "developer-tools",
+      "open-source",
+      "offline"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ittools-jwt",
+    "title": "IT-Tools JWT Decoder",
+    "url": "https://it-tools.tech/jwt-parser",
+    "category": "Developer Tools",
+    "description": "Decode and inspect JWT tokens entirely in your browser with zero data sent to external servers.",
+    "tags": [
+      "jwt",
+      "security",
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ittools-hash",
+    "title": "IT-Tools Hash Generator",
+    "url": "https://it-tools.tech/hash-generator",
+    "category": "Developer Tools",
+    "description": "Generate MD5, SHA-1, SHA-256, SHA-512, and bcrypt hashes directly in your browser.",
+    "tags": [
+      "crypto",
+      "hash",
+      "security"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ittools-sql",
+    "title": "IT-Tools SQL Formatter",
+    "url": "https://it-tools.tech/sql-prettifier",
+    "category": "Developer Tools",
+    "description": "Format and beautify complex SQL queries instantly, supporting multiple dialects.",
+    "tags": [
+      "sql",
+      "formatter",
+      "database"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "oss-gallery",
+    "title": "OSS Gallery",
+    "url": "https://oss.gallery",
+    "category": "Developer Tools",
+    "description": "Collection of open-source projects built with Dub.",
+    "tags": [
+      "developer-tools",
+      "open-source"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "carbon",
+    "title": "Carbon",
+    "url": "https://carbon.now.sh",
+    "category": "Developer Tools",
+    "description": "Create and share beautiful images of your source code.",
+    "tags": [
+      "developer-tools",
+      "code-image"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "ray-so",
+    "title": "ray.so",
+    "url": "https://ray.so",
+    "category": "Developer Tools",
+    "description": "Turn your code into beautiful images with syntax colors.",
+    "tags": [
+      "developer-tools",
+      "code-image"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "stripe",
+    "title": "Stripe",
+    "url": "https://stripe.com",
+    "category": "Developer Tools",
+    "description": "Financial infrastructure for payments, billing, money movement.",
+    "tags": [
+      "developer-tools",
+      "payments"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pocketbase",
+    "title": "PocketBase",
+    "url": "https://pocketbase.io",
+    "category": "Developer Tools",
+    "description": "Open source backend in 1 file: realtime DB, auth, file storage, admin dashboard.",
+    "tags": [
+      "developer-tools",
+      "backend"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "better-auth",
+    "title": "Better Auth",
+    "url": "https://better-auth.com",
+    "category": "Developer Tools",
+    "description": "Most comprehensive authentication framework.",
+    "tags": [
+      "developer-tools",
+      "auth"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "coolify",
+    "title": "Coolify",
+    "url": "https://coolify.io",
+    "category": "Developer Tools",
+    "description": "Self-hosting with superpowers - deploy apps, databases, 360+ services. Open-source Heroku alternative.",
+    "tags": [
+      "developer-tools",
+      "self-hosted"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "documenso",
+    "title": "Documenso",
+    "url": "https://documenso.com",
+    "category": "Developer Tools",
+    "description": "Open source DocuSign alternative - sign everywhere, workflows, templates.",
+    "tags": [
+      "developer-tools",
+      "esign"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "postmom",
+    "title": "Postmom",
+    "url": "https://postmom.com",
+    "category": "Developer Tools",
+    "description": "Email testing and debugging tool.",
+    "tags": [
+      "developer-tools",
+      "email"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "usend",
+    "title": "usend",
+    "url": "https://usend.app",
+    "category": "Developer Tools",
+    "description": "Email delivery and testing platform.",
+    "tags": [
+      "developer-tools",
+      "email"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "nowpayments",
+    "title": "NOWPayments",
+    "url": "https://nowpayments.io",
+    "category": "Developer Tools",
+    "description": "Crypto payment gateway for Bitcoin, USDT, Ethereum and more.",
+    "tags": [
+      "developer-tools",
+      "crypto"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "kelviq",
+    "title": "Kelviq",
+    "url": "https://kelviq.com",
+    "category": "Developer Tools",
+    "description": "Merchant of Record and Usage Billing for SaaS and AI.",
+    "tags": [
+      "developer-tools",
+      "billing"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "obscura",
+    "title": "Obscura",
+    "url": "https://obscura.xyz",
+    "category": "Developer Tools",
+    "description": "Developer productivity tools.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "zdevkit",
+    "title": "ZDevKit",
+    "url": "https://zdevkit.vercel.app",
+    "category": "Developer Tools",
+    "description": "Developer toolkit by Zelvior.",
+    "tags": [
+      "developer-tools"
+    ],
+    "price": "Free"
+  }
+]

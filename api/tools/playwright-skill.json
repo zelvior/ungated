@@ -1,0 +1,12 @@
+{
+  "id": "playwright-skill",
+  "title": "Playwright Skill",
+  "url": "https://agenticskills.io/skills/playwright-skill",
+  "category": "Agentic Skills",
+  "description": "General-purpose browser automation using Playwright for testing and scraping.",
+  "tags": [
+    "agentic-skills",
+    "testing"
+  ],
+  "price": "Free"
+}

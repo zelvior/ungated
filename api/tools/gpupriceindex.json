@@ -1,0 +1,12 @@
+{
+  "id": "gpupriceindex",
+  "title": "GPU Price Index",
+  "url": "https://bestneoclouds.com/gpu-price-index/",
+  "category": "APIs",
+  "description": "On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

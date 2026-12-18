@@ -1,0 +1,11 @@
+{
+  "id": "ocrspace",
+  "title": "OCR.Space",
+  "url": "https://ocr.space/",
+  "category": "AI Tools",
+  "description": "An OCR API parses image and pdf files that return the text results in JSON format. 25,000 requests per month are free…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

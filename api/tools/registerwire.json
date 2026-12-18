@@ -1,0 +1,12 @@
+{
+  "id": "registerwire",
+  "title": "RegisterWire",
+  "url": "https://www.registerwire.uk/docs/index.html",
+  "category": "APIs",
+  "description": "Real-time alerts on UK company register changes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

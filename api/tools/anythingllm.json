@@ -1,0 +1,12 @@
+{
+  "id": "anythingllm",
+  "title": "AnythingLLM",
+  "url": "https://github.com/Mintplex-Labs/anything-llm",
+  "category": "GitHub Repos",
+  "description": "Private, self-hosted ChatGPT alternative with full document support (RAG).",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

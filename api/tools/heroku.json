@@ -1,0 +1,12 @@
+{
+  "id": "heroku",
+  "title": "Heroku",
+  "url": "https://devcenter.heroku.com/articles/platform-api-reference/",
+  "category": "APIs",
+  "description": "REST API to programmatically create apps, provision add-ons and perform other task on Heroku",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

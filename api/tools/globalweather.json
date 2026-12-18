@@ -1,0 +1,12 @@
+{
+  "id": "globalweather",
+  "title": "Global Weather",
+  "url": "https://rapidapi.com/calmlet/api/global-weather-api5",
+  "category": "APIs",
+  "description": "Global current weather and forecasts, powered by MET Norway",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

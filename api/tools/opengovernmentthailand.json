@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentthailand",
+  "title": "Open Government, Thailand",
+  "url": "https://data.go.th/",
+  "category": "APIs",
+  "description": "Thailand Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

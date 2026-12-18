@@ -1,0 +1,11 @@
+{
+  "id": "taigaio",
+  "title": "taiga.io",
+  "url": "https://taiga.io/",
+  "category": "Freebies",
+  "description": "Project management platform for startups and agile developers, free for Open Source",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

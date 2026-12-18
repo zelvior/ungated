@@ -1,0 +1,12 @@
+{
+  "id": "mycelium",
+  "title": "Mycelium",
+  "url": "https://api.mycelium.global/docs/v1",
+  "category": "APIs",
+  "description": "Corporate carbon emissions disclosures (scope 1, 2 and 3), company-reported and estimated",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

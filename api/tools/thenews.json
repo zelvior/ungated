@@ -1,0 +1,12 @@
+{
+  "id": "thenews",
+  "title": "TheNews",
+  "url": "https://www.thenewsapi.com/",
+  "category": "APIs",
+  "description": "Aggregated headlines, top story and live news JSON API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

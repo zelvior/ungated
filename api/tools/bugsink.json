@@ -1,0 +1,11 @@
+{
+  "id": "bugsink",
+  "title": "Bugsink",
+  "url": "https://www.bugsink.com/",
+  "category": "Developer Tools",
+  "description": "Error tracking with Sentry SDKs. Free hosted plan for one user and up to 15,000 incoming errors/month. Also free to s…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

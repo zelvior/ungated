@@ -1,0 +1,12 @@
+{
+  "id": "videotomarkdown",
+  "title": "Video to Markdown",
+  "url": "https://video-to-markdown.com/api",
+  "category": "APIs",
+  "description": "Turn a YouTube URL into a markdown thumbnail image link",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

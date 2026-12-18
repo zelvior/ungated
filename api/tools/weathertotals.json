@@ -1,0 +1,12 @@
+{
+  "id": "weathertotals",
+  "title": "WeatherTotals",
+  "url": "https://weathertotals.com/api",
+  "category": "APIs",
+  "description": "Measured US snow, rain, hail and aurora totals by state and city",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

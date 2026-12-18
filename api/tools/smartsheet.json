@@ -1,0 +1,12 @@
+{
+  "id": "smartsheet",
+  "title": "Smartsheet",
+  "url": "https://smartsheet.redoc.ly/",
+  "category": "APIs",
+  "description": "Allows you to programmatically access and Smartsheet data and account information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

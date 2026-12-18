@@ -1,0 +1,12 @@
+{
+  "id": "centralbankofuzbekistan",
+  "title": "Central Bank of Uzbekistan",
+  "url": "https://cbu.uz/uz/arkhiv-kursov-valyut/",
+  "category": "APIs",
+  "description": "Official exchange rates and currency conversion",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

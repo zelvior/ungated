@@ -1,0 +1,12 @@
+{
+  "id": "colorid",
+  "title": "ColorID",
+  "url": "https://colorid.org/api/",
+  "category": "APIs",
+  "description": "Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

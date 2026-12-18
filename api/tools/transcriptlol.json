@@ -1,0 +1,11 @@
+{
+  "id": "transcriptlol",
+  "title": "Transcript LOL",
+  "url": "https://transcript.lol/",
+  "category": "AI Tools",
+  "description": "Converts audio or video to text using AI. Generates summaries and other insights using LLMs. The free tier includes 2…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

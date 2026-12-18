@@ -1,0 +1,12 @@
+{
+  "id": "googledrive",
+  "title": "Google Drive",
+  "url": "https://developers.google.com/drive/",
+  "category": "APIs",
+  "description": "File Sharing and Storage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

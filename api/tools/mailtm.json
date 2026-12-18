@@ -1,0 +1,12 @@
+{
+  "id": "mailtm",
+  "title": "mail.tm",
+  "url": "https://docs.mail.tm",
+  "category": "APIs",
+  "description": "Temporary Email Service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

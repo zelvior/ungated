@@ -1,0 +1,12 @@
+{
+  "id": "suredbits",
+  "title": "SuredBits",
+  "url": "https://suredbits.com/api/",
+  "category": "APIs",
+  "description": "Query sports data, including teams, players, games, scores and statistics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

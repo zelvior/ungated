@@ -1,0 +1,12 @@
+{
+  "id": "nuget",
+  "title": "NuGet",
+  "url": "https://learn.microsoft.com/en-us/nuget/api/overview",
+  "category": "APIs",
+  "description": ".NET package versions, metadata and search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

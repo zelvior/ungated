@@ -1,0 +1,12 @@
+{
+  "id": "tweetapi",
+  "title": "TweetAPI",
+  "url": "https://tweetapi.com/docs",
+  "category": "APIs",
+  "description": "Public Twitter data for posts, profiles, followers, search, lists and communities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

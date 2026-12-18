@@ -1,0 +1,12 @@
+{
+  "id": "vk",
+  "title": "vk",
+  "url": "https://vk.com/dev/sites",
+  "category": "APIs",
+  "description": "Read and write vk data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

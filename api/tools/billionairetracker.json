@@ -1,0 +1,12 @@
+{
+  "id": "billionairetracker",
+  "title": "Billionaire Tracker",
+  "url": "https://billionairetracker.us/developers",
+  "category": "APIs",
+  "description": "Live net worth, rank and daily change for 3,400+ billionaires, free tier for the top 25",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "emailvalidation",
+  "title": "Email Validation",
+  "url": "https://www.abstractapi.com/email-verification-validation-api",
+  "category": "APIs",
+  "description": "Validate email addresses for deliverability and spam",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

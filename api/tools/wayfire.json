@@ -1,0 +1,12 @@
+{
+  "id": "wayfire",
+  "title": "wayfire",
+  "url": "https://github.com/WayfireWM/wayfire",
+  "category": "GitHub Repos",
+  "description": "3D Wayland compositor",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "algorithmic-art",
+  "title": "Algorithmic Art",
+  "url": "https://agenticskills.io/skills/algorithmic-art",
+  "category": "Agentic Skills",
+  "description": "Create generative art using p5.js with seeded randomness, flow fields, and particles.",
+  "tags": [
+    "agentic-skills",
+    "design"
+  ],
+  "price": "Free"
+}

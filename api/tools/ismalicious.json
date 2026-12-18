@@ -1,0 +1,12 @@
+{
+  "id": "ismalicious",
+  "title": "isMalicious",
+  "url": "https://ismalicious.com/api-docs",
+  "category": "APIs",
+  "description": "Reputation of IPs, domains, URLs and file hashes from aggregated threat feeds, plus CVE lookups",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

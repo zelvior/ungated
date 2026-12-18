@@ -1,0 +1,12 @@
+{
+  "id": "safereel",
+  "title": "SafeReel",
+  "url": "https://safereel.ai/docs",
+  "category": "APIs",
+  "description": "NSFW detection for images and full-length videos by URL, free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

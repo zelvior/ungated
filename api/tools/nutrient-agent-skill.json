@@ -1,0 +1,12 @@
+{
+  "id": "nutrient-agent-skill",
+  "title": "Nutrient Agent Skill",
+  "url": "https://agenticskills.io/skills/nutrient-agent-skill",
+  "category": "Agentic Skills",
+  "description": "Document processing: convert, extract, OCR, redact PII, watermark, and digital signatures.",
+  "tags": [
+    "agentic-skills",
+    "documents"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "jsonpage",
+  "title": "Jsonpage",
+  "url": "https://jsonpage.com/en/",
+  "category": "AI Tools",
+  "description": "Company data API for France and 13 other countries (SIREN, SIRET, VAT check). Free plan: 1,000 requests per day, no c…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

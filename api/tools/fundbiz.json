@@ -1,0 +1,12 @@
+{
+  "id": "fundbiz",
+  "title": "FundBiz",
+  "url": "https://fundbiz.co.uk/data/api/",
+  "category": "APIs",
+  "description": "UK specialty business finance lender terms, typical rates and decision times",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

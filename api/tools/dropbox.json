@@ -1,0 +1,12 @@
+{
+  "id": "dropbox",
+  "title": "Dropbox",
+  "url": "https://www.dropbox.com/developers",
+  "category": "APIs",
+  "description": "File Sharing and Storage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kontests",
+  "title": "KONTESTS",
+  "url": "https://kontests.net/api",
+  "category": "APIs",
+  "description": "For upcoming and ongoing competitive coding contests",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "savannahnongnuorg",
+  "title": "savannah.nongnu.org",
+  "url": "https://savannah.nongnu.org/",
+  "category": "Developer Tools",
+  "description": "Serves as a collaborative software development management system for free Software projects (for non-GNU projects)",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

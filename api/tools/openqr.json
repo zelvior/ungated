@@ -1,0 +1,12 @@
+{
+  "id": "openqr",
+  "title": "OpenQR",
+  "url": "https://openqr.uk/api",
+  "category": "APIs",
+  "description": "Generate QR codes and manage dynamic (editable) QR codes with scan analytics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

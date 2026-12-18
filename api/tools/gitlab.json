@@ -1,0 +1,12 @@
+{
+  "id": "gitlab",
+  "title": "Gitlab",
+  "url": "https://docs.gitlab.com/ee/api/",
+  "category": "APIs",
+  "description": "Automate GitLab interaction programmatically",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

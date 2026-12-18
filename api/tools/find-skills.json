@@ -1,0 +1,12 @@
+{
+  "id": "find-skills",
+  "title": "Find Skills",
+  "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+  "category": "Agentic Skills",
+  "description": "Discover and install agent skills from the ecosystem.",
+  "tags": [
+    "agentic-skills",
+    "productivity"
+  ],
+  "price": "Free"
+}

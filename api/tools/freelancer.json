@@ -1,0 +1,12 @@
+{
+  "id": "freelancer",
+  "title": "Freelancer",
+  "url": "https://developers.freelancer.com",
+  "category": "APIs",
+  "description": "Hire freelancers to get work done",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

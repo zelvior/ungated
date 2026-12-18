@@ -1,0 +1,12 @@
+{
+  "id": "pm25in",
+  "title": "PM25.in",
+  "url": "http://www.pm25.in/api_doc",
+  "category": "APIs",
+  "description": "Air quality of China",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

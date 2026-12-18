@@ -1,0 +1,11 @@
+{
+  "id": "clevercloud",
+  "title": "Clever Cloud",
+  "url": "https://clever.cloud",
+  "category": "Cloud & Hosting",
+  "description": "European PaaS with automated deployments, autoscaling, managed databases, and Git-based workflows. Includes €20 free …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

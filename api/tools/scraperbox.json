@@ -1,0 +1,12 @@
+{
+  "id": "scraperbox",
+  "title": "scraperBox",
+  "url": "https://scraperbox.com/",
+  "category": "APIs",
+  "description": "Undetectable web scraping API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

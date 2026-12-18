@@ -1,0 +1,12 @@
+{
+  "id": "perpguard",
+  "title": "PerpGuard",
+  "url": "https://perpguard.com/partners#free-feed",
+  "category": "APIs",
+  "description": "Hyperliquid open interest near its liquidation price, by asset, with sample coverage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

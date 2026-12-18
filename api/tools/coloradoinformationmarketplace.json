@@ -1,0 +1,12 @@
+{
+  "id": "coloradoinformationmarketplace",
+  "title": "Colorado Information Marketplace",
+  "url": "https://data.colorado.gov/",
+  "category": "APIs",
+  "description": "Colorado State Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

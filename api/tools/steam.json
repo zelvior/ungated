@@ -1,0 +1,12 @@
+{
+  "id": "steam",
+  "title": "Steam",
+  "url": "https://steamapi.xpaw.me/",
+  "category": "APIs",
+  "description": "Steam Web API documentation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

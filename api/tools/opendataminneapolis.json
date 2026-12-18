@@ -1,0 +1,12 @@
+{
+  "id": "opendataminneapolis",
+  "title": "Open Data Minneapolis",
+  "url": "https://opendata.minneapolismn.gov/",
+  "category": "APIs",
+  "description": "Spatial (GIS) and non-spatial city data for Minneapolis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

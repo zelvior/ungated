@@ -1,0 +1,12 @@
+{
+  "id": "catfacts",
+  "title": "Cat Facts",
+  "url": "https://catfact.ninja/",
+  "category": "APIs",
+  "description": "Random cat facts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

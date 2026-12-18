@@ -1,0 +1,12 @@
+{
+  "id": "screenshot",
+  "title": "Screenshot",
+  "url": "https://www.abstractapi.com/website-screenshot-api",
+  "category": "APIs",
+  "description": "Take programmatic screenshots of web pages from any website",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

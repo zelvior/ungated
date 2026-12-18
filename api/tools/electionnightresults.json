@@ -1,0 +1,12 @@
+{
+  "id": "electionnightresults",
+  "title": "Election Night Results",
+  "url": "https://pushbuild.com/apis/election-night-results.html",
+  "category": "APIs",
+  "description": "Live US election results from official state feeds, statewide and by county; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

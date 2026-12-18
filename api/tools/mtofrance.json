@@ -1,0 +1,12 @@
+{
+  "id": "mtofrance",
+  "title": "Météo-France",
+  "url": "https://portail-api.meteofrance.fr/",
+  "category": "APIs",
+  "description": "French weather forecasts and alerts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

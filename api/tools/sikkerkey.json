@@ -1,0 +1,11 @@
+{
+  "id": "sikkerkey",
+  "title": "SikkerKey",
+  "url": "https://sikkerkey.com",
+  "category": "Developer Tools",
+  "description": "Machine authenticated secrets manager, includes 2 projects, 2 bootstrapped machines, 20 secrets and 7 days audit log …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

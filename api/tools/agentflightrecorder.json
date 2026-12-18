@@ -1,0 +1,12 @@
+{
+  "id": "agentflightrecorder",
+  "title": "Agent Flight Recorder",
+  "url": "https://flightrecorder.getingeniousai.com/openapi.json",
+  "category": "APIs",
+  "description": "Tamper-evident hash-chained audit logs for AI agent actions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

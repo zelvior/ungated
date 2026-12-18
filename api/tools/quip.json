@@ -1,0 +1,12 @@
+{
+  "id": "quip",
+  "title": "Quip",
+  "url": "https://quip.com/dev/automation/documentation",
+  "category": "APIs",
+  "description": "File Sharing and Storage for groups",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

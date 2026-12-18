@@ -1,0 +1,12 @@
+{
+  "id": "opensanctions",
+  "title": "OpenSanctions",
+  "url": "https://www.opensanctions.org/docs/api/",
+  "category": "APIs",
+  "description": "Data on international sanctions, crime and politically exposed persons",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

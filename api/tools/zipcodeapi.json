@@ -1,0 +1,12 @@
+{
+  "id": "zipcodeapi",
+  "title": "ZipCodeAPI",
+  "url": "https://www.zipcodeapi.com",
+  "category": "APIs",
+  "description": "US zip code distance, radius and location API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

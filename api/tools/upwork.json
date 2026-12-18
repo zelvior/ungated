@@ -1,0 +1,12 @@
+{
+  "id": "upwork",
+  "title": "Upwork",
+  "url": "https://developers.upwork.com/",
+  "category": "APIs",
+  "description": "Freelance job board and management system",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

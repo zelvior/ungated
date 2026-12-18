@@ -1,0 +1,12 @@
+{
+  "id": "lightdrift",
+  "title": "Lightdrift",
+  "url": "https://docs.lightdrift.ai",
+  "category": "APIs",
+  "description": "Search 1.85M openly licensed images by text or image, with license and attribution per result",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

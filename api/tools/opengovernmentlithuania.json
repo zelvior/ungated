@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentlithuania",
+  "title": "Open Government, Lithuania",
+  "url": "https://data.gov.lt/public/api/1",
+  "category": "APIs",
+  "description": "Lithuania Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

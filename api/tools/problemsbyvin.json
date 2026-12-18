@@ -1,0 +1,12 @@
+{
+  "id": "problemsbyvin",
+  "title": "ProblemsByVin",
+  "url": "https://problemsbyvin.com/data/",
+  "category": "APIs",
+  "description": "Owner complaints, recalls and failure-mileage statistics by vehicle make, model and year",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

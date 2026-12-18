@@ -1,0 +1,12 @@
+{
+  "id": "numbers",
+  "title": "Numbers",
+  "url": "https://math.tools/api/numbers/",
+  "category": "APIs",
+  "description": "Number of the day, random number, number facts and anything else you want to do with numbers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

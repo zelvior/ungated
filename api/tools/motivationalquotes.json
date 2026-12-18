@@ -1,0 +1,12 @@
+{
+  "id": "motivationalquotes",
+  "title": "Motivational Quotes",
+  "url": "https://nodejs-quoteapp.herokuapp.com/",
+  "category": "APIs",
+  "description": "Random Motivational Quotes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

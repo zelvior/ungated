@@ -1,0 +1,12 @@
+{
+  "id": "sthanioaddressautocomplete",
+  "title": "sthan.io Address Autocomplete",
+  "url": "https://sthan.io/products/address-autocomplete-usa",
+  "category": "APIs",
+  "description": "Real-time US address suggestions as users type",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "mailpasseddmarcmonitoring",
+  "title": "Mailpassed DMARC monitoring",
+  "url": "https://mailpassed.com/monitor",
+  "category": "Productivity",
+  "description": "A dashboard that explains DMARC reports in plain English. Free forever for one domain with a 30-day view and 13 month…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

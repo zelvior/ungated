@@ -1,0 +1,11 @@
+{
+  "id": "hookdeck",
+  "title": "Hookdeck",
+  "url": "https://hookdeck.com/pricing",
+  "category": "Developer Tools",
+  "description": "Develop, test, and monitor your webhooks from anywhere. 100K requests and 100K attempts per month with three days ret…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

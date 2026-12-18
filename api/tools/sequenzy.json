@@ -1,0 +1,12 @@
+{
+  "id": "sequenzy",
+  "title": "Sequenzy",
+  "url": "https://docs.sequenzy.com",
+  "category": "APIs",
+  "description": "Email campaigns, subscribers and transactional email with 2,500 free emails/month",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

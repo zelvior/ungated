@@ -1,0 +1,12 @@
+{
+  "id": "exchangeratedev",
+  "title": "Exchangerate.dev",
+  "url": "https://exchangerate.dev/docs",
+  "category": "APIs",
+  "description": "Live & historical FX, 168 pairs back to 1999, Frankfurter-compatible, free 10k/mo",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

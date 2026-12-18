@@ -1,0 +1,12 @@
+{
+  "id": "tilth",
+  "title": "Tilth",
+  "url": "https://www.tilth.uk/data",
+  "category": "APIs",
+  "description": "Free daily UK fertiliser price index across nine grades, CC BY 4.0 licensed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

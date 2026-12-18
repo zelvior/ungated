@@ -1,0 +1,12 @@
+{
+  "id": "connectmeguru",
+  "title": "ConnectMeGuru",
+  "url": "https://www.connectmeguru.com/api/mcp",
+  "category": "APIs",
+  "description": "Search and purchase prepaid travel eSIM data plans across 190+ countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lockitbot",
+  "title": "Lockitbot",
+  "url": "https://www.lockitbot.com/",
+  "category": "Productivity",
+  "description": "Reserve and lock shared resources within Slack like Rooms, Dev environments , servers etc. Free for upto 2 resources",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

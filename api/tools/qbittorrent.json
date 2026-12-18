@@ -1,0 +1,12 @@
+{
+  "id": "qbittorrent",
+  "title": "qBittorrent",
+  "url": "https://github.com/qbittorrent/qBittorrent",
+  "category": "GitHub Repos",
+  "description": "Torrent client",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

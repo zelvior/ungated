@@ -1,0 +1,12 @@
+{
+  "id": "jobs2careers",
+  "title": "Jobs2Careers",
+  "url": "https://docs.talroo.com/api/search",
+  "category": "APIs",
+  "description": "Job aggregator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

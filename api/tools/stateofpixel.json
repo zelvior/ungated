@@ -1,0 +1,11 @@
+{
+  "id": "stateofpixel",
+  "title": "stateofpixel",
+  "url": "https://stateofpixel.com",
+  "category": "Developer Tools",
+  "description": "Catch UI regressions before they merge. Your CI takes the screenshots with Playwright, Storybook or any tool that wri…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

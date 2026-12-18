@@ -1,0 +1,11 @@
+{
+  "id": "workerskv",
+  "title": "Workers KV",
+  "url": "https://developers.cloudflare.com/kv",
+  "category": "Cloud & Hosting",
+  "description": "100k read requests per day, 1000 write requests per day, 1000 delete requests per day, 1000 list requests per day, 1 …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

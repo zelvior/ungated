@@ -1,0 +1,12 @@
+{
+  "id": "screenshotstudio",
+  "title": "Screenshot Studio",
+  "url": "https://www.screenshot-studio.com/docs",
+  "category": "APIs",
+  "description": "Capture web pages as images through a public HTTP API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

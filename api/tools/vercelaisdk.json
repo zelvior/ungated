@@ -1,0 +1,12 @@
+{
+  "id": "vercelaisdk",
+  "title": "Vercel AI SDK",
+  "url": "https://github.com/vercel/ai",
+  "category": "GitHub Repos",
+  "description": "Build AI applications with JavaScript/TypeScript, supporting multiple AI providers.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

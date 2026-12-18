@@ -1,0 +1,12 @@
+{
+  "id": "brazilcentralbankopendata",
+  "title": "Brazil Central Bank Open Data",
+  "url": "https://dadosabertos.bcb.gov.br/",
+  "category": "APIs",
+  "description": "Brazil Central Bank Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "agpcdomaincheck",
+  "title": "AGPC Domain Check",
+  "url": "https://guild.tradeuniquecapital.com/api",
+  "category": "APIs",
+  "description": "Check a domain's SPF, DKIM, DMARC and MX with a graded shareable report",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

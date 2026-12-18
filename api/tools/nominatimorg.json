@@ -1,0 +1,11 @@
+{
+  "id": "nominatimorg",
+  "title": "nominatim.org",
+  "url": "https://nominatim.org/",
+  "category": "Freebies",
+  "description": "OpenStreetMap's free geocoding service, providing global address search functionality and reverse geocoding capabilit…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

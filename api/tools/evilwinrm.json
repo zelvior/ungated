@@ -1,0 +1,12 @@
+{
+  "id": "evilwinrm",
+  "title": "Evil-WinRM",
+  "url": "https://github.com/Hackplayers/evil-winrm",
+  "category": "GitHub Repos",
+  "description": "The ultimate shell for hacking Windows; features lateral movement, file transfer, and memory execution.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "osmnames",
+  "title": "osmnames",
+  "url": "https://osmnames.org/",
+  "category": "Freebies",
+  "description": "Geocoding, search results ranked by the popularity of related Wikipedia page.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

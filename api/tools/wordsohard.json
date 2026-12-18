@@ -1,0 +1,12 @@
+{
+  "id": "wordsohard",
+  "title": "WordSoHard",
+  "url": "https://wordsohard.com/api",
+  "category": "APIs",
+  "description": "Word definitions with Scrabble validity and tile score in one call, built for word games",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

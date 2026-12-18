@@ -1,0 +1,11 @@
+{
+  "id": "cronjoborg",
+  "title": "cron-job.org",
+  "url": "https://cron-job.org",
+  "category": "Freebies",
+  "description": "Online cronjobs service. Unlimited jobs are free of charge.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

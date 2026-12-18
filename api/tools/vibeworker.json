@@ -1,0 +1,12 @@
+{
+  "id": "vibeworker",
+  "title": "Vibeworker",
+  "url": "https://tryvibeworker.com/docs",
+  "category": "APIs",
+  "description": "Upwork job listings with client data and AI fit scores, plus webhooks and RSS",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

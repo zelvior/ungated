@@ -1,0 +1,12 @@
+{
+  "id": "kiprioukpostcode",
+  "title": "Kiprio UK Postcode",
+  "url": "https://kiprio.com/v1/postcode",
+  "category": "APIs",
+  "description": "UK postcode lookup with lat/lon, district, ward, constituency",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

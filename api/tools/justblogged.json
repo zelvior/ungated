@@ -1,0 +1,11 @@
+{
+  "id": "justblogged",
+  "title": "JustBlogged",
+  "url": "https://justblogged.com",
+  "category": "Freebies",
+  "description": "Free blogging platform with custom domain support, and fast global performance.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

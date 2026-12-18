@@ -1,0 +1,12 @@
+{
+  "id": "bitculator",
+  "title": "Bitculator",
+  "url": "https://bitculator.com/en/documentation/api/v1",
+  "category": "APIs",
+  "description": "Crypto prices, OHLCV history, sentiment, technical indicators, exchanges and liquidations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

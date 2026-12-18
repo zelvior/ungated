@@ -1,0 +1,12 @@
+{
+  "id": "apidirect",
+  "title": "API Direct",
+  "url": "https://apidirect.io/docs",
+  "category": "APIs",
+  "description": "Real-time social media data from X, LinkedIn, Reddit, YouTube, Instagram, TikTok, Facebook and news",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "webhookrelaycom",
+  "title": "webhookrelay.com",
+  "url": "https://webhookrelay.com",
+  "category": "Developer Tools",
+  "description": "Manage, debug, fan-out, and proxy all your webhooks to public or internal (i.e. localhost) destinations. Also, expose…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

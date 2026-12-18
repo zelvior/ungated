@@ -1,0 +1,12 @@
+{
+  "id": "awesomerust",
+  "title": "awesome-rust",
+  "url": "https://github.com/rust-unofficial/awesome-rust",
+  "category": "GitHub Repos",
+  "description": "Curated Rust libraries and resources.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

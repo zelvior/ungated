@@ -1,0 +1,12 @@
+{
+  "id": "tebex",
+  "title": "Tebex",
+  "url": "https://docs.tebex.io/plugin/",
+  "category": "APIs",
+  "description": "Tebex API for information about game purchases",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

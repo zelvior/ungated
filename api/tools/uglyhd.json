@@ -1,0 +1,12 @@
+{
+  "id": "uglyhd",
+  "title": "uglyHD",
+  "url": "https://uglyhd.com/api-docs",
+  "category": "APIs",
+  "description": "Cost per TB of new, used and refurbished drives and per GB of server RAM, from eBay and retailers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

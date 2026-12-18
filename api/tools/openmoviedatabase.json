@@ -1,0 +1,12 @@
+{
+  "id": "openmoviedatabase",
+  "title": "Open Movie Database",
+  "url": "http://www.omdbapi.com/",
+  "category": "APIs",
+  "description": "Movie information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "datausa",
+  "title": "Data USA",
+  "url": "https://datausa.io/about/api/",
+  "category": "APIs",
+  "description": "US Public Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

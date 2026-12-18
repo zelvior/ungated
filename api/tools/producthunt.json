@@ -1,0 +1,12 @@
+{
+  "id": "producthunt",
+  "title": "Product Hunt",
+  "url": "https://api.producthunt.com/v2/docs",
+  "category": "APIs",
+  "description": "The best new products in tech",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

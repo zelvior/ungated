@@ -1,0 +1,12 @@
+{
+  "id": "holidayexplore",
+  "title": "HolidayExplore",
+  "url": "https://holidayexplore.com/api-docs/",
+  "category": "APIs",
+  "description": "Global public holidays and bank closures",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ses",
+  "title": "SES",
+  "url": "https://aws.amazon.com/ses/",
+  "category": "Cloud & Hosting",
+  "description": "3.000 messages/month (6mo)",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

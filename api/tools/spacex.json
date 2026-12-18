@@ -1,0 +1,12 @@
+{
+  "id": "spacex",
+  "title": "SpaceX",
+  "url": "https://api.spacex.land/graphql/",
+  "category": "APIs",
+  "description": "GraphQL, Company, Ships, launchpad and launch data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "meteosource",
+  "title": "Meteosource",
+  "url": "https://www.meteosource.com",
+  "category": "APIs",
+  "description": "Weather forecasts, alerts, 20 years of history and air quality for any location",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

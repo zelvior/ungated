@@ -1,0 +1,12 @@
+{
+  "id": "horizonpulse",
+  "title": "Horizon Pulse",
+  "url": "https://horizonpulse.dev/docs",
+  "category": "APIs",
+  "description": "Pay-per-call APIs for AI agents via x402, with no signup or API key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

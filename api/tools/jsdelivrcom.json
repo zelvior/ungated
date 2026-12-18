@@ -1,0 +1,11 @@
+{
+  "id": "jsdelivrcom",
+  "title": "jsdelivr.com",
+  "url": "https://www.jsdelivr.com/",
+  "category": "Cloud & Hosting",
+  "description": "A free, fast, and reliable open-source CDN. Supports npm, GitHub, WordPress, Deno, and more.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

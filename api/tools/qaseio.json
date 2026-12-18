@@ -1,0 +1,11 @@
+{
+  "id": "qaseio",
+  "title": "qase.io",
+  "url": "https://qase.io",
+  "category": "Developer Tools",
+  "description": "Test management system for Dev and QA teams. Manage test cases, compose test runs, perform tests, track defects, and …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

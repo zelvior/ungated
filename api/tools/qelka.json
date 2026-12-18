@@ -1,0 +1,12 @@
+{
+  "id": "qelka",
+  "title": "Qelka",
+  "url": "https://qelka.com/docs",
+  "category": "APIs",
+  "description": "Validate phones, verify emails, analyze IPs, check IBAN, VAT, VIN and LEI; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

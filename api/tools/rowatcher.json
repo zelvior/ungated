@@ -1,0 +1,12 @@
+{
+  "id": "rowatcher",
+  "title": "RoWatcher",
+  "url": "https://rowatcher.com/docs/api",
+  "category": "APIs",
+  "description": "Roblox game player counts every 5 minutes, plus daily history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

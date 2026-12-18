@@ -1,0 +1,12 @@
+{
+  "id": "sugra",
+  "title": "Sugra",
+  "url": "https://sugra.ai",
+  "category": "APIs",
+  "description": "One API for market data, economics, commodities, climate, and global news. LLM-ready JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tickerlayer",
+  "title": "TickerLayer",
+  "url": "https://tickerlayer.com",
+  "category": "APIs",
+  "description": "Real-time and historical market data for stocks, forex, crypto and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

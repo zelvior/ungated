@@ -1,0 +1,12 @@
+{
+  "id": "audiomack",
+  "title": "Audiomack",
+  "url": "https://www.audiomack.com/data-api/docs",
+  "category": "APIs",
+  "description": "Api of the streaming music hub Audiomack",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

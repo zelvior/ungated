@@ -1,0 +1,12 @@
+{
+  "id": "mojang",
+  "title": "Mojang",
+  "url": "https://wiki.vg/Mojang_API",
+  "category": "APIs",
+  "description": "Mojang / Minecraft API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

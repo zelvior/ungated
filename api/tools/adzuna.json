@@ -1,0 +1,12 @@
+{
+  "id": "adzuna",
+  "title": "Adzuna",
+  "url": "https://developer.adzuna.com/overview",
+  "category": "APIs",
+  "description": "Job board aggregator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

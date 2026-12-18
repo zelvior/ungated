@@ -1,0 +1,12 @@
+{
+  "id": "googlekeep",
+  "title": "Google Keep",
+  "url": "https://developers.google.com/keep/api/reference/rest",
+  "category": "APIs",
+  "description": "API to read, write, and format Google Keep notes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

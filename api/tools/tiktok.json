@@ -1,0 +1,12 @@
+{
+  "id": "tiktok",
+  "title": "TikTok",
+  "url": "https://developers.tiktok.com/doc/login-kit-web",
+  "category": "APIs",
+  "description": "Fetches user info and user's video posts on TikTok platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

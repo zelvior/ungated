@@ -1,0 +1,12 @@
+{
+  "id": "discogs",
+  "title": "Discogs",
+  "url": "https://www.discogs.com/developers/",
+  "category": "APIs",
+  "description": "Music",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

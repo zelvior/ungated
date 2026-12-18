@@ -1,0 +1,11 @@
+{
+  "id": "safety",
+  "title": "Safety",
+  "url": "https://www.getsafety.com/",
+  "category": "Developer Tools",
+  "description": "Software supply chain security for Python, JavaScript and Docker dependencies. The free plan covers one codebase and …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

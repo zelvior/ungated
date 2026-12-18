@@ -1,0 +1,11 @@
+{
+  "id": "containerregistryservice",
+  "title": "Container Registry Service",
+  "url": "https://container-registry.com/",
+  "category": "Freebies",
+  "description": "Harbor based Container Management Solution. The free tier offers 1 GB of storage for private repositories.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

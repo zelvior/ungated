@@ -1,0 +1,12 @@
+{
+  "id": "premierleaguestandings",
+  "title": "Premier League Standings ",
+  "url": "https://rapidapi.com/heisenbug/api/premier-league-live-scores/",
+  "category": "APIs",
+  "description": "All Current Premier League Standings and Statistics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

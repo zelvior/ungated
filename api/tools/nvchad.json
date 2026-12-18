@@ -1,0 +1,12 @@
+{
+  "id": "nvchad",
+  "title": "NvChad",
+  "url": "https://github.com/NvChad/NvChad",
+  "category": "GitHub Repos",
+  "description": "Neovim config",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

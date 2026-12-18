@@ -1,0 +1,12 @@
+{
+  "id": "mercadolibre",
+  "title": "Mercadolibre",
+  "url": "https://developers.mercadolibre.cl/es_ar/api-docs-es",
+  "category": "APIs",
+  "description": "Manage sales, ads, products, services and Shops",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

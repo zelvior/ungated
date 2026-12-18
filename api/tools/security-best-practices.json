@@ -1,0 +1,12 @@
+{
+  "id": "security-best-practices",
+  "title": "Security Best Practices",
+  "url": "https://agenticskills.io/skills/security-best-practices",
+  "category": "Agentic Skills",
+  "description": "Review code for language-specific security vulnerabilities with automated checks.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "meducate",
+  "title": "Meducate",
+  "url": "https://meducateapi.com/docs",
+  "category": "APIs",
+  "description": "Structured MedlinePlus health topics with ICD-11 codes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

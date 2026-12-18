@@ -1,0 +1,12 @@
+{
+  "id": "instatus",
+  "title": "Instatus",
+  "url": "https://instatus.com/help/api",
+  "category": "APIs",
+  "description": "Post to and update maintenance and incidents on your status page through an HTTP REST API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

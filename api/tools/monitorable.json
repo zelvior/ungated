@@ -1,0 +1,11 @@
+{
+  "id": "monitorable",
+  "title": "Monitorable",
+  "url": "https://monitorable.io",
+  "category": "Developer Tools",
+  "description": "Server health monitoring for Linux (bare metal, VMs, LXC): host and Docker metrics, systemd services and SMART disk h…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

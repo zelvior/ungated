@@ -1,0 +1,12 @@
+{
+  "id": "kroger",
+  "title": "Kroger",
+  "url": "https://developer.kroger.com/reference",
+  "category": "APIs",
+  "description": "Supermarket Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

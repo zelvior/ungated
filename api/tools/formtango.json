@@ -1,0 +1,11 @@
+{
+  "id": "formtango",
+  "title": "FormTango",
+  "url": "https://formtango.com",
+  "category": "Productivity",
+  "description": "Form backend for static sites and AI-built apps. Free plan: 100 submissions a month, unlimited forms, spam filtering …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

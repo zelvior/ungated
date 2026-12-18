@@ -1,0 +1,11 @@
+{
+  "id": "d1",
+  "title": "D1",
+  "url": "https://developers.cloudflare.com/d1/",
+  "category": "Cloud & Hosting",
+  "description": "5 million rows read per day, 100k rows written per day, 1 GB storage",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

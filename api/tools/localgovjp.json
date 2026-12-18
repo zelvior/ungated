@@ -1,0 +1,12 @@
+{
+  "id": "localgovjp",
+  "title": "LocalGov.jp",
+  "url": "https://localgov.jp/",
+  "category": "APIs",
+  "description": "Japan grants and subsidies (central J-Grants + 1,916 municipalities)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

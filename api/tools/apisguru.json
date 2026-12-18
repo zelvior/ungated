@@ -1,0 +1,12 @@
+{
+  "id": "apisguru",
+  "title": "APIs.guru",
+  "url": "https://apis.guru/api-doc/",
+  "category": "APIs",
+  "description": "Wikipedia for Web APIs, OpenAPI/Swagger specs for public APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

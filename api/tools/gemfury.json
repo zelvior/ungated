@@ -1,0 +1,11 @@
+{
+  "id": "gemfury",
+  "title": "Gemfury",
+  "url": "https://gemfury.com",
+  "category": "Cloud & Hosting",
+  "description": "Private and public artifact repos for Maven, PyPi, NPM, Go Module, Nuget, APT, and RPM repositories. Free for public …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

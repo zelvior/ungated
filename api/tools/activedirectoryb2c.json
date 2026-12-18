@@ -1,0 +1,11 @@
+{
+  "id": "activedirectoryb2c",
+  "title": "Active Directory B2C",
+  "url": "https://azure.microsoft.com/services/active-directory/external-identities/b2c/",
+  "category": "Cloud & Hosting",
+  "description": "50,000 monthly stored users",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

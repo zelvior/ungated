@@ -1,0 +1,12 @@
+{
+  "id": "weather",
+  "title": "weather",
+  "url": "https://skills.rest/skill/weather-the-open-agent",
+  "category": "Agentic Skills",
+  "description": "Retrieve current weather and forecasts for specified locations via wttr.in.",
+  "tags": [
+    "agentic-skills",
+    "personal---entrepreneur"
+  ],
+  "price": "Free"
+}

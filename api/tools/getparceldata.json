@@ -1,0 +1,12 @@
+{
+  "id": "getparceldata",
+  "title": "GetParcelData",
+  "url": "https://getparceldata.com/api",
+  "category": "APIs",
+  "description": "US parcel boundaries, owners and assessor values by APN, point or polygon",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

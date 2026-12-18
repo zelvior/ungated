@@ -1,0 +1,12 @@
+{
+  "id": "disban",
+  "title": "Disban",
+  "url": "https://disban.io/docs",
+  "category": "APIs",
+  "description": "Classify email domains as disposable, free, alias, testing or parked to block fake signups",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

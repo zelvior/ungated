@@ -1,0 +1,12 @@
+{
+  "id": "transparentcars",
+  "title": "TransparentCars",
+  "url": "https://transparent.pt/en/api",
+  "category": "APIs",
+  "description": "Fair-price valuation and yearly road tax (IUC) for used cars in Portugal",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

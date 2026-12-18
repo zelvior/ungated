@@ -1,0 +1,12 @@
+{
+  "id": "monsterhunterworld",
+  "title": "Monster Hunter World",
+  "url": "https://docs.mhw-db.com/",
+  "category": "APIs",
+  "description": "Monster Hunter World data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

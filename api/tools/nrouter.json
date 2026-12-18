@@ -1,0 +1,12 @@
+{
+  "id": "nrouter",
+  "title": "nRouter",
+  "url": "https://nrouter.ai/docs",
+  "category": "APIs",
+  "description": "OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

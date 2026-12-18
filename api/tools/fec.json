@@ -1,0 +1,12 @@
+{
+  "id": "fec",
+  "title": "FEC",
+  "url": "https://api.open.fec.gov/developers/",
+  "category": "APIs",
+  "description": "Information on campaign donations in federal elections",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

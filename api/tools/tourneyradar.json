@@ -1,0 +1,12 @@
+{
+  "id": "tourneyradar",
+  "title": "TourneyRadar",
+  "url": "https://tourneyradar-api.vercel.app",
+  "category": "APIs",
+  "description": "Upcoming chess tournaments from 140+ national federations worldwide",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

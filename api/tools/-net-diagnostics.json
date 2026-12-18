@@ -1,0 +1,12 @@
+{
+  "id": "-net-diagnostics",
+  "title": ".NET Diagnostics",
+  "url": "https://agenticskills.io/skills/dotnet-diag",
+  "category": "Agentic Skills",
+  "description": ".NET performance investigations, debugging, and incident analysis: dump analysis, perf profiling.",
+  "tags": [
+    "agentic-skills",
+    "backend"
+  ],
+  "price": "Free"
+}

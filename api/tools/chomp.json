@@ -1,0 +1,12 @@
+{
+  "id": "chomp",
+  "title": "Chomp",
+  "url": "https://chompthis.com/api/",
+  "category": "APIs",
+  "description": "Data about various grocery products and foods",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

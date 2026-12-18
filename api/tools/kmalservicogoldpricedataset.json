@@ -1,0 +1,12 @@
+{
+  "id": "kmalservicogoldpricedataset",
+  "title": "KmalServico Gold Price Dataset",
+  "url": "https://www.kmalservico.com/data",
+  "category": "APIs",
+  "description": "Current gold price per gram at 6 purities for 188 countries, JSON, no auth",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

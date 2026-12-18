@@ -1,0 +1,12 @@
+{
+  "id": "leekcfhinter",
+  "title": "LeekCF Hinter",
+  "url": "https://leekcf-hinter-api.leekcf.workers.dev",
+  "category": "APIs",
+  "description": "Graded hints for Codeforces problems, from a small nudge to the full solution",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

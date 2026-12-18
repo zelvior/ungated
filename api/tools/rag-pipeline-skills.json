@@ -1,0 +1,12 @@
+{
+  "id": "rag-pipeline-skills",
+  "title": "RAG Pipeline Skills",
+  "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=rag-pipeline-skills",
+  "category": "Agentic Skills",
+  "description": "10 skills for building Retrieval-Augmented Generation pipelines.",
+  "tags": [
+    "agentic-skills",
+    "ai-ml"
+  ],
+  "price": "Free"
+}

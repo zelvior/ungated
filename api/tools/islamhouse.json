@@ -1,0 +1,12 @@
+{
+  "id": "islamhouse",
+  "title": "IslamHouse",
+  "url": "https://developers.islamhouse.com/",
+  "category": "APIs",
+  "description": "Multilingual Islamic books, articles, fatwas, audio, and video",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

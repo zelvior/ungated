@@ -1,0 +1,12 @@
+{
+  "id": "finalfantasyxiv",
+  "title": "Final Fantasy XIV",
+  "url": "https://xivapi.com/",
+  "category": "APIs",
+  "description": "Final Fantasy XIV Game data API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

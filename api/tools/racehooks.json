@@ -1,0 +1,12 @@
+{
+  "id": "racehooks",
+  "title": "RaceHooks",
+  "url": "https://racehooks.io/docs",
+  "category": "APIs",
+  "description": "Motorsport analytics platform and ML analytics API: live F1 timing data and race intelligence",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

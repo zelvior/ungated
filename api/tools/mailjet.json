@@ -1,0 +1,11 @@
+{
+  "id": "mailjet",
+  "title": "Mailjet",
+  "url": "https://www.mailjet.com/",
+  "category": "Productivity",
+  "description": "6,000 emails/month free (200 emails daily sending limit)",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

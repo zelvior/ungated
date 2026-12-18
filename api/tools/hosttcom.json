@@ -1,0 +1,12 @@
+{
+  "id": "hosttcom",
+  "title": "host-t.com",
+  "url": "https://host-t.com",
+  "category": "APIs",
+  "description": "Basic DNS query via HTTP GET request",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

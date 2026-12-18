@@ -1,0 +1,12 @@
+{
+  "id": "terraform-provider-development",
+  "title": "Terraform Provider Development",
+  "url": "https://agenticskills.io/skills/terraform-provider-development",
+  "category": "Agentic Skills",
+  "description": "Develop custom Terraform providers with proper schema and CRUD operations.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

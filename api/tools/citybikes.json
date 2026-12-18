@@ -1,0 +1,12 @@
+{
+  "id": "citybikes",
+  "title": "City Bikes",
+  "url": "https://api.citybik.es/v2/",
+  "category": "APIs",
+  "description": "City Bikes around the world",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

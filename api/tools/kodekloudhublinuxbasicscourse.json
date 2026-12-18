@@ -1,0 +1,12 @@
+{
+  "id": "kodekloudhublinuxbasicscourse",
+  "title": "kodekloudhub/linux-basics-course",
+  "url": "https://github.com/kodekloudhub/linux-basics-course",
+  "category": "GitHub Repos",
+  "description": "A structured course covering Linux basics, including working with the shell and shell scripting.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

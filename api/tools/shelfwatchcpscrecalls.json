@@ -1,0 +1,12 @@
+{
+  "id": "shelfwatchcpscrecalls",
+  "title": "ShelfWatch CPSC Recalls",
+  "url": "https://stxai.app/developers",
+  "category": "APIs",
+  "description": "US CPSC product recall notices, filterable by product category; no key required",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

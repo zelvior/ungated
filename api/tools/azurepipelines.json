@@ -1,0 +1,11 @@
+{
+  "id": "azurepipelines",
+  "title": "Azure Pipelines",
+  "url": "https://azure.microsoft.com/services/devops/pipelines/",
+  "category": "Cloud & Hosting",
+  "description": "1 free job limited to 60 minutes per job, 1800 minutes per month for Linux, macOS, and Windows",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

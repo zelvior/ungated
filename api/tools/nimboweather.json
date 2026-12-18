@@ -1,0 +1,12 @@
+{
+  "id": "nimboweather",
+  "title": "Nimbo Weather",
+  "url": "https://nimboweather.com/api",
+  "category": "APIs",
+  "description": "Minute-by-minute rain nowcast for Europe, next 3 hours at 2 km",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

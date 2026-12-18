@@ -1,0 +1,11 @@
+{
+  "id": "elmahio",
+  "title": "elmah.io",
+  "url": "https://elmah.io/",
+  "category": "Developer Tools",
+  "description": "Error logging and uptime monitoring for web developers. Free Small Business subscription for open-source projects.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

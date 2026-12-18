@@ -1,0 +1,12 @@
+{
+  "id": "b2bemaildomainscorer",
+  "title": "B2B Email & Domain Scorer",
+  "url": "https://rapidapi.com/MohamedBahaa/api/b2b-email-domain-scorer",
+  "category": "APIs",
+  "description": "Email verification: MX, disposable/free/role detection, typo fix and a keep/fix/drop action",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

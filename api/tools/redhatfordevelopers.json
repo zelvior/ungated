@@ -1,0 +1,11 @@
+{
+  "id": "redhatfordevelopers",
+  "title": "RedHat for Developers",
+  "url": "https://developers.redhat.com",
+  "category": "Freebies",
+  "description": "Free access to Red Hat products including RHEL, OpenShift, CodeReady, etc. exclusively for developers. Individual pla…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

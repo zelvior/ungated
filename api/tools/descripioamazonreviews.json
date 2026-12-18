@@ -1,0 +1,12 @@
+{
+  "id": "descripioamazonreviews",
+  "title": "Descripio Amazon Reviews",
+  "url": "https://docs.descripio.com",
+  "category": "APIs",
+  "description": "Amazon product reviews for 12 marketplaces",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

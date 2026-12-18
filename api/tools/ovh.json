@@ -1,0 +1,11 @@
+{
+  "id": "ovh",
+  "title": "ovh",
+  "url": "https://www.ovhcloud.com/en-ie/security/ssl-gateway/",
+  "category": "Cloud & Hosting",
+  "description": "Free DDoS protection and SSL certificate",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

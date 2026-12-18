@@ -1,0 +1,12 @@
+{
+  "id": "vettedhome",
+  "title": "VettedHome",
+  "url": "https://vettedhome.co.uk/api/",
+  "category": "APIs",
+  "description": "UK guides to property problems and home energy decisions, each with its primary sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

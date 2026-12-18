@@ -1,0 +1,12 @@
+{
+  "id": "bashit",
+  "title": "Bash-it",
+  "url": "https://github.com/Bash-it/bash-it",
+  "category": "GitHub Repos",
+  "description": "A collection of community Bash commands and scripts.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

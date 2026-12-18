@@ -1,0 +1,11 @@
+{
+  "id": "anvilworks",
+  "title": "anvil.works",
+  "url": "https://anvil.works",
+  "category": "Cloud & Hosting",
+  "description": "Web app development with nothing but Python. Free tier with unlimited apps and 30-second timeouts.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

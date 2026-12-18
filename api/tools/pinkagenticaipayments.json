@@ -1,0 +1,12 @@
+{
+  "id": "pinkagenticaipayments",
+  "title": "Pink Agentic AI Payments",
+  "url": "https://pinkwallet.com/agentic/developers/",
+  "category": "APIs",
+  "description": "Approval layer for AI agent payments: per-agent budgets, rules, single-use credentials, sandbox",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rollgate",
+  "title": "Rollgate",
+  "url": "https://rollgate.io",
+  "category": "Developer Tools",
+  "description": "EU-hosted feature flag management with scheduled releases, instant rollback, and A/B testing. 12 SDKs included. Free …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

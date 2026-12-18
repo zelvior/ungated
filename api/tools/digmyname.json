@@ -1,0 +1,12 @@
+{
+  "id": "digmyname",
+  "title": "DigMyName",
+  "url": "https://digmyname.com/api",
+  "category": "APIs",
+  "description": "Domain availability and registrar pricing across 52 TLDs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

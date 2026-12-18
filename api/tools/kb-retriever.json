@@ -1,0 +1,12 @@
+{
+  "id": "kb-retriever",
+  "title": "kb-retriever",
+  "url": "https://skills.rest/skill/kb-retriever",
+  "category": "Agentic Skills",
+  "description": "Navigate hierarchical data_structure.md indices to retrieve answers from local knowledge bases.",
+  "tags": [
+    "agentic-skills",
+    "data---analytics"
+  ],
+  "price": "Free"
+}

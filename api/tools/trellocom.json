@@ -1,0 +1,11 @@
+{
+  "id": "trellocom",
+  "title": "trello.com",
+  "url": "https://trello.com/",
+  "category": "Freebies",
+  "description": "Board-based project management. Unlimited Personal Boards, 10 Team Boards.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

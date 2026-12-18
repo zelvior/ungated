@@ -1,0 +1,12 @@
+{
+  "id": "argocd",
+  "title": "Argo CD",
+  "url": "https://github.com/argoproj/argo-cd",
+  "category": "GitHub Repos",
+  "description": "Declarative, GitOps continuous delivery tool for Kubernetes.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "apachesuperset",
+  "title": "Apache Superset",
+  "url": "https://superset.apache.org/docs/api",
+  "category": "APIs",
+  "description": "API to manage your BI dashboards and data sources on Superset",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

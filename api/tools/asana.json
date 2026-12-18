@@ -1,0 +1,12 @@
+{
+  "id": "asana",
+  "title": "Asana",
+  "url": "https://developers.asana.com/docs",
+  "category": "APIs",
+  "description": "Programmatic access to all data in your asana system",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

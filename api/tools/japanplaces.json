@@ -1,0 +1,12 @@
+{
+  "id": "japanplaces",
+  "title": "Japan Places",
+  "url": "https://japan-places.local-connect-design.trade/",
+  "category": "APIs",
+  "description": "Japan POI datasets and derived signals: municipality census, station catchments, chains, grants",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

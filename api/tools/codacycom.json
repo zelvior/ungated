@@ -1,0 +1,11 @@
+{
+  "id": "codacycom",
+  "title": "codacy.com",
+  "url": "https://www.codacy.com/",
+  "category": "Developer Tools",
+  "description": "Automated code reviews for PHP, Python, Ruby, Java, JavaScript, Scala, CSS, and CoffeeScript, free for unlimited publ…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

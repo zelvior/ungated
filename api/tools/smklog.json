@@ -1,0 +1,12 @@
+{
+  "id": "smklog",
+  "title": "SMKlog",
+  "url": "https://smklog.com/openapi.json",
+  "category": "APIs",
+  "description": "Live parcel shipping rates and labels from a plain-words item description",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

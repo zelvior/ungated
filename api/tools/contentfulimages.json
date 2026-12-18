@@ -1,0 +1,12 @@
+{
+  "id": "contentfulimages",
+  "title": "Contentful Images",
+  "url": "https://www.contentful.com/developers/docs/references/images-api/",
+  "category": "APIs",
+  "description": "Used to retrieve and apply transformations to images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

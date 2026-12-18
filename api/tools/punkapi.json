@@ -1,0 +1,12 @@
+{
+  "id": "punkapi",
+  "title": "PunkAPI",
+  "url": "https://punkapi.com/",
+  "category": "APIs",
+  "description": "Brewdog Beer Recipes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

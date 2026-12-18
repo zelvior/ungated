@@ -1,0 +1,12 @@
+{
+  "id": "usmortgagecalculator",
+  "title": "US Mortgage Calculator",
+  "url": "https://www.usmortgagecalc.com/developers/api",
+  "category": "APIs",
+  "description": "Mortgage payment, amortization, affordability and 50-state property tax data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

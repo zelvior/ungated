@@ -1,0 +1,11 @@
+{
+  "id": "openfingerprint",
+  "title": "OpenFingerprint",
+  "url": "https://openfingerprint.com",
+  "category": "AI Tools",
+  "description": "Open source browser fingerprinting and signup abuse checks, server side included. Self-host it or use the hosted API.…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

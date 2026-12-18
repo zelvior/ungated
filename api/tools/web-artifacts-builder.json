@@ -1,0 +1,12 @@
+{
+  "id": "web-artifacts-builder",
+  "title": "Web Artifacts Builder",
+  "url": "https://agenticskills.io/skills/web-artifacts-builder",
+  "category": "Agentic Skills",
+  "description": "Build complex HTML artifacts using React, Vite, Tailwind CSS, and shadcn/ui components.",
+  "tags": [
+    "agentic-skills",
+    "web-dev"
+  ],
+  "price": "Free"
+}

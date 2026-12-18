@@ -1,0 +1,12 @@
+{
+  "id": "quoteclear",
+  "title": "quoteclear",
+  "url": "https://quoteclear.web.app/",
+  "category": "APIs",
+  "description": "Ever-growing list of James Clear quotes from the 3-2-1 Newsletter",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

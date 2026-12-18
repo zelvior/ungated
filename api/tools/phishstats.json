@@ -1,0 +1,12 @@
+{
+  "id": "phishstats",
+  "title": "PhishStats",
+  "url": "https://phishstats.info/",
+  "category": "APIs",
+  "description": "Phishing database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

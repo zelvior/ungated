@@ -1,0 +1,12 @@
+{
+  "id": "recipeapi",
+  "title": "RecipeAPI",
+  "url": "https://recipeapi.io",
+  "category": "APIs",
+  "description": "Recipes, ingredients, nutrition data and cooking instructions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

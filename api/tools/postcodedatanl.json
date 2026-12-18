@@ -1,0 +1,12 @@
+{
+  "id": "postcodedatanl",
+  "title": "PostcodeData.nl",
+  "url": "http://api.postcodedata.nl/v1/postcode/?postcode=1211EP&streetnumber=60&ref=domeinnaam.nl&type=json",
+  "category": "APIs",
+  "description": "Provide geolocation data based on postcode for Dutch addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "openchargemap",
+  "title": "Open Charge Map",
+  "url": "https://openchargemap.org/site/develop/api",
+  "category": "APIs",
+  "description": "Global public registry of electric vehicle charging locations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

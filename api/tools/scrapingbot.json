@@ -1,0 +1,12 @@
+{
+  "id": "scrapingbot",
+  "title": "ScrapingBot",
+  "url": "https://scrapingbot.io",
+  "category": "APIs",
+  "description": "Web scraping, AI extraction, and public TikTok, Instagram, Google and Amazon data as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

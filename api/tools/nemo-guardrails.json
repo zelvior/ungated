@@ -1,0 +1,12 @@
+{
+  "id": "nemo-guardrails",
+  "title": "nemo-guardrails",
+  "url": "https://skills.rest/skill/nemo-guardrails-orchestra-research",
+  "category": "Agentic Skills",
+  "description": "Implements programmable runtime safety rails for LLM applications using NVIDIA NeMo Guardrails.",
+  "tags": [
+    "agentic-skills",
+    "legal---compliance"
+  ],
+  "price": "Free"
+}

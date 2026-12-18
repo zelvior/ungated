@@ -1,0 +1,11 @@
+{
+  "id": "bookings",
+  "title": "Bookings",
+  "url": "https://zoho.com/bookings",
+  "category": "Cloud & Hosting",
+  "description": "Appointment Scheduling",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

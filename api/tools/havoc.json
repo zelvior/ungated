@@ -1,0 +1,12 @@
+{
+  "id": "havoc",
+  "title": "Havoc",
+  "url": "https://github.com/HavocFramework/Havoc",
+  "category": "GitHub Repos",
+  "description": "A modern, malleable post-exploitation command and control framework.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

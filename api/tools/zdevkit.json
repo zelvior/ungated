@@ -1,0 +1,11 @@
+{
+  "id": "zdevkit",
+  "title": "ZDevKit",
+  "url": "https://zdevkit.vercel.app",
+  "category": "Developer Tools",
+  "description": "Developer toolkit by Zelvior.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Free"
+}

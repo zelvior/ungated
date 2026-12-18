@@ -1,0 +1,12 @@
+{
+  "id": "stripe",
+  "title": "Stripe",
+  "url": "https://stripe.com",
+  "category": "Developer Tools",
+  "description": "Financial infrastructure for payments, billing, money movement.",
+  "tags": [
+    "developer-tools",
+    "payments"
+  ],
+  "price": "Freemium"
+}

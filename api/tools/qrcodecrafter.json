@@ -1,0 +1,12 @@
+{
+  "id": "qrcodecrafter",
+  "title": "QR Code Crafter",
+  "url": "https://qrcodecrafter.com/qr-code-api",
+  "category": "APIs",
+  "description": "Generate static QR codes in SVG, PNG, JPG, WebP, PDF, or EPS",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

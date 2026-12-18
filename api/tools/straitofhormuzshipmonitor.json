@@ -1,0 +1,12 @@
+{
+  "id": "straitofhormuzshipmonitor",
+  "title": "Strait of Hormuz Ship Monitor",
+  "url": "https://hormuz.data-tracking.net/llms.txt",
+  "category": "APIs",
+  "description": "Live AIS vessel traffic, crossings and oil flow through the Strait of Hormuz",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

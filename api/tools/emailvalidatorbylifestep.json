@@ -1,0 +1,12 @@
+{
+  "id": "emailvalidatorbylifestep",
+  "title": "Email Validator by LifeStep",
+  "url": "https://email.lifestep.io",
+  "category": "APIs",
+  "description": "Validate email syntax and MX, detect disposable/role addresses, suggest typo fixes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

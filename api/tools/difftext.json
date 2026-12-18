@@ -1,0 +1,11 @@
+{
+  "id": "difftext",
+  "title": "DiffText",
+  "url": "https://difftext.com",
+  "category": "Developer Tools",
+  "description": "Instantly find the differences between two blocks of code. Completely free to use.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "newyorktimes",
+  "title": "New York Times",
+  "url": "https://developer.nytimes.com/",
+  "category": "APIs",
+  "description": "The New York Times Developer Network",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "theodinproject",
+  "title": "The Odin Project",
+  "url": "https://www.theodinproject.com/",
+  "category": "Productivity",
+  "description": "Free, open-source platform with a curriculum focused on JavaScript and Ruby for web development.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "corpstacking",
+  "title": "CorpStacking",
+  "url": "https://www.corpstacking.com/feed.json",
+  "category": "APIs",
+  "description": "Corporate, government and ETF Bitcoin, Ethereum and Solana treasury disclosures",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

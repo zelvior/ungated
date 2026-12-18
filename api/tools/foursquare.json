@@ -1,0 +1,11 @@
+{
+  "id": "foursquare",
+  "title": "Foursquare",
+  "url": "https://developer.foursquare.com/",
+  "category": "Freebies",
+  "description": "Location discovery, venue search, and context-aware content from Places API and Pilgrim SDK.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

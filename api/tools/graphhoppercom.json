@@ -1,0 +1,11 @@
+{
+  "id": "graphhoppercom",
+  "title": "graphhopper.com",
+  "url": "https://www.graphhopper.com/",
+  "category": "Freebies",
+  "description": "A free developer package is offered for Routing, Route Optimization, Distance Matrix, Geocoding, and Map Matching.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

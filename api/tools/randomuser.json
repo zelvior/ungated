@@ -1,0 +1,12 @@
+{
+  "id": "randomuser",
+  "title": "RandomUser",
+  "url": "https://randomuser.me",
+  "category": "APIs",
+  "description": "Generates and list user data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

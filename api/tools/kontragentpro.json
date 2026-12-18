@@ -1,0 +1,12 @@
+{
+  "id": "kontragentpro",
+  "title": "KontragentPro",
+  "url": "https://kontragentpro.ru/api/v2/docs",
+  "category": "APIs",
+  "description": "Russian company data from state registers by INN or OGRN: profile, finances, timeline",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

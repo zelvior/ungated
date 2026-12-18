@@ -1,0 +1,12 @@
+{
+  "id": "homebrew",
+  "title": "homebrew",
+  "url": "https://github.com/Homebrew/brew",
+  "category": "GitHub Repos",
+  "description": "The missing package manager for macOS (or Linux).",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

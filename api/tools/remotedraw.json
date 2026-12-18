@@ -1,0 +1,12 @@
+{
+  "id": "remotedraw",
+  "title": "RemoteDraw",
+  "url": "https://remotedraw.com/docs/api",
+  "category": "APIs",
+  "description": "Turn a phone into a drawing pad for another screen via QR; strokes stream into your app. Free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

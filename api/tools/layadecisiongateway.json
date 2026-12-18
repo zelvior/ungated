@@ -1,0 +1,12 @@
+{
+  "id": "layadecisiongateway",
+  "title": "Laya Decision Gateway",
+  "url": "https://laya.harshad.eu.org",
+  "category": "APIs",
+  "description": "Sub-35ms AI gateway for prompt injection defense, support ticket triage & content moderation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

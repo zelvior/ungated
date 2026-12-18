@@ -1,0 +1,12 @@
+{
+  "id": "coinranking",
+  "title": "CoinRanking",
+  "url": "https://developers.coinranking.com/api/documentation",
+  "category": "APIs",
+  "description": "Live Cryptocurrency data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

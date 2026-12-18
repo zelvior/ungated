@@ -1,0 +1,12 @@
+{
+  "id": "clutch",
+  "title": "Clutch",
+  "url": "https://clutchledger.com/data/",
+  "category": "APIs",
+  "description": "Pregame NBA win probabilities for every game, graded after the final, as JSON and CSV",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

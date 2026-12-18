@@ -1,0 +1,11 @@
+{
+  "id": "cognitiveservices",
+  "title": "Cognitive Services",
+  "url": "https://azure.microsoft.com/services/cognitive-services/",
+  "category": "Cloud & Hosting",
+  "description": "AI/ML APIs (Computer Vision, Translator, Face detection, Bots, etc) with free tier including limited transactions",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

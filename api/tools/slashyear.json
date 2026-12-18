@@ -1,0 +1,12 @@
+{
+  "id": "slashyear",
+  "title": "SlashYear",
+  "url": "https://slashyear.com/api",
+  "category": "APIs",
+  "description": "Dated historical events as JSON, each quoted from a cited Wikipedia revision",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

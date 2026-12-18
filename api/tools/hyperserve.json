@@ -1,0 +1,12 @@
+{
+  "id": "hyperserve",
+  "title": "Hyperserve",
+  "url": "https://hyperserve.io/",
+  "category": "APIs",
+  "description": "Video backend API: upload any format, transcode to MP4, deliver via CDN",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "loginllama",
+  "title": "LoginLlama",
+  "url": "https://loginllama.app",
+  "category": "AI Tools",
+  "description": "A login security API to detect fraudulent and suspicious logins and notify your customers. Free for 1,000 logins per …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "appengine",
+  "title": "App Engine",
+  "url": "https://cloud.google.com/appengine",
+  "category": "Cloud & Hosting",
+  "description": "28 frontend instance hours per day, nine backend instance hours per day",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

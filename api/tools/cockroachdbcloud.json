@@ -1,0 +1,11 @@
+{
+  "id": "cockroachdbcloud",
+  "title": "CockroachDB Cloud",
+  "url": "https://www.cockroachlabs.com/pricing/",
+  "category": "Cloud & Hosting",
+  "description": "Free tier offers 50 million RUs and 10 GiB of storage (same as 15$ worth) free per month. (What's the Request Units)",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "genius",
+  "title": "Genius",
+  "url": "https://docs.genius.com/",
+  "category": "APIs",
+  "description": "Crowdsourced lyrics and music knowledge",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

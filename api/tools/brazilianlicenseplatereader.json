@@ -1,0 +1,12 @@
+{
+  "id": "brazilianlicenseplatereader",
+  "title": "Brazilian License Plate Reader",
+  "url": "https://placas.caldeiralab.dev.br/docs",
+  "category": "APIs",
+  "description": "Read Brazilian license plates, old and Mercosul, from a car photo, with the likeliest readings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

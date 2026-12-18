@@ -1,0 +1,12 @@
+{
+  "id": "teamorouter",
+  "title": "TeamoRouter",
+  "url": "https://teamorouter.com/docs",
+  "category": "APIs",
+  "description": "One API key for Claude, GPT, Gemini, DeepSeek and more via OpenAI and Anthropic-compatible APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

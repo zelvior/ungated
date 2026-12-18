@@ -1,0 +1,12 @@
+{
+  "id": "indialgdindex",
+  "title": "India LGD Index",
+  "url": "https://india-lgd-index-api.vercel.app/docs",
+  "category": "APIs",
+  "description": "Free, keyless Indian states, districts, sub-districts and development blocks with LGD codes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

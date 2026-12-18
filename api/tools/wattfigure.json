@@ -1,0 +1,12 @@
+{
+  "id": "wattfigure",
+  "title": "WattFigure",
+  "url": "https://api.wattfigure.com/",
+  "category": "APIs",
+  "description": "US electricity rates by state, with appliance and EV charging running costs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

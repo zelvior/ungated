@@ -1,0 +1,12 @@
+{
+  "id": "cosmospay",
+  "title": "Cosmos Pay",
+  "url": "https://dev.cosmospay.lat/docs/api/",
+  "category": "APIs",
+  "description": "Stablecoin payment links, checkout and swaps on Stellar, Solana and Monad",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

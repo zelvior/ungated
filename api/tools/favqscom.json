@@ -1,0 +1,12 @@
+{
+  "id": "favqscom",
+  "title": "FavQs.com",
+  "url": "https://favqs.com/api",
+  "category": "APIs",
+  "description": "FavQs allows you to collect, discover and share your favorite quotes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

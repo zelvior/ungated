@@ -1,0 +1,11 @@
+{
+  "id": "digitalocean",
+  "title": "DigitalOcean",
+  "url": "https://www.digitalocean.com/pricing",
+  "category": "Cloud & Hosting",
+  "description": "Build and deploy three static sites for free on the App Platform Starter tier.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

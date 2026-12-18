@@ -1,0 +1,12 @@
+{
+  "id": "planning-with-files",
+  "title": "Planning With Files",
+  "url": "https://agenticskills.io/skills/planning-with-files",
+  "category": "Agentic Skills",
+  "description": "Keeps a long task's plan in markdown on disk, so it survives /clear, compaction, and a crashed session.",
+  "tags": [
+    "agentic-skills",
+    "productivity"
+  ],
+  "price": "Free"
+}

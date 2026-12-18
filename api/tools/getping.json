@@ -1,0 +1,12 @@
+{
+  "id": "getping",
+  "title": "GETPing",
+  "url": "https://www.getping.info",
+  "category": "APIs",
+  "description": "Trigger an email notification with a simple GET request",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

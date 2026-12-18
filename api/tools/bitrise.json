@@ -1,0 +1,12 @@
+{
+  "id": "bitrise",
+  "title": "Bitrise",
+  "url": "https://api-docs.bitrise.io/",
+  "category": "APIs",
+  "description": "Build tool and processes integrations to create efficient development pipelines",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

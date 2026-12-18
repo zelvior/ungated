@@ -1,0 +1,12 @@
+{
+  "id": "thegraph",
+  "title": "The Graph",
+  "url": "https://thegraph.com",
+  "category": "APIs",
+  "description": "Indexing protocol for querying networks like Ethereum with GraphQL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

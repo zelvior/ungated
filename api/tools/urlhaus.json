@@ -1,0 +1,12 @@
+{
+  "id": "urlhaus",
+  "title": "URLhaus",
+  "url": "https://urlhaus-api.abuse.ch/",
+  "category": "APIs",
+  "description": "Bulk queries and Download Malware Samples",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

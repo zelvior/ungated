@@ -1,0 +1,12 @@
+{
+  "id": "wiki-mode",
+  "title": "wiki-mode",
+  "url": "https://skills.rest/skill/wiki-mode",
+  "category": "Agentic Skills",
+  "description": "Route new wiki content into methodology-specific folders based on .vault-meta/mode.json.",
+  "tags": [
+    "agentic-skills",
+    "personal---entrepreneur"
+  ],
+  "price": "Free"
+}

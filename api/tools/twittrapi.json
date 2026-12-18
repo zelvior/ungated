@@ -1,0 +1,12 @@
+{
+  "id": "twittrapi",
+  "title": "TwittrAPI",
+  "url": "https://www.twittrapi.com/docs",
+  "category": "APIs",
+  "description": "Public Twitter/X data: profiles, tweets, replies, search, followers, lists, communities, trends",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

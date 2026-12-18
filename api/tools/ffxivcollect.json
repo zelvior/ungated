@@ -1,0 +1,12 @@
+{
+  "id": "ffxivcollect",
+  "title": "FFXIV Collect",
+  "url": "https://ffxivcollect.com/",
+  "category": "APIs",
+  "description": "Final Fantasy XIV data on collectables",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

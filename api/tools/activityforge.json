@@ -1,0 +1,12 @@
+{
+  "id": "activityforge",
+  "title": "ActivityForge",
+  "url": "https://rapidapi.com/aerolyf-global-holdings-llc-aerolyf-global-holdings-llc-default/api/activityforge",
+  "category": "APIs",
+  "description": "Generate kids' activity puzzles (word searches, mazes, dot-to-dots) with verified answer keys",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

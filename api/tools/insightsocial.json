@@ -1,0 +1,12 @@
+{
+  "id": "insightsocial",
+  "title": "InsightSocial",
+  "url": "https://www.insightsocial.app/docs",
+  "category": "APIs",
+  "description": "Public profiles, posts, comments and followers from 25 social platforms, free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

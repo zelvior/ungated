@@ -1,0 +1,12 @@
+{
+  "id": "discordtimestampgenerator",
+  "title": "Discord Timestamp Generator",
+  "url": "https://discordtimestampgen.com/developers",
+  "category": "APIs",
+  "description": "Discord timestamp codes in every style from an ISO 8601 datetime or a Unix time",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

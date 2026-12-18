@@ -1,0 +1,12 @@
+{
+  "id": "bostonmbtatransit",
+  "title": "Boston MBTA Transit",
+  "url": "https://www.mbta.com/developers/v3-api",
+  "category": "APIs",
+  "description": "Stations and predicted arrivals for MBTA",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

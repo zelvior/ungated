@@ -1,0 +1,12 @@
+{
+  "id": "genderizeio",
+  "title": "Genderize.io",
+  "url": "https://genderize.io",
+  "category": "APIs",
+  "description": "Estimates a gender from a first name",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

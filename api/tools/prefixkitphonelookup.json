@@ -1,0 +1,12 @@
+{
+  "id": "prefixkitphonelookup",
+  "title": "prefixkit Phone Lookup",
+  "url": "https://prefixkit.com/api-docs/",
+  "category": "APIs",
+  "description": "Country, number type, operator and region for any phone number from world numbering plans",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

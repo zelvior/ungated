@@ -1,0 +1,12 @@
+{
+  "id": "unogs",
+  "title": "uNoGS",
+  "url": "https://rapidapi.com/unogs/api/unogsng",
+  "category": "APIs",
+  "description": "Unofficial Netflix Online Global Search, Search all netflix regions in one place",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

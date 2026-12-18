@@ -1,0 +1,12 @@
+{
+  "id": "carto",
+  "title": "CARTO",
+  "url": "https://carto.com/",
+  "category": "APIs",
+  "description": "Location Information Prediction",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

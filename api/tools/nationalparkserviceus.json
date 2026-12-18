@@ -1,0 +1,12 @@
+{
+  "id": "nationalparkserviceus",
+  "title": "National Park Service, US",
+  "url": "https://www.nps.gov/subjects/developer/",
+  "category": "APIs",
+  "description": "Data from the US National Park Service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "variant-analysis",
+  "title": "Variant Analysis",
+  "url": "https://agenticskills.io/skills/variant-analysis",
+  "category": "Agentic Skills",
+  "description": "Find similar vulnerabilities across codebases via pattern-based analysis.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

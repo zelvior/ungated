@@ -1,0 +1,12 @@
+{
+  "id": "llmtr",
+  "title": "LLMTR",
+  "url": "https://llmtr.com/docs/en/quickstart/",
+  "category": "APIs",
+  "description": "OpenAI-compatible gateway to many LLM providers, including some free models",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

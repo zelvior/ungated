@@ -1,0 +1,11 @@
+{
+  "id": "rocketchat",
+  "title": "Rocket.Chat",
+  "url": "https://rocket.chat/",
+  "category": "Productivity",
+  "description": "Open-source communication platform with Omnichannel features, Matrix Federation, Bridge with others apps, Unlimited m…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

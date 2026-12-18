@@ -1,0 +1,11 @@
+{
+  "id": "anyhook",
+  "title": "AnyHook",
+  "url": "https://anyhook.net",
+  "category": "AI Tools",
+  "description": "Inbound webhook relay: point a Stripe, GitHub or LINE bot webhook at it and it stores each event before delivering to…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

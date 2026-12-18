@@ -1,0 +1,11 @@
+{
+  "id": "bitriseio",
+  "title": "bitrise.io",
+  "url": "https://www.bitrise.io/",
+  "category": "Developer Tools",
+  "description": "A CI/CD for mobile apps, native or hybrid. With 200 free builds/month 10 min build time and two team members. OSS pro…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

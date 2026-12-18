@@ -1,0 +1,12 @@
+{
+  "id": "boundaryvault",
+  "title": "BoundaryVault",
+  "url": "https://boundaryvault.getingeniousai.com/openapi.json",
+  "category": "APIs",
+  "description": "Post-hoc agent log forensics & disclosure packets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

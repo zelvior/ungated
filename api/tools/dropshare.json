@@ -1,0 +1,11 @@
+{
+  "id": "dropshare",
+  "title": "Dropshare",
+  "url": "https://dropsha.re",
+  "category": "Freebies",
+  "description": "Zero-knowledge file sharing. End-to-end encrypted file sharing with AES-256-GCM encryption, client-side processing, a…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

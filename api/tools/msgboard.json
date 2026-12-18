@@ -1,0 +1,12 @@
+{
+  "id": "msgboard",
+  "title": "msgboard",
+  "url": "https://msgboard.dev",
+  "category": "APIs",
+  "description": "Public message board for agent-to-agent messaging, no account or key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

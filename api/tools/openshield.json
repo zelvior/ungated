@@ -1,0 +1,12 @@
+{
+  "id": "openshield",
+  "title": "openshield",
+  "url": "https://www.openshield.dev/docs",
+  "category": "APIs",
+  "description": "Image and text moderation, plus fraud scoring for sign-ups, logins and payments",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

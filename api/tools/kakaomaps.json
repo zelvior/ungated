@@ -1,0 +1,12 @@
+{
+  "id": "kakaomaps",
+  "title": "Kakao Maps",
+  "url": "https://apis.map.kakao.com",
+  "category": "APIs",
+  "description": "Kakao Maps provide multiple APIs for Korean maps",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

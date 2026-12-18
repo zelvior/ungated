@@ -1,0 +1,11 @@
+{
+  "id": "webhooker",
+  "title": "Webhooker",
+  "url": "https://webhooker.eu/",
+  "category": "AI Tools",
+  "description": "Webhook gateway hosted in Germany. Signature verification, retries, dead letter queue and replay. Free plan: 10,000 e…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

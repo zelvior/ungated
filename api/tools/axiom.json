@@ -1,0 +1,11 @@
+{
+  "id": "axiom",
+  "title": "Axiom",
+  "url": "https://axiom.co/",
+  "category": "Developer Tools",
+  "description": "Store up to 0.5 TB of logs with 30-day retention. Includes integrations with platforms like Vercel and advanced data …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

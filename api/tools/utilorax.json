@@ -1,0 +1,12 @@
+{
+  "id": "utilorax",
+  "title": "Utilorax",
+  "url": "https://utilorax.com/api",
+  "category": "APIs",
+  "description": "203 JSON endpoints: hashing, encoding, unit conversion, text, dates and file conversion",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

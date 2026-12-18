@@ -1,0 +1,11 @@
+{
+  "id": "radminvpn",
+  "title": "Radmin VPN",
+  "url": "https://www.radmin-vpn.com/",
+  "category": "Developer Tools",
+  "description": "Connect multiple computers together via a VPN-enabling LAN-like network. Unlimited peers. (Hamachi alternative)",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

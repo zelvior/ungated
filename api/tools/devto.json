@@ -1,0 +1,11 @@
+{
+  "id": "devto",
+  "title": "Dev.to",
+  "url": "https://dev.to/",
+  "category": "Freebies",
+  "description": "Where programmers share ideas and help each other grow.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

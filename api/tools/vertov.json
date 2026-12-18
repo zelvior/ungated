@@ -1,0 +1,12 @@
+{
+  "id": "vertov",
+  "title": "Vertov",
+  "url": "https://vertov.app/docs/api",
+  "category": "APIs",
+  "description": "List and upload workspace videos, get share links, and subscribe to video events",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

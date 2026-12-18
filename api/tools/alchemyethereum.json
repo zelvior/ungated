@@ -1,0 +1,12 @@
+{
+  "id": "alchemyethereum",
+  "title": "Alchemy Ethereum",
+  "url": "https://www.alchemy.com/docs/",
+  "category": "APIs",
+  "description": "Ethereum Node-as-a-Service Provider",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

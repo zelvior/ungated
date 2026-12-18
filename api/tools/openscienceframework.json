@@ -1,0 +1,12 @@
+{
+  "id": "openscienceframework",
+  "title": "Open Science Framework",
+  "url": "https://developer.osf.io",
+  "category": "APIs",
+  "description": "Repository and archive for study designs, research materials, data, manuscripts, etc",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

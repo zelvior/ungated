@@ -1,0 +1,12 @@
+{
+  "id": "portfolio",
+  "title": "portfolio",
+  "url": "https://skills.rest/skill/portfolio-nearai",
+  "category": "Agentic Skills",
+  "description": "Scan cross-chain DeFi wallet positions and generate ranked rebalancing proposals with unsigned NEAR Intent bundles.",
+  "tags": [
+    "agentic-skills",
+    "finance---accounting"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "memos",
+  "title": "memos",
+  "url": "https://github.com/usememos/memos",
+  "category": "GitHub Repos",
+  "description": "Self-hostable note taking service",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

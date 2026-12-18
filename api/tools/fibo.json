@@ -1,0 +1,11 @@
+{
+  "id": "fibo",
+  "title": "Fibo",
+  "url": "https://fibo.dev",
+  "category": "Productivity",
+  "description": "A free online realtime scrum poker tool for agile teams that lets unlimited members estimate story points for faster …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

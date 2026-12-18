@@ -1,0 +1,12 @@
+{
+  "id": "newpipe",
+  "title": "NewPipe",
+  "url": "https://github.com/TeamNewPipe/NewPipe",
+  "category": "GitHub Repos",
+  "description": "Privacy focused streaming frontend for Android",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

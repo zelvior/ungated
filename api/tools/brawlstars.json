@@ -1,0 +1,12 @@
+{
+  "id": "brawlstars",
+  "title": "Brawl Stars",
+  "url": "https://developer.brawlstars.com",
+  "category": "APIs",
+  "description": "Brawl Stars Game Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "humblebundle",
+  "title": "Humble Bundle",
+  "url": "https://rapidapi.com/Ziggoto/api/humble-bundle",
+  "category": "APIs",
+  "description": "Humble Bundle's current bundles",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "datafetcher",
+  "title": "Data Fetcher",
+  "url": "https://datafetcher.com",
+  "category": "AI Tools",
+  "description": "Connect Airtable to any application or API with no code. Postman-like interface for running API requests in Airtable.…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

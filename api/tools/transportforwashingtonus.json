@@ -1,0 +1,12 @@
+{
+  "id": "transportforwashingtonus",
+  "title": "Transport for Washington, US",
+  "url": "https://developer.wmata.com/",
+  "category": "APIs",
+  "description": "Washington Metro transport API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

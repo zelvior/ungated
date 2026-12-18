@@ -1,0 +1,12 @@
+{
+  "id": "napster",
+  "title": "Napster",
+  "url": "https://developer.napster.com/api/v2.2",
+  "category": "APIs",
+  "description": "Music",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

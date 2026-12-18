@@ -1,0 +1,12 @@
+{
+  "id": "healthcaregov",
+  "title": "Healthcare.gov",
+  "url": "https://www.healthcare.gov/developers/",
+  "category": "APIs",
+  "description": "Educational content about the US Health Insurance Marketplace",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

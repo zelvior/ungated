@@ -1,0 +1,12 @@
+{
+  "id": "tallytopia",
+  "title": "Tallytopia",
+  "url": "https://tallytopia.com/api-docs",
+  "category": "APIs",
+  "description": "Calculators for finance, health, math, space and sports with step-by-step results",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

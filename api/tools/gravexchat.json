@@ -1,0 +1,11 @@
+{
+  "id": "gravexchat",
+  "title": "GravEx Chat",
+  "url": "https://chat.gravex.app/en/",
+  "category": "Productivity",
+  "description": "Free chat sdk that works for any client, like web, Android, iOS or whatever. Create API key and hand it over to your …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

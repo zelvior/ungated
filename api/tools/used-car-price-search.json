@@ -1,0 +1,12 @@
+{
+  "id": "used-car-price-search",
+  "title": "used-car-price-search",
+  "url": "https://skills.rest/skill/used-car-price-search",
+  "category": "Agentic Skills",
+  "description": "Query SK rent-a-car inventory snapshots for used-car prices and monthly rental fees by keyword.",
+  "tags": [
+    "agentic-skills",
+    "finance---accounting"
+  ],
+  "price": "Free"
+}

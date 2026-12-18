@@ -1,0 +1,12 @@
+{
+  "id": "prompt-injection-defense",
+  "title": "Prompt Injection Defense",
+  "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=prompt-injection-defense-skills",
+  "category": "Agentic Skills",
+  "description": "4 skills for defending against prompt injection attacks.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

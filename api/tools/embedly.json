@@ -1,0 +1,11 @@
+{
+  "id": "embedly",
+  "title": "embed.ly",
+  "url": "https://embed.ly/",
+  "category": "Freebies",
+  "description": "Provides APIs for embedding media in a webpage, responsive image scaling, and extracting elements from a webpage. Fre…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

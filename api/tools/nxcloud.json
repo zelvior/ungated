@@ -1,0 +1,11 @@
+{
+  "id": "nxcloud",
+  "title": "Nx Cloud",
+  "url": "https://nx.dev/ci",
+  "category": "Developer Tools",
+  "description": "Nx Cloud speeds up your monorepos on CI with features such as remote caching, distribution of tasks across machines a…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

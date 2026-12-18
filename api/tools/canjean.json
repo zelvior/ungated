@@ -1,0 +1,11 @@
+{
+  "id": "canjean",
+  "title": "Canjean",
+  "url": "https://canjean.com/exchange-rate-api",
+  "category": "Freebies",
+  "description": "Free exchange rate API for 150+ currencies in JSON, CSV and plain text, no API key or sign-up.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

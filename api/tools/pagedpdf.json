@@ -1,0 +1,12 @@
+{
+  "id": "pagedpdf",
+  "title": "PagedPDF",
+  "url": "https://pagedpdf.com/docs/",
+  "category": "APIs",
+  "description": "Convert HTML to PDF in current Chrome, with repeating table headers and page numbers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

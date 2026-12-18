@@ -1,0 +1,11 @@
+{
+  "id": "meeting",
+  "title": "Meeting",
+  "url": "https://zoho.com/meeting",
+  "category": "Cloud & Hosting",
+  "description": "Meetings with upto 3 meeting participants & 10 Webinar attendees.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

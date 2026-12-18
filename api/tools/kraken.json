@@ -1,0 +1,12 @@
+{
+  "id": "kraken",
+  "title": "Kraken",
+  "url": "https://docs.kraken.com/exchange/guides/rest/introduction",
+  "category": "APIs",
+  "description": "Cryptocurrencies Exchange",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

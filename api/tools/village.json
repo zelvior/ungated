@@ -1,0 +1,12 @@
+{
+  "id": "village",
+  "title": "Village",
+  "url": "https://docs.village.ai",
+  "category": "APIs",
+  "description": "Person and company enrichment plus warm introduction paths through your network",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

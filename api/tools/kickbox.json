@@ -1,0 +1,12 @@
+{
+  "id": "kickbox",
+  "title": "Kickbox",
+  "url": "https://open.kickbox.com/",
+  "category": "APIs",
+  "description": "Email verification API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

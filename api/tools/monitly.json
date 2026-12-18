@@ -1,0 +1,12 @@
+{
+  "id": "monitly",
+  "title": "Monitly",
+  "url": "https://monit.ly/api-docs",
+  "category": "APIs",
+  "description": "Official statistics from Eurostat, World Bank, OECD, IMF and WHO for 150+ countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "stopmailing",
+  "title": "StopMailing",
+  "url": "https://stopmailing.net/developer-guide",
+  "category": "APIs",
+  "description": "Disposable email addresses with a free, no-signup REST API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

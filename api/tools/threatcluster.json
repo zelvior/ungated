@@ -1,0 +1,12 @@
+{
+  "id": "threatcluster",
+  "title": "ThreatCluster",
+  "url": "https://threatcluster.io/api/public/v1/docs",
+  "category": "APIs",
+  "description": "Threat intelligence: incident clusters, validated IOCs, CVEs, ransomware leak-site victims",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

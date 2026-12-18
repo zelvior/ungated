@@ -1,0 +1,11 @@
+{
+  "id": "whatismyip",
+  "title": "What Is My IP",
+  "url": "https://whatismyip.help",
+  "category": "AI Tools",
+  "description": "A free service to check your public IPv4 and IPv6 address and related request data through an API with different outp…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

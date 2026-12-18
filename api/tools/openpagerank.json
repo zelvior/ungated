@@ -1,0 +1,12 @@
+{
+  "id": "openpagerank",
+  "title": "Open Page Rank",
+  "url": "https://www.domcop.com/openpagerank/",
+  "category": "APIs",
+  "description": "API for calculating and comparing metrics of different websites using Page Rank algorithm",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

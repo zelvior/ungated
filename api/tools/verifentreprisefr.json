@@ -1,0 +1,12 @@
+{
+  "id": "verifentreprisefr",
+  "title": "Verif Entreprise FR",
+  "url": "https://api-production-24833.up.railway.app",
+  "category": "APIs",
+  "description": "French company checks by SIREN: status, insolvency (BODACC), VAT (VIES); free preview",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

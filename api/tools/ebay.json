@@ -1,0 +1,12 @@
+{
+  "id": "ebay",
+  "title": "eBay",
+  "url": "https://developer.ebay.com/",
+  "category": "APIs",
+  "description": "Sell and Buy on eBay",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

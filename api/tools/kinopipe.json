@@ -1,0 +1,12 @@
+{
+  "id": "kinopipe",
+  "title": "KinoPipe",
+  "url": "https://kinopipe.com/docs",
+  "category": "APIs",
+  "description": "Typed hosted video editing operations for agents and automation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

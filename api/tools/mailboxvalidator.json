@@ -1,0 +1,12 @@
+{
+  "id": "mailboxvalidator",
+  "title": "MailboxValidator",
+  "url": "https://www.mailboxvalidator.com/api-email-free",
+  "category": "APIs",
+  "description": "Validate email address to improve deliverability",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

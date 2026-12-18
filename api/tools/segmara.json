@@ -1,0 +1,12 @@
+{
+  "id": "segmara",
+  "title": "Segmara",
+  "url": "https://segmara.com/syndicate",
+  "category": "APIs",
+  "description": "IPO calendars, filing stages and estimated lockup dates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

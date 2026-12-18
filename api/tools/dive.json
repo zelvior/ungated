@@ -1,0 +1,12 @@
+{
+  "id": "dive",
+  "title": "Dive",
+  "url": "https://github.com/wagoodman/dive",
+  "category": "GitHub Repos",
+  "description": "Explore Docker image layers and discover ways to shrink image size.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

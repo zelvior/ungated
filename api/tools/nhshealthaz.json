@@ -1,0 +1,12 @@
+{
+  "id": "nhshealthaz",
+  "title": "NHS Health A-Z",
+  "url": "https://digital.nhs.uk/developer/api-catalogue/health-a-to-z",
+  "category": "APIs",
+  "description": "NHS conditions, medicines and guidance",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

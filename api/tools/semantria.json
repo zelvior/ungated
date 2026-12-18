@@ -1,0 +1,12 @@
+{
+  "id": "semantria",
+  "title": "Semantria",
+  "url": "https://semantria.readme.io/docs",
+  "category": "APIs",
+  "description": "Text Analytics with sentiment analysis, categorization & named entity extraction",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "requesty",
+  "title": "Requesty",
+  "url": "https://docs.requesty.ai",
+  "category": "APIs",
+  "description": "OpenAI compatible LLM router for 600+ models, with a free tier for free models",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

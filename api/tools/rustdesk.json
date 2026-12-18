@@ -1,0 +1,11 @@
+{
+  "id": "rustdesk",
+  "title": "RustDesk",
+  "url": "https://rustdesk.com/",
+  "category": "Freebies",
+  "description": "Open source virtual/remote desktop infrastructure for everyone!",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

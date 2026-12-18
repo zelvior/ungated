@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentestonia",
+  "title": "Open Government, Estonia",
+  "url": "https://avaandmed.eesti.ee/instructions/opendata-dataset-api",
+  "category": "APIs",
+  "description": "Estonia Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

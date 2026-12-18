@@ -1,0 +1,12 @@
+{
+  "id": "amthyste",
+  "title": "Améthyste",
+  "url": "https://api.amethyste.moe/",
+  "category": "APIs",
+  "description": "Generate images for Discord users",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

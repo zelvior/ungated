@@ -1,0 +1,12 @@
+{
+  "id": "wikipedia",
+  "title": "Wikipedia",
+  "url": "https://www.mediawiki.org/wiki/API:Main_page",
+  "category": "APIs",
+  "description": "Mediawiki Encyclopedia",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

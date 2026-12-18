@@ -1,0 +1,12 @@
+{
+  "id": "colormind",
+  "title": "Colormind",
+  "url": "http://colormind.io/api-access/",
+  "category": "APIs",
+  "description": "Color scheme generator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

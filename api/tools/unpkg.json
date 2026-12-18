@@ -1,0 +1,11 @@
+{
+  "id": "unpkg",
+  "title": "UNPKG",
+  "url": "https://unpkg.com/",
+  "category": "Cloud & Hosting",
+  "description": "CDN for everything on npm",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

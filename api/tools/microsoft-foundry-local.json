@@ -1,0 +1,12 @@
+{
+  "id": "microsoft-foundry-local",
+  "title": "Microsoft Foundry Local",
+  "url": "https://agenticskills.io/skills/microsoft-foundry-local",
+  "category": "Agentic Skills",
+  "description": "Run Microsoft Foundry locally for offline / on-device AI development.",
+  "tags": [
+    "agentic-skills",
+    "ai-ml"
+  ],
+  "price": "Free"
+}

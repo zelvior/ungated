@@ -1,0 +1,12 @@
+{
+  "id": "fakejson",
+  "title": "FakeJSON",
+  "url": "https://fakejson.com",
+  "category": "APIs",
+  "description": "Service to generate test and fake data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

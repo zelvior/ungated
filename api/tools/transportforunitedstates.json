@@ -1,0 +1,12 @@
+{
+  "id": "transportforunitedstates",
+  "title": "Transport for United States",
+  "url": "https://retro.umoiq.com/xmlFeedDocs/NextBusXMLFeed.pdf",
+  "category": "APIs",
+  "description": "NextBus API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "europepmc",
+  "title": "Europe PMC",
+  "url": "https://europepmc.org/RestfulWebService",
+  "category": "APIs",
+  "description": "Life-science literature search with abstracts, citations and full-text links",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

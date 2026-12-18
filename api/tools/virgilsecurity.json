@@ -1,0 +1,11 @@
+{
+  "id": "virgilsecurity",
+  "title": "Virgil Security",
+  "url": "https://virgilsecurity.com/",
+  "category": "Developer Tools",
+  "description": "Tools and services for implementing end-to-end encryption, database protection, IoT security, and more in your digita…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

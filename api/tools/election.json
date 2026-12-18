@@ -1,0 +1,12 @@
+{
+  "id": "election",
+  "title": "Election",
+  "url": "https://election.org/data/api",
+  "category": "APIs",
+  "description": "Source-linked U.S. election and civic records with coverage limits",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

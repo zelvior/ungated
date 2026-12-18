@@ -1,0 +1,12 @@
+{
+  "id": "rsync",
+  "title": "rsync",
+  "url": "https://github.com/RsyncProject/rsync",
+  "category": "GitHub Repos",
+  "description": "Incremental file transfer tool",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

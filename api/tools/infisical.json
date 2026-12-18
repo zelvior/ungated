@@ -1,0 +1,11 @@
+{
+  "id": "infisical",
+  "title": "Infisical",
+  "url": "https://infisical.com/",
+  "category": "Developer Tools",
+  "description": "Open source platform that lets you manage developer secrets across your team and infrastructure: everywhere from loca…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

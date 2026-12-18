@@ -1,0 +1,11 @@
+{
+  "id": "quicktypeio",
+  "title": "QuickType.io",
+  "url": "https://quicktype.io/",
+  "category": "Freebies",
+  "description": "Quickly auto-generate models/class/type/interface and serializers from JSON, schema, and GraphQL for working with dat…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "freeforexapi",
+  "title": "FreeForexAPI",
+  "url": "https://freeforexapi.com/Home/Api",
+  "category": "APIs",
+  "description": "Real-time foreign exchange rates for major currency pairs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

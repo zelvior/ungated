@@ -1,0 +1,12 @@
+{
+  "id": "proxycrawl",
+  "title": "ProxyCrawl",
+  "url": "https://proxycrawl.com",
+  "category": "APIs",
+  "description": "Scraping and crawling anticaptcha service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

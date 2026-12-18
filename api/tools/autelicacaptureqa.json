@@ -1,0 +1,12 @@
+{
+  "id": "autelicacaptureqa",
+  "title": "Autelica Capture QA",
+  "url": "https://app.autelica.com/check/docs/api",
+  "category": "APIs",
+  "description": "Scores multi-camera robot-learning video per second as usable or unusable, with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

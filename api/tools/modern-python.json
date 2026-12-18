@@ -1,0 +1,12 @@
+{
+  "id": "modern-python",
+  "title": "Modern Python",
+  "url": "https://agenticskills.io/skills/modern-python",
+  "category": "Agentic Skills",
+  "description": "Modern Python tooling with uv, ruff, ty, and pytest best practices.",
+  "tags": [
+    "agentic-skills",
+    "python"
+  ],
+  "price": "Free"
+}

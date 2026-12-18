@@ -1,0 +1,12 @@
+{
+  "id": "googlebooks",
+  "title": "Google Books",
+  "url": "https://developers.google.com/books/",
+  "category": "APIs",
+  "description": "Books",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

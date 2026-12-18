@@ -1,0 +1,12 @@
+{
+  "id": "runyankolebible",
+  "title": "Runyankole Bible",
+  "url": "https://runyankole-bible-api.vercel.app",
+  "category": "APIs",
+  "description": "Free REST API for the Runyankore-Rukiga Bible — 66 books, 31106 verses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

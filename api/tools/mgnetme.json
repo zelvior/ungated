@@ -1,0 +1,12 @@
+{
+  "id": "mgnetme",
+  "title": "Mgnet.me",
+  "url": "http://mgnet.me/api.html",
+  "category": "APIs",
+  "description": "Torrent URL shorten API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

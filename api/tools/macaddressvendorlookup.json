@@ -1,0 +1,12 @@
+{
+  "id": "macaddressvendorlookup",
+  "title": "MAC address vendor lookup",
+  "url": "https://macaddress.io/api",
+  "category": "APIs",
+  "description": "Retrieve vendor details and other information regarding a given MAC address or an OUI",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sportsdataplatform",
+  "title": "Sports Data Platform",
+  "url": "https://sportsdataplatform.me/docs",
+  "category": "APIs",
+  "description": "Historical football standings (1938-2026), match stats and closing odds via OpenAPI 3.1",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

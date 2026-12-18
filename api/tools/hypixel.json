@@ -1,0 +1,12 @@
+{
+  "id": "hypixel",
+  "title": "Hypixel",
+  "url": "https://api.hypixel.net/",
+  "category": "APIs",
+  "description": "Hypixel player stats",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

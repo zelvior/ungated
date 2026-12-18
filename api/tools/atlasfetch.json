@@ -1,0 +1,12 @@
+{
+  "id": "atlasfetch",
+  "title": "AtlasFetch",
+  "url": "https://atlasfetch.xyz/docs",
+  "category": "APIs",
+  "description": "Reverse geocode coordinates to country, region and municipality with ISO 3166 codes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

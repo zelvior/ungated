@@ -1,0 +1,11 @@
+{
+  "id": "mailsaccom",
+  "title": "mailsac.com",
+  "url": "https://mailsac.com",
+  "category": "Productivity",
+  "description": "Free API for temporary email testing, free public email hosting, outbound capture, email-to-slack/websocket/webhook (…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bandwidth",
+  "title": "Bandwidth",
+  "url": "https://azure.microsoft.com/pricing/details/bandwidth/",
+  "category": "Cloud & Hosting",
+  "description": "15GB Outbound(12mo)",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dogimage",
+  "title": "Dog Image",
+  "url": "https://dogimage.dev/docs",
+  "category": "APIs",
+  "description": "AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "intellibook",
+  "title": "Intellibook",
+  "url": "https://www.intellibookai.com/docs",
+  "category": "APIs",
+  "description": "Appointment booking and availability API for salons and clinics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

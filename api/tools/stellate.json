@@ -1,0 +1,11 @@
+{
+  "id": "stellate",
+  "title": "Stellate",
+  "url": "https://stellate.co/",
+  "category": "Cloud & Hosting",
+  "description": "Stellate is a blazing-fast, reliable CDN for your GraphQL API and free for two services.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

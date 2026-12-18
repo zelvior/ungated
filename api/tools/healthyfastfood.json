@@ -1,0 +1,12 @@
+{
+  "id": "healthyfastfood",
+  "title": "HealthyFastFood",
+  "url": "https://healthyfastfood.org/developers",
+  "category": "APIs",
+  "description": "Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "narwhal",
+  "title": "Narwhal",
+  "url": "https://narwhalapi.com/docs",
+  "category": "APIs",
+  "description": "Sourced figures across economics, markets, companies and calendars, over REST and MCP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

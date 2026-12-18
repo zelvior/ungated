@@ -1,0 +1,12 @@
+{
+  "id": "wordpress-block-development",
+  "title": "WordPress Block Development",
+  "url": "https://agenticskills.io/skills/wordpress-block-development",
+  "category": "Agentic Skills",
+  "description": "Gutenberg blocks: block.json, attributes, rendering, and deprecations.",
+  "tags": [
+    "agentic-skills",
+    "web-dev"
+  ],
+  "price": "Free"
+}

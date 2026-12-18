@@ -1,0 +1,12 @@
+{
+  "id": "marginpad",
+  "title": "MarginPad",
+  "url": "https://marginpad.io/free-crypto-api/",
+  "category": "APIs",
+  "description": "Crypto futures prices, candles, funding, open interest, long/short and liquidations, 9 exchanges",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

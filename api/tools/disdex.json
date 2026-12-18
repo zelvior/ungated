@@ -1,0 +1,12 @@
+{
+  "id": "disdex",
+  "title": "disdex",
+  "url": "https://disdex.io/api",
+  "category": "APIs",
+  "description": "Search public Discord servers by name, language, guild tag and size, with member history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

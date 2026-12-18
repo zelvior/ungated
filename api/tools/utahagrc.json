@@ -1,0 +1,12 @@
+{
+  "id": "utahagrc",
+  "title": "Utah AGRC",
+  "url": "https://api.mapserv.utah.gov",
+  "category": "APIs",
+  "description": "Utah Web API for geocoding Utah addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "eodhistoricaldata",
+  "title": "EOD Historical Data",
+  "url": "https://eodhd.com/",
+  "category": "APIs",
+  "description": "Real-time and historical stock market data with 150+ exchanges",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

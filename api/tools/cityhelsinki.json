@@ -1,0 +1,12 @@
+{
+  "id": "cityhelsinki",
+  "title": "City, Helsinki",
+  "url": "https://hri.fi/en_gb/",
+  "category": "APIs",
+  "description": "Helsinki(FI) City Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

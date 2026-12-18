@@ -1,0 +1,12 @@
+{
+  "id": "dummyjson",
+  "title": "DummyJSON",
+  "url": "https://dummyjson.com/",
+  "category": "APIs",
+  "description": "Fake REST API with products, users, posts, comments, todos and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

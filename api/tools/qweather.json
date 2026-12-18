@@ -1,0 +1,12 @@
+{
+  "id": "qweather",
+  "title": "QWeather",
+  "url": "https://dev.qweather.com/en/",
+  "category": "APIs",
+  "description": "Location-based weather data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

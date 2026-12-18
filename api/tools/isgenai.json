@@ -1,0 +1,12 @@
+{
+  "id": "isgenai",
+  "title": "isGenAI",
+  "url": "https://isgenai.com/api",
+  "category": "APIs",
+  "description": "Check images, URLs and text for C2PA Content Credentials, AI labels and saved prompts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

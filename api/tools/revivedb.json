@@ -1,0 +1,11 @@
+{
+  "id": "revivedb",
+  "title": "ReviveDB",
+  "url": "https://revivedb.dev/",
+  "category": "Cloud & Hosting",
+  "description": "A way back for your Supabase app. ReviveDB keeps recovery points of your database and Auth, Storage files, Edge Funct…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

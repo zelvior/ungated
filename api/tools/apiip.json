@@ -1,0 +1,12 @@
+{
+  "id": "apiip",
+  "title": "Apiip",
+  "url": "https://apiip.net/",
+  "category": "APIs",
+  "description": "Get location information by IP address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

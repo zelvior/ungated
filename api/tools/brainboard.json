@@ -1,0 +1,11 @@
+{
+  "id": "brainboard",
+  "title": "Brainboard",
+  "url": "https://www.brainboard.co",
+  "category": "Cloud & Hosting",
+  "description": "Collaborative solution to visually build and manage cloud infrastructures from end-to-end.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

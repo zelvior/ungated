@@ -1,0 +1,12 @@
+{
+  "id": "btcnodeuk",
+  "title": "btcnode.uk",
+  "url": "https://btcnode.uk",
+  "category": "APIs",
+  "description": "Bitcoin blockchain data, fees, mempool, SEC insider trades, Reddit sentiment. x402 micropayments for paid endpoints.",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

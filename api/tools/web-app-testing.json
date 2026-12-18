@@ -1,0 +1,12 @@
+{
+  "id": "web-app-testing",
+  "title": "Web App Testing",
+  "url": "https://agenticskills.io/skills/webapp-testing",
+  "category": "Agentic Skills",
+  "description": "Test local web apps using Playwright for automated UI verification and debugging.",
+  "tags": [
+    "agentic-skills",
+    "testing"
+  ],
+  "price": "Free"
+}

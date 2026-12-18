@@ -1,0 +1,12 @@
+{
+  "id": "w3cvalidator",
+  "title": "W3C Validator",
+  "url": "https://validator.w3.org/docs/api.html",
+  "category": "APIs",
+  "description": "Validate HTML and check markup errors",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

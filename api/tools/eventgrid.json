@@ -1,0 +1,11 @@
+{
+  "id": "eventgrid",
+  "title": "Event Grid",
+  "url": "https://azure.microsoft.com/services/event-grid/",
+  "category": "Cloud & Hosting",
+  "description": "100K ops/month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

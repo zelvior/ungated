@@ -1,0 +1,12 @@
+{
+  "id": "azure-app-service",
+  "title": "Azure App Service",
+  "url": "https://agenticskills.io/skills/azure-app-service",
+  "category": "Agentic Skills",
+  "description": "Deploy and operate web apps on Azure App Service: Linux/Windows hosting, custom domains.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

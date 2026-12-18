@@ -1,0 +1,12 @@
+{
+  "id": "find-bugs",
+  "title": "Find Bugs",
+  "url": "https://agenticskills.io/skills/find-bugs",
+  "category": "Agentic Skills",
+  "description": "Systematic bug detection using static analysis patterns and code inspection.",
+  "tags": [
+    "agentic-skills",
+    "testing"
+  ],
+  "price": "Free"
+}

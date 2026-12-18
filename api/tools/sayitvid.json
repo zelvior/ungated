@@ -1,0 +1,12 @@
+{
+  "id": "sayitvid",
+  "title": "SayItVid",
+  "url": "https://sayitvid.com",
+  "category": "APIs",
+  "description": "English video pronunciation search with timestamps, IPA phonetics and subtitle context",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "tooljet",
+  "title": "ToolJet",
+  "url": "https://www.tooljet.com/",
+  "category": "Cloud & Hosting",
+  "description": "Extensible low-code framework for building business applications. Connect to databases, cloud storages, GraphQL, API …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "openwebhook",
+  "title": "OpenWebhook",
+  "url": "https://openwebhook.co",
+  "category": "Developer Tools",
+  "description": "Temporary webhook URL and live inspector. No signup. Event history stays in the browser. Custom slugs and remote forw…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

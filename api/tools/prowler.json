@@ -1,0 +1,12 @@
+{
+  "id": "prowler",
+  "title": "prowler",
+  "url": "https://skills.rest/skill/prowler-prowler-cloud",
+  "category": "Agentic Skills",
+  "description": "Scan AWS, Azure, GCP, and Kubernetes for security misconfigurations.",
+  "tags": [
+    "agentic-skills",
+    "legal---compliance"
+  ],
+  "price": "Free"
+}

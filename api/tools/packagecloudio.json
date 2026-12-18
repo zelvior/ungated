@@ -1,0 +1,11 @@
+{
+  "id": "packagecloudio",
+  "title": "packagecloud.io",
+  "url": "https://packagecloud.io/",
+  "category": "Freebies",
+  "description": "Hosted Package Repositories for YUM, APT, RubyGem and PyPI.  Limited free plans and open-source plans are available v…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

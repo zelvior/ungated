@@ -1,0 +1,12 @@
+{
+  "id": "emissaoja",
+  "title": "emissaoja",
+  "url": "https://emissaoja.com.br/docs/",
+  "category": "APIs",
+  "description": "Issue Brazilian NFS-e service invoices via Emissor Nacional, no digital certificate; free sandbox",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "itis",
+  "title": "ITIS",
+  "url": "https://www.itis.gov/ws_description.html",
+  "category": "APIs",
+  "description": "Integrated Taxonomic Information System",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

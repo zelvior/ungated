@@ -1,0 +1,11 @@
+{
+  "id": "pubnubcom",
+  "title": "pubnub.com",
+  "url": "https://www.pubnub.com/",
+  "category": "Productivity",
+  "description": "Swift, Kotlin, and React messaging at 1 million transactions each month. Transactions may contain multiple messages.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

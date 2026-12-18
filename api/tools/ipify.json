@@ -1,0 +1,12 @@
+{
+  "id": "ipify",
+  "title": "IPify",
+  "url": "https://www.ipify.org/",
+  "category": "APIs",
+  "description": "A simple IP Address API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

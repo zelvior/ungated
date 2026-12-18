@@ -1,0 +1,12 @@
+{
+  "id": "semaphore-third-party-licenses",
+  "title": "semaphore-third-party-licenses",
+  "url": "https://skills.rest/skill/semaphore-third-party-licenses",
+  "category": "Agentic Skills",
+  "description": "Generate THIRD-PARTY-LICENSES.md from Go and npm dependencies.",
+  "tags": [
+    "agentic-skills",
+    "legal---compliance"
+  ],
+  "price": "Free"
+}

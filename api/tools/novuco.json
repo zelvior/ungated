@@ -1,0 +1,11 @@
+{
+  "id": "novuco",
+  "title": "Novu.co",
+  "url": "https://novu.co",
+  "category": "Productivity",
+  "description": "The open-source notification infrastructure for developers. Simple components and APIs for managing all communication…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

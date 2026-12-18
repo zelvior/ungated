@@ -1,0 +1,12 @@
+{
+  "id": "openapps",
+  "title": "OpenApps",
+  "url": "https://theopenapps.com/docs/api",
+  "category": "APIs",
+  "description": "Rankings, launches and featuring across the ChatGPT, Claude, Cursor and Grok Bot app stores",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

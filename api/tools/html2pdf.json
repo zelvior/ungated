@@ -1,0 +1,12 @@
+{
+  "id": "html2pdf",
+  "title": "Html2PDF",
+  "url": "https://html2pdf.app/",
+  "category": "APIs",
+  "description": "HTML/URL to PDF",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

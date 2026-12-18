@@ -1,0 +1,11 @@
+{
+  "id": "mailchannelscom",
+  "title": "mailchannels.com",
+  "url": "https://www.mailchannels.com",
+  "category": "Productivity",
+  "description": "Email API with REST API and SMTP integrations, free for upto 3,000 emails/month.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

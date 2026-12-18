@@ -1,0 +1,12 @@
+{
+  "id": "infranode",
+  "title": "InfraNode",
+  "url": "https://infranode.dev",
+  "category": "APIs",
+  "description": "Unified German city open data: weather, air quality, EV chargers, transit, demographics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

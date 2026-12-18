@@ -1,0 +1,12 @@
+{
+  "id": "radiobrowser",
+  "title": "Radio Browser",
+  "url": "https://api.radio-browser.info/",
+  "category": "APIs",
+  "description": "List of internet radio stations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

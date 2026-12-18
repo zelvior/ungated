@@ -1,0 +1,12 @@
+{
+  "id": "wttrin",
+  "title": "wttr.in",
+  "url": "https://wttr.in/:help",
+  "category": "APIs",
+  "description": "Weather in your terminal, supports JSON output",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

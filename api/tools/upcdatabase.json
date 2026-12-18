@@ -1,0 +1,12 @@
+{
+  "id": "upcdatabase",
+  "title": "UPC database",
+  "url": "https://upcdatabase.org/api",
+  "category": "APIs",
+  "description": "More than 1.5 million barcode numbers from all around the world",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

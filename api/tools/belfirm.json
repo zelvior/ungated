@@ -1,0 +1,12 @@
+{
+  "id": "belfirm",
+  "title": "Belfirm",
+  "url": "https://belfirm.be/en/docs/",
+  "category": "APIs",
+  "description": "Belgian company register (KBO/BCE) with webhooks and email alerts on bankruptcy, moves and renames",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

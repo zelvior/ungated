@@ -1,0 +1,11 @@
+{
+  "id": "codebuild",
+  "title": "CodeBuild",
+  "url": "https://aws.amazon.com/codebuild/",
+  "category": "Cloud & Hosting",
+  "description": "100min of build time/month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

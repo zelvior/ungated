@@ -1,0 +1,12 @@
+{
+  "id": "coinmarketcap",
+  "title": "CoinMarketCap",
+  "url": "https://coinmarketcap.com/api/",
+  "category": "APIs",
+  "description": "Cryptocurrencies Prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

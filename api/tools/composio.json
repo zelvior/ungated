@@ -1,0 +1,11 @@
+{
+  "id": "composio",
+  "title": "Composio",
+  "url": "https://composio.dev/",
+  "category": "AI Tools",
+  "description": "Integration platform for AI Agents and LLMs. Integrate over 200+ tools across the agentic internet.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

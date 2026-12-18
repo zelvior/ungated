@@ -1,0 +1,12 @@
+{
+  "id": "fakerapi",
+  "title": "FakerAPI",
+  "url": "https://fakerapi.it/en",
+  "category": "APIs",
+  "description": "APIs collection to get fake data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

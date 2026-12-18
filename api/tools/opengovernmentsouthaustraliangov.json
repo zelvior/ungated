@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentsouthaustraliangov",
+  "title": "Open Government, South Australian Government",
+  "url": "https://data.sa.gov.au/",
+  "category": "APIs",
+  "description": "South Australian Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

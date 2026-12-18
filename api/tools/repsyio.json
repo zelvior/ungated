@@ -1,0 +1,11 @@
+{
+  "id": "repsyio",
+  "title": "repsy.io",
+  "url": "https://repsy.io",
+  "category": "Cloud & Hosting",
+  "description": "1 GB Free private/public Maven Repository.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

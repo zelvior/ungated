@@ -1,0 +1,12 @@
+{
+  "id": "ukpolice",
+  "title": "UK Police",
+  "url": "https://data.police.uk/docs/",
+  "category": "APIs",
+  "description": "UK Police data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

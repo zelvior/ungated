@@ -1,0 +1,12 @@
+{
+  "id": "openmercantil",
+  "title": "OpenMercantil",
+  "url": "https://openmercantil.es/api/documentacion",
+  "category": "APIs",
+  "description": "Spanish company public data and BORME event timelines",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

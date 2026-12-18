@@ -1,0 +1,11 @@
+{
+  "id": "ssrserversiderenderingchecker",
+  "title": "SSR (Server-side Rendering) Checker",
+  "url": "https://www.crawlably.com/ssr-checker/",
+  "category": "Developer Tools",
+  "description": "Check SSR (server-side rendering) for any URL by visually comparing the server rendered version of the page with the …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

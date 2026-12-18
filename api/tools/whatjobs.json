@@ -1,0 +1,12 @@
+{
+  "id": "whatjobs",
+  "title": "WhatJobs",
+  "url": "https://www.whatjobs.com/affiliates",
+  "category": "APIs",
+  "description": "Job search engine",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

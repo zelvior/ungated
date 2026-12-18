@@ -1,0 +1,12 @@
+{
+  "id": "scraperapi",
+  "title": "ScraperApi",
+  "url": "https://www.scraperapi.com",
+  "category": "APIs",
+  "description": "Easily build scalable web scrapers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

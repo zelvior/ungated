@@ -1,0 +1,12 @@
+{
+  "id": "ups",
+  "title": "UPS",
+  "url": "https://www.ups.com/upsdeveloperkit",
+  "category": "APIs",
+  "description": "Shipment and Address information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

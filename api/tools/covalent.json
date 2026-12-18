@@ -1,0 +1,12 @@
+{
+  "id": "covalent",
+  "title": "Covalent",
+  "url": "https://www.covalenthq.com/docs/",
+  "category": "APIs",
+  "description": "Multi-blockchain data aggregator platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

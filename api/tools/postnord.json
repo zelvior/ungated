@@ -1,0 +1,12 @@
+{
+  "id": "postnord",
+  "title": "PostNord",
+  "url": "https://developer.postnord.com/api",
+  "category": "APIs",
+  "description": "Provides information about parcels in transport for Sweden and Denmark",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

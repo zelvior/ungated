@@ -1,0 +1,12 @@
+{
+  "id": "tyk",
+  "title": "Tyk",
+  "url": "https://tyk.io/open-source-api-gateway/",
+  "category": "APIs",
+  "description": "Api and service management platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

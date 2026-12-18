@@ -1,0 +1,11 @@
+{
+  "id": "getlocalhostdirect",
+  "title": "get.localhost.direct",
+  "url": "https://get.localhost.direct",
+  "category": "Freebies",
+  "description": "A better .localhost.direct Wildcard public CA signed SSL cert for localhost development with sub-domain support",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

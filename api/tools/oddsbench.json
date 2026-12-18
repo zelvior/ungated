@@ -1,0 +1,12 @@
+{
+  "id": "oddsbench",
+  "title": "OddsBench",
+  "url": "https://oddsbench.xyz/api/",
+  "category": "APIs",
+  "description": "Independent monthly latency benchmark of sports odds APIs, with free JSON and CSV data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

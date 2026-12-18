@@ -1,0 +1,11 @@
+{
+  "id": "codecovio",
+  "title": "codecov.io",
+  "url": "https://codecov.io/",
+  "category": "Developer Tools",
+  "description": "Code coverage tool (SaaS), free for Open Source and one free private repo",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

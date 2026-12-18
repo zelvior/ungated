@@ -1,0 +1,12 @@
+{
+  "id": "cityberlin",
+  "title": "City, Berlin",
+  "url": "https://daten.berlin.de/",
+  "category": "APIs",
+  "description": "Berlin(DE) City Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "lapis",
+  "title": "LAPIS",
+  "url": "https://cov-spectrum.ethz.ch/public",
+  "category": "APIs",
+  "description": "SARS-CoV-2 genomic sequences from public sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

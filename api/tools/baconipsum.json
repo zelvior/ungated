@@ -1,0 +1,12 @@
+{
+  "id": "baconipsum",
+  "title": "Bacon Ipsum",
+  "url": "https://baconipsum.com/json-api/",
+  "category": "APIs",
+  "description": "A Meatier Lorem Ipsum Generator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "wallhaven",
+  "title": "Wallhaven",
+  "url": "https://wallhaven.cc/help/api",
+  "category": "APIs",
+  "description": "Wallpapers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

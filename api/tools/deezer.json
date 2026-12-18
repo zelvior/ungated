@@ -1,0 +1,12 @@
+{
+  "id": "deezer",
+  "title": "Deezer",
+  "url": "https://developers.deezer.com/api",
+  "category": "APIs",
+  "description": "Music",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

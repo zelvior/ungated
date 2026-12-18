@@ -1,0 +1,11 @@
+{
+  "id": "queues",
+  "title": "Queues",
+  "url": "https://developers.cloudflare.com/queues/",
+  "category": "Cloud & Hosting",
+  "description": "1 million operations per month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

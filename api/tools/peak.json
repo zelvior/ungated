@@ -1,0 +1,12 @@
+{
+  "id": "peak",
+  "title": "Peak",
+  "url": "https://peak.fo/docs",
+  "category": "APIs",
+  "description": "Cloudflare Turnstile and 5-second challenge solving, pay per successful solve, 1,000 free solves",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

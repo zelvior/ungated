@@ -1,0 +1,12 @@
+{
+  "id": "lixli",
+  "title": "Lix.li",
+  "url": "https://lix.li/api",
+  "category": "APIs",
+  "description": "URL shortener with analytics, QR codes, UTM tags and custom domains",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "firecrawl",
+  "title": "Firecrawl",
+  "url": "https://www.firecrawl.dev/",
+  "category": "AI Tools",
+  "description": "API that crawls websites and converts them into clean, LLM-ready markdown or structured data, handling JavaScript ren…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "aider",
+  "title": "Aider",
+  "url": "https://github.com/Aider-AI/aider",
+  "category": "GitHub Repos",
+  "description": "AI pair programming in your terminal.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

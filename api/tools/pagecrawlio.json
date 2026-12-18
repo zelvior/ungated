@@ -1,0 +1,11 @@
+{
+  "id": "pagecrawlio",
+  "title": "pagecrawl.io",
+  "url": "https://pagecrawl.io/",
+  "category": "Developer Tools",
+  "description": "Monitor website changes, free for up to 6 monitors with daily checks.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

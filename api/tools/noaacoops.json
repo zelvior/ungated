@@ -1,0 +1,12 @@
+{
+  "id": "noaacoops",
+  "title": "NOAA CO-OPS",
+  "url": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+  "category": "APIs",
+  "description": "US coastal tides, water levels, currents and meteorological observations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

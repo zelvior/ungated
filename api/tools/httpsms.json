@@ -1,0 +1,11 @@
+{
+  "id": "httpsms",
+  "title": "httpSMS",
+  "url": "https://httpsms.com",
+  "category": "Productivity",
+  "description": "Send and receive text messages using your Android phone as an SMS Gateway. Free to send and receive up to 200 message…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

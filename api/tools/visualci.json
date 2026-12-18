@@ -1,0 +1,11 @@
+{
+  "id": "visualci",
+  "title": "VisualCI",
+  "url": "https://visualci.com",
+  "category": "Developer Tools",
+  "description": "Visual regression and snapshot testing for PDFs, screenshots, JSON, HTML and text; your coding agent reviews each cha…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

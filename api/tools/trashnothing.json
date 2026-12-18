@@ -1,0 +1,12 @@
+{
+  "id": "trashnothing",
+  "title": "Trash Nothing",
+  "url": "https://trashnothing.com/developer",
+  "category": "APIs",
+  "description": "A freecycling community with thousands of free items posted every day",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

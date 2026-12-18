@@ -1,0 +1,12 @@
+{
+  "id": "llm-council",
+  "title": "llm-council",
+  "url": "https://skills.rest/skill/llm-council-nearai",
+  "category": "Agentic Skills",
+  "description": "Query multiple LLMs in parallel and synthesize consensus-based answers.",
+  "tags": [
+    "agentic-skills",
+    "education---research"
+  ],
+  "price": "Free"
+}

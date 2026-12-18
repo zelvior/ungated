@@ -1,0 +1,12 @@
+{
+  "id": "favicondl",
+  "title": "Favicondl",
+  "url": "https://favicondl.com/documentation.html",
+  "category": "APIs",
+  "description": "Get any website's favicon by URL (SVG/PNG/ICO), with JSON metadata and fallbacks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

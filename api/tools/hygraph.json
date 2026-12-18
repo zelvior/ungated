@@ -1,0 +1,11 @@
+{
+  "id": "hygraph",
+  "title": "Hygraph",
+  "url": "https://hygraph.com/",
+  "category": "Productivity",
+  "description": "Offers free tier for small projects. GraphQL first API. Move away from legacy solutions to the GraphQL native Headles…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

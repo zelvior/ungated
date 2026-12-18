@@ -1,0 +1,12 @@
+{
+  "id": "googlepagespeedinsights",
+  "title": "Google PageSpeed Insights",
+  "url": "https://developers.google.com/speed/docs/insights/v5/get-started",
+  "category": "APIs",
+  "description": "Website performance and Lighthouse audit scores",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "openscholarships",
+  "title": "Open Scholarships",
+  "url": "https://scholarships.grudged.io",
+  "category": "APIs",
+  "description": "Free, openly-licensed directory of US scholarships and student aid from official sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "purgomalum",
+  "title": "PurgoMalum",
+  "url": "http://www.purgomalum.com",
+  "category": "APIs",
+  "description": "Content validator against profanity & obscenity",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "fueleconomy",
+  "title": "FuelEconomy",
+  "url": "https://www.fueleconomy.gov/feg/ws/index.shtml",
+  "category": "APIs",
+  "description": "US EPA fuel economy data by year, make and model",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

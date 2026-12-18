@@ -1,0 +1,12 @@
+{
+  "id": "cryptocompare",
+  "title": "CryptoCompare",
+  "url": "https://www.cryptocompare.com/api#",
+  "category": "APIs",
+  "description": "Cryptocurrencies Comparison",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "prijsprofeet",
+  "title": "PrijsProfeet",
+  "url": "https://www.prijsprofeet.nl/api",
+  "category": "APIs",
+  "description": "Supermarket promotions and prices of 20+ Dutch, Belgian and German chains, refreshed nightly",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

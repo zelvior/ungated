@@ -1,0 +1,12 @@
+{
+  "id": "arbeitsamt",
+  "title": "Arbeitsamt",
+  "url": "https://jobsuche.api.bund.dev/",
+  "category": "APIs",
+  "description": "API for the \"Arbeitsamt\", which is a german Job board aggregator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

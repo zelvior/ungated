@@ -1,0 +1,12 @@
+{
+  "id": "fairdraw",
+  "title": "Fair Draw",
+  "url": "https://bettip.co.za/fair-draw/api/",
+  "category": "APIs",
+  "description": "Verifiable random draws bound to the drand public randomness beacon",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

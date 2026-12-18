@@ -1,0 +1,12 @@
+{
+  "id": "thcopenmindfulnessresources",
+  "title": "THC Open Mindfulness Resources",
+  "url": "https://api.theholisticcare.com/docs",
+  "category": "APIs",
+  "description": "Free mindfulness resources and research metadata",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

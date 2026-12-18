@@ -1,0 +1,11 @@
+{
+  "id": "savannahgnuorg",
+  "title": "savannah.gnu.org",
+  "url": "https://savannah.gnu.org/",
+  "category": "Developer Tools",
+  "description": "Serves as a collaborative software development management system for free Software projects (for GNU Projects)",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

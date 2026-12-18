@@ -1,0 +1,12 @@
+{
+  "id": "onemapsingapore",
+  "title": "One Map, Singapore",
+  "url": "https://www.onemap.gov.sg/docs/",
+  "category": "APIs",
+  "description": "Singapore Land Authority REST API services for Singapore addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "airnow",
+  "title": "AirNow",
+  "url": "https://docs.airnowapi.org/",
+  "category": "APIs",
+  "description": "US EPA air quality data and forecasts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

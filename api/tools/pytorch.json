@@ -1,0 +1,12 @@
+{
+  "id": "pytorch",
+  "title": "pytorch",
+  "url": "https://github.com/pytorch/pytorch",
+  "category": "GitHub Repos",
+  "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

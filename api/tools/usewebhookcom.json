@@ -1,0 +1,11 @@
+{
+  "id": "usewebhookcom",
+  "title": "UseWebhook.com",
+  "url": "https://usewebhook.com",
+  "category": "Developer Tools",
+  "description": "Capture and inspect webhooks from your browser. Forward to localhost, or replay from history. Free to use.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

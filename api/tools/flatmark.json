@@ -1,0 +1,12 @@
+{
+  "id": "flatmark",
+  "title": "flatmark",
+  "url": "https://flatmark.dev/docs",
+  "category": "APIs",
+  "description": "Convert PDF, Word, PowerPoint, Excel and HTML documents to Markdown for RAG and agents",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

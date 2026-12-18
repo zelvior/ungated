@@ -1,0 +1,12 @@
+{
+  "id": "privacycom",
+  "title": "Privacy.com",
+  "url": "https://privacy.com/developer/docs",
+  "category": "APIs",
+  "description": "Generate merchant-specific and one-time use credit card numbers that link back to your bank",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

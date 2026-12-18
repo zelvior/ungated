@@ -1,0 +1,11 @@
+{
+  "id": "v0",
+  "title": "v0",
+  "url": "https://v0.app/",
+  "category": "Developer Tools",
+  "description": "Created by Vercel, v0 generates copy-and-paste friendly React code using shadcn/ui and Tailwind CSS. The free plan in…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "aistrail",
+  "title": "AIS Trail",
+  "url": "https://aistrail.com/docs/",
+  "category": "APIs",
+  "description": "Live and historical AIS ship positions, vessel search, port calls and events worldwide",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

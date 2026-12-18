@@ -1,0 +1,12 @@
+{
+  "id": "calorieninjas",
+  "title": "CalorieNinjas",
+  "url": "https://calorieninjas.com/api",
+  "category": "APIs",
+  "description": "Nutrition and calorie data for foods and recipes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

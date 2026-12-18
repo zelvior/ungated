@@ -1,0 +1,11 @@
+{
+  "id": "checkthatphone",
+  "title": "CheckThatPhone",
+  "url": "https://checkthatphone.com",
+  "category": "Freebies",
+  "description": "Phone number validation and carrier lookup API for US and Canadian numbers. Free 500 API lookups/month with card on file",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "memcachier",
+  "title": "MemCachier",
+  "url": "https://www.memcachier.com/",
+  "category": "Cloud & Hosting",
+  "description": "Managed Memcache service. Free for up to 25MB, 1 Proxy Server, and basic analytics",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

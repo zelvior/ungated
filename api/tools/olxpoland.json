@@ -1,0 +1,12 @@
+{
+  "id": "olxpoland",
+  "title": "OLX Poland",
+  "url": "https://developer.olx.pl/api/doc#section/",
+  "category": "APIs",
+  "description": "Integrate with local sites by posting, managing adverts and communicating with OLX users",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

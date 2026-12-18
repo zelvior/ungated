@@ -1,0 +1,12 @@
+{
+  "id": "coingecko",
+  "title": "CoinGecko",
+  "url": "http://www.coingecko.com/api",
+  "category": "APIs",
+  "description": "Cryptocurrency Price, Market, and Developer/Social Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "geonames",
+  "title": "GeoNames",
+  "url": "http://www.geonames.org/export/web-services.html",
+  "category": "APIs",
+  "description": "Place names and other geographical data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

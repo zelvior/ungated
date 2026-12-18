@@ -1,0 +1,12 @@
+{
+  "id": "delegation-tracker",
+  "title": "delegation-tracker",
+  "url": "https://skills.rest/skill/delegation-tracker-nearai",
+  "category": "Agentic Skills",
+  "description": "Track delegated commitments and generate overdue follow-up signals.",
+  "tags": [
+    "agentic-skills",
+    "product---management"
+  ],
+  "price": "Free"
+}

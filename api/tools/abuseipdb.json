@@ -1,0 +1,12 @@
+{
+  "id": "abuseipdb",
+  "title": "AbuseIPDB",
+  "url": "https://docs.abuseipdb.com/",
+  "category": "APIs",
+  "description": "IP/domain/URL reputation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

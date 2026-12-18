@@ -1,0 +1,12 @@
+{
+  "id": "transportforlondonengland",
+  "title": "Transport for London, England",
+  "url": "https://api.tfl.gov.uk",
+  "category": "APIs",
+  "description": "TfL API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

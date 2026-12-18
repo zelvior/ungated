@@ -1,0 +1,12 @@
+{
+  "id": "using-git-worktrees",
+  "title": "Using Git Worktrees",
+  "url": "https://agenticskills.io/skills/using-git-worktrees",
+  "category": "Agentic Skills",
+  "description": "Manage multiple Git working trees for parallel development branches and concurrent feature work.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

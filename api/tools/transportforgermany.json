@@ -1,0 +1,12 @@
+{
+  "id": "transportforgermany",
+  "title": "Transport for Germany",
+  "url": "http://data.deutschebahn.com/dataset/api-fahrplan",
+  "category": "APIs",
+  "description": "Deutsche Bahn (DB) API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

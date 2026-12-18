@@ -1,0 +1,11 @@
+{
+  "id": "staticwebapps",
+  "title": "Static Web Apps",
+  "url": "https://azure.microsoft.com/pricing/details/app-service/static/",
+  "category": "Cloud & Hosting",
+  "description": "Build, deploy, and host static apps and serverless functions with free SSL, Authentication/Authorization, and custom …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

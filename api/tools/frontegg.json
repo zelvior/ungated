@@ -1,0 +1,11 @@
+{
+  "id": "frontegg",
+  "title": "Frontegg",
+  "url": "https://frontegg.com",
+  "category": "Productivity",
+  "description": "Customer identity for B2B SaaS: authentication, SSO/SCIM, MFA, RBAC and multi-tenant user management. The free plan i…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

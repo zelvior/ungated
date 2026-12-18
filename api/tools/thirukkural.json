@@ -1,0 +1,12 @@
+{
+  "id": "thirukkural",
+  "title": "Thirukkural",
+  "url": "https://api-thirukkural.web.app/",
+  "category": "APIs",
+  "description": "1330 Thirukkural poems and explanation in Tamil and English",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

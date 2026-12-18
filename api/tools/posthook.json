@@ -1,0 +1,11 @@
+{
+  "id": "posthook",
+  "title": "Posthook",
+  "url": "https://posthook.io",
+  "category": "AI Tools",
+  "description": "Schedule webhooks to fire at a future time with automatic retries, delivery tracking, and failure alerting. Free plan…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

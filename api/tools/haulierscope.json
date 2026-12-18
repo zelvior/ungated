@@ -1,0 +1,12 @@
+{
+  "id": "haulierscope",
+  "title": "HaulierScope",
+  "url": "https://haulierscope.co.uk/developers",
+  "category": "APIs",
+  "description": "Great Britain goods vehicle and PSV operator licences, change history and public inquiries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

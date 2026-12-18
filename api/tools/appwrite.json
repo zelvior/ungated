@@ -1,0 +1,11 @@
+{
+  "id": "appwrite",
+  "title": "appwrite",
+  "url": "https://appwrite.io",
+  "category": "Cloud & Hosting",
+  "description": "Unlimited projects with no project pausing (supports websockets) and authentication service. 1 Database, 3 Buckets, 5…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

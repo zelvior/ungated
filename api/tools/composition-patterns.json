@@ -1,0 +1,12 @@
+{
+  "id": "composition-patterns",
+  "title": "Composition Patterns",
+  "url": "https://agenticskills.io/skills/composition-patterns",
+  "category": "Agentic Skills",
+  "description": "React composition patterns that scale — avoids boolean prop proliferation through compound components.",
+  "tags": [
+    "agentic-skills",
+    "web-dev"
+  ],
+  "price": "Free"
+}

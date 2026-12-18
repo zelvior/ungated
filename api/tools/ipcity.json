@@ -1,0 +1,11 @@
+{
+  "id": "ipcity",
+  "title": "IP.City",
+  "url": "https://ip.city",
+  "category": "AI Tools",
+  "description": "100 Free IP geolocation requests per day",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "googlecalendar",
+  "title": "Google Calendar",
+  "url": "https://developers.google.com/google-apps/calendar/",
+  "category": "APIs",
+  "description": "Display, create and modify Google calendar events",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

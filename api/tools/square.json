@@ -1,0 +1,12 @@
+{
+  "id": "square",
+  "title": "Square",
+  "url": "https://developer.squareup.com/reference/square",
+  "category": "APIs",
+  "description": "Easy way to take payments, manage refunds, and help customers checkout online",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

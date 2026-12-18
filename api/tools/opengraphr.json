@@ -1,0 +1,12 @@
+{
+  "id": "opengraphr",
+  "title": "OpenGraphr",
+  "url": "https://opengraphr.com/docs/1.0/overview",
+  "category": "APIs",
+  "description": "Really simple API to retrieve Open Graph data from an URL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

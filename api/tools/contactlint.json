@@ -1,0 +1,12 @@
+{
+  "id": "contactlint",
+  "title": "ContactLint",
+  "url": "https://contactlint.com/",
+  "category": "APIs",
+  "description": "Validate email syntax, MX, disposable and role addresses with typo suggestions, plus phone numbers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

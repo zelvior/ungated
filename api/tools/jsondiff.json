@@ -1,0 +1,12 @@
+{
+  "id": "jsondiff",
+  "title": "JSON Diff",
+  "url": "https://jsondiff.tools/json-diff/#json-diff-api",
+  "category": "APIs",
+  "description": "Compare two JSON documents semantically, ignoring key order and formatting",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "websitepulsecom",
+  "title": "websitepulse.com",
+  "url": "https://www.websitepulse.com/tools/",
+  "category": "Developer Tools",
+  "description": "Various free network and server tools.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

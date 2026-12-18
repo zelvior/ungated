@@ -1,0 +1,12 @@
+{
+  "id": "gomoduleproxy",
+  "title": "Go Module Proxy",
+  "url": "https://go.dev/ref/mod#goproxy-protocol",
+  "category": "APIs",
+  "description": "Go module versions and source metadata",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

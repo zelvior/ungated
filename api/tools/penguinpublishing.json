@@ -1,0 +1,12 @@
+{
+  "id": "penguinpublishing",
+  "title": "Penguin Publishing",
+  "url": "http://www.penguinrandomhouse.biz/webservices/rest/",
+  "category": "APIs",
+  "description": "Books, book covers and related data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

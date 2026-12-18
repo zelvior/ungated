@@ -1,0 +1,12 @@
+{
+  "id": "carbium",
+  "title": "Carbium",
+  "url": "https://carbium.sh/docs",
+  "category": "APIs",
+  "description": "Solana JSON-RPC, DAS, WebSocket and a quote API, with a free plan and a no-key endpoint",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

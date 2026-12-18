@@ -1,0 +1,11 @@
+{
+  "id": "marvelappcom",
+  "title": "marvelapp.com",
+  "url": "https://marvelapp.com/",
+  "category": "Freebies",
+  "description": "Design, prototyping, and collaboration, free plan limited to one user and project.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

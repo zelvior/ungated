@@ -1,0 +1,12 @@
+{
+  "id": "qrcodes",
+  "title": "QR Codes",
+  "url": "https://qr-api.62-238-102-93.sslip.io/docs",
+  "category": "APIs",
+  "description": "Generate QR codes via a single GET request, with logo embedding and custom colors",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "aiven",
+  "title": "Aiven",
+  "url": "https://aiven.io/",
+  "category": "Cloud & Hosting",
+  "description": "Aiven offers free PostgreSQL and Valkey (Redis compatible) plans on its open-source data platform. Single node, 1 CPU…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

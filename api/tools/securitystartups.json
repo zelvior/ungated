@@ -1,0 +1,12 @@
+{
+  "id": "securitystartups",
+  "title": "Security Startups",
+  "url": "https://securitystartups.com/for-agents",
+  "category": "APIs",
+  "description": "Curated directory of young security companies with proof-of-life signals",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

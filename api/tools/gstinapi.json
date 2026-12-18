@@ -1,0 +1,12 @@
+{
+  "id": "gstinapi",
+  "title": "gstinapi",
+  "url": "https://www.gstinapi.in/docs",
+  "category": "APIs",
+  "description": "Verify Indian GST numbers (GSTIN): legal name, status, address and return filing history; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

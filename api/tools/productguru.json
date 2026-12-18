@@ -1,0 +1,12 @@
+{
+  "id": "productguru",
+  "title": "ProductGuru",
+  "url": "https://myproduct.guru/lookup/",
+  "category": "APIs",
+  "description": "Consumer product-safety recall notices from 11 government registers, looked up by barcode (EAN/GTIN)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

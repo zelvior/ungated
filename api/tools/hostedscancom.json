@@ -1,0 +1,11 @@
+{
+  "id": "hostedscancom",
+  "title": "hostedscan.com",
+  "url": "https://hostedscan.com",
+  "category": "Developer Tools",
+  "description": "Online vulnerability scanner for web applications, servers, and networks. Ten free scans per month.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

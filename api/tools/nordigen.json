@@ -1,0 +1,12 @@
+{
+  "id": "nordigen",
+  "title": "Nordigen",
+  "url": "https://nordigen.com/en/account_information_documenation/integration/quickstart_guide/",
+  "category": "APIs",
+  "description": "Connect to bank accounts using official bank APIs and get raw transaction data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

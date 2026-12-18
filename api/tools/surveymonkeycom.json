@@ -1,0 +1,11 @@
+{
+  "id": "surveymonkeycom",
+  "title": "SurveyMonkey.com",
+  "url": "https://www.surveymonkey.com",
+  "category": "Freebies",
+  "description": "Create online surveys. Analyze the results online. The free plan allows only 10 questions and 100 responses per survey.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

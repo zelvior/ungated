@@ -1,0 +1,11 @@
+{
+  "id": "pulumi",
+  "title": "Pulumi",
+  "url": "https://www.pulumi.com/",
+  "category": "Cloud & Hosting",
+  "description": "Modern infrastructure as a code platform that allows you to use familiar programming languages and tools to build, de…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

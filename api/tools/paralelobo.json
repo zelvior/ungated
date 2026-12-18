@@ -1,0 +1,12 @@
+{
+  "id": "paralelobo",
+  "title": "paralelo.bo",
+  "url": "https://paralelo.bo/api",
+  "category": "APIs",
+  "description": "Bolivia parallel-market USD/BOB exchange rate, aggregated from P2P sources every 60s",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

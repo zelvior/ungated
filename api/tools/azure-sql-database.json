@@ -1,0 +1,12 @@
+{
+  "id": "azure-sql-database",
+  "title": "Azure SQL Database",
+  "url": "https://agenticskills.io/skills/azure-sql-database",
+  "category": "Agentic Skills",
+  "description": "Operate managed SQL on Azure: provisioning, scaling tiers, performance tuning, security.",
+  "tags": [
+    "agentic-skills",
+    "database"
+  ],
+  "price": "Free"
+}

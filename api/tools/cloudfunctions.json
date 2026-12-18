@@ -1,0 +1,11 @@
+{
+  "id": "cloudfunctions",
+  "title": "Cloud Functions",
+  "url": "https://cloud.google.com/functions",
+  "category": "Cloud & Hosting",
+  "description": "2 million invocations per month (includes both background and HTTP invocations)",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

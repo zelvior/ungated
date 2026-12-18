@@ -1,0 +1,12 @@
+{
+  "id": "aitrainerwork",
+  "title": "AI Trainer Work",
+  "url": "https://aitrainer.work/open-data#api",
+  "category": "APIs",
+  "description": "Open AI training jobs (RLHF, data annotation, expert evaluation) from 20+ platforms, with pay",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

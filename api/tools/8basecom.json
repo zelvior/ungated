@@ -1,0 +1,11 @@
+{
+  "id": "8basecom",
+  "title": "8base.com",
+  "url": "https://www.8base.com/",
+  "category": "Cloud & Hosting",
+  "description": "8base is a full-stack low-code development platform built for JavaScript developers built on top of MySQL and GraphQL…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

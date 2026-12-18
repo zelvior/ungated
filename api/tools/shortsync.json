@@ -1,0 +1,12 @@
+{
+  "id": "shortsync",
+  "title": "ShortSync",
+  "url": "https://www.shortsync.app/docs/api",
+  "category": "APIs",
+  "description": "Publish and schedule videos, images and posts to TikTok, YouTube, Instagram, Snapchat and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

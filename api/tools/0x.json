@@ -1,0 +1,12 @@
+{
+  "id": "0x",
+  "title": "0x",
+  "url": "https://docs.0x.org/",
+  "category": "APIs",
+  "description": "API for querying token and pool stats across various liquidity pools",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

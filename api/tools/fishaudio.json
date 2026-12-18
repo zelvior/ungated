@@ -1,0 +1,12 @@
+{
+  "id": "fishaudio",
+  "title": "Fish Audio",
+  "url": "https://docs.fish.audio/api-reference/introduction",
+  "category": "APIs",
+  "description": "Text-to-speech and voice cloning with REST and WebSocket endpoints; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "euetfcheck",
+  "title": "EU ETF Check",
+  "url": "https://api.ucitsfinder.com/",
+  "category": "APIs",
+  "description": "EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

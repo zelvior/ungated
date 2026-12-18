@@ -1,0 +1,12 @@
+{
+  "id": "locio",
+  "title": "Locio",
+  "url": "https://locio.com.au/docs/",
+  "category": "APIs",
+  "description": "Australian address autocomplete, validation and geocoding from the G-NAF national register",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

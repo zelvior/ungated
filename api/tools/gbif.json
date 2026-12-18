@@ -1,0 +1,12 @@
+{
+  "id": "gbif",
+  "title": "GBIF",
+  "url": "https://www.gbif.org/developer/summary",
+  "category": "APIs",
+  "description": "Global Biodiversity Information Facility",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "robohash",
+  "title": "RoboHash",
+  "url": "https://robohash.org/",
+  "category": "APIs",
+  "description": "Generate random robot/alien avatars",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

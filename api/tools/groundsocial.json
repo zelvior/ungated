@@ -1,0 +1,12 @@
+{
+  "id": "groundsocial",
+  "title": "Groundsocial",
+  "url": "https://groundsocial.dev/docs",
+  "category": "APIs",
+  "description": "Public posts, comments, profiles and search from 77 social and web platforms as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

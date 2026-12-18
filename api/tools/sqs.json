@@ -1,0 +1,11 @@
+{
+  "id": "sqs",
+  "title": "SQS",
+  "url": "https://aws.amazon.com/sqs/",
+  "category": "Cloud & Hosting",
+  "description": "1 million messaging queue requests",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

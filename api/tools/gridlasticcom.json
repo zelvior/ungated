@@ -1,0 +1,11 @@
+{
+  "id": "gridlasticcom",
+  "title": "gridlastic.com",
+  "url": "https://www.gridlastic.com/",
+  "category": "Developer Tools",
+  "description": "Selenium Grid testing with a free plan of up to 4 simultaneous selenium nodes/10 grid starts/4,000 test minutes/month",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

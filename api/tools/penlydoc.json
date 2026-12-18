@@ -1,0 +1,12 @@
+{
+  "id": "penlydoc",
+  "title": "PenlyDoc",
+  "url": "https://penlydoc.com/docs",
+  "category": "APIs",
+  "description": "EU e-signature API: templates, embedded signing page, webhooks and sealed PDFs; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

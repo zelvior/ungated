@@ -1,0 +1,12 @@
+{
+  "id": "llama",
+  "title": "Llama",
+  "url": "https://github.com/meta-llama/llama-models",
+  "category": "GitHub Repos",
+  "description": "Meta’s open-weight LLM family (Llama 3.x and beyond).",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

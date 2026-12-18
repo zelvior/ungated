@@ -1,0 +1,12 @@
+{
+  "id": "klarna",
+  "title": "Klarna",
+  "url": "https://docs.klarna.com/klarna-payments/",
+  "category": "APIs",
+  "description": "Klarna payment and shopping service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

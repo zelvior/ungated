@@ -1,0 +1,11 @@
+{
+  "id": "syagentcom",
+  "title": "syagent.com",
+  "url": "https://syagent.com/",
+  "category": "Developer Tools",
+  "description": "Noncommercial free server monitoring service, alerts and metrics.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

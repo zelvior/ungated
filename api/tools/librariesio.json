@@ -1,0 +1,11 @@
+{
+  "id": "librariesio",
+  "title": "libraries.io",
+  "url": "https://libraries.io/",
+  "category": "Developer Tools",
+  "description": "Search and dependency update notifications for 32 different package managers, free for open source",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

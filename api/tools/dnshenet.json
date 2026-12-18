@@ -1,0 +1,11 @@
+{
+  "id": "dnshenet",
+  "title": "dns.he.net",
+  "url": "https://dns.he.net/",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS hosting service with Dynamic DNS Support",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

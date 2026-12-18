@@ -1,0 +1,12 @@
+{
+  "id": "hermesagent",
+  "title": "Hermes Agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "category": "GitHub Repos",
+  "description": "Self-improving AI agent by Nous Research with persistent memory and self-distilled skills.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

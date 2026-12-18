@@ -1,0 +1,12 @@
+{
+  "id": "twitterapis",
+  "title": "TwitterAPIs",
+  "url": "https://www.twitterapis.com/",
+  "category": "APIs",
+  "description": "Twitter / X data API: search, profiles, timelines, followers, DMs, write actions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

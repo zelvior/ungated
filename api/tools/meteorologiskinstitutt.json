@@ -1,0 +1,12 @@
+{
+  "id": "meteorologiskinstitutt",
+  "title": "Meteorologisk Institutt",
+  "url": "https://api.met.no/weatherapi/documentation",
+  "category": "APIs",
+  "description": "Weather and climate data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

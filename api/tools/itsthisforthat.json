@@ -1,0 +1,12 @@
+{
+  "id": "itsthisforthat",
+  "title": "ItsThisForThat",
+  "url": "https://itsthisforthat.com/api.php",
+  "category": "APIs",
+  "description": "Generate Random startup ideas",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

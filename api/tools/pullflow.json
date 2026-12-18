@@ -1,0 +1,11 @@
+{
+  "id": "pullflow",
+  "title": "Pullflow",
+  "url": "https://pullflow.com",
+  "category": "Productivity",
+  "description": "Pullflow offers an AI-enhanced platform for code review collaboration across GitHub, Slack, and VS Code.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

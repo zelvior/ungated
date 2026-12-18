@@ -1,0 +1,12 @@
+{
+  "id": "pokmontcg",
+  "title": "Pokémon TCG",
+  "url": "https://pokemontcg.io",
+  "category": "APIs",
+  "description": "Pokémon TCG Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dailydigest",
+  "title": "Daily Digest",
+  "url": "https://dailydigest.com/developers/",
+  "category": "APIs",
+  "description": "News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

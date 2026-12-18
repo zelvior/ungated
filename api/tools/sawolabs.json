@@ -1,0 +1,12 @@
+{
+  "id": "sawolabs",
+  "title": "SAWO Labs",
+  "url": "https://sawolabs.com",
+  "category": "APIs",
+  "description": "Simplify login and improve user experience by integrating passwordless authentication in your app",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

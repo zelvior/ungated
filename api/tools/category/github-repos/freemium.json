@@ -1,0 +1,50 @@
+[
+  {
+    "id": "zerosmtp",
+    "title": "ZeroSMTP",
+    "url": "https://github.com/msgwing/ZeroSMTP",
+    "category": "GitHub Repos",
+    "description": "Free SMTP relay on the msgwing.com domain, up to 200 emails/day, no paid tier. Sends from a shared @msgwing.com addre…",
+    "tags": [
+      "productivity",
+      "github"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "graphqlinspector",
+    "title": "GraphQL Inspector",
+    "url": "https://github.com/marketplace/graphql-inspector",
+    "category": "GitHub Repos",
+    "description": "GraphQL Inspector outputs a list of changes between two GraphQL schemas. Every difference is precisely explained and …",
+    "tags": [
+      "freebies",
+      "github"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "imgbot",
+    "title": "Imgbot",
+    "url": "https://github.com/marketplace/imgbot",
+    "category": "GitHub Repos",
+    "description": "Imgbot is a friendly robot that optimizes your images and saves you time. Optimized images mean smaller file sizes wi…",
+    "tags": [
+      "freebies",
+      "github"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "githubeducation",
+    "title": "GitHub Education",
+    "url": "https://education.github.com/pack",
+    "category": "GitHub Repos",
+    "description": "Collection of free services for students. Registration required.",
+    "tags": [
+      "freebies",
+      "github"
+    ],
+    "price": "Freemium"
+  }
+]

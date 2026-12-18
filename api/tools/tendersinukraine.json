@@ -1,0 +1,12 @@
+{
+  "id": "tendersinukraine",
+  "title": "Tenders in Ukraine",
+  "url": "https://tenders.guru/ua/api",
+  "category": "APIs",
+  "description": "Get data for procurements in Ukraine in JSON format",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

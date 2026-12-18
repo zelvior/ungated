@@ -1,0 +1,12 @@
+{
+  "id": "investboardpubliccalculators",
+  "title": "Investboard Public Calculators",
+  "url": "https://investboard.com/calculators/api",
+  "category": "APIs",
+  "description": "Compound interest, fund fees, rebalancing, and German investment tax calculations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

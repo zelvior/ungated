@@ -1,0 +1,12 @@
+{
+  "id": "careerjet",
+  "title": "Careerjet",
+  "url": "https://www.careerjet.com/partners/api/",
+  "category": "APIs",
+  "description": "Job search engine",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

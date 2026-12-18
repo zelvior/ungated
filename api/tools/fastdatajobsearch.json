@@ -1,0 +1,12 @@
+{
+  "id": "fastdatajobsearch",
+  "title": "Fast Data Job Search",
+  "url": "https://apify.com/fast_data_asap/job-search-api",
+  "category": "APIs",
+  "description": "Jobs from Arbeitsagentur, Arbeitnow, Remote OK and company ATS boards as one deduplicated JSON list",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "zoom",
+  "title": "zoom",
+  "url": "https://zoom.com/",
+  "category": "Productivity",
+  "description": "Secure Video and Web conferencing add-ons available. The free plan is limited to 40 minutes.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "roboflowuniverse",
+  "title": "Roboflow Universe",
+  "url": "https://universe.roboflow.com",
+  "category": "APIs",
+  "description": "Pre-trained computer vision models",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

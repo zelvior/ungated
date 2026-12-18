@@ -1,0 +1,12 @@
+{
+  "id": "openshopgraph",
+  "title": "OpenShopGraph",
+  "url": "https://openshopgraph.com/en/developers/",
+  "category": "APIs",
+  "description": "Source-dated return, shipping and payment facts for online shops",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

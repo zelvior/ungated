@@ -1,0 +1,11 @@
+{
+  "id": "glitchtip",
+  "title": "GlitchTip",
+  "url": "https://glitchtip.com/",
+  "category": "Developer Tools",
+  "description": "Simple, open-source error tracking. Compatible with open-source Sentry SDKs. 1000 events per month for free, or can s…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

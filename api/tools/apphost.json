@@ -1,0 +1,11 @@
+{
+  "id": "apphost",
+  "title": "Appho.st",
+  "url": "https://appho.st",
+  "category": "Productivity",
+  "description": "Mobile app hosting platform. The free plan includes five apps, 50 monthly downloads, and a maximum file size of 100 MB.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

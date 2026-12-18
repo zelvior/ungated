@@ -1,0 +1,11 @@
+{
+  "id": "10minutemail",
+  "title": "10minutemail",
+  "url": "https://10minutemail.com",
+  "category": "Productivity",
+  "description": "Free, temporary email for testing.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

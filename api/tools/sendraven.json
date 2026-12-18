@@ -1,0 +1,11 @@
+{
+  "id": "sendraven",
+  "title": "SendRaven",
+  "url": "https://sendraven.ai",
+  "category": "Productivity",
+  "description": "SendRaven provides an email API for transactional email and agent-driven conversations, including inbound replies and…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

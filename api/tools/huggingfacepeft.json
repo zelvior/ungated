@@ -1,0 +1,12 @@
+{
+  "id": "huggingfacepeft",
+  "title": "Hugging Face PEFT",
+  "url": "https://github.com/huggingface/peft",
+  "category": "GitHub Repos",
+  "description": "Parameter-efficient fine-tuning (LoRA, QLoRA, etc.) for LLMs.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

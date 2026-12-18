@@ -1,0 +1,11 @@
+{
+  "id": "getstreamio",
+  "title": "getstream.io",
+  "url": "https://getstream.io/",
+  "category": "Cloud & Hosting",
+  "description": "Build scalable In-App Chat, Messaging, Video and audio, and Feeds in a few hours instead of weeks",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

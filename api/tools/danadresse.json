@@ -1,0 +1,12 @@
+{
+  "id": "danadresse",
+  "title": "Danadresse",
+  "url": "https://api.danadresse.dk/docs",
+  "category": "APIs",
+  "description": "Danish addresses: autocomplete, lookup, reverse geocoding, cleansing (DAWA-compatible)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

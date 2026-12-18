@@ -1,0 +1,12 @@
+{
+  "id": "chempirical",
+  "title": "Chempirical",
+  "url": "https://chempirical.com/api/",
+  "category": "APIs",
+  "description": "Chemical compounds with physical data, reactions and substructure search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "numberssingapore",
+  "title": "Numbers, Singapore",
+  "url": "https://numbers.sg/developers/",
+  "category": "APIs",
+  "description": "Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

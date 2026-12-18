@@ -1,0 +1,11 @@
+{
+  "id": "bubble",
+  "title": "Bubble",
+  "url": "https://bubble.io/",
+  "category": "Cloud & Hosting",
+  "description": "Visual programming to build web and mobile apps without code, free with Bubble branding.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

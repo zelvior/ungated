@@ -1,0 +1,12 @@
+{
+  "id": "basketlog",
+  "title": "Basketlog",
+  "url": "https://basketlog-app.com/en/app/donnees",
+  "category": "APIs",
+  "description": "Pre-game NBA win probabilities and projected scores for every game, plus season CSV history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

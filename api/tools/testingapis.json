@@ -1,0 +1,12 @@
+{
+  "id": "testingapis",
+  "title": "TestingAPIs",
+  "url": "https://testingapis.com/docs/",
+  "category": "APIs",
+  "description": "Free fake REST API with products, posts, todos, any HTTP status code and request echo",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

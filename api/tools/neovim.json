@@ -1,0 +1,12 @@
+{
+  "id": "neovim",
+  "title": "neovim",
+  "url": "https://github.com/neovim/neovim",
+  "category": "GitHub Repos",
+  "description": "Better vim",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

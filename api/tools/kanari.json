@@ -1,0 +1,12 @@
+{
+  "id": "kanari",
+  "title": "kanari",
+  "url": "https://kanari.io/en/api",
+  "category": "APIs",
+  "description": "Real-time worldwide wildfire detections, water bomber tracking and open fire archive",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

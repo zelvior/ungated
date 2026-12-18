@@ -1,0 +1,11 @@
+{
+  "id": "percyio",
+  "title": "percy.io",
+  "url": "https://percy.io",
+  "category": "Developer Tools",
+  "description": "Add visual testing to any web app, static site, style guide, or component library.  Unlimited team members, Demo app,…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "openstates",
+  "title": "OpenStates",
+  "url": "https://openstates.org/api/",
+  "category": "APIs",
+  "description": "US state legislature bills and lawmakers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

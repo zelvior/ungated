@@ -1,0 +1,11 @@
+{
+  "id": "sitesurenet",
+  "title": "sitesure.net",
+  "url": "https://sitesure.net",
+  "category": "Developer Tools",
+  "description": "Website and cron monitoring - 2 monitors free",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

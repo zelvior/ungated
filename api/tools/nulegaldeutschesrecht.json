@@ -1,0 +1,12 @@
+{
+  "id": "nulegaldeutschesrecht",
+  "title": "nu:legal Deutsches Recht",
+  "url": "https://recht.nulegal.eu/developers",
+  "category": "APIs",
+  "description": "German federal and state statutes and 640,000 court decisions as JSON, with citation links",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

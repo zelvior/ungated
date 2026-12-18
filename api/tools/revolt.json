@@ -1,0 +1,12 @@
+{
+  "id": "revolt",
+  "title": "Revolt",
+  "url": "https://developers.revolt.chat/",
+  "category": "APIs",
+  "description": "Revolt open source Discord alternative",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

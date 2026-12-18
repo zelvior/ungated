@@ -1,0 +1,12 @@
+{
+  "id": "errataairalerts",
+  "title": "Errata Air Alerts",
+  "url": "https://api.errata.page/docs/",
+  "category": "APIs",
+  "description": "Air-danger alerts (UAV, missile) by Russian region from official and relay channels, with history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

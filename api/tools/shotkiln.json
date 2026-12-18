@@ -1,0 +1,12 @@
+{
+  "id": "shotkiln",
+  "title": "Shotkiln",
+  "url": "https://shotkiln.com/docs",
+  "category": "APIs",
+  "description": "Screenshots, PDFs and Open Graph images from a URL or HTML, with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

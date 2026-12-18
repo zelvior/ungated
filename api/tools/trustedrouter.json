@@ -1,0 +1,12 @@
+{
+  "id": "trustedrouter",
+  "title": "TrustedRouter",
+  "url": "https://trustedrouter.com/docs",
+  "category": "APIs",
+  "description": "OpenAI-compatible gateway to hundreds of LLMs from many vendors, with a free model and free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

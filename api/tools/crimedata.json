@@ -1,0 +1,12 @@
+{
+  "id": "crimedata",
+  "title": "Crime Data",
+  "url": "https://crimedata.dev/docs",
+  "category": "APIs",
+  "description": "US police-reported incidents for 12 cities: radius search, stats, GeoJSON, MCP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

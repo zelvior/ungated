@@ -1,0 +1,12 @@
+{
+  "id": "sheetsu",
+  "title": "Sheetsu",
+  "url": "https://sheetsu.com/",
+  "category": "APIs",
+  "description": "Easy google sheets integration",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

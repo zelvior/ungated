@@ -1,0 +1,11 @@
+{
+  "id": "internetnl",
+  "title": "Internet.nl",
+  "url": "https://internet.nl",
+  "category": "Developer Tools",
+  "description": "Test for modern Internet Standards like IPv6, DNSSEC, HTTPS, DMARC, STARTTLS and DANE",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

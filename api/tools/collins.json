@@ -1,0 +1,12 @@
+{
+  "id": "collins",
+  "title": "Collins",
+  "url": "https://api.collinsdictionary.com/api/v1/documentation/html/",
+  "category": "APIs",
+  "description": "Bilingual Dictionary and Thesaurus Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

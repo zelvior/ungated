@@ -1,0 +1,12 @@
+{
+  "id": "parlay",
+  "title": "Parlay",
+  "url": "https://parlay-api.com/docs",
+  "category": "APIs",
+  "description": "Real-time sports odds and player props from 45+ sportsbooks and sources across 90+ sports",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "faxforagents",
+  "title": "Fax for Agents",
+  "url": "https://faxforagents.com/docs/",
+  "category": "APIs",
+  "description": "Fax API, hosted MCP server and SDKs so AI agents send and receive faxes, free sandbox",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

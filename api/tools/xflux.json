@@ -1,0 +1,11 @@
+{
+  "id": "xflux",
+  "title": "XFlux",
+  "url": "https://www.xfluxapi.com",
+  "category": "AI Tools",
+  "description": "X/Twitter read REST API (profiles, search, timelines) plus account monitors. Free tier: 1,000 API calls/month, 1 moni…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

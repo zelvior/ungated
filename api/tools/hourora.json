@@ -1,0 +1,12 @@
+{
+  "id": "hourora",
+  "title": "Hourora",
+  "url": "https://hourora.app/en/developers",
+  "category": "APIs",
+  "description": "Current time, DST-aware conversion, all IANA zones with clock changes, city and coordinate lookup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "helplaunchpadnet",
+  "title": "help.launchpad.net",
+  "url": "https://help.launchpad.net/Packaging",
+  "category": "Freebies",
+  "description": "Ubuntu and Debian build service.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

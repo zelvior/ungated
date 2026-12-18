@@ -1,0 +1,11 @@
+{
+  "id": "semanticdiffcom",
+  "title": "semanticdiff.com",
+  "url": "https://app.semanticdiff.com/",
+  "category": "Developer Tools",
+  "description": "Programming language aware diff for GitHub pull requests and commits, free for public repositories",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

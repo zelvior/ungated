@@ -1,0 +1,12 @@
+{
+  "id": "invowerk",
+  "title": "invowerk",
+  "url": "https://invowerk.dev/docs",
+  "category": "APIs",
+  "description": "Validate e-invoices (ZUGFeRD, Factur-X, XRechnung, Peppol BIS) and get a validation report",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

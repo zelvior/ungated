@@ -1,0 +1,12 @@
+{
+  "id": "profilereadmestats",
+  "title": "profile-readme-stats",
+  "url": "https://github.com/anuraghazra/github-readme-stats",
+  "category": "GitHub Repos",
+  "description": "Dynamic stats for your GitHub profile README.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

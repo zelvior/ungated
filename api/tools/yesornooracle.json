@@ -1,0 +1,12 @@
+{
+  "id": "yesornooracle",
+  "title": "Yes or No Oracle",
+  "url": "https://yesnooracle.app/api",
+  "category": "APIs",
+  "description": "Random yes/no/maybe answers in 7 themed oracle voices (Magic 8 Ball, Tarot, and more)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

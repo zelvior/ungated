@@ -1,0 +1,12 @@
+{
+  "id": "pokwallet",
+  "title": "PokéWallet",
+  "url": "https://pokewallet.io/api-docs",
+  "category": "APIs",
+  "description": "Pokémon TCG, One Piece and 10 more card games: cards, sets, TCGplayer and Cardmarket prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "lumify",
+  "title": "Lumify",
+  "url": "https://lumify.ai/docs",
+  "category": "APIs",
+  "description": "Real-time sports intelligence: scores, odds, betting splits & AI bet analysis across 8 sports",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

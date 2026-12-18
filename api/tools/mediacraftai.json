@@ -1,0 +1,12 @@
+{
+  "id": "mediacraftai",
+  "title": "MediaCraft AI",
+  "url": "https://mediacraft-x402-api.onrender.com",
+  "category": "APIs",
+  "description": "Chinese content compliance review (17 platforms), EN↔CN translation, and SEO optimization. Pay-per-call via x402 (Solana USDC).",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "checkvat",
+  "title": "CheckVAT",
+  "url": "https://checkvatnumber.co.uk/vat-api",
+  "category": "APIs",
+  "description": "UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

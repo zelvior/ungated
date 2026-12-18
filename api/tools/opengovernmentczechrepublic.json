@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentczechrepublic",
+  "title": "Open Government, Czech Republic",
+  "url": "https://data.gov.cz/english/",
+  "category": "APIs",
+  "description": "Czech Republic Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

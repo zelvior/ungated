@@ -1,0 +1,12 @@
+{
+  "id": "purpleair",
+  "title": "Purple Air",
+  "url": "https://www2.purpleair.com/",
+  "category": "APIs",
+  "description": "Real Time Air Quality Monitoring",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

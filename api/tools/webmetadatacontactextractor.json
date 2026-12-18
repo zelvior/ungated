@@ -1,0 +1,12 @@
+{
+  "id": "webmetadatacontactextractor",
+  "title": "Web Metadata & Contact Extractor",
+  "url": "https://rapidapi.com/josejuanjocoding/api/web-metadata-and-contact-extractor",
+  "category": "APIs",
+  "description": "Extract SEO metadata, contact emails, social links, and tech stack (<200ms)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

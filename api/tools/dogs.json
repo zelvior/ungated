@@ -1,0 +1,12 @@
+{
+  "id": "dogs",
+  "title": "Dogs",
+  "url": "https://dog.ceo/dog-api/",
+  "category": "APIs",
+  "description": "Based on the Stanford Dogs Dataset",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

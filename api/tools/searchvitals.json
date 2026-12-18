@@ -1,0 +1,11 @@
+{
+  "id": "searchvitals",
+  "title": "SearchVitals",
+  "url": "https://searchvitals.com",
+  "category": "Developer Tools",
+  "description": "Real-time Core Web Vitals (INP/LCP/CLS) diagnostics, uptime monitoring, and crawler access testing. Free plan include…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

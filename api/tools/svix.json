@@ -1,0 +1,11 @@
+{
+  "id": "svix",
+  "title": "Svix",
+  "url": "https://www.svix.com/",
+  "category": "AI Tools",
+  "description": "Webhooks as a Service. Send up to 50,000 messages/month for free.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

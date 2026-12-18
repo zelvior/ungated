@@ -1,0 +1,12 @@
+{
+  "id": "valodata",
+  "title": "Valo.Data",
+  "url": "https://valotcg.com/developers/api/pokemon",
+  "category": "APIs",
+  "description": "Pokémon TCG cards in EN/FR/JA/ZH, Cardmarket, US market and eBay prices, PSA populations, 14 TCGs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

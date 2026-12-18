@@ -1,0 +1,12 @@
+{
+  "id": "azure-blob-storage",
+  "title": "Azure Blob Storage",
+  "url": "https://agenticskills.io/skills/azure-blob-storage",
+  "category": "Agentic Skills",
+  "description": "Use Azure Blob Storage for object data: tiering, lifecycle policies, SAS tokens, private endpoints.",
+  "tags": [
+    "agentic-skills",
+    "database"
+  ],
+  "price": "Free"
+}

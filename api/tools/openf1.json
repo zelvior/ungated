@@ -1,0 +1,12 @@
+{
+  "id": "openf1",
+  "title": "OpenF1",
+  "url": "https://openf1.org/",
+  "category": "APIs",
+  "description": "Real-time and historical Formula 1 data including laps, car telemetry and positions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

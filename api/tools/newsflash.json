@@ -1,0 +1,12 @@
+{
+  "id": "newsflash",
+  "title": "Newsflash",
+  "url": "https://newsflash.sh/docs",
+  "category": "APIs",
+  "description": "Deduplicated news events from 260+ sources with corroboration/confidence scores for AI agents",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

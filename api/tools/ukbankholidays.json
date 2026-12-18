@@ -1,0 +1,12 @@
+{
+  "id": "ukbankholidays",
+  "title": "UK Bank Holidays",
+  "url": "https://www.gov.uk/bank-holidays.json",
+  "category": "APIs",
+  "description": "Bank holidays in England and Wales, Scotland and Northern Ireland",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "embrace",
+  "title": "Embrace",
+  "url": "https://embrace.io/",
+  "category": "Developer Tools",
+  "description": "Mobile app monitoring. Free for small teams with up to 1 million user sessions per year.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

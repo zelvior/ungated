@@ -1,0 +1,11 @@
+{
+  "id": "functions",
+  "title": "Functions",
+  "url": "https://azure.microsoft.com/services/functions/",
+  "category": "Cloud & Hosting",
+  "description": "1 million requests per month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

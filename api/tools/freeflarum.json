@@ -1,0 +1,11 @@
+{
+  "id": "freeflarum",
+  "title": "FreeFlarum",
+  "url": "https://freeflarum.com/",
+  "category": "Cloud & Hosting",
+  "description": "Community-powered free Flarum hosting for up to 250 users (donate to remove the watermark from the footer).",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "whenstherace",
+  "title": "WhensTheRace",
+  "url": "https://whenstherace.com/f1-schedule-json/",
+  "category": "APIs",
+  "description": "F1 season schedule with UTC session start times as JSON, RSS and iCal",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gmail",
+  "title": "Gmail",
+  "url": "https://developers.google.com/gmail/api/",
+  "category": "APIs",
+  "description": "Flexible, RESTful access to the user's inbox",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

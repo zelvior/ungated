@@ -1,0 +1,11 @@
+{
+  "id": "paperspace",
+  "title": "paperspace",
+  "url": "https://www.paperspace.com/",
+  "category": "Cloud & Hosting",
+  "description": "Build & scale AI models, Develop, train, and deploy AI applications, free plan: public projects, 5Gb storage, basic i…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

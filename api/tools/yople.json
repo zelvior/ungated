@@ -1,0 +1,12 @@
+{
+  "id": "yople",
+  "title": "Yople",
+  "url": "https://yople.org/agents",
+  "category": "APIs",
+  "description": "Retrieve workflow steps, responsible roles and approval gates as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

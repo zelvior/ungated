@@ -1,0 +1,12 @@
+{
+  "id": "soldstack",
+  "title": "SoldStack",
+  "url": "https://soldstack.fly.dev/docs",
+  "category": "APIs",
+  "description": "Sold resale listings from Poshmark with median price, days to sell and net payout after fees",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

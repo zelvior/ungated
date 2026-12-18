@@ -1,0 +1,12 @@
+{
+  "id": "pokapi",
+  "title": "Pokéapi",
+  "url": "https://pokeapi.co",
+  "category": "APIs",
+  "description": "Pokémon Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

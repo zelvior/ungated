@@ -1,0 +1,12 @@
+{
+  "id": "kkbox",
+  "title": "KKBOX",
+  "url": "https://developer.kkbox.com",
+  "category": "APIs",
+  "description": "Get music libraries, playlists, charts, and perform out of KKBOX's platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cloudflare-commands",
+  "title": "Cloudflare Commands",
+  "url": "https://agenticskills.io/skills/cloudflare-commands",
+  "category": "Agentic Skills",
+  "description": "Cloudflare's starting-point skill: helps an agent choose the right Cloudflare products for a job.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

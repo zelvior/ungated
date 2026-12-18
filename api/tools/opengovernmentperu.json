@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentperu",
+  "title": "Open Government, Peru",
+  "url": "https://www.datosabiertos.gob.pe/",
+  "category": "APIs",
+  "description": "Peru Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

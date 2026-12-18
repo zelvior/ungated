@@ -1,0 +1,12 @@
+{
+  "id": "devlifecheck",
+  "title": "DevLifeCheck",
+  "url": "https://devlifecheck.com/developers",
+  "category": "APIs",
+  "description": "Security-update end dates, recalls and evidence for 1,300+ phones, tablets, Chromebooks and routers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

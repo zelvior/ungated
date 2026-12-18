@@ -1,0 +1,11 @@
+{
+  "id": "bugbug",
+  "title": "BugBug",
+  "url": "https://bugbug.io/",
+  "category": "Developer Tools",
+  "description": "Lightweight test automation tool for web applications. It is easy to learn and doesn't require coding. You can run un…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

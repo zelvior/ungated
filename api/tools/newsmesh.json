@@ -1,0 +1,12 @@
+{
+  "id": "newsmesh",
+  "title": "NewsMesh",
+  "url": "https://newsmesh.co/docs",
+  "category": "APIs",
+  "description": "Premium news data from thousands of sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

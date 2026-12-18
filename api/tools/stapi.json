@@ -1,0 +1,12 @@
+{
+  "id": "stapi",
+  "title": "STAPI",
+  "url": "http://stapi.co",
+  "category": "APIs",
+  "description": "Information on all things Star Trek",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

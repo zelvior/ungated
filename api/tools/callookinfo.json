@@ -1,0 +1,12 @@
+{
+  "id": "callookinfo",
+  "title": "Callook.info",
+  "url": "https://callook.info",
+  "category": "APIs",
+  "description": "United States ham radio callsigns",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "agentisend",
+  "title": "AgentiSend",
+  "url": "https://agentisend.com/docs",
+  "category": "APIs",
+  "description": "Transactional email API for apps, with per-key send budgets and a kill switch for AI agents",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

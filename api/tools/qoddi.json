@@ -1,0 +1,11 @@
+{
+  "id": "qoddi",
+  "title": "Qoddi",
+  "url": "https://qoddi.com",
+  "category": "Cloud & Hosting",
+  "description": "PaaS service similar to Heroku with a developer-centric approach and all-inclusive features. Free tier for static ass…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

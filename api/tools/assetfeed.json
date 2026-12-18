@@ -1,0 +1,11 @@
+{
+  "id": "assetfeed",
+  "title": "AssetFeed",
+  "url": "https://assetfeed.com/models",
+  "category": "AI Tools",
+  "description": "AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

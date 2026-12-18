@@ -1,0 +1,11 @@
+{
+  "id": "sanityio",
+  "title": "Sanity.io",
+  "url": "https://www.sanity.io/",
+  "category": "Productivity",
+  "description": "Platform for structured content with an open-source editing environment and a real-time hosted data store. Unlimited …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

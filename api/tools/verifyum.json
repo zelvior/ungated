@@ -1,0 +1,12 @@
+{
+  "id": "verifyum",
+  "title": "Verifyum",
+  "url": "https://verifyum.com/agents",
+  "category": "APIs",
+  "description": "File timestamp proofs anchored on Solana from a locally computed commitment, no file upload",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

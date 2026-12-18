@@ -1,0 +1,11 @@
+{
+  "id": "calendly",
+  "title": "Calendly",
+  "url": "https://calendly.com",
+  "category": "Productivity",
+  "description": "Calendly is the tool for connecting and scheduling meetings. The free plan provides 1 Calendar connection per user an…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

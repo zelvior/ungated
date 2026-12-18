@@ -1,0 +1,12 @@
+{
+  "id": "postmon",
+  "title": "Postmon",
+  "url": "http://postmon.com.br",
+  "category": "APIs",
+  "description": "An API to query Brazilian ZIP codes and orders easily, quickly and free",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

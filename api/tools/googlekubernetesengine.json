@@ -1,0 +1,11 @@
+{
+  "id": "googlekubernetesengine",
+  "title": "Google Kubernetes Engine",
+  "url": "https://cloud.google.com/kubernetes-engine",
+  "category": "Cloud & Hosting",
+  "description": "No cluster management fee for one zonal cluster. Each user node is charged at standard Compute Engine pricing",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

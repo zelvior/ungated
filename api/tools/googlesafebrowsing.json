@@ -1,0 +1,12 @@
+{
+  "id": "googlesafebrowsing",
+  "title": "Google Safe Browsing",
+  "url": "https://developers.google.com/safe-browsing/",
+  "category": "APIs",
+  "description": "Google Link/Domain Flagging",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

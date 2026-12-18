@@ -1,0 +1,12 @@
+{
+  "id": "ipguardian",
+  "title": "IPGuardian",
+  "url": "https://ipguardian.net/docs",
+  "category": "APIs",
+  "description": "Check IP addresses against 140+ public threat intelligence blocklists",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "codeforces",
+  "title": "Codeforces",
+  "url": "https://codeforces.com/apiHelp",
+  "category": "APIs",
+  "description": "Get access to Codeforces data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

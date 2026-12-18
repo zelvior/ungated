@@ -1,0 +1,12 @@
+{
+  "id": "covid19datenhub",
+  "title": "Covid-19 Datenhub",
+  "url": "https://npgeo-corona-npgeo-de.hub.arcgis.com",
+  "category": "APIs",
+  "description": "Maps, datasets, applications and more in the context of COVID-19",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

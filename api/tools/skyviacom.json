@@ -1,0 +1,11 @@
+{
+  "id": "skyviacom",
+  "title": "skyvia.com",
+  "url": "https://skyvia.com/",
+  "category": "Cloud & Hosting",
+  "description": "Cloud Data Platform offers a free tier and all plans are completely free while in beta",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

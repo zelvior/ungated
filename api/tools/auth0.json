@@ -1,0 +1,11 @@
+{
+  "id": "auth0",
+  "title": "Auth0",
+  "url": "https://auth0.com/",
+  "category": "Productivity",
+  "description": "Hosted SSO. The free plan includes 25,000 MAUs, unlimited Social Connections, a custom domain, and more.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

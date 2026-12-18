@@ -1,0 +1,11 @@
+{
+  "id": "sucurisitecheck",
+  "title": "Sucuri SiteCheck",
+  "url": "https://sitecheck.sucuri.net",
+  "category": "Developer Tools",
+  "description": "Free website security check and malware scanner",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

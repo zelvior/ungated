@@ -1,0 +1,12 @@
+{
+  "id": "opendatanhsscotland",
+  "title": "Open Data NHS Scotland",
+  "url": "https://www.opendata.nhs.scot",
+  "category": "APIs",
+  "description": "Medical reference data and statistics by Public Health Scotland",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "gitguardian",
+  "title": "GitGuardian",
+  "url": "https://www.gitguardian.com",
+  "category": "Developer Tools",
+  "description": "Keep secrets out of your source code with automated secrets detection and remediation. Scan your git repos for 350+ t…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

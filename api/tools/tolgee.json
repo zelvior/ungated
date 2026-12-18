@@ -1,0 +1,11 @@
+{
+  "id": "tolgee",
+  "title": "Tolgee",
+  "url": "https://tolgee.io",
+  "category": "Productivity",
+  "description": "Free SaaS offering with limited translations, forever-free self-hosted version",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

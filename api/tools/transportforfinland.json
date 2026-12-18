@@ -1,0 +1,12 @@
+{
+  "id": "transportforfinland",
+  "title": "Transport for Finland",
+  "url": "https://digitransit.fi/en/developers/ ",
+  "category": "APIs",
+  "description": "Finnish transport API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "shadcn-ui",
+  "title": "shadcn/ui",
+  "url": "https://agenticskills.io/skills/shadcn",
+  "category": "Agentic Skills",
+  "description": "Official shadcn/ui skill — teaches agents the CLI v4, the registry system, component patterns, and Tailwind v4 config.",
+  "tags": [
+    "agentic-skills",
+    "design---ui-ux"
+  ],
+  "price": "Free"
+}

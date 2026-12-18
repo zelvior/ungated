@@ -1,0 +1,12 @@
+{
+  "id": "launch-review",
+  "title": "launch-review",
+  "url": "https://skills.rest/skill/launch-review-anthropics",
+  "category": "Agentic Skills",
+  "description": "Generate a calibrated legal review memo for product launches.",
+  "tags": [
+    "agentic-skills",
+    "legal---compliance"
+  ],
+  "price": "Free"
+}

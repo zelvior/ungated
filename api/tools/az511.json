@@ -1,0 +1,12 @@
+{
+  "id": "az511",
+  "title": "AZ511",
+  "url": "https://www.az511.com/developers/doc",
+  "category": "APIs",
+  "description": "Access traffic data from the ADOT API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

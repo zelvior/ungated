@@ -1,0 +1,12 @@
+{
+  "id": "googlecloudnatural",
+  "title": "Google Cloud Natural",
+  "url": "https://cloud.google.com/natural-language/docs/",
+  "category": "APIs",
+  "description": "Natural language understanding technology, including sentiment, entity and syntax analysis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

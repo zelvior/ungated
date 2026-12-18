@@ -1,0 +1,11 @@
+{
+  "id": "shieldsio",
+  "title": "shields.io",
+  "url": "https://shields.io",
+  "category": "Developer Tools",
+  "description": "Quality metadata badges for open source projects",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Free"
+}

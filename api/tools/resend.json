@@ -1,0 +1,11 @@
+{
+  "id": "resend",
+  "title": "Resend",
+  "url": "https://resend.com",
+  "category": "Productivity",
+  "description": "Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, three custom domains.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

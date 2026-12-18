@@ -1,0 +1,12 @@
+{
+  "id": "zippopotamus",
+  "title": "Zippopotam.us",
+  "url": "http://www.zippopotam.us",
+  "category": "APIs",
+  "description": "Get information about place such as country, city, state, etc",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

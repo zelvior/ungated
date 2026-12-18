@@ -1,0 +1,12 @@
+{
+  "id": "fmiopendata",
+  "title": "FMI Open Data",
+  "url": "https://en.ilmatieteenlaitos.fi/open-data",
+  "category": "APIs",
+  "description": "Finnish weather, sea, climate and radar observations via open WFS",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

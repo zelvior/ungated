@@ -1,0 +1,11 @@
+{
+  "id": "bencher",
+  "title": "Bencher",
+  "url": "https://bencher.dev/",
+  "category": "Developer Tools",
+  "description": "A continuous benchmarking tool suite to catch CI performance regressions. Free for all public projects.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

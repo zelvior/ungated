@@ -1,0 +1,12 @@
+{
+  "id": "kdenlive",
+  "title": "kdenlive",
+  "url": "https://github.com/KDE/kdenlive",
+  "category": "GitHub Repos",
+  "description": "MLT Framework video editor",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

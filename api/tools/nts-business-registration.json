@@ -1,0 +1,12 @@
+{
+  "id": "nts-business-registration",
+  "title": "nts-business-registration",
+  "url": "https://skills.rest/skill/nts-business-registration",
+  "category": "Agentic Skills",
+  "description": "Verifies Korean business registration authenticity and status via NTS public API proxy.",
+  "tags": [
+    "agentic-skills",
+    "legal---compliance"
+  ],
+  "price": "Free"
+}

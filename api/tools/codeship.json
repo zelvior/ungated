@@ -1,0 +1,12 @@
+{
+  "id": "codeship",
+  "title": "Codeship",
+  "url": "https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/",
+  "category": "APIs",
+  "description": "Codeship is a Continuous Integration Platform in the cloud",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

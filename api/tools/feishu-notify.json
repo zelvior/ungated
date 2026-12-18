@@ -1,0 +1,12 @@
+{
+  "id": "feishu-notify",
+  "title": "feishu-notify",
+  "url": "https://skills.rest/skill/feishu-notify",
+  "category": "Agentic Skills",
+  "description": "Send Feishu/Lark notifications via webhook or interactive modes.",
+  "tags": [
+    "agentic-skills",
+    "content---communication"
+  ],
+  "price": "Free"
+}

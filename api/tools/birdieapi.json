@@ -1,0 +1,12 @@
+{
+  "id": "birdieapi",
+  "title": "BirdieAPI",
+  "url": "https://birdieapi.com/docs",
+  "category": "APIs",
+  "description": "PGA Tour golf since 2001: leaderboards, hole-by-hole scores, courses, ratings and major winner odds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

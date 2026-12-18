@@ -1,0 +1,11 @@
+{
+  "id": "statusgatorcom",
+  "title": "statusgator.com",
+  "url": "https://statusgator.com/",
+  "category": "Developer Tools",
+  "description": "Status page monitoring, 3 monitors free",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

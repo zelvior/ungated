@@ -1,0 +1,12 @@
+{
+  "id": "eva",
+  "title": "EVA",
+  "url": "https://eva.pingutil.com/",
+  "category": "APIs",
+  "description": "Validate email addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

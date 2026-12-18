@@ -1,0 +1,12 @@
+{
+  "id": "covid19trackercanada",
+  "title": "COVID-19 Tracker Canada",
+  "url": "https://api.covid19tracker.ca/docs/1.0/overview",
+  "category": "APIs",
+  "description": "Details on Covid-19 cases across Canada",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

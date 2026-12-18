@@ -1,0 +1,12 @@
+{
+  "id": "openstatus",
+  "title": "OpenStatus",
+  "url": "https://github.com/openstatusHQ/openstatus",
+  "category": "GitHub Repos",
+  "description": "Open-source uptime monitoring & status pages.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

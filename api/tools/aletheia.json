@@ -1,0 +1,12 @@
+{
+  "id": "aletheia",
+  "title": "Aletheia",
+  "url": "https://aletheiaapi.com/",
+  "category": "APIs",
+  "description": "Insider trading data, earnings call analysis, financial statements, and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

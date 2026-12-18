@@ -1,0 +1,12 @@
+{
+  "id": "impalahotelbookings",
+  "title": "Impala Hotel Bookings",
+  "url": "https://docs.impala.travel/docs/booking-api/",
+  "category": "APIs",
+  "description": "Hotel content, rates and room bookings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

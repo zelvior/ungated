@@ -1,0 +1,12 @@
+{
+  "id": "n9e-query-alert-events",
+  "title": "n9e-query-alert-events",
+  "url": "https://skills.rest/skill/n9e-query-alert-events",
+  "category": "Agentic Skills",
+  "description": "Retrieve and filter Nightingale alarm events by severity, time range, and tags.",
+  "tags": [
+    "agentic-skills",
+    "data---analytics"
+  ],
+  "price": "Free"
+}

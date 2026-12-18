@@ -1,0 +1,12 @@
+{
+  "id": "deepbluealpha",
+  "title": "Deep Blue Alpha",
+  "url": "https://deepbluealpha.io/whale-api",
+  "category": "APIs",
+  "description": "Real-time Ethereum whale wallet tracking, DEX trades, net flow, and conviction scoring",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "somesystemsoperational",
+  "title": "Some Systems Operational",
+  "url": "https://somesystemsoperational.com/api",
+  "category": "APIs",
+  "description": "Live status and open incidents for 250+ internet services, read from their official status pages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

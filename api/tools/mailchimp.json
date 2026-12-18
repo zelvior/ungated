@@ -1,0 +1,12 @@
+{
+  "id": "mailchimp",
+  "title": "Mailchimp",
+  "url": "https://mailchimp.com/developer/",
+  "category": "APIs",
+  "description": "Send marketing campaigns and transactional mails",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "covid19jhucsse",
+  "title": "Covid-19 JHU CSSE",
+  "url": "https://nuttaphat.com/covid19-api/",
+  "category": "APIs",
+  "description": "Open-source API for exploring Covid19 cases based on JHU CSSE",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

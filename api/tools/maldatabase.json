@@ -1,0 +1,12 @@
+{
+  "id": "maldatabase",
+  "title": "MalDatabase",
+  "url": "https://maldatabase.com/api-doc.html",
+  "category": "APIs",
+  "description": "Provide malware datasets and threat intelligence feeds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

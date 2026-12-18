@@ -1,0 +1,11 @@
+{
+  "id": "healthchecksio",
+  "title": "healthchecks.io",
+  "url": "https://healthchecks.io",
+  "category": "Developer Tools",
+  "description": "Monitor your cron jobs and background tasks. Free for up to 20 checks.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

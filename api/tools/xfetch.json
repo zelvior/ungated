@@ -1,0 +1,12 @@
+{
+  "id": "xfetch",
+  "title": "xfetch",
+  "url": "https://xfetch.io",
+  "category": "APIs",
+  "description": "Read API for X/Twitter search, profiles, tweets, and social graph",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

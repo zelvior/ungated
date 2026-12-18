@@ -1,0 +1,11 @@
+{
+  "id": "amptdev",
+  "title": "ampt.dev",
+  "url": "https://getampt.com/",
+  "category": "Cloud & Hosting",
+  "description": "Ampt lets teams build, deploy, and scale JavaScript apps on AWS without complicated configs or managing infrastructur…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

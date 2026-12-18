@@ -1,0 +1,12 @@
+{
+  "id": "countapi",
+  "title": "CountAPI",
+  "url": "https://countapi.xyz",
+  "category": "APIs",
+  "description": "Free and simple counting service. You can use it to track page hits and specific events",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

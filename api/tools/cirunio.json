@@ -1,0 +1,11 @@
+{
+  "id": "cirunio",
+  "title": "cirun.io",
+  "url": "https://cirun.io",
+  "category": "Developer Tools",
+  "description": "Free for public GitHub repositories",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

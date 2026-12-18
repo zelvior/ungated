@@ -1,0 +1,11 @@
+{
+  "id": "ntailio",
+  "title": "ntail.io",
+  "url": "https://ntail.io/",
+  "category": "Productivity",
+  "description": "Serverless Apache Kafka streaming service. The free plan includes 200 KiB/s in, 400 KiB/s out, 1-day retention and up…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

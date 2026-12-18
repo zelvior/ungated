@@ -1,0 +1,12 @@
+{
+  "id": "transitradar",
+  "title": "TransitRadar",
+  "url": "https://transitradar.co.uk/scalar/",
+  "category": "APIs",
+  "description": "Live GB train and bus departures, train positions, journey planning and a daily punctuality archive",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

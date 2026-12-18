@@ -1,0 +1,12 @@
+{
+  "id": "countly",
+  "title": "Countly",
+  "url": "https://api.count.ly/",
+  "category": "APIs",
+  "description": "Countly web analytics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

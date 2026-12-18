@@ -1,0 +1,12 @@
+{
+  "id": "freedictionary",
+  "title": "Free Dictionary",
+  "url": "https://dictionaryapi.dev/",
+  "category": "APIs",
+  "description": "Definitions, phonetics, pronunciations, parts of speech, examples, synonyms",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

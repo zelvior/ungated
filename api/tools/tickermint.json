@@ -1,0 +1,12 @@
+{
+  "id": "tickermint",
+  "title": "TickerMint",
+  "url": "https://tickermint.cards/developers",
+  "category": "APIs",
+  "description": "Daily card prices and history for Pokémon, One Piece, Lorcana, Riftbound, Yu-Gi-Oh and Gundam",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

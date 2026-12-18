@@ -1,0 +1,12 @@
+{
+  "id": "postali",
+  "title": "Postali",
+  "url": "https://postali.app/api",
+  "category": "APIs",
+  "description": "Mexico Zip Codes API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

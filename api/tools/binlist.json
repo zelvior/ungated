@@ -1,0 +1,12 @@
+{
+  "id": "binlist",
+  "title": "Binlist",
+  "url": "https://binlist.net/",
+  "category": "APIs",
+  "description": "Public access to a database of IIN/BIN information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

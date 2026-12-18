@@ -1,0 +1,12 @@
+{
+  "id": "blender",
+  "title": "blender",
+  "url": "https://github.com/blender/blender",
+  "category": "GitHub Repos",
+  "description": "3D creation suite",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

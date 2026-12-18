@@ -1,0 +1,12 @@
+{
+  "id": "sthanioaddressparser",
+  "title": "sthan.io Address Parser",
+  "url": "https://sthan.io/products/address-parser-usa",
+  "category": "APIs",
+  "description": "Parse freeform US addresses into structured fields (house number, street, unit, city, state, ZIP)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

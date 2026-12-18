@@ -1,0 +1,12 @@
+{
+  "id": "gh-coolify",
+  "title": "Coolify",
+  "url": "https://github.com/coollabsio/coolify",
+  "category": "GitHub Repos",
+  "description": "An open-source, self-hosted alternative to Heroku/Netlify/Vercel.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "zornade",
+  "title": "Zornade",
+  "url": "https://app.zornade.com/api/",
+  "category": "APIs",
+  "description": "Cadastral parcels, geocoding, OMI valuations, risk and demographics for Italy (88M parcels)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

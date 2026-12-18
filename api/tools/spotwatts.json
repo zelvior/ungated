@@ -1,0 +1,12 @@
+{
+  "id": "spotwatts",
+  "title": "Spotwatts",
+  "url": "https://spotwatts.com/en/api",
+  "category": "APIs",
+  "description": "Nordic and Baltic day-ahead electricity prices, 15-minute and hourly, with VAT, for 15 price areas",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

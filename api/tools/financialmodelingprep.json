@@ -1,0 +1,12 @@
+{
+  "id": "financialmodelingprep",
+  "title": "Financial Modeling Prep",
+  "url": "https://site.financialmodelingprep.com/developer/docs",
+  "category": "APIs",
+  "description": "Realtime and historical stock data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

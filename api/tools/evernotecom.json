@@ -1,0 +1,11 @@
+{
+  "id": "evernotecom",
+  "title": "evernote.com",
+  "url": "https://evernote.com/",
+  "category": "Productivity",
+  "description": "Tool for organizing information. Share your notes and work together with others",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

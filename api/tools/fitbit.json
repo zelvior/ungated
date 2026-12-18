@@ -1,0 +1,12 @@
+{
+  "id": "fitbit",
+  "title": "Fitbit",
+  "url": "https://dev.fitbit.com/",
+  "category": "APIs",
+  "description": "Fitbit Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

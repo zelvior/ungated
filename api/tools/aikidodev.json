@@ -1,0 +1,11 @@
+{
+  "id": "aikidodev",
+  "title": "aikido.dev",
+  "url": "https://www.aikido.dev",
+  "category": "Developer Tools",
+  "description": "All-in-one appsec platform covering SCA, SAST, CSPM, DAST, Secrets, IaC, Malware, Container scanning, EOL,... Free pl…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

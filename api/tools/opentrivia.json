@@ -1,0 +1,12 @@
+{
+  "id": "opentrivia",
+  "title": "Open Trivia",
+  "url": "https://opentdb.com/api_config.php",
+  "category": "APIs",
+  "description": "Trivia Questions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

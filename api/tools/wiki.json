@@ -1,0 +1,11 @@
+{
+  "id": "wiki",
+  "title": "Wiki",
+  "url": "https://zoho.com/wiki",
+  "category": "Cloud & Hosting",
+  "description": "Free for three users with 50 MB storage, unlimited pages, zip backups, RSS & Atom feed, access controls & customizabl…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

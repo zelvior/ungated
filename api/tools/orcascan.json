@@ -1,0 +1,12 @@
+{
+  "id": "orcascan",
+  "title": "Orca Scan",
+  "url": "https://orcascan.com/guides/free-barcode-image-api-0e4a4fa6",
+  "category": "APIs",
+  "description": "Generate barcode images (QR, Code 128, EAN, Data Matrix and more) in SVG, PNG, JPG or PDF",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

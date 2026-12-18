@@ -1,0 +1,12 @@
+{
+  "id": "fruityvice",
+  "title": "Fruityvice",
+  "url": "https://www.fruityvice.com",
+  "category": "APIs",
+  "description": "Data about all kinds of fruit",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

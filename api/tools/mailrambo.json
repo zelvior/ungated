@@ -1,0 +1,12 @@
+{
+  "id": "mailrambo",
+  "title": "MailRambo",
+  "url": "https://www.mailrambo.com/developers",
+  "category": "APIs",
+  "description": "Verify email deliverability with a strict yes/no, disposable and catch-all detection",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

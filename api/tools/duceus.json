@@ -1,0 +1,12 @@
+{
+  "id": "duceus",
+  "title": "Duceus",
+  "url": "https://duceusapi.com/docs",
+  "category": "APIs",
+  "description": "Insider (PDMR) trades and major shareholdings from EU, EEA and UK registers, in one schema",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

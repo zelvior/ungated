@@ -1,0 +1,12 @@
+{
+  "id": "realtimesports",
+  "title": "Realtime Sports",
+  "url": "https://www.realtimesportsapi.com/docs",
+  "category": "APIs",
+  "description": "Live scores, play-by-play, schedules and odds for NFL, NBA, MLB, NHL, NCAA and soccer",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

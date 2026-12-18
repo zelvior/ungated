@@ -1,0 +1,12 @@
+{
+  "id": "socialswarm",
+  "title": "SocialSwarm",
+  "url": "https://social-swarm-main-aa77a19.zuplo.site",
+  "category": "APIs",
+  "description": "Turn articles into ready-to-post X thread drafts with different hooks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dialogflow",
+  "title": "Dialogflow",
+  "url": "https://cloud.google.com/dialogflow/docs/",
+  "category": "APIs",
+  "description": "Natural Language Processing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

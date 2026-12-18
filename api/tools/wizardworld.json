@@ -1,0 +1,12 @@
+{
+  "id": "wizardworld",
+  "title": "Wizard World",
+  "url": "https://wizard-world-api.herokuapp.com/swagger/index.html",
+  "category": "APIs",
+  "description": "Get information from the Harry Potter universe",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

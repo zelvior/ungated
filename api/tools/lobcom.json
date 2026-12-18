@@ -1,0 +1,12 @@
+{
+  "id": "lobcom",
+  "title": "Lob.com",
+  "url": "https://lob.com/",
+  "category": "APIs",
+  "description": "US Address Verification",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

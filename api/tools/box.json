@@ -1,0 +1,12 @@
+{
+  "id": "box",
+  "title": "Box",
+  "url": "https://developer.box.com/",
+  "category": "APIs",
+  "description": "File Sharing and Storage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

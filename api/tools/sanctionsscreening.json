@@ -1,0 +1,12 @@
+{
+  "id": "sanctionsscreening",
+  "title": "Sanctions Screening",
+  "url": "https://dataandapis.com/apis/sanctions",
+  "category": "APIs",
+  "description": "Fuzzy name screening against OFAC, UN, EU and UK sanctions lists plus PEPs, with list versions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

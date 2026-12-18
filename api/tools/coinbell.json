@@ -1,0 +1,12 @@
+{
+  "id": "coinbell",
+  "title": "Coinbell",
+  "url": "https://coinbell.org/developers",
+  "category": "APIs",
+  "description": "Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

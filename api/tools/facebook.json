@@ -1,0 +1,12 @@
+{
+  "id": "facebook",
+  "title": "Facebook",
+  "url": "https://developers.facebook.com/",
+  "category": "APIs",
+  "description": "Facebook Login, Share on FB, Social Plugins, Analytics and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

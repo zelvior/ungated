@@ -1,0 +1,12 @@
+{
+  "id": "tryhired",
+  "title": "TryHired",
+  "url": "https://tryhired.co/data/#api",
+  "category": "APIs",
+  "description": "Read-only U.S. career data: pay, outlook, requirements and comparisons from BLS and O*NET",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

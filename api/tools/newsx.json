@@ -1,0 +1,12 @@
+{
+  "id": "newsx",
+  "title": "NewsX",
+  "url": "https://rapidapi.com/machaao-inc-machaao-inc-default/api/newsx/",
+  "category": "APIs",
+  "description": "Get or Search Latest Breaking News with ML Powered Summaries 🤖",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

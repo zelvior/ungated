@@ -1,0 +1,11 @@
+{
+  "id": "realuptimeerrors",
+  "title": "RealUptime Errors",
+  "url": "https://realuptime.io/errors",
+  "category": "Developer Tools",
+  "description": "Error tracking that works with Sentry SDKs. Free for 10,000 events a month with 14-day retention; past the cap, event…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

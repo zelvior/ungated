@@ -1,0 +1,12 @@
+{
+  "id": "litportfreeproxy",
+  "title": "Litport Free Proxy",
+  "url": "https://litport.net/docs/free-proxy-api",
+  "category": "APIs",
+  "description": "Live-tested HTTP, SOCKS4, and SOCKS5 proxies with latency, uptime, and geolocation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

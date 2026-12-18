@@ -1,0 +1,12 @@
+{
+  "id": "pandlens",
+  "title": "Pandlens",
+  "url": "https://pandlens.nl/docs",
+  "category": "APIs",
+  "description": "Dutch property, building, energy label, 3D roof/solar, parcel and neighbourhood data by postal code",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

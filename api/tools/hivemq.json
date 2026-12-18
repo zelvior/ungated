@@ -1,0 +1,11 @@
+{
+  "id": "hivemq",
+  "title": "HiveMQ",
+  "url": "https://www.hivemq.com/mqtt-cloud-broker/",
+  "category": "Productivity",
+  "description": "Connect your MQTT devices to the Cloud Native IoT Messaging Broker.  Free to connect up to 100 devices (no credit car…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

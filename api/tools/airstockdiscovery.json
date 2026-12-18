@@ -1,0 +1,12 @@
+{
+  "id": "airstockdiscovery",
+  "title": "AIR Stock Discovery",
+  "url": "https://www.aistockradars.com/developers",
+  "category": "APIs",
+  "description": "AI-scored SEC filing events for small and mid-cap US companies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

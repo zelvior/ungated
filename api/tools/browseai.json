@@ -1,0 +1,11 @@
+{
+  "id": "browseai",
+  "title": "Browse AI",
+  "url": "https://www.browse.ai",
+  "category": "AI Tools",
+  "description": "Extracting and monitoring data on the web. 1k credits per month for free, equals 1k concurrent requests.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

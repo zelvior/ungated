@@ -1,0 +1,11 @@
+{
+  "id": "cisconetworkingacademy",
+  "title": "Cisco Networking Academy",
+  "url": "https://netacad.com/",
+  "category": "Productivity",
+  "description": "Offers free certification-aligned courses in topics like cybersecurity, networking, and Python.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

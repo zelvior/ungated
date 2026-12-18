@@ -1,0 +1,12 @@
+{
+  "id": "gyazo",
+  "title": "Gyazo",
+  "url": "https://gyazo.com/api/docs",
+  "category": "APIs",
+  "description": "Save & Share screen captures instantly",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

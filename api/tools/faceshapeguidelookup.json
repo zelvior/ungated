@@ -1,0 +1,12 @@
+{
+  "id": "faceshapeguidelookup",
+  "title": "Face Shape Guide Lookup",
+  "url": "https://myfaceshapechart.com/openapi.json",
+  "category": "APIs",
+  "description": "Read-only lookup for published face-shape guide records",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

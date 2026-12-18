@@ -1,0 +1,11 @@
+{
+  "id": "unkey",
+  "title": "Unkey",
+  "url": "https://www.unkey.com/",
+  "category": "Productivity",
+  "description": "Open-source API key management and rate-limiting platform. Free for up to 100,000 requests per month and 100 active A…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "linkedin",
+  "title": "LinkedIn",
+  "url": "https://docs.microsoft.com/en-us/linkedin/?context=linkedin/context",
+  "category": "APIs",
+  "description": "The foundation of all digital integrations with LinkedIn",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "openapi3designer",
+  "title": "OpenAPI3 Designer",
+  "url": "https://openapidesigner.com/",
+  "category": "AI Tools",
+  "description": "Visually create Open API 3 definitions for free.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

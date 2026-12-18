@@ -1,0 +1,12 @@
+{
+  "id": "githubeducation",
+  "title": "GitHub Education",
+  "url": "https://education.github.com/pack",
+  "category": "GitHub Repos",
+  "description": "Collection of free services for students. Registration required.",
+  "tags": [
+    "freebies",
+    "github"
+  ],
+  "price": "Freemium"
+}

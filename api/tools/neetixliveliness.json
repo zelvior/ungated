@@ -1,0 +1,12 @@
+{
+  "id": "neetixliveliness",
+  "title": "Neetix Liveliness",
+  "url": "https://liveliness.neetix.in/api-reference",
+  "category": "APIs",
+  "description": "Face liveness, presentation-attack detection and 1:1 face match for identity verification",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

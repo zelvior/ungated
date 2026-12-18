@@ -1,0 +1,12 @@
+{
+  "id": "peertube",
+  "title": "PeerTube",
+  "url": "https://github.com/Chocobozzz/PeerTube",
+  "category": "GitHub Repos",
+  "description": "Decentralized video platform",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

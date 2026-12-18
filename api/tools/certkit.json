@@ -1,0 +1,11 @@
+{
+  "id": "certkit",
+  "title": "CertKit",
+  "url": "https://www.certkit.io/certificate-management",
+  "category": "Developer Tools",
+  "description": "Manage SSL Certificate issuance, renewal, and monitoring. Search the Certificate Transparency Logs. Free for 3 certif…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "anydesk",
+  "title": "AnyDesk",
+  "url": "https://anydesk.com",
+  "category": "Freebies",
+  "description": "Free for 3 devices, no limits on the number and duration of sessions",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

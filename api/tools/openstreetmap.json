@@ -1,0 +1,12 @@
+{
+  "id": "openstreetmap",
+  "title": "OpenStreetMap",
+  "url": "http://wiki.openstreetmap.org/wiki/API",
+  "category": "APIs",
+  "description": "Navigation, geolocation and geographical data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

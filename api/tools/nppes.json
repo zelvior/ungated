@@ -1,0 +1,12 @@
+{
+  "id": "nppes",
+  "title": "NPPES",
+  "url": "https://npiregistry.cms.hhs.gov/registry/help-api",
+  "category": "APIs",
+  "description": "National Plan & Provider Enumeration System, info on healthcare providers registered in US",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

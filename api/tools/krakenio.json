@@ -1,0 +1,11 @@
+{
+  "id": "krakenio",
+  "title": "kraken.io",
+  "url": "https://kraken.io/",
+  "category": "Freebies",
+  "description": "Image optimization for website performance as a service, free plan up to 1 MB file size",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

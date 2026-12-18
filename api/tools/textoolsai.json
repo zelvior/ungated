@@ -1,0 +1,12 @@
+{
+  "id": "textoolsai",
+  "title": "TexToolsAI",
+  "url": "https://texttoolsai.org",
+  "category": "APIs",
+  "description": "Convert Markdown to sanitized HTML",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

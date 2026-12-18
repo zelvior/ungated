@@ -1,0 +1,12 @@
+{
+  "id": "transportli",
+  "title": "Transportli",
+  "url": "https://transportli.com/auto-transport/car-shipping-api/",
+  "category": "APIs",
+  "description": "Car shipping price ranges and carrier bids (price ranges need no key)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "blackhistoryfacts",
+  "title": "Black History Facts",
+  "url": "https://www.blackhistoryapi.io/docs",
+  "category": "APIs",
+  "description": "Contribute or search one of the largest black history fact databases on the web",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

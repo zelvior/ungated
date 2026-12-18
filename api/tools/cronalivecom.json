@@ -1,0 +1,11 @@
+{
+  "id": "cronalivecom",
+  "title": "cronalive.com",
+  "url": "https://cronalive.com",
+  "category": "Developer Tools",
+  "description": "Heartbeat monitoring for cron jobs, plus HTTP uptime and TLS expiry checks, and a Laravel package that creates checks…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

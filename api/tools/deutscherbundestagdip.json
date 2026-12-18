@@ -1,0 +1,12 @@
+{
+  "id": "deutscherbundestagdip",
+  "title": "Deutscher Bundestag DIP",
+  "url": "https://dip.bundestag.de/documents/informationsblatt_zur_dip_api_v01.pdf",
+  "category": "APIs",
+  "description": "This API provides read access to DIP entities (e.g. activities, persons, printed material)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "robustadev",
+  "title": "robusta.dev",
+  "url": "https://home.robusta.dev/",
+  "category": "Developer Tools",
+  "description": "Powerful Kubernetes monitoring based on Prometheus. Bring your own Prometheus or install the all-in-one bundle. The f…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

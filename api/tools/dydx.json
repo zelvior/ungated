@@ -1,0 +1,12 @@
+{
+  "id": "dydx",
+  "title": "dYdX",
+  "url": "https://docs.dydx.exchange/",
+  "category": "APIs",
+  "description": "Decentralized cryptocurrency exchange",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

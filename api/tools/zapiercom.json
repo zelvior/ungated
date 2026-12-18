@@ -1,0 +1,11 @@
+{
+  "id": "zapiercom",
+  "title": "zapier.com",
+  "url": "https://zapier.com/",
+  "category": "Cloud & Hosting",
+  "description": "Connect the apps you use to automate tasks. Five zaps every 15 minutes and 100 tasks/month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

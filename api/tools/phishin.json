@@ -1,0 +1,12 @@
+{
+  "id": "phishin",
+  "title": "Phishin",
+  "url": "https://phish.in/api-docs",
+  "category": "APIs",
+  "description": "A web-based archive of legal live audio recordings of the improvisational rock band Phish",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

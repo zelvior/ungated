@@ -1,0 +1,12 @@
+{
+  "id": "maskbreak",
+  "title": "Maskbreak",
+  "url": "https://maskbreak.com/api",
+  "category": "APIs",
+  "description": "Detect VPNs, proxies, Tor, bots and antidetect browsers at signup, login and checkout",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

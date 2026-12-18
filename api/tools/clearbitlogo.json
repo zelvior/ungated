@@ -1,0 +1,12 @@
+{
+  "id": "clearbitlogo",
+  "title": "Clearbit Logo",
+  "url": "https://clearbit.com/docs#logo-api",
+  "category": "APIs",
+  "description": "Search for company logos and embed them in your projects",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

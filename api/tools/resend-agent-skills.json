@@ -1,0 +1,12 @@
+{
+  "id": "resend-agent-skills",
+  "title": "Resend Agent Skills",
+  "url": "https://agenticskills.io/skills/resend-skills",
+  "category": "Agentic Skills",
+  "description": "Official Resend skills for sending and receiving emails through AI agents.",
+  "tags": [
+    "agentic-skills",
+    "backend"
+  ],
+  "price": "Free"
+}

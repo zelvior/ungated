@@ -1,0 +1,12 @@
+{
+  "id": "thisispaper",
+  "title": "Thisispaper",
+  "url": "https://www.thisispaper.com/intelligence/api-docs",
+  "category": "APIs",
+  "description": "Curated architecture, design, photography and art projects with visual-similarity and taste metadata",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

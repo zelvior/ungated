@@ -1,0 +1,12 @@
+{
+  "id": "lmstudio",
+  "title": "LM Studio",
+  "url": "https://github.com/lmstudio-ai/lms",
+  "category": "GitHub Repos",
+  "description": "Desktop app to discover, download, and run local LLMs with a beautiful UI.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

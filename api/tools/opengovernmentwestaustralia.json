@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentwestaustralia",
+  "title": "Open Government, West Australia",
+  "url": "https://data.wa.gov.au/",
+  "category": "APIs",
+  "description": "West Australia Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

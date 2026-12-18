@@ -1,0 +1,12 @@
+{
+  "id": "endoflifedate",
+  "title": "EndOfLife.date",
+  "url": "https://endoflife.date/docs/api",
+  "category": "APIs",
+  "description": "Software end-of-life dates and support lifecycles",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

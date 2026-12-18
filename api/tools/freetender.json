@@ -1,0 +1,12 @@
+{
+  "id": "freetender",
+  "title": "FreeTender",
+  "url": "https://freetender.net/developers",
+  "category": "APIs",
+  "description": "Open public tenders and grants from 200+ countries as JSON Feed, RSS and ICS",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

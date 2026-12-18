@@ -1,0 +1,12 @@
+{
+  "id": "aemet",
+  "title": "Aemet",
+  "url": "https://opendata.aemet.es/centrodedescargas/inicio",
+  "category": "APIs",
+  "description": "Weather and forecast data from Spain",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

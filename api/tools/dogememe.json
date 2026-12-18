@@ -1,0 +1,12 @@
+{
+  "id": "dogememe",
+  "title": "Doge-Meme",
+  "url": "https://api.doge-meme.lol/docs",
+  "category": "APIs",
+  "description": "Top meme posts from r/dogecoin which include 'Meme' flair",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "core",
+  "title": "CORE",
+  "url": "https://core.ac.uk/services#api",
+  "category": "APIs",
+  "description": "Access the world's Open Access research papers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

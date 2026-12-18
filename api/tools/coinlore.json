@@ -1,0 +1,12 @@
+{
+  "id": "coinlore",
+  "title": "Coinlore",
+  "url": "https://www.coinlore.com/cryptocurrency-data-api",
+  "category": "APIs",
+  "description": "Cryptocurrencies prices, volume and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

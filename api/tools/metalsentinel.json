@@ -1,0 +1,12 @@
+{
+  "id": "metalsentinel",
+  "title": "Metal Sentinel",
+  "url": "https://metal-sentinel.com/endpoints",
+  "category": "APIs",
+  "description": "Live and historical precious and base metal prices in 180+ currencies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

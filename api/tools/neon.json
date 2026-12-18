@@ -1,0 +1,11 @@
+{
+  "id": "neon",
+  "title": "Neon",
+  "url": "https://neon.com",
+  "category": "Cloud & Hosting",
+  "description": "Managed Postgres, 0.5 GB of storage per project, 100 projects, 10 branches per project, 100 CU-hours of compute per p…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

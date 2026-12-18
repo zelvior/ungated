@@ -1,0 +1,12 @@
+{
+  "id": "pangolinfoamazondata",
+  "title": "Pangolinfo Amazon Data",
+  "url": "https://docs.pangolinfo.com",
+  "category": "APIs",
+  "description": "Amazon product, review, search and Best Sellers data across 20+ marketplaces",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

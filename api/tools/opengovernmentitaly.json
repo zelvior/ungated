@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentitaly",
+  "title": "Open Government, Italy",
+  "url": "https://www.dati.gov.it/",
+  "category": "APIs",
+  "description": "Italy Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

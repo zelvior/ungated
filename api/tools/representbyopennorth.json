@@ -1,0 +1,12 @@
+{
+  "id": "representbyopennorth",
+  "title": "Represent by Open North",
+  "url": "https://represent.opennorth.ca/",
+  "category": "APIs",
+  "description": "Find Canadian Government Representatives",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

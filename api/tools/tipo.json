@@ -1,0 +1,12 @@
+{
+  "id": "tipo",
+  "title": "TIPO",
+  "url": "https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00",
+  "category": "APIs",
+  "description": "Taiwan patent search system api",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "disqus",
+  "title": "Disqus",
+  "url": "https://disqus.com/api/docs/auth/",
+  "category": "APIs",
+  "description": "Communicate with Disqus data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

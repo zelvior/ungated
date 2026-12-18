@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentspain",
+  "title": "Open Government, Spain",
+  "url": "https://datos.gob.es/en",
+  "category": "APIs",
+  "description": "Spain Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

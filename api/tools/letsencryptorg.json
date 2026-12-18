@@ -1,0 +1,11 @@
+{
+  "id": "letsencryptorg",
+  "title": "letsencrypt.org",
+  "url": "https://letsencrypt.org/",
+  "category": "Developer Tools",
+  "description": "Free SSL Certificate Authority with certs trusted by all major browsers",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

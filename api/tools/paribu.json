@@ -1,0 +1,12 @@
+{
+  "id": "paribu",
+  "title": "Paribu",
+  "url": "https://docs.paribu.com/api",
+  "category": "APIs",
+  "description": "Turkish cryptocurrency exchange with real-time market data, trading and WebSocket streams",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

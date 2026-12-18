@@ -1,0 +1,12 @@
+{
+  "id": "banknegaramalaysiaopendata",
+  "title": "Bank Negara Malaysia Open Data",
+  "url": "https://apikijangportal.bnm.gov.my/",
+  "category": "APIs",
+  "description": "Malaysia Central Bank Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

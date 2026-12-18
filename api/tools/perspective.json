@@ -1,0 +1,12 @@
+{
+  "id": "perspective",
+  "title": "Perspective",
+  "url": "https://perspectiveapi.com",
+  "category": "APIs",
+  "description": "NLP API to return probability that if text is toxic, obscene, insulting or threatening",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

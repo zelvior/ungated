@@ -1,0 +1,11 @@
+{
+  "id": "heptapodnet",
+  "title": "heptapod.net",
+  "url": "https://foss.heptapod.net/",
+  "category": "Developer Tools",
+  "description": "Heptapod is a friendly fork of GitLab Community Edition providing support for Mercurial",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

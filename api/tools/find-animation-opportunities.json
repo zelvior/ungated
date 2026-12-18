@@ -1,0 +1,12 @@
+{
+  "id": "find-animation-opportunities",
+  "title": "Find Animation Opportunities",
+  "url": "https://agenticskills.io/skills/find-animation-opportunities",
+  "category": "Agentic Skills",
+  "description": "Sweeps a codebase for places that should animate but don't, rejects the ones that shouldn't, and proposes exact motion.",
+  "tags": [
+    "agentic-skills",
+    "design"
+  ],
+  "price": "Free"
+}

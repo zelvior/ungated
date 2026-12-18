@@ -1,0 +1,12 @@
+{
+  "id": "memesio",
+  "title": "Memesio",
+  "url": "https://memesio.com/developers/api",
+  "category": "APIs",
+  "description": "Meme creation API with templates, editable captions and hosted share links",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

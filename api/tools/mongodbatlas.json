@@ -1,0 +1,11 @@
+{
+  "id": "mongodbatlas",
+  "title": "MongoDB Atlas",
+  "url": "https://www.mongodb.com/cloud/atlas",
+  "category": "Cloud & Hosting",
+  "description": "free tier gives 512 MB",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

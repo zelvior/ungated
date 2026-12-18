@@ -1,0 +1,12 @@
+{
+  "id": "trakt",
+  "title": "Trakt",
+  "url": "https://trakt.docs.apiary.io/",
+  "category": "APIs",
+  "description": "Movie and TV Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

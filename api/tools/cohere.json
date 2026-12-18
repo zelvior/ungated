@@ -1,0 +1,12 @@
+{
+  "id": "cohere",
+  "title": "Cohere",
+  "url": "https://docs.cohere.com/reference/about",
+  "category": "APIs",
+  "description": "NLP API for text generation, embeddings, classification and summarization with a free trial tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

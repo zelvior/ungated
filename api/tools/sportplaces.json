@@ -1,0 +1,12 @@
+{
+  "id": "sportplaces",
+  "title": "Sport Places",
+  "url": "https://developers.decathlon.com/products/sport-places",
+  "category": "APIs",
+  "description": "Crowd-source sports places around the world",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

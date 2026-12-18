@@ -1,0 +1,12 @@
+{
+  "id": "jstash",
+  "title": "jstash",
+  "url": "https://jstash.app/docs/",
+  "category": "APIs",
+  "description": "Save JSON with one request and get a URL; private JSON for each signed-in user of your app",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

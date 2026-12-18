@@ -1,0 +1,12 @@
+{
+  "id": "thesportsdb",
+  "title": "TheSportsDB",
+  "url": "https://www.thesportsdb.com/api.php",
+  "category": "APIs",
+  "description": "Crowd-Sourced Sports Data and Artwork",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

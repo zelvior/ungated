@@ -1,0 +1,12 @@
+{
+  "id": "sportvision",
+  "title": "Sport Vision",
+  "url": "https://developers.decathlon.com/products/sport-vision",
+  "category": "APIs",
+  "description": "Identify sport, brands and gear in an image. Also does image sports captioning",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

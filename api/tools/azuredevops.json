@@ -1,0 +1,11 @@
+{
+  "id": "azuredevops",
+  "title": "Azure DevOps",
+  "url": "https://azure.microsoft.com/services/devops/",
+  "category": "Cloud & Hosting",
+  "description": "5 active users, unlimited private Git repos",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

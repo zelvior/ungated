@@ -1,0 +1,12 @@
+{
+  "id": "bureauoflaborstatistics",
+  "title": "Bureau of Labor Statistics",
+  "url": "https://www.bls.gov/developers/",
+  "category": "APIs",
+  "description": "US labor statistics: inflation, unemployment, wages and productivity",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

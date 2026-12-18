@@ -1,0 +1,12 @@
+{
+  "id": "collegescorecardedgov",
+  "title": "CollegeScoreCard.ed.gov",
+  "url": "https://collegescorecard.ed.gov/data/",
+  "category": "APIs",
+  "description": "Data on higher education institutions in the United States",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

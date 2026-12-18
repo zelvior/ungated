@@ -1,0 +1,11 @@
+{
+  "id": "jira",
+  "title": "Jira",
+  "url": "https://www.atlassian.com/software/jira",
+  "category": "Freebies",
+  "description": "Advanced software development project management tool used in many corporate environments. Free plan for up to 10 users.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

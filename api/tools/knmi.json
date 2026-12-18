@@ -1,0 +1,12 @@
+{
+  "id": "knmi",
+  "title": "KNMI",
+  "url": "https://developer.dataplatform.knmi.nl/",
+  "category": "APIs",
+  "description": "Dutch weather, radar and climate data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

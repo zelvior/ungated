@@ -1,0 +1,12 @@
+{
+  "id": "plaid",
+  "title": "Plaid",
+  "url": "https://www.plaid.com/docs",
+  "category": "APIs",
+  "description": "Connect with user's bank accounts and access transaction data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

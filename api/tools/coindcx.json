@@ -1,0 +1,12 @@
+{
+  "id": "coindcx",
+  "title": "CoinDCX",
+  "url": "https://docs.coindcx.com/",
+  "category": "APIs",
+  "description": "Cryptocurrency Trading Platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

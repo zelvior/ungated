@@ -1,0 +1,12 @@
+{
+  "id": "fishwatch",
+  "title": "FishWatch",
+  "url": "https://www.fishwatch.gov/developers",
+  "category": "APIs",
+  "description": "Information and pictures about individual fish species",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

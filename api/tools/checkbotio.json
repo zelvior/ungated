@@ -1,0 +1,11 @@
+{
+  "id": "checkbotio",
+  "title": "checkbot.io",
+  "url": "https://www.checkbot.io/",
+  "category": "Developer Tools",
+  "description": "Browser extension that tests if your website follows 50+ SEO, speed and security best practices. Free tier for smalle…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

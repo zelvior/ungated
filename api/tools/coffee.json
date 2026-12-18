@@ -1,0 +1,12 @@
+{
+  "id": "coffee",
+  "title": "Coffee",
+  "url": "https://coffee.alexflipnote.dev/",
+  "category": "APIs",
+  "description": "Random pictures of coffee",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

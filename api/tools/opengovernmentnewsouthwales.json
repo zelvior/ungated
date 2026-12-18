@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentnewsouthwales",
+  "title": "Open Government, New South Wales",
+  "url": "https://api.nsw.gov.au/",
+  "category": "APIs",
+  "description": "New South Wales Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

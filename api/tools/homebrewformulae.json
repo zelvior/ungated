@@ -1,0 +1,12 @@
+{
+  "id": "homebrewformulae",
+  "title": "Homebrew Formulae",
+  "url": "https://formulae.brew.sh/api/",
+  "category": "APIs",
+  "description": "Package and cask data for the Homebrew package manager",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

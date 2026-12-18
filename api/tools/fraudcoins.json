@@ -1,0 +1,12 @@
+{
+  "id": "fraudcoins",
+  "title": "FraudCoins",
+  "url": "https://fraudcoins.com/data/",
+  "category": "APIs",
+  "description": "On-chain top-10 holder concentration and contract permissions for crypto tokens",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

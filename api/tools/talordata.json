@@ -1,0 +1,12 @@
+{
+  "id": "talordata",
+  "title": "Talordata",
+  "url": "https://docs.talordata.com/",
+  "category": "APIs",
+  "description": "SERP data from major search engines with a free trial",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

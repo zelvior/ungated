@@ -1,0 +1,12 @@
+{
+  "id": "pixabay",
+  "title": "Pixabay",
+  "url": "https://pixabay.com/sk/service/about/api/",
+  "category": "APIs",
+  "description": "Photography",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

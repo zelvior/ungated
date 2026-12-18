@@ -1,0 +1,11 @@
+{
+  "id": "imgen",
+  "title": "imgen",
+  "url": "https://www.jitbit.com/imgen/",
+  "category": "Freebies",
+  "description": "On the fly image generation API (text over background, logo) for opengraph images, free, no watermark, CDN",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

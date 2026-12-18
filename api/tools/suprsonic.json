@@ -1,0 +1,12 @@
+{
+  "id": "suprsonic",
+  "title": "Suprsonic",
+  "url": "https://suprsonic.ai",
+  "category": "APIs",
+  "description": "Unified agent API: search, scrape, enrich, image gen, TTS, STT, messaging. One key, 20+ capabilities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

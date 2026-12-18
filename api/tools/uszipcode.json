@@ -1,0 +1,12 @@
+{
+  "id": "uszipcode",
+  "title": "US ZipCode",
+  "url": "https://www.smarty.com/docs/cloud/us-zipcode-api",
+  "category": "APIs",
+  "description": "Validate and append data for any US ZipCode",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

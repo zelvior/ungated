@@ -1,0 +1,12 @@
+{
+  "id": "nationalgrideso",
+  "title": "National Grid ESO",
+  "url": "https://data.nationalgrideso.com/",
+  "category": "APIs",
+  "description": "Open data from Great Britain’s Electricity System Operator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

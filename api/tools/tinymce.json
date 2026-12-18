@@ -1,0 +1,11 @@
+{
+  "id": "tinymce",
+  "title": "TinyMCE",
+  "url": "https://www.tiny.cloud",
+  "category": "AI Tools",
+  "description": "rich text editing API. Core features are free for unlimited usage.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

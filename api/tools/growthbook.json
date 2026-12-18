@@ -1,0 +1,11 @@
+{
+  "id": "growthbook",
+  "title": "GrowthBook",
+  "url": "https://growthbook.io",
+  "category": "Developer Tools",
+  "description": "Open source feature flag and A/B testing provider with built-in Bayesian statistical analysis engine. Free for up to …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

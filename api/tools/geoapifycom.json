@@ -1,0 +1,11 @@
+{
+  "id": "geoapifycom",
+  "title": "geoapify.com",
+  "url": "https://www.geoapify.com/",
+  "category": "Freebies",
+  "description": "Vector and raster map tiles, geocoding, places, routing, isolines APIs. Three thousand free requests/day.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

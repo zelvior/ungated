@@ -1,0 +1,12 @@
+{
+  "id": "xfinlab",
+  "title": "XFINLAB",
+  "url": "https://www.xfinlab.com/intelligence-api.html",
+  "category": "APIs",
+  "description": "Market events, sentiment, technical analysis and macro data for stocks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

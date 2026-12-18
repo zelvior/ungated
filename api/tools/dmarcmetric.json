@@ -1,0 +1,11 @@
+{
+  "id": "dmarcmetric",
+  "title": "DMARCmetric",
+  "url": "https://dmarcmetric.com/",
+  "category": "Productivity",
+  "description": "DMARC report monitoring with named sending sources, SPF/DKIM alignment and plain-English summaries. Free for 1 domain…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

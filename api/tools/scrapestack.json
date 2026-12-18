@@ -1,0 +1,12 @@
+{
+  "id": "scrapestack",
+  "title": "scrapestack",
+  "url": "https://scrapestack.com/",
+  "category": "APIs",
+  "description": "Real-time, Scalable Proxy & Web Scraping REST API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

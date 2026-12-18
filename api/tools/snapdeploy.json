@@ -1,0 +1,11 @@
+{
+  "id": "snapdeploy",
+  "title": "SnapDeploy",
+  "url": "https://snapdeploy.dev/",
+  "category": "Cloud & Hosting",
+  "description": "Docker containers or GitHub repos, hosted on AWS. Free tier: up to 4 containers, 100 running hours a month, 10 deploy…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

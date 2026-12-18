@@ -1,0 +1,12 @@
+{
+  "id": "mathjs",
+  "title": "MathJS",
+  "url": "https://api.mathjs.org/",
+  "category": "APIs",
+  "description": "Evaluate math expressions via GET or POST as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

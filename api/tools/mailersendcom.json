@@ -1,0 +1,11 @@
+{
+  "id": "mailersendcom",
+  "title": "MailerSend.com",
+  "url": "https://www.mailersend.com",
+  "category": "Productivity",
+  "description": "Email API, SMTP, 500 emails/month free for transactional emails, 100 API requests/day",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

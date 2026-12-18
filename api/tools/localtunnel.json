@@ -1,0 +1,11 @@
+{
+  "id": "localtunnel",
+  "title": "localtunnel",
+  "url": "https://theboroer.github.io/localtunnel-www/",
+  "category": "Developer Tools",
+  "description": "Expose locally running servers over a tunnel to a public URL. Free hosted version, and open source.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

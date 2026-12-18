@@ -1,0 +1,12 @@
+{
+  "id": "prisma-client-api",
+  "title": "Prisma Client API",
+  "url": "https://www.skills.sh/prisma/skills/prisma-client-api",
+  "category": "Agentic Skills",
+  "description": "Best practices for Prisma Client API usage.",
+  "tags": [
+    "agentic-skills",
+    "database"
+  ],
+  "price": "Free"
+}

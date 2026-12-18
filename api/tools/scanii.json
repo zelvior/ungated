@@ -1,0 +1,12 @@
+{
+  "id": "scanii",
+  "title": "Scanii",
+  "url": "https://docs.scanii.com/",
+  "category": "APIs",
+  "description": "Simple REST API that can scan submitted documents/files for the presence of threats",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

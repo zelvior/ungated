@@ -1,0 +1,12 @@
+{
+  "id": "longevityworldcup",
+  "title": "Longevity World Cup",
+  "url": "https://longevityworldcup.com/api/data/athletes",
+  "category": "APIs",
+  "description": "Public biological age competition data with biomarkers and rankings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

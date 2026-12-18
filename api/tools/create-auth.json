@@ -1,0 +1,12 @@
+{
+  "id": "create-auth",
+  "title": "Create Auth",
+  "url": "https://agenticskills.io/skills/create-auth",
+  "category": "Agentic Skills",
+  "description": "Create full authentication setup with Better Auth including OAuth providers.",
+  "tags": [
+    "agentic-skills",
+    "backend"
+  ],
+  "price": "Free"
+}

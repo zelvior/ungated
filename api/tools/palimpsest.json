@@ -1,0 +1,12 @@
+{
+  "id": "palimpsest",
+  "title": "Palimpsest",
+  "url": "https://www.palimpsest.info",
+  "category": "APIs",
+  "description": "Revision-safe China economic observations and censorship measurement datasets with keyless MCP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "edamam",
+  "title": "Edamam",
+  "url": "https://developer.edamam.com/",
+  "category": "APIs",
+  "description": "Food and nutrition data API with recipe search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

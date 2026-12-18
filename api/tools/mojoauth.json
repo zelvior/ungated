@@ -1,0 +1,11 @@
+{
+  "id": "mojoauth",
+  "title": "MojoAuth",
+  "url": "https://mojoauth.com/",
+  "category": "Productivity",
+  "description": "MojoAuth makes it easy to implement Passwordless authentication on your web, mobile, or any application in minutes.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

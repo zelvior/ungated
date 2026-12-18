@@ -1,0 +1,12 @@
+{
+  "id": "azure-kubernetes-service",
+  "title": "Azure Kubernetes Service",
+  "url": "https://agenticskills.io/skills/azure-kubernetes-service",
+  "category": "Agentic Skills",
+  "description": "Run production Kubernetes on Azure: cluster creation, node pools, networking, ingress.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

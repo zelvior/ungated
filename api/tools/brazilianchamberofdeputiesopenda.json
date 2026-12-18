@@ -1,0 +1,12 @@
+{
+  "id": "brazilianchamberofdeputiesopenda",
+  "title": "Brazilian Chamber of Deputies Open Data",
+  "url": "https://dadosabertos.camara.leg.br/swagger/api.html",
+  "category": "APIs",
+  "description": "Provides legislative information in Apis XML and JSON, as well as files in various formats",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "halo",
+  "title": "Halo",
+  "url": "https://developer.haloapi.com/",
+  "category": "APIs",
+  "description": "Halo 5 and Halo Wars 2 Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

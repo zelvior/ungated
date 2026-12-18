@@ -1,0 +1,12 @@
+{
+  "id": "imgur",
+  "title": "Imgur",
+  "url": "https://apidocs.imgur.com/",
+  "category": "APIs",
+  "description": "Images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

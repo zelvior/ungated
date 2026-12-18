@@ -1,0 +1,12 @@
+{
+  "id": "gutendex",
+  "title": "Gutendex",
+  "url": "https://gutendex.com/",
+  "category": "APIs",
+  "description": "Web-API for fetching data from Project Gutenberg Books Library",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "starwarsimages",
+  "title": "Star Wars Images",
+  "url": "https://starwarsgallery.netlify.app/swapi-image-api/",
+  "category": "APIs",
+  "description": "Images for SWAPI people, planets, species, starships and vehicles by ID",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

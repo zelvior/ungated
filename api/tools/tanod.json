@@ -1,0 +1,12 @@
+{
+  "id": "tanod",
+  "title": "Tanod",
+  "url": "https://tanod.dev/",
+  "category": "APIs",
+  "description": "Pay-per-call scans of smart contracts, addresses and MCP/skill packages; small free daily tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

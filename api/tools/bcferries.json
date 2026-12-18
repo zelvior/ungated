@@ -1,0 +1,12 @@
+{
+  "id": "bcferries",
+  "title": "BC Ferries",
+  "url": "https://www.bcferriesapi.ca",
+  "category": "APIs",
+  "description": "Sailing times and capacities for BC Ferries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

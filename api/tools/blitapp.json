@@ -1,0 +1,12 @@
+{
+  "id": "blitapp",
+  "title": "Blitapp",
+  "url": "https://blitapp.com/api/",
+  "category": "APIs",
+  "description": "Schedule screenshots of web pages and sync them to your cloud",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

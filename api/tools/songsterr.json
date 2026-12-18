@@ -1,0 +1,12 @@
+{
+  "id": "songsterr",
+  "title": "Songsterr",
+  "url": "https://www.songsterr.com/",
+  "category": "APIs",
+  "description": "Provides guitar, bass and drums tabs and chords",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

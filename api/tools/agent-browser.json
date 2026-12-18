@@ -1,0 +1,12 @@
+{
+  "id": "agent-browser",
+  "title": "Agent Browser",
+  "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+  "category": "Agentic Skills",
+  "description": "Browse and interact with web content using AI agents.",
+  "tags": [
+    "agentic-skills",
+    "tools"
+  ],
+  "price": "Free"
+}

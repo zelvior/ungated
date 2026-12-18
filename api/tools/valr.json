@@ -1,0 +1,12 @@
+{
+  "id": "valr",
+  "title": "VALR",
+  "url": "https://docs.valr.com/",
+  "category": "APIs",
+  "description": "Cryptocurrency Exchange based in South Africa",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

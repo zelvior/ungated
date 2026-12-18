@@ -1,0 +1,12 @@
+{
+  "id": "footballdata",
+  "title": "Football-Data",
+  "url": "https://www.football-data.org",
+  "category": "APIs",
+  "description": "Football data with matches info, players, teams, and competitions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

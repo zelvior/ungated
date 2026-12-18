@@ -1,0 +1,12 @@
+{
+  "id": "patentref",
+  "title": "PatentRef",
+  "url": "https://patentref.io/docs/?utm_source=publicapis",
+  "category": "APIs",
+  "description": "PatentsView-compatible API for US patent grants since 1976: claims, citations, CPC, fee status",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

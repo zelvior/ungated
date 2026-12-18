@@ -1,0 +1,12 @@
+{
+  "id": "peakmetrics",
+  "title": "PeakMetrics",
+  "url": "https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news",
+  "category": "APIs",
+  "description": "News articles and public datasets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

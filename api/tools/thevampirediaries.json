@@ -1,0 +1,12 @@
+{
+  "id": "thevampirediaries",
+  "title": "The Vampire Diaries",
+  "url": "https://vampire-diaries-api.netlify.app/",
+  "category": "APIs",
+  "description": "TV Show Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

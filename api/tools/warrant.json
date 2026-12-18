@@ -1,0 +1,12 @@
+{
+  "id": "warrant",
+  "title": "Warrant",
+  "url": "https://warrant.dev/",
+  "category": "APIs",
+  "description": "APIs for authorization and access control",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

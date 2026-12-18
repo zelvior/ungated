@@ -1,0 +1,11 @@
+{
+  "id": "neocities",
+  "title": "Neocities",
+  "url": "https://neocities.org",
+  "category": "Cloud & Hosting",
+  "description": "Static, 1 GB free storage with 200 GB Bandwidth.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

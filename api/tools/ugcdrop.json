@@ -1,0 +1,12 @@
+{
+  "id": "ugcdrop",
+  "title": "UGCdrop",
+  "url": "https://ugcdrop.com/api",
+  "category": "APIs",
+  "description": "Search real UGC video clips (reactions, hooks, b-roll) by emotion, niche, age and setting",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

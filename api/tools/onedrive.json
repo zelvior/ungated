@@ -1,0 +1,12 @@
+{
+  "id": "onedrive",
+  "title": "OneDrive",
+  "url": "https://developer.microsoft.com/onedrive",
+  "category": "APIs",
+  "description": "File Sharing and Storage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "theguardian",
+  "title": "The Guardian",
+  "url": "http://open-platform.theguardian.com/",
+  "category": "APIs",
+  "description": "Access all the content the Guardian creates, categorised by tags and section",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

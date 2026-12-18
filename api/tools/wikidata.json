@@ -1,0 +1,12 @@
+{
+  "id": "wikidata",
+  "title": "Wikidata",
+  "url": "https://www.wikidata.org/w/api.php?action=help",
+  "category": "APIs",
+  "description": "Collaboratively edited knowledge base operated by the Wikimedia Foundation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

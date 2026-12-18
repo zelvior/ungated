@@ -1,0 +1,11 @@
+{
+  "id": "here",
+  "title": "here",
+  "url": "https://developer.here.com/",
+  "category": "Freebies",
+  "description": "APIs and SDKs for maps and location-aware apps. 250k transactions/month for free.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

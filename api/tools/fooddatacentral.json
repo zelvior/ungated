@@ -1,0 +1,12 @@
+{
+  "id": "fooddatacentral",
+  "title": "FoodData Central",
+  "url": "https://fdc.nal.usda.gov/",
+  "category": "APIs",
+  "description": "National Nutrient Database for Standard Reference",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

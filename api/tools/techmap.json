@@ -1,0 +1,12 @@
+{
+  "id": "techmap",
+  "title": "Techmap",
+  "url": "https://api.techmap.io/jobs-api",
+  "category": "APIs",
+  "description": "Job postings from 185 sources in 250 countries and territories, with an archive since 2020",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "quelllm",
+  "title": "QuelLLM",
+  "url": "https://quelllm.fr/api/",
+  "category": "APIs",
+  "description": "Open-weight language model catalogue with memory requirements and installation metadata",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

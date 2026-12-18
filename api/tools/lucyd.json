@@ -1,0 +1,12 @@
+{
+  "id": "lucyd",
+  "title": "Lucyd",
+  "url": "https://lucyd.trade/api-docs",
+  "category": "APIs",
+  "description": "Bitcoin Up/Down prediction markets on testnet: markets, trades, positions, order books",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

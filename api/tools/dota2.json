@@ -1,0 +1,12 @@
+{
+  "id": "dota2",
+  "title": "Dota 2",
+  "url": "https://docs.opendota.com/",
+  "category": "APIs",
+  "description": "Provides information about Player stats , Match stats, Rankings for Dota 2",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

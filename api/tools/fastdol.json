@@ -1,0 +1,12 @@
+{
+  "id": "fastdol",
+  "title": "FastDOL",
+  "url": "https://www.fastdol.com/docs",
+  "category": "APIs",
+  "description": "Federal enforcement records for US employers: OSHA, WHD, MSHA, EPA, NLRB, and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

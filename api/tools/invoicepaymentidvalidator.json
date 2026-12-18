@@ -1,0 +1,12 @@
+{
+  "id": "invoicepaymentidvalidator",
+  "title": "Invoice & Payment ID Validator",
+  "url": "https://rapidapi.com/MohamedBahaa/api/invoice-payment-id-validator",
+  "category": "APIs",
+  "description": "Validate IBAN, BIC, EU VAT (live VIES), UK VAT and EIN, with a pay/review/hold payee check",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

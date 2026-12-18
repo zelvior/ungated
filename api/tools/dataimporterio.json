@@ -1,0 +1,11 @@
+{
+  "id": "dataimporterio",
+  "title": "Dataimporter.io",
+  "url": "https://www.dataimporter.io",
+  "category": "AI Tools",
+  "description": "Tool for connecting, cleaning, and importing data into Salesforce. Free Plan includes up to 20,000 records per month.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

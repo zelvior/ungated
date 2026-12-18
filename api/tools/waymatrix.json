@@ -1,0 +1,11 @@
+{
+  "id": "waymatrix",
+  "title": "WayMatrix",
+  "url": "https://www.waymatrix.io",
+  "category": "Freebies",
+  "description": "Provides travel duration and distance matrices, directions and isochrone API for North America. The free plan covers …",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

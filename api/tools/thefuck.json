@@ -1,0 +1,12 @@
+{
+  "id": "thefuck",
+  "title": "thefuck",
+  "url": "https://github.com/nvbn/thefuck",
+  "category": "GitHub Repos",
+  "description": "Corrects your previous command",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

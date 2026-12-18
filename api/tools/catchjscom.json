@@ -1,0 +1,11 @@
+{
+  "id": "catchjscom",
+  "title": "CatchJS.com",
+  "url": "https://catchjs.com/",
+  "category": "Developer Tools",
+  "description": "JavaScript error tracking with screenshots and click trails. Free for open-source projects.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

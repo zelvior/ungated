@@ -1,0 +1,12 @@
+{
+  "id": "usperdiem",
+  "title": "US Per Diem",
+  "url": "https://us-per-diem-api.narwhalapis.workers.dev",
+  "category": "APIs",
+  "description": "GSA lodging and M&IE per diem rates for US cities by ZIP, state and fiscal year",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cartscout",
+  "title": "CartScout",
+  "url": "https://rapidapi.com/veselinveselinov06/api/cartscout-api",
+  "category": "APIs",
+  "description": "Price, stock, variants and GTIN from Shopify, WooCommerce, Walmart and eBay product pages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

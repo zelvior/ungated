@@ -1,0 +1,12 @@
+{
+  "id": "fertilityclinics",
+  "title": "FertilityClinics",
+  "url": "https://fertilityclinics.fyi/developers",
+  "category": "APIs",
+  "description": "US fertility and IVF clinics built from CDC public data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

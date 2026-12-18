@@ -1,0 +1,11 @@
+{
+  "id": "cloudshell",
+  "title": "Cloud Shell",
+  "url": "https://cloud.google.com/shell",
+  "category": "Cloud & Hosting",
+  "description": "Web-based Linux shell/primary IDE with 5GB of persistent storage. 60-hour limit per week",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

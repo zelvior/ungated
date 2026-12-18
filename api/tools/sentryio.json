@@ -1,0 +1,11 @@
+{
+  "id": "sentryio",
+  "title": "sentry.io",
+  "url": "https://sentry.io/",
+  "category": "Developer Tools",
+  "description": "Sentry tracks app exceptions in real-time and has a small free plan. Free for 5k errors per month/ 1 user, unrestrict…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

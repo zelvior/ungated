@@ -1,0 +1,11 @@
+{
+  "id": "workos",
+  "title": "WorkOS",
+  "url": "https://workos.com/",
+  "category": "Productivity",
+  "description": "Free user management and authentication for up to 1 Million MAUs. Support email + password, social auth, Magic Auth, …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

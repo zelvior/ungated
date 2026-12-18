@@ -1,0 +1,12 @@
+{
+  "id": "togetherai",
+  "title": "Together AI",
+  "url": "https://docs.together.ai/docs/quickstart",
+  "category": "APIs",
+  "description": "Fast inference API for open-source LLMs including Llama, Qwen, DeepSeek with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

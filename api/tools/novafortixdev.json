@@ -1,0 +1,12 @@
+{
+  "id": "novafortixdev",
+  "title": "NovaFortix Dev",
+  "url": "https://public-dev-apis.surge.sh",
+  "category": "APIs",
+  "description": "Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

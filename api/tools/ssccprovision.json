@@ -1,0 +1,12 @@
+{
+  "id": "ssccprovision",
+  "title": "SSCC Pro Vision",
+  "url": "https://pormenores.net/sscc/sscc-api-guide.html",
+  "category": "APIs",
+  "description": "GS1 SSCC-18 validation, check digit calculation, and multi-format EDIFACT/IDoc extraction",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

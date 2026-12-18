@@ -1,0 +1,11 @@
+{
+  "id": "codeacio",
+  "title": "Codeac.io",
+  "url": "https://www.codeac.io/infrastructure-as-code.html?ref=free-for-dev",
+  "category": "Developer Tools",
+  "description": "Automated Infrastructure as Code review tool for DevOps integrates with GitHub, Bitbucket, and GitLab (even self-host…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

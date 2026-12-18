@@ -1,0 +1,12 @@
+{
+  "id": "eventbrite",
+  "title": "Eventbrite",
+  "url": "https://www.eventbrite.com/platform/api/",
+  "category": "APIs",
+  "description": "Find events",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

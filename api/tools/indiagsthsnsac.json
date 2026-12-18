@@ -1,0 +1,12 @@
+{
+  "id": "indiagsthsnsac",
+  "title": "India GST HSN & SAC",
+  "url": "https://gst-hsn-sac-api.vercel.app/docs",
+  "category": "APIs",
+  "description": "Indian GST HSN and SAC classification code lookup and search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

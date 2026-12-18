@@ -1,0 +1,11 @@
+{
+  "id": "pingzen",
+  "title": "Pingzen",
+  "url": "https://pingzen.dev",
+  "category": "Developer Tools",
+  "description": "Free uptime and API monitoring with up to 55 monitors, 1-minute check intervals, and instant alerts.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

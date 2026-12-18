@@ -1,0 +1,12 @@
+{
+  "id": "smartapi",
+  "title": "SmartAPI",
+  "url": "https://smartapi.angelbroking.com/",
+  "category": "APIs",
+  "description": "Gain access to set of <SmartAPI> and create end-to-end broking services",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "supabase",
+  "title": "Supabase",
+  "url": "https://supabase.com",
+  "category": "Cloud & Hosting",
+  "description": "Open-source Firebase alternative: Postgres DB, auth, storage, and realtime in one platform.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "vault",
+  "title": "Vault",
+  "url": "https://zoho.com/vault",
+  "category": "Cloud & Hosting",
+  "description": "Password Management is accessible for Individuals.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

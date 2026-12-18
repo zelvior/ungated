@@ -1,0 +1,12 @@
+{
+  "id": "btcturk",
+  "title": "BtcTurk",
+  "url": "https://docs.btcturk.com/",
+  "category": "APIs",
+  "description": "Real-time cryptocurrency data, graphs and API that allows buy&sell",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

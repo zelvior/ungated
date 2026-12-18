@@ -1,0 +1,11 @@
+{
+  "id": "edx",
+  "title": "edX",
+  "url": "https://www.edx.org/",
+  "category": "Productivity",
+  "description": "Offers access to over 4,000 free online courses from 250 leading institutions, including Harvard and MIT, specializin…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

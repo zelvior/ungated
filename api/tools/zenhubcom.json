@@ -1,0 +1,11 @@
+{
+  "id": "zenhubcom",
+  "title": "zenhub.com",
+  "url": "https://www.zenhub.com",
+  "category": "Freebies",
+  "description": "The only project management solution inside GitHub. Free for public repos, OSS, and nonprofit organizations",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "deepnote",
+  "title": "Deepnote",
+  "url": "https://deepnote.com",
+  "category": "AI Tools",
+  "description": "A new data science notebook. Jupyter is compatible with real-time collaboration and running in the cloud. The free ti…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

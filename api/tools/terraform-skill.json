@@ -1,0 +1,12 @@
+{
+  "id": "terraform-skill",
+  "title": "Terraform Skill",
+  "url": "https://agenticskills.io/skills/terraform-skill",
+  "category": "Agentic Skills",
+  "description": "Community Terraform infrastructure-as-code best practices and patterns.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cratedb",
+  "title": "CrateDB",
+  "url": "https://cratedb.com/",
+  "category": "Cloud & Hosting",
+  "description": "Distributed Open Source SQL database for real-time analytics. Free Tier CRFREE: One-node with 2 CPUs, 2 GiB of memory…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

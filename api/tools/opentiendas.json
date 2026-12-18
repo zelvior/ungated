@@ -1,0 +1,12 @@
+{
+  "id": "opentiendas",
+  "title": "OpenTiendas",
+  "url": "https://opentiendas.dev/redocusaurus/plugin-redoc-0.yaml",
+  "category": "APIs",
+  "description": "Official e-commerce API and webhooks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

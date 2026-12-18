@@ -1,0 +1,12 @@
+{
+  "id": "sharkdpbat",
+  "title": "sharkdp/bat",
+  "url": "https://github.com/sharkdp/bat",
+  "category": "GitHub Repos",
+  "description": "A <code class=\"language-plaintext highlighter-rouge\">cat</code> clone with syntax highlighting, line numbers, and git integration.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

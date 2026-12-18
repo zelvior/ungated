@@ -1,0 +1,11 @@
+{
+  "id": "slab",
+  "title": "Slab",
+  "url": "https://slab.com/",
+  "category": "Productivity",
+  "description": "A modern knowledge management service for teams. Free for up to 10 users.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "infuraethereum",
+  "title": "INFURA Ethereum",
+  "url": "https://infura.io/product/ethereum",
+  "category": "APIs",
+  "description": "Interaction with the Ethereum mainnet and several testnets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

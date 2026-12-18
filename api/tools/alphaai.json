@@ -1,0 +1,11 @@
+{
+  "id": "alphaai",
+  "title": "AlphaAI",
+  "url": "https://alphai.io/developers",
+  "category": "AI Tools",
+  "description": "Financial news API and MCP server. Every article gets per-ticker impact analysis, a category, and a 1-10 relevance sc…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

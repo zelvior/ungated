@@ -1,0 +1,12 @@
+{
+  "id": "toolalize",
+  "title": "Toolalize",
+  "url": "https://toolalize.com/openapi.json",
+  "category": "APIs",
+  "description": "Unit and live currency conversion with NIST SI factors, no key needed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

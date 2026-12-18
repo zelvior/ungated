@@ -1,0 +1,11 @@
+{
+  "id": "noipat",
+  "title": "noip.at",
+  "url": "https://noip.at/",
+  "category": "Cloud & Hosting",
+  "description": "Free DDNS service without registration, tracking, logging or advertising. No limit to domains.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

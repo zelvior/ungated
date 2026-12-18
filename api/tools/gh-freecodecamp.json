@@ -1,0 +1,12 @@
+{
+  "id": "gh-freecodecamp",
+  "title": "freeCodeCamp",
+  "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+  "category": "GitHub Repos",
+  "description": "Learn to code for free.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

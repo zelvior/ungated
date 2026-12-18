@@ -1,0 +1,12 @@
+{
+  "id": "urgencesqubec",
+  "title": "Urgences Québec",
+  "url": "https://sante.handled.tools/api",
+  "category": "APIs",
+  "description": "Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

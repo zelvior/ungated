@@ -1,0 +1,12 @@
+{
+  "id": "clawhub-content-rights-correspondence",
+  "title": "clawhub-content-rights-correspondence",
+  "url": "https://skills.rest/skill/clawhub-content-rights-correspondence",
+  "category": "Agentic Skills",
+  "description": "Draft, send, and record ClawHub content-rights correspondence via the admin CLI.",
+  "tags": [
+    "agentic-skills",
+    "legal---compliance"
+  ],
+  "price": "Free"
+}

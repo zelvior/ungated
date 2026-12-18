@@ -1,0 +1,12 @@
+{
+  "id": "bountycheck",
+  "title": "BountyCheck",
+  "url": "https://bountycheck.vercel.app",
+  "category": "APIs",
+  "description": "Claimability verdicts for GitHub bounty issues; free stats and sample, checks paid per call via x402",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

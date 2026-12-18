@@ -1,0 +1,12 @@
+{
+  "id": "hiraktranslation",
+  "title": "Hirak Translation",
+  "url": "https://translate.hirak.site/",
+  "category": "APIs",
+  "description": "Translate between 21 of most used languages, accurate, unlimited requests",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

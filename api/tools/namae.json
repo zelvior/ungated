@@ -1,0 +1,11 @@
+{
+  "id": "namae",
+  "title": "Namae",
+  "url": "https://namae.dev/",
+  "category": "Developer Tools",
+  "description": "Search various websites like GitHub, Gitlab, Heroku, Netlify, and many more for the availability of your project name.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "namecheck",
+  "title": "NameCheck",
+  "url": "https://getnamecheck.xyz/api/",
+  "category": "APIs",
+  "description": "Free US trademark search and YouTube handle check, no key required",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

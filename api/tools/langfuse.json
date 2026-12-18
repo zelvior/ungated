@@ -1,0 +1,11 @@
+{
+  "id": "langfuse",
+  "title": "Langfuse",
+  "url": "https://langfuse.com/",
+  "category": "AI Tools",
+  "description": "Open-source LLM engineering platform that helps teams collaboratively debug, analyze, and iterate on their LLM applic…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "reqres",
+  "title": "ReqRes",
+  "url": "https://reqres.in/ ",
+  "category": "APIs",
+  "description": "A hosted REST-API ready to respond to your AJAX requests",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

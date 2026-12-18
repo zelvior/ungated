@@ -1,0 +1,11 @@
+{
+  "id": "whatthediff",
+  "title": "What The Diff",
+  "url": "https://whatthediff.ai",
+  "category": "AI Tools",
+  "description": "AI-powered code review assistant. The free plan has a limit of 25,000 monthly tokens (~10 PRs).",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

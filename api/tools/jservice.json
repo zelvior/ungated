@@ -1,0 +1,12 @@
+{
+  "id": "jservice",
+  "title": "Jservice",
+  "url": "http://jservice.io",
+  "category": "APIs",
+  "description": "Jeopardy Question Database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

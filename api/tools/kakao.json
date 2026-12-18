@@ -1,0 +1,12 @@
+{
+  "id": "kakao",
+  "title": "Kakao",
+  "url": "https://developers.kakao.com/",
+  "category": "APIs",
+  "description": "Kakao Login, Share on KakaoTalk, Social Plugins and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

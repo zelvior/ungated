@@ -1,0 +1,12 @@
+{
+  "id": "bugcrowd",
+  "title": "Bugcrowd",
+  "url": "https://docs.bugcrowd.com/api/getting-started/",
+  "category": "APIs",
+  "description": "Bugcrowd API for interacting and tracking the reported issues programmatically",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tokopedia",
+  "title": "Tokopedia",
+  "url": "https://developer.tokopedia.com/openapi/guide/#/",
+  "category": "APIs",
+  "description": "Tokopedia's Official API for integration of various services from Tokopedia",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "postmanecho",
+  "title": "Postman Echo",
+  "url": "https://www.postman-echo.com",
+  "category": "APIs",
+  "description": "Test api server to receive and return value from HTTP method",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

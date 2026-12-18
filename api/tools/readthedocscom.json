@@ -1,0 +1,11 @@
+{
+  "id": "readthedocscom",
+  "title": "readthedocs.com",
+  "url": "https://readthedocs.com/",
+  "category": "Cloud & Hosting",
+  "description": "Free documentation hosting with versioning, PDF generation, and more",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

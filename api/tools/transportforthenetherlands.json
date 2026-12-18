@@ -1,0 +1,12 @@
+{
+  "id": "transportforthenetherlands",
+  "title": "Transport for The Netherlands",
+  "url": "http://www.ns.nl/reisinformatie/ns-api",
+  "category": "APIs",
+  "description": "NS, only trains",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

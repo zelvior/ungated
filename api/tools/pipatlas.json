@@ -1,0 +1,12 @@
+{
+  "id": "pipatlas",
+  "title": "PipAtlas",
+  "url": "https://pipatlas.com/api-docs",
+  "category": "APIs",
+  "description": "Forex economic calendar JSON from the ForexFactory feed: time, currency, impact, forecast, previous",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

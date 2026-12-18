@@ -1,0 +1,12 @@
+{
+  "id": "watsonnaturallanguageunderstandi",
+  "title": "Watson Natural Language Understanding",
+  "url": "https://cloud.ibm.com/apidocs/natural-language-understanding",
+  "category": "APIs",
+  "description": "Natural language processing for advanced text analysis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

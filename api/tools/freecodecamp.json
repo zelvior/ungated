@@ -1,0 +1,11 @@
+{
+  "id": "freecodecamp",
+  "title": "FreeCodeCamp",
+  "url": "https://www.freecodecamp.org/",
+  "category": "Productivity",
+  "description": "Open-source platform offering free courses and certifications in Data Analysis, Information Security, Web Development…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

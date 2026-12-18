@@ -1,0 +1,12 @@
+{
+  "id": "ipfindio",
+  "title": "ipfind.io",
+  "url": "https://ipfind.io",
+  "category": "APIs",
+  "description": "Geographic location of an IP address or any domain name along with some other useful information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "instructor",
+  "title": "Instructor",
+  "url": "https://github.com/567-labs/instructor",
+  "category": "GitHub Repos",
+  "description": "Structured, typed output from LLMs with automatic validation.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

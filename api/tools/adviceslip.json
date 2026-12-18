@@ -1,0 +1,12 @@
+{
+  "id": "adviceslip",
+  "title": "Advice Slip",
+  "url": "http://api.adviceslip.com/",
+  "category": "APIs",
+  "description": "Generate random advice slips",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

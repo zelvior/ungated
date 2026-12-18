@@ -1,0 +1,11 @@
+{
+  "id": "glauca",
+  "title": "Glauca",
+  "url": "https://docs.glauca.digital/hexdns/",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS hosting for up to 3 domains and DNSSEC support",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

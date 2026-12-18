@@ -1,0 +1,12 @@
+{
+  "id": "galaxymovies",
+  "title": "Galaxy Movies",
+  "url": "https://galaxymovies.app/api/streaming-changes?provider=netflix",
+  "category": "APIs",
+  "description": "Daily arrivals and departures per US streaming service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "vesselapi",
+  "title": "VesselAPI",
+  "url": "https://vesselapi.com/docs",
+  "category": "APIs",
+  "description": "Vessel positions, vessel search, port events, port lookup and EU MRV emissions by IMO or MMSI",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "soilpoint",
+  "title": "SoilPoint",
+  "url": "https://soilpoint.dev/docs",
+  "category": "APIs",
+  "description": "US soil properties at a lat/lon from USDA SSURGO: texture, drainage, pH, organic matter",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

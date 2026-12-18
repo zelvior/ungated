@@ -1,0 +1,12 @@
+{
+  "id": "mailtesterninja",
+  "title": "MailTester Ninja",
+  "url": "https://mailtester.ninja/api/",
+  "category": "APIs",
+  "description": "Verify email addresses live with the mail server, catch-all and disposable detection, free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

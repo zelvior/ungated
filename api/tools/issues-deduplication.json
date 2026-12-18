@@ -1,0 +1,12 @@
+{
+  "id": "issues-deduplication",
+  "title": "issues-deduplication",
+  "url": "https://skills.rest/skill/issues-deduplication",
+  "category": "Agentic Skills",
+  "description": "Detect duplicate YouTrack issues and link them to a primary issue.",
+  "tags": [
+    "agentic-skills",
+    "product---management"
+  ],
+  "price": "Free"
+}

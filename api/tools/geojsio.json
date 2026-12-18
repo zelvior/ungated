@@ -1,0 +1,11 @@
+{
+  "id": "geojsio",
+  "title": "geojs.io",
+  "url": "https://www.geojs.io/",
+  "category": "Freebies",
+  "description": "Highly available REST/JSON/JSONP IP Geolocation lookup API.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

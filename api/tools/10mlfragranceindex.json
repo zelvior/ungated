@@ -1,0 +1,12 @@
+{
+  "id": "10mlfragranceindex",
+  "title": "10ML Fragrance Index",
+  "url": "https://mcp.10ml.com/openapi.json",
+  "category": "APIs",
+  "description": "Perfume knowledge: notes, accords, families, similar scents, houses, guides. By 10ML",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

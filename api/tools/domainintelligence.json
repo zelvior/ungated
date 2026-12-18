@@ -1,0 +1,12 @@
+{
+  "id": "domainintelligence",
+  "title": "Domain Intelligence",
+  "url": "https://oti-labs.com/domain-intelligence-api",
+  "category": "APIs",
+  "description": "DNS, WHOIS/RDAP, SSL, subdomain enumeration, and email security in one parallel call",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

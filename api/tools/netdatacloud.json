@@ -1,0 +1,11 @@
+{
+  "id": "netdatacloud",
+  "title": "netdata.cloud",
+  "url": "https://www.netdata.cloud/",
+  "category": "Developer Tools",
+  "description": "Netdata is an open-source tool to collect real-time metrics. It's a growing product and can also be found on GitHub!",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

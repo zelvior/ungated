@@ -1,0 +1,12 @@
+{
+  "id": "azure-developer-cli-deployment",
+  "title": "Azure Developer CLI Deployment",
+  "url": "https://agenticskills.io/skills/azd-deployment",
+  "category": "Agentic Skills",
+  "description": "Azure Container Apps deployment with Azure Developer CLI (azd).",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

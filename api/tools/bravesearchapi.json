@@ -1,0 +1,11 @@
+{
+  "id": "bravesearchapi",
+  "title": "Brave Search API",
+  "url": "https://brave.com/search/api/",
+  "category": "AI Tools",
+  "description": "Independent web, news, image, video search and AI/LLM context API, suitable for RAG pipelines and AI agents. Free tie…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

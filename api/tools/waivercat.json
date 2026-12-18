@@ -1,0 +1,11 @@
+{
+  "id": "waivercat",
+  "title": "WaiverCat",
+  "url": "https://waivercat.com",
+  "category": "Productivity",
+  "description": "Electronic Signature platform with a REST API. You can receive notifications with webhooks. Free plan watermarks sign…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

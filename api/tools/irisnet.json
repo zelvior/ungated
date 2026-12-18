@@ -1,0 +1,12 @@
+{
+  "id": "irisnet",
+  "title": "Irisnet",
+  "url": "https://irisnet.de/api/",
+  "category": "APIs",
+  "description": "Realtime content moderation API that blocks or blurs unwanted images in real-time",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

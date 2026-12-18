@@ -1,0 +1,11 @@
+{
+  "id": "abstractapi",
+  "title": "Abstract API",
+  "url": "https://www.abstractapi.com",
+  "category": "AI Tools",
+  "description": "API suite for various use cases, including IP geolocation, phone number validation, or email validation.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "vercel-cli-with-tokens",
+  "title": "Vercel CLI with Tokens",
+  "url": "https://agenticskills.io/skills/vercel-cli-with-tokens",
+  "category": "Agentic Skills",
+  "description": "Deploy and manage Vercel projects using token-based authentication instead of interactive login.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "machinetutors",
+  "title": "Machinetutors",
+  "url": "https://machinetutors.com/api",
+  "category": "APIs",
+  "description": "AI Solutions: Video/Image Classification & Tagging, NSFW, Icon/Image/Audio Search, NLP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

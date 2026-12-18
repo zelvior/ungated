@@ -1,0 +1,11 @@
+{
+  "id": "iplocate",
+  "title": "IPLocate",
+  "url": "https://www.iplocate.io",
+  "category": "AI Tools",
+  "description": "IP Geolocation API, free up to 1,000 requests/day. Includes proxy/VPN/hosting detection, ASN data, IP to Company, and…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

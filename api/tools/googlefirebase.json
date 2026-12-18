@@ -1,0 +1,12 @@
+{
+  "id": "googlefirebase",
+  "title": "Google Firebase",
+  "url": "https://firebase.google.com/docs",
+  "category": "APIs",
+  "description": "Google's mobile application development platform that helps build, improve, and grow app",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

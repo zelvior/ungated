@@ -1,0 +1,12 @@
+{
+  "id": "churchcalendar",
+  "title": "Church Calendar",
+  "url": "http://calapi.inadiutorium.cz/",
+  "category": "APIs",
+  "description": "Catholic liturgical calendar",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

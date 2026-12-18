@@ -1,0 +1,12 @@
+{
+  "id": "metaphorsum",
+  "title": "Metaphorsum",
+  "url": "http://metaphorpsum.com/",
+  "category": "APIs",
+  "description": "Generate demo paragraphs giving number of words and sentences",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

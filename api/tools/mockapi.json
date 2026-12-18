@@ -1,0 +1,11 @@
+{
+  "id": "mockapi",
+  "title": "MockAPI",
+  "url": "https://www.mockapi.io/",
+  "category": "AI Tools",
+  "description": "MockAPI is a simple tool that lets you quickly mock up APIs, generate custom data, and perform operations using a RES…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

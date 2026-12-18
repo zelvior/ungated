@@ -1,0 +1,11 @@
+{
+  "id": "brevo",
+  "title": "Brevo",
+  "url": "https://www.brevo.com/",
+  "category": "Productivity",
+  "description": "9,000 emails/month, 300 emails/day free",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

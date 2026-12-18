@@ -1,0 +1,12 @@
+{
+  "id": "disney",
+  "title": "Disney",
+  "url": "https://disneyapi.dev",
+  "category": "APIs",
+  "description": "Information of Disney characters",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

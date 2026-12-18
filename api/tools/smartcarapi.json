@@ -1,0 +1,11 @@
+{
+  "id": "smartcarapi",
+  "title": "Smartcar API",
+  "url": "https://smartcar.com",
+  "category": "Freebies",
+  "description": "An API for cars to locate, get fuel tank, battery levels, odometer, unlock/lock doors, etc.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

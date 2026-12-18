@@ -1,0 +1,11 @@
+{
+  "id": "latitude",
+  "title": "Latitude",
+  "url": "https://latitude.so",
+  "category": "AI Tools",
+  "description": "Open-source (MIT) LLM observability and evaluation platform to trace, monitor, and evaluate AI agents in production. …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "telemetrydev",
+  "title": "telemetry.dev",
+  "url": "https://telemetry.dev",
+  "category": "AI Tools",
+  "description": "Observability for AI/LLM apps built on OpenTelemetry. Traces model calls and tool steps with tokens, cost, latency an…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

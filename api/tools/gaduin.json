@@ -1,0 +1,12 @@
+{
+  "id": "gaduin",
+  "title": "GADUIN",
+  "url": "https://gaduin.com/docs/api",
+  "category": "APIs",
+  "description": "Flight status, airport and rail station boards, ship traffic at 28 chokepoints, 667 port boards",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "goldpricedev",
+  "title": "Goldprice.dev",
+  "url": "https://goldprice.dev/docs",
+  "category": "APIs",
+  "description": "Cross-validated gold, silver & copper spot, futures & 30-year history in 13 currencies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

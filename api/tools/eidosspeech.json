@@ -1,0 +1,12 @@
+{
+  "id": "eidosspeech",
+  "title": "eidosSpeech",
+  "url": "https://eidosspeech.xyz",
+  "category": "APIs",
+  "description": "Free text-to-speech API with 1,200+ neural voices in 75+ languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

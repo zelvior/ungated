@@ -1,0 +1,12 @@
+{
+  "id": "importio",
+  "title": "import.io",
+  "url": "http://api.docs.import.io/",
+  "category": "APIs",
+  "description": "Retrieve structured data from a website or RSS feed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

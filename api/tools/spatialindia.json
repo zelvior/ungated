@@ -1,0 +1,12 @@
+{
+  "id": "spatialindia",
+  "title": "Spatial India",
+  "url": "https://api.spatialindia.com",
+  "category": "APIs",
+  "description": "District-level data for India: Census, NFHS-5, NCRB, RBI and more, reconciled onto one map",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

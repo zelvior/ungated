@@ -1,0 +1,12 @@
+{
+  "id": "nlpcloud",
+  "title": "NLP Cloud",
+  "url": "https://nlpcloud.io",
+  "category": "APIs",
+  "description": "NLP API using spaCy and transformers for NER, sentiments, classification, summarization, and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "solidping",
+  "title": "SolidPing",
+  "url": "https://docs.solidping.io/docs/api",
+  "category": "APIs",
+  "description": "Create and run uptime checks, read results and incidents, manage status pages, with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

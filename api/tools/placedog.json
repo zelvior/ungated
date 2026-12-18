@@ -1,0 +1,12 @@
+{
+  "id": "placedog",
+  "title": "PlaceDog",
+  "url": "https://place.dog",
+  "category": "APIs",
+  "description": "Placeholder Dog pictures",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

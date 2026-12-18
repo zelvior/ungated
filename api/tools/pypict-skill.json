@@ -1,0 +1,12 @@
+{
+  "id": "pypict-skill",
+  "title": "PyPICT Skill",
+  "url": "https://agenticskills.io/skills/pypict-skill",
+  "category": "Agentic Skills",
+  "description": "Pairwise Independent Combinatorial Testing for optimized, minimal test suites.",
+  "tags": [
+    "agentic-skills",
+    "testing"
+  ],
+  "price": "Free"
+}

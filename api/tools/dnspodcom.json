@@ -1,0 +1,11 @@
+{
+  "id": "dnspodcom",
+  "title": "dnspod.com",
+  "url": "https://www.dnspod.com/",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS hosting.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

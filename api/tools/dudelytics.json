@@ -1,0 +1,12 @@
+{
+  "id": "dudelytics",
+  "title": "Dudelytics",
+  "url": "https://dudelytics.com/en/dpmi/data/",
+  "category": "APIs",
+  "description": "Productive crypto indices, daily benchmarks, sector indices and market-stress data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

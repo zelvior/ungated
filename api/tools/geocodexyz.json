@@ -1,0 +1,12 @@
+{
+  "id": "geocodexyz",
+  "title": "Geocode.xyz",
+  "url": "https://geocode.xyz/api",
+  "category": "APIs",
+  "description": "Provides worldwide forward/reverse geocoding, batch geocoding and geoparsing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

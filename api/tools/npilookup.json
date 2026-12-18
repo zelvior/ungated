@@ -1,0 +1,12 @@
+{
+  "id": "npilookup",
+  "title": "NPI Lookup",
+  "url": "https://dataandapis.com/apis/healthcare-providers",
+  "category": "APIs",
+  "description": "Search 9.4M US healthcare providers by NPI, name, taxonomy or location from NPPES data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

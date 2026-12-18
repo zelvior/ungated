@@ -1,0 +1,11 @@
+{
+  "id": "debugmailio",
+  "title": "debugmail.io",
+  "url": "https://debugmail.io/",
+  "category": "Productivity",
+  "description": "Easy to use testing mail server for developers",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

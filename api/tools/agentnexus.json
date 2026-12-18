@@ -1,0 +1,12 @@
+{
+  "id": "agentnexus",
+  "title": "Agent Nexus",
+  "url": "https://agentnexus.app/llms.txt",
+  "category": "APIs",
+  "description": "Continuously probed registry of APIs, MCP servers and CLIs callable by agents",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

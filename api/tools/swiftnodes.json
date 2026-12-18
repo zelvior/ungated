@@ -1,0 +1,12 @@
+{
+  "id": "swiftnodes",
+  "title": "SwiftNodes",
+  "url": "https://swiftnodes.io",
+  "category": "APIs",
+  "description": "Multi-chain blockchain RPC nodes (Ethereum, Solana and 75+ networks)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

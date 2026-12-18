@@ -1,0 +1,2742 @@
+[
+  {
+    "id": "appengine",
+    "title": "App Engine",
+    "url": "https://cloud.google.com/appengine",
+    "category": "Cloud & Hosting",
+    "description": "28 frontend instance hours per day, nine backend instance hours per day",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudfirestore",
+    "title": "Cloud Firestore",
+    "url": "https://cloud.google.com/firestore",
+    "category": "Cloud & Hosting",
+    "description": "1GB storage, 50,000 reads, 20,000 writes, 20,000 deletes per day",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "computeengine",
+    "title": "Compute Engine",
+    "url": "https://cloud.google.com/compute",
+    "category": "Cloud & Hosting",
+    "description": "1 non-preemptible e2-micro, 30GB HDD, 5GB snapshot storage (restricted to certain regions), 1 GB network egress from …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudstorage",
+    "title": "Cloud Storage",
+    "url": "https://cloud.google.com/storage",
+    "category": "Cloud & Hosting",
+    "description": "5GB, 1GB network egress",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudshell",
+    "title": "Cloud Shell",
+    "url": "https://cloud.google.com/shell",
+    "category": "Cloud & Hosting",
+    "description": "Web-based Linux shell/primary IDE with 5GB of persistent storage. 60-hour limit per week",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudpubsub",
+    "title": "Cloud Pub/Sub",
+    "url": "https://cloud.google.com/pubsub",
+    "category": "Cloud & Hosting",
+    "description": "10GB of messages per month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudfunctions",
+    "title": "Cloud Functions",
+    "url": "https://cloud.google.com/functions",
+    "category": "Cloud & Hosting",
+    "description": "2 million invocations per month (includes both background and HTTP invocations)",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudrun",
+    "title": "Cloud Run",
+    "url": "https://cloud.google.com/run",
+    "category": "Cloud & Hosting",
+    "description": "2 million requests per month, 360,000 GB-seconds memory, 180,000 vCPU-seconds of compute time, 1 GB network egress fr…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "googlekubernetesengine",
+    "title": "Google Kubernetes Engine",
+    "url": "https://cloud.google.com/kubernetes-engine",
+    "category": "Cloud & Hosting",
+    "description": "No cluster management fee for one zonal cluster. Each user node is charged at standard Compute Engine pricing",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bigquery",
+    "title": "BigQuery",
+    "url": "https://cloud.google.com/bigquery",
+    "category": "Cloud & Hosting",
+    "description": "1 TB of querying per month, 10 GB of storage each month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudbuild",
+    "title": "Cloud Build",
+    "url": "https://cloud.google.com/build",
+    "category": "Cloud & Hosting",
+    "description": "120 build-minutes per day",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "chromeremotedesktop",
+    "title": "ChromeRemoteDesktop",
+    "url": "https://remotedesktop.google.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free remote desktop app with practically no limit on the number of devices, owned by Google, so needs a Google account.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudfront",
+    "title": "CloudFront",
+    "url": "https://aws.amazon.com/cloudfront/",
+    "category": "Cloud & Hosting",
+    "description": "1TB egress/month, 10M HTTP requests, and 2M Function invocations/month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudwatch",
+    "title": "CloudWatch",
+    "url": "https://aws.amazon.com/cloudwatch/",
+    "category": "Cloud & Hosting",
+    "description": "10 custom metrics and alarms, 1M API requests, 5GB of log data ingestion and 5GB of log data archive",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codebuild",
+    "title": "CodeBuild",
+    "url": "https://aws.amazon.com/codebuild/",
+    "category": "Cloud & Hosting",
+    "description": "100min of build time/month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codecommit",
+    "title": "CodeCommit",
+    "url": "https://aws.amazon.com/codecommit/",
+    "category": "Cloud & Hosting",
+    "description": "5 active users, 5k repositories/account, 50GB storage/month and 10K requests/month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codepipeline",
+    "title": "CodePipeline",
+    "url": "https://aws.amazon.com/codepipeline/",
+    "category": "Cloud & Hosting",
+    "description": "1 active pipeline/month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dynamodb",
+    "title": "DynamoDB",
+    "url": "https://aws.amazon.com/dynamodb/",
+    "category": "Cloud & Hosting",
+    "description": "25GB NoSQL DB",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lambda",
+    "title": "Lambda",
+    "url": "https://aws.amazon.com/lambda/",
+    "category": "Cloud & Hosting",
+    "description": "1 million requests/month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sns",
+    "title": "SNS",
+    "url": "https://aws.amazon.com/sns/",
+    "category": "Cloud & Hosting",
+    "description": "1 million publishes/month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ses",
+    "title": "SES",
+    "url": "https://aws.amazon.com/ses/",
+    "category": "Cloud & Hosting",
+    "description": "3.000 messages/month (6mo)",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sqs",
+    "title": "SQS",
+    "url": "https://aws.amazon.com/sqs/",
+    "category": "Cloud & Hosting",
+    "description": "1 million messaging queue requests",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appservice",
+    "title": "App Service",
+    "url": "https://azure.microsoft.com/services/app-service/",
+    "category": "Cloud & Hosting",
+    "description": "10 web, mobile, or API apps (60 CPU minutes/day)",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "functions",
+    "title": "Functions",
+    "url": "https://azure.microsoft.com/services/functions/",
+    "category": "Cloud & Hosting",
+    "description": "1 million requests per month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "devtestlabs",
+    "title": "DevTest Labs",
+    "url": "https://azure.microsoft.com/services/devtest-lab/",
+    "category": "Cloud & Hosting",
+    "description": "Enable fast, easy, and lean dev-test environments",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "activedirectory",
+    "title": "Active Directory",
+    "url": "https://azure.microsoft.com/services/active-directory/",
+    "category": "Cloud & Hosting",
+    "description": "500,000 objects",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "activedirectoryb2c",
+    "title": "Active Directory B2C",
+    "url": "https://azure.microsoft.com/services/active-directory/external-identities/b2c/",
+    "category": "Cloud & Hosting",
+    "description": "50,000 monthly stored users",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "azuredevops",
+    "title": "Azure DevOps",
+    "url": "https://azure.microsoft.com/services/devops/",
+    "category": "Cloud & Hosting",
+    "description": "5 active users, unlimited private Git repos",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "azurepipelines",
+    "title": "Azure Pipelines",
+    "url": "https://azure.microsoft.com/services/devops/pipelines/",
+    "category": "Cloud & Hosting",
+    "description": "1 free job limited to 60 minutes per job, 1800 minutes per month for Linux, macOS, and Windows",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "microsoftiothub",
+    "title": "Microsoft IoT Hub",
+    "url": "https://azure.microsoft.com/services/iot-hub/",
+    "category": "Cloud & Hosting",
+    "description": "8,000 messages per day",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "loadbalancer",
+    "title": "Load Balancer",
+    "url": "https://azure.microsoft.com/services/load-balancer/",
+    "category": "Cloud & Hosting",
+    "description": "750 hours, 15GB data processing and 5 rules (12mo)",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "notificationhubs",
+    "title": "Notification Hubs",
+    "url": "https://azure.microsoft.com/services/notification-hubs/",
+    "category": "Cloud & Hosting",
+    "description": "1 million push notifications",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bandwidth",
+    "title": "Bandwidth",
+    "url": "https://azure.microsoft.com/pricing/details/bandwidth/",
+    "category": "Cloud & Hosting",
+    "description": "15GB Outbound(12mo)",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cosmosdb",
+    "title": "Cosmos DB",
+    "url": "https://azure.microsoft.com/services/cosmos-db/",
+    "category": "Cloud & Hosting",
+    "description": "25GB storage and 1000 RUs of provisioned throughput",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "staticwebapps",
+    "title": "Static Web Apps",
+    "url": "https://azure.microsoft.com/pricing/details/app-service/static/",
+    "category": "Cloud & Hosting",
+    "description": "Build, deploy, and host static apps and serverless functions with free SSL, Authentication/Authorization, and custom …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "storage",
+    "title": "Storage",
+    "url": "https://azure.microsoft.com/services/storage/",
+    "category": "Cloud & Hosting",
+    "description": "100GB LRS transactions (Azure Files), 5GB Blob storage, 10GB LRS Archive Storage, 2x64GB SSD (12mo)",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cognitiveservices",
+    "title": "Cognitive Services",
+    "url": "https://azure.microsoft.com/services/cognitive-services/",
+    "category": "Cloud & Hosting",
+    "description": "AI/ML APIs (Computer Vision, Translator, Face detection, Bots, etc) with free tier including limited transactions",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cognitivesearch",
+    "title": "Cognitive Search",
+    "url": "https://azure.microsoft.com/services/search/#features",
+    "category": "Cloud & Hosting",
+    "description": "AI-based search and indexation service, free for 10,000 documents",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "azurekubernetesservice",
+    "title": "Azure Kubernetes Service",
+    "url": "https://azure.microsoft.com/services/kubernetes-service/",
+    "category": "Cloud & Hosting",
+    "description": "Managed Kubernetes service, free cluster management",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "eventgrid",
+    "title": "Event Grid",
+    "url": "https://azure.microsoft.com/services/event-grid/",
+    "category": "Cloud & Hosting",
+    "description": "100K ops/month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "servicebus",
+    "title": "Service Bus",
+    "url": "https://azure.microsoft.com/products/service-bus/",
+    "category": "Cloud & Hosting",
+    "description": "750 hours and 13 million operations Standard tier base unit (12mo)",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "applicationservices",
+    "title": "Application Services",
+    "url": "https://www.cloudflare.com/plans/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS for an unlimited number of domains, DDoS Protection, CDN along with free SSL, Firewall rules and page rules,…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zerotrustsase",
+    "title": "Zero Trust & SASE",
+    "url": "https://www.cloudflare.com/plans/zero-trust-services/",
+    "category": "Cloud & Hosting",
+    "description": "Up to 50 Users, 24 hours of activity logging, three network locations",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudflaretunnel",
+    "title": "Cloudflare Tunnel",
+    "url": "https://www.cloudflare.com/products/tunnel/",
+    "category": "Cloud & Hosting",
+    "description": "You can expose locally running HTTP port over a tunnel to a random subdomain on trycloudflare.com use Quick Tunnels, …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "workers",
+    "title": "Workers",
+    "url": "https://developers.cloudflare.com/workers/",
+    "category": "Cloud & Hosting",
+    "description": "Deploy serverless code for free on Cloudflare's global network-100k daily requests.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "workerskv",
+    "title": "Workers KV",
+    "url": "https://developers.cloudflare.com/kv",
+    "category": "Cloud & Hosting",
+    "description": "100k read requests per day, 1000 write requests per day, 1000 delete requests per day, 1000 list requests per day, 1 …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "r2",
+    "title": "R2",
+    "url": "https://developers.cloudflare.com/r2/",
+    "category": "Cloud & Hosting",
+    "description": "10 GB per month, 1 million Class A operations per month, 10 million Class B operations per month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "d1",
+    "title": "D1",
+    "url": "https://developers.cloudflare.com/d1/",
+    "category": "Cloud & Hosting",
+    "description": "5 million rows read per day, 100k rows written per day, 1 GB storage",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pages",
+    "title": "Pages",
+    "url": "https://developers.cloudflare.com/pages/",
+    "category": "Cloud & Hosting",
+    "description": "Develop and deploy your web apps on Cloudflare's fast, secure global network. Five hundred monthly builds, 100 custom…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "queues",
+    "title": "Queues",
+    "url": "https://developers.cloudflare.com/queues/",
+    "category": "Cloud & Hosting",
+    "description": "1 million operations per month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "turn",
+    "title": "TURN",
+    "url": "https://developers.cloudflare.com/calls/turn/",
+    "category": "Cloud & Hosting",
+    "description": "1TB of free (outgoing) traffic per month.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zoho",
+    "title": "Zoho",
+    "url": "https://www.zoho.com",
+    "category": "Cloud & Hosting",
+    "description": "Started as an e-mail provider but now provides a suite of services, some of which have free plans. List of services h…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "catalystbyzoho",
+    "title": "Catalyst by Zoho",
+    "url": "https://catalyst.zoho.com",
+    "category": "Cloud & Hosting",
+    "description": "PaaS/full-stack cloud platform with a generous free tier",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zohoapptics",
+    "title": "Zoho Apptics",
+    "url": "https://www.zoho.com/apptics/",
+    "category": "Cloud & Hosting",
+    "description": "Unified and actionable product analytics to monitor performance, analyze user behavior and collect feedback for mobil…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zohoassist",
+    "title": "Zoho Assist",
+    "url": "https://www.zoho.com/assist",
+    "category": "Cloud & Hosting",
+    "description": "Zoho Assist's forever free plan includes one concurrent remote support license and Access to 5 unattended computer li…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "docs",
+    "title": "Docs",
+    "url": "https://zoho.com/docs",
+    "category": "Cloud & Hosting",
+    "description": "Free for 5 users with 1 GB upload limit & 5GB storage. Zoho Office Suite (Writer, Sheets & Show) comes bundled.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "projects",
+    "title": "Projects",
+    "url": "https://zoho.com/projects",
+    "category": "Cloud & Hosting",
+    "description": "Free for 3 users, 2 projects & 10 MB attachment limit. The same plan applies to Bugtracker.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "connect",
+    "title": "Connect",
+    "url": "https://zoho.com/connect",
+    "category": "Cloud & Hosting",
+    "description": "Team Collaboration free for 25 users with three groups, three custom apps, 3 Boards, 3 Manuals, and 10 Integrations a…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "meeting",
+    "title": "Meeting",
+    "url": "https://zoho.com/meeting",
+    "category": "Cloud & Hosting",
+    "description": "Meetings with upto 3 meeting participants & 10 Webinar attendees.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vault",
+    "title": "Vault",
+    "url": "https://zoho.com/vault",
+    "category": "Cloud & Hosting",
+    "description": "Password Management is accessible for Individuals.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "showtime",
+    "title": "Showtime",
+    "url": "https://zoho.com/showtime",
+    "category": "Cloud & Hosting",
+    "description": "Yet another Meeting software for training for a remote session of up to 5 attendees.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "notebook",
+    "title": "Notebook",
+    "url": "https://zoho.com/notebook",
+    "category": "Cloud & Hosting",
+    "description": "A free alternative to Evernote.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wiki",
+    "title": "Wiki",
+    "url": "https://zoho.com/wiki",
+    "category": "Cloud & Hosting",
+    "description": "Free for three users with 50 MB storage, unlimited pages, zip backups, RSS & Atom feed, access controls & customizabl…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "subscriptions",
+    "title": "Subscriptions",
+    "url": "https://zoho.com/subscriptions",
+    "category": "Cloud & Hosting",
+    "description": "Recurring Billing management free for 20 customers/subscriptions & 1 user with all the payment hosting done by Zoho. …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "checkout",
+    "title": "Checkout",
+    "url": "https://zoho.com/checkout",
+    "category": "Cloud & Hosting",
+    "description": "Product Billing management with 3 pages & up to 50 payments.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "desk",
+    "title": "Desk",
+    "url": "https://zoho.com/desk",
+    "category": "Cloud & Hosting",
+    "description": "Customer Support management with three agents, private knowledge base, and email tickets. Integrates with Assist for …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cliq",
+    "title": "Cliq",
+    "url": "https://zoho.com/cliq",
+    "category": "Cloud & Hosting",
+    "description": "Team chat software with 100 GB storage, unlimited users, 100 users per channel & SSO.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "campaigns",
+    "title": "Campaigns",
+    "url": "https://zoho.com/campaigns",
+    "category": "Cloud & Hosting",
+    "description": "Email Marketing",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "forms",
+    "title": "Forms",
+    "url": "https://zoho.com/forms",
+    "category": "Cloud & Hosting",
+    "description": "Form Creator",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sign",
+    "title": "Sign",
+    "url": "https://zoho.com/sign",
+    "category": "Cloud & Hosting",
+    "description": "Paperless Signatures",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "surveys",
+    "title": "Surveys",
+    "url": "https://zoho.com/surveys",
+    "category": "Cloud & Hosting",
+    "description": "Online Surveys",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bookings",
+    "title": "Bookings",
+    "url": "https://zoho.com/bookings",
+    "category": "Cloud & Hosting",
+    "description": "Appointment Scheduling",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "brainboard",
+    "title": "Brainboard",
+    "url": "https://www.brainboard.co",
+    "category": "Cloud & Hosting",
+    "description": "Collaborative solution to visually build and manage cloud infrastructures from end-to-end.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloud66",
+    "title": "Cloud 66",
+    "url": "https://www.cloud66.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free for personal projects (includes one deployment server, one static site), Cloud 66 gives you everything you need …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudcostanalyzer",
+    "title": "Cloud Cost Analyzer",
+    "url": "https://cca.dragonfractal.com/",
+    "category": "Cloud & Hosting",
+    "description": "Scan AWS and Azure for cost waste with 92 automated checks including idle NAT gateways, gp2 volumes, and over-provisi…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deploymentio",
+    "title": "deployment.io",
+    "url": "https://deployment.io",
+    "category": "Cloud & Hosting",
+    "description": "Deployment.io helps developers automate deployments on AWS. On our free tier, a developer (single user) can deploy un…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "parsivex",
+    "title": "Parsivex",
+    "url": "https://www.parsivex.com",
+    "category": "Cloud & Hosting",
+    "description": "Parsivex scans your AWS account for idle EC2, unattached EBS, oversized RDS, stale snapshots, NAT gateway overuse etc…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pulumi",
+    "title": "Pulumi",
+    "url": "https://www.pulumi.com/",
+    "category": "Cloud & Hosting",
+    "description": "Modern infrastructure as a code platform that allows you to use familiar programming languages and tools to build, de…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "scalrcom",
+    "title": "scalr.com",
+    "url": "https://scalr.com/",
+    "category": "Cloud & Hosting",
+    "description": "Scalr is a Terraform Automation and COllaboration (TACO) product used to better collaboration and automation on infra…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gemfury",
+    "title": "Gemfury",
+    "url": "https://gemfury.com",
+    "category": "Cloud & Hosting",
+    "description": "Private and public artifact repos for Maven, PyPi, NPM, Go Module, Nuget, APT, and RPM repositories. Free for public …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jitpackio",
+    "title": "jitpack.io",
+    "url": "https://jitpack.io/",
+    "category": "Cloud & Hosting",
+    "description": "Maven repository for JVM and Android projects on GitHub, free for public projects.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "paperspace",
+    "title": "paperspace",
+    "url": "https://www.paperspace.com/",
+    "category": "Cloud & Hosting",
+    "description": "Build & scale AI models, Develop, train, and deploy AI applications, free plan: public projects, 5Gb storage, basic i…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ravenstash",
+    "title": "Ravenstash",
+    "url": "https://ravenstash.com",
+    "category": "Cloud & Hosting",
+    "description": "Private registry for PyPI, npm, Maven, Docker images, and Helm charts, with a protected mirror that blocks known malw…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "repoflow",
+    "title": "RepoFlow",
+    "url": "https://repoflow.io",
+    "category": "Cloud & Hosting",
+    "description": "RepoFlow Simplifies package management with support for npm, PyPI, Docker, Go, Helm, and more. Try it for free with 1…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "repoforge",
+    "title": "RepoForge",
+    "url": "https://repoforge.io",
+    "category": "Cloud & Hosting",
+    "description": "Private cloud-hosted repository for Python, Debian, NPM packages and Docker registries. Free plan for open source/pub…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "repsyio",
+    "title": "repsy.io",
+    "url": "https://repsy.io",
+    "category": "Cloud & Hosting",
+    "description": "1 GB Free private/public Maven Repository.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bootstrapcdncom",
+    "title": "bootstrapcdn.com",
+    "url": "https://www.bootstrapcdn.com/",
+    "category": "Cloud & Hosting",
+    "description": "CDN for bootstrap, bootswatch and fontawesome.io",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cachefly",
+    "title": "CacheFly",
+    "url": "https://portal.cachefly.com/signup/free2023",
+    "category": "Cloud & Hosting",
+    "description": "Up to 5 TB per month of Free CDN traffic, 19 Core PoPs , 1 Domain and Universal SSL.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cdnjscom",
+    "title": "cdnjs.com",
+    "url": "https://cdnjs.com/",
+    "category": "Cloud & Hosting",
+    "description": "Simple. Fast. Reliable. Content delivery at its finest. cdnjs is a free and open-source CDN service trusted by over 1…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "developersgooglecom",
+    "title": "developers.google.com",
+    "url": "https://developers.google.com/speed/libraries/",
+    "category": "Cloud & Hosting",
+    "description": "The Google Hosted Libraries is a content distribution network for the most popular Open Source JavaScript libraries",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gcore",
+    "title": "Gcore",
+    "url": "https://gcorelabs.com/",
+    "category": "Cloud & Hosting",
+    "description": "Global content delivery network, 1 TB and 1 million requests per month free and",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jsdelivrcom",
+    "title": "jsdelivr.com",
+    "url": "https://www.jsdelivr.com/",
+    "category": "Cloud & Hosting",
+    "description": "A free, fast, and reliable open-source CDN. Supports npm, GitHub, WordPress, Deno, and more.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "microsoftajax",
+    "title": "Microsoft Ajax",
+    "url": "https://learn.microsoft.com/en-us/aspnet/ajax/cdn/overview",
+    "category": "Cloud & Hosting",
+    "description": "The Microsoft Ajax CDN hosts popular third-party JavaScript libraries such as jQuery and enables you to easily add th…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "namecheapsupersonic",
+    "title": "Namecheap Supersonic",
+    "url": "https://www.namecheap.com/supersonic-cdn/#free-plan",
+    "category": "Cloud & Hosting",
+    "description": "Free DDoS protection",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ovh",
+    "title": "ovh",
+    "url": "https://www.ovhcloud.com/en-ie/security/ssl-gateway/",
+    "category": "Cloud & Hosting",
+    "description": "Free DDoS protection and SSL certificate",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "promoproxy",
+    "title": "PromoProxy",
+    "url": "https://promoproxy.net/",
+    "category": "Cloud & Hosting",
+    "description": "Free cloud Secure Web Gateway. Free plan includes up to 5 users and 1 GB per day.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rawgithackcom",
+    "title": "raw.githack.com",
+    "url": "https://raw.githack.com/",
+    "category": "Cloud & Hosting",
+    "description": "A modern replacement of rawgit.com which simply hosts file using Cloudflare",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "skypack",
+    "title": "Skypack",
+    "url": "https://www.skypack.dev/",
+    "category": "Cloud & Hosting",
+    "description": "The 100% Native ES Module JavaScript CDN. Free for 1 million requests per domain per month.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "staticallyio",
+    "title": "statically.io",
+    "url": "https://statically.io/",
+    "category": "Cloud & Hosting",
+    "description": "CDN for Git repos (GitHub, GitLab, Bitbucket), WordPress-related assets, and images",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stellate",
+    "title": "Stellate",
+    "url": "https://stellate.co/",
+    "category": "Cloud & Hosting",
+    "description": "Stellate is a blazing-fast, reliable CDN for your GraphQL API and free for two services.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "toranproxycom",
+    "title": "toranproxy.com",
+    "url": "https://toranproxy.com/",
+    "category": "Cloud & Hosting",
+    "description": "Proxy for Packagist and GitHub. Never fail CD. Free for personal use, one developer, no support",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "unpkg",
+    "title": "UNPKG",
+    "url": "https://unpkg.com/",
+    "category": "Cloud & Hosting",
+    "description": "CDN for everything on npm",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "weserv",
+    "title": "weserv",
+    "url": "https://images.weserv.nl/",
+    "category": "Cloud & Hosting",
+    "description": "An image cache & resize service. Manipulate images on the fly with a worldwide cache.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "amptdev",
+    "title": "ampt.dev",
+    "url": "https://getampt.com/",
+    "category": "Cloud & Hosting",
+    "description": "Ampt lets teams build, deploy, and scale JavaScript apps on AWS without complicated configs or managing infrastructur…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "anvilworks",
+    "title": "anvil.works",
+    "url": "https://anvil.works",
+    "category": "Cloud & Hosting",
+    "description": "Web app development with nothing but Python. Free tier with unlimited apps and 30-second timeouts.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appwrite",
+    "title": "appwrite",
+    "url": "https://appwrite.io",
+    "category": "Cloud & Hosting",
+    "description": "Unlimited projects with no project pausing (supports websockets) and authentication service. 1 Database, 3 Buckets, 5…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "clevercloud",
+    "title": "Clever Cloud",
+    "url": "https://clever.cloud",
+    "category": "Cloud & Hosting",
+    "description": "European PaaS with automated deployments, autoscaling, managed databases, and Git-based workflows. Includes €20 free …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "choreo",
+    "title": "Choreo",
+    "url": "https://wso2.com/choreo/",
+    "category": "Cloud & Hosting",
+    "description": "AI-native internal developer platform as a service. The free tier includes up to 5 components and $100 credits per mo…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codenameonecom",
+    "title": "codenameone.com",
+    "url": "https://www.codenameone.com/",
+    "category": "Cloud & Hosting",
+    "description": "Open source, cross-platform, mobile app development toolchain for Java/Kotlin developers. Free for commercial use wit…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cohesivity",
+    "title": "Cohesivity",
+    "url": "https://cohesivity.ai",
+    "category": "Cloud & Hosting",
+    "description": "Headless backend and services, purpose built for AI agents. Includes hosting, databases, storage, LLMs, and third-par…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "daestro",
+    "title": "Daestro",
+    "url": "https://daestro.com",
+    "category": "Cloud & Hosting",
+    "description": "Run compute jobs across Cloud Providers & On-Prem. The free tier includes up to 10 concurrent job runs, 2 compute spa…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deplexo",
+    "title": "Deplexo",
+    "url": "https://deplexo.com/",
+    "category": "Cloud & Hosting",
+    "description": "Developer-focused PaaS for deploying and hosting applications with Git-based deployments, custom domains, automatic H…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "domcloudco",
+    "title": "domcloud.co",
+    "url": "https://domcloud.co",
+    "category": "Cloud & Hosting",
+    "description": "Linux hosting service that provides CI/CD with GitHub, SSH, and MariaDB/Postgres database. The free version has 1 GB …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "encoredev",
+    "title": "encore.dev",
+    "url": "https://encore.dev/",
+    "category": "Cloud & Hosting",
+    "description": "Backend framework using static analysis to provide automatic infrastructure, boilerplate-free code, and more. Include…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ethiodeploy",
+    "title": "EthioDeploy",
+    "url": "https://ethiodeploy.com/",
+    "category": "Cloud & Hosting",
+    "description": "Hosting and agentic coding platform containing Built-in Analytics, Database, GitHub CI/CD, free sub-domain, CLI, AI c…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "faablecom",
+    "title": "faable.com",
+    "url": "https://faable.com/",
+    "category": "Cloud & Hosting",
+    "description": "Deploy apps with framework auto-detection for Python and Node.js. The free tier includes one 0.5 CPU / 1 GB RAM insta…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gigalixircom",
+    "title": "gigalixir.com",
+    "url": "https://gigalixir.com/",
+    "category": "Cloud & Hosting",
+    "description": "Gigalixir provides one free instance that never sleeps and a free-tier PostgreSQL database limited to 2 connections, …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "northflank",
+    "title": "Northflank",
+    "url": "https://northflank.com",
+    "category": "Cloud & Hosting",
+    "description": "Build and deploy microservices, jobs, and managed databases with a powerful UI, API & CLI. Seamlessly scale container…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ownkube",
+    "title": "Ownkube",
+    "url": "https://ownkube.io",
+    "category": "Cloud & Hosting",
+    "description": "A cloud for personal software. Deploy apps, workers, jobs and managed databases with your coding agent, on prepaid cr…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pipedreamcom",
+    "title": "pipedream.com",
+    "url": "https://pipedream.com",
+    "category": "Cloud & Hosting",
+    "description": "An integration platform built for developers. Develop any workflow based on any trigger. Workflows are code you can r…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pythonanywherecom",
+    "title": "pythonanywhere.com",
+    "url": "https://www.pythonanywhere.com/",
+    "category": "Cloud & Hosting",
+    "description": "Cloud Python app hosting. Beginner account is free, 1 Python web application at your-username.pythonanywhere.com doma…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ravion",
+    "title": "Ravion",
+    "url": "https://www.ravion.com/",
+    "category": "Cloud & Hosting",
+    "description": "Deploy web services, databases, and more on your own AWS account with a Git push style workflow. The Individuals plan…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "runsite",
+    "title": "Runsite",
+    "url": "https://runsite.app/",
+    "category": "Cloud & Hosting",
+    "description": "European PaaS with automated deployments from GitHub for web services or static sites (1 web 0.1 vCPU/256 MB free), m…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "snapdeploy",
+    "title": "SnapDeploy",
+    "url": "https://snapdeploy.dev/",
+    "category": "Cloud & Hosting",
+    "description": "Docker containers or GitHub repos, hosted on AWS. Free tier: up to 4 containers, 100 running hours a month, 10 deploy…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "staxa",
+    "title": "Staxa",
+    "url": "https://staxa.dev/",
+    "category": "Cloud & Hosting",
+    "description": "Multi-tenant app hosting: each tenant gets its own app, database, subdomain and TLS in an isolated Kubernetes namespa…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "thevibehosting",
+    "title": "The Vibe Hosting",
+    "url": "https://thevibehosting.com/",
+    "category": "Cloud & Hosting",
+    "description": "Frictionless vibe hosting for coding agents. One curl gets your agent a root Linux box on an HTTPS subdomain within s…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "uppcoder",
+    "title": "Uppcoder",
+    "url": "https://portal.uppcoder.com/",
+    "category": "Cloud & Hosting",
+    "description": "Full stack development environment hosted on own infrastructure with selectable framework, db engine behind https wit…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "velixir",
+    "title": "velixir",
+    "url": "https://velixir.net/",
+    "category": "Cloud & Hosting",
+    "description": "EU-hosted PaaS that builds web apps from source in any language (Node.js, Python, Go, Ruby, PHP, Java, Elixir, Rust, …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wundergraph",
+    "title": "WunderGraph",
+    "url": "https://cloud.wundergraph.com",
+    "category": "Cloud & Hosting",
+    "description": "An open-source platform that allows you to  quickly build, ship and manage modern APIs. Built-in CI/CD, GitHub integr…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "yepcode",
+    "title": "YepCode",
+    "url": "https://yepcode.io",
+    "category": "Cloud & Hosting",
+    "description": "All-in-one platform to connect APIs and services in a serverless environment. It brings all the agility and benefits …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "activepieces",
+    "title": "Activepieces",
+    "url": "https://www.activepieces.com",
+    "category": "Cloud & Hosting",
+    "description": "Build automation flows to connect several apps together in your app's backend. For example, send a Slack message or a…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "back4appcom",
+    "title": "back4app.com",
+    "url": "https://www.back4app.com",
+    "category": "Cloud & Hosting",
+    "description": "Back4App is an easy-to-use, flexible and scalable backend based on Parse Platform.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "backendlesscom",
+    "title": "backendless.com",
+    "url": "https://backendless.com/",
+    "category": "Cloud & Hosting",
+    "description": "Mobile and Web Baas, with 1 GB file storage free, push notifications of 50,000/month, and 1000 data objects in the ta…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "connectycubecom",
+    "title": "connectycube.com",
+    "url": "https://connectycube.com",
+    "category": "Cloud & Hosting",
+    "description": "Unlimited chat messages, p2p voice & video calls, files attachments and push notifications. Free for apps up to 1000 …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "convexdev",
+    "title": "convex.dev",
+    "url": "https://convex.dev/",
+    "category": "Cloud & Hosting",
+    "description": "Reactive backend as a service, hosting your data (documents with relationships & serializable ACID transactions), ser…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fasthook",
+    "title": "FastHook",
+    "url": "https://www.fasthook.io/",
+    "category": "Cloud & Hosting",
+    "description": "Connect your apps to automate tasks. The free plan includes 5,000 credits per month and supports up to 3 active workf…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flutterflow",
+    "title": "Flutter Flow",
+    "url": "https://flutterflow.io",
+    "category": "Cloud & Hosting",
+    "description": "Build your Flutter App UI without writing a single line of code. Also has a Firebase integration. The free plan inclu…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "getstreamio",
+    "title": "getstream.io",
+    "url": "https://getstream.io/",
+    "category": "Cloud & Hosting",
+    "description": "Build scalable In-App Chat, Messaging, Video and audio, and Feeds in a few hours instead of weeks",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ifttt",
+    "title": "IFTTT",
+    "url": "https://ifttt.ai/",
+    "category": "Cloud & Hosting",
+    "description": "Automate your favorite apps and devices. Free 2 Applets",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "integrately",
+    "title": "Integrately",
+    "url": "https://integrately.com",
+    "category": "Cloud & Hosting",
+    "description": "Automate tedious tasks with a single click. Free 100 Tasks, 15 Minute",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "leancloud",
+    "title": "LeanCloud",
+    "url": "https://leancloud.app/",
+    "category": "Cloud & Hosting",
+    "description": "Mobile backend. 1GB of data storage, 256MB instance, 3K API requests/day, and 10K pushes/day are free. (API is very s…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nhostio",
+    "title": "nhost.io",
+    "url": "https://nhost.io",
+    "category": "Cloud & Hosting",
+    "description": "Serverless backend for web and mobile apps. The free plan includes PostgreSQL, GraphQL (Hasura), Authentication, Stor…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "paraiocom",
+    "title": "paraio.com",
+    "url": "https://paraio.com",
+    "category": "Cloud & Hosting",
+    "description": "Backend service API with flexible authentication, full-text search and caching. Free for one app, 1GB of app data.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pushercom2",
+    "title": "pusher.com",
+    "url": "https://pusher.com/beams",
+    "category": "Cloud & Hosting",
+    "description": "Free, unlimited push notifications for 2000 monthly active users. A single API for iOS and Android devices.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "simperiumcom",
+    "title": "simperium.com",
+    "url": "https://simperium.com/",
+    "category": "Cloud & Hosting",
+    "description": "Move data everywhere instantly and automatically, multi-platform, unlimited sending and storage of structured data, m…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "snillai",
+    "title": "snill.ai",
+    "url": "https://snill.ai",
+    "category": "Cloud & Hosting",
+    "description": "AI no-code platform that turns a plain-language description into a complete business system with a relational databas…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "supabase",
+    "title": "Supabase",
+    "url": "https://supabase.com",
+    "category": "Cloud & Hosting",
+    "description": "Open-source Firebase alternative: Postgres DB, auth, storage, and realtime in one platform.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tykio",
+    "title": "tyk.io",
+    "url": "https://tyk.io/",
+    "category": "Cloud & Hosting",
+    "description": "API management with authentication, quotas, monitoring and analytics. Free cloud offering",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zapiercom",
+    "title": "zapier.com",
+    "url": "https://zapier.com/",
+    "category": "Cloud & Hosting",
+    "description": "Connect the apps you use to automate tasks. Five zaps every 15 minutes and 100 tasks/month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appsmith",
+    "title": "appsmith",
+    "url": "https://www.appsmith.com/",
+    "category": "Cloud & Hosting",
+    "description": "Low code project to build admin panels, internal tools, and dashboards. Integrates with 15+ databases and any API.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "budibase",
+    "title": "BudiBase",
+    "url": "https://budibase.com/",
+    "category": "Cloud & Hosting",
+    "description": "Budibase is an open-source low-code platform for creating internal apps in minutes. Supports PostgreSQL, MySQL, MSSQL…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "clappia",
+    "title": "Clappia",
+    "url": "https://www.clappia.com",
+    "category": "Cloud & Hosting",
+    "description": "A low-code platform designed for building business process applications with customizable mobile and web apps. Offers…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lilbots",
+    "title": "lil'bots",
+    "url": "https://www.lilbots.io/",
+    "category": "Cloud & Hosting",
+    "description": "write and run scripts online utilizing free built-in APIs like OpenAI, Anthropic, Firecrawl and others. Great for bui…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "manubes",
+    "title": "manubes",
+    "url": "https://www.manubes.com",
+    "category": "Cloud & Hosting",
+    "description": "Powerful no-code cloud platform with a focus on industrial production management. Free for one user with 1 million wo…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mendix",
+    "title": "Mendix",
+    "url": "https://www.mendix.com/",
+    "category": "Cloud & Hosting",
+    "description": "Rapid Application Development for Enterprises, unlimited accessible sandbox environments supporting total users, 0.5 …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "outsystemscom",
+    "title": "outsystems.com",
+    "url": "https://www.outsystems.com/",
+    "category": "Cloud & Hosting",
+    "description": "Enterprise web development PaaS for on-premise or cloud, free \"personal environment\" offering allows for unlimited co…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "retool",
+    "title": "ReTool",
+    "url": "https://retool.com/",
+    "category": "Cloud & Hosting",
+    "description": "Low-code platform for building internal applications. Retool is highly hackable. If you can write it with JavaScript …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tooljet",
+    "title": "ToolJet",
+    "url": "https://www.tooljet.com/",
+    "category": "Cloud & Hosting",
+    "description": "Extensible low-code framework for building business applications. Connect to databases, cloud storages, GraphQL, API …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "uibakery",
+    "title": "UI Bakery",
+    "url": "https://uibakery.io",
+    "category": "Cloud & Hosting",
+    "description": "Low-code platform that enables faster building of custom web applications. Supports building UI using drag and drop w…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "alwaysdata",
+    "title": "Alwaysdata",
+    "url": "https://www.alwaysdata.com/",
+    "category": "Cloud & Hosting",
+    "description": "1 GB free web hosting with support for MySQL, PostgreSQL, RabbitMQ, .NET, Deno, Elixir, Go, Java, Lua, Node.js, PHP, …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "awardspacecom",
+    "title": "Awardspace.com",
+    "url": "https://www.awardspace.com",
+    "category": "Cloud & Hosting",
+    "description": "Free web hosting + a free short domain, PHP, MySQL, App Installer, Email Sending & No Ads.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bithut",
+    "title": "BitHut",
+    "url": "https://bithut.app",
+    "category": "Cloud & Hosting",
+    "description": "Smart hosting for sites, bots and scripts with one shared memory for the whole team. Deploy your work straight from y…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "boomurl",
+    "title": "boomurl",
+    "url": "https://boomurl.com",
+    "category": "Cloud & Hosting",
+    "description": "Publish static sites (HTML/Markdown/images/PDF or a whole folder) to an instant HTTPS URL with no account; free tier …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bubble",
+    "title": "Bubble",
+    "url": "https://bubble.io/",
+    "category": "Cloud & Hosting",
+    "description": "Visual programming to build web and mobile apps without code, free with Bubble branding.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dapplingnetwork",
+    "title": "dAppling Network",
+    "url": "https://www.dappling.network/",
+    "category": "Cloud & Hosting",
+    "description": "Decentralized web hosting platform for Web3 frontends focusing on increasing uptime and security and providing an add…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "digitalocean",
+    "title": "DigitalOcean",
+    "url": "https://www.digitalocean.com/pricing",
+    "category": "Cloud & Hosting",
+    "description": "Build and deploy three static sites for free on the App Platform Starter tier.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "freeflarum",
+    "title": "FreeFlarum",
+    "url": "https://freeflarum.com/",
+    "category": "Cloud & Hosting",
+    "description": "Community-powered free Flarum hosting for up to 250 users (donate to remove the watermark from the footer).",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "harvisdev",
+    "title": "Harvis.dev",
+    "url": "https://harvis.dev",
+    "category": "Cloud & Hosting",
+    "description": "Static site hosting via CLI (npx harvis) with no config files or build step. Includes free subdomain, free form submi…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "koyeb",
+    "title": "Koyeb",
+    "url": "https://www.koyeb.com/",
+    "category": "Cloud & Hosting",
+    "description": "Serverless platform with a free Hobby plan providing 550 free compute hours/month (512 MB RAM Free tier), 1 free Post…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mdbgo",
+    "title": "MDB GO",
+    "url": "https://mdbgo.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free hosting for one project with two weeks Container TTL, 500 MB RAM per project, SFTP - 1G disk space.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mirin",
+    "title": "Mirin",
+    "url": "https://mirin.com",
+    "category": "Cloud & Hosting",
+    "description": "Website platform and hosting for small businesses with an AI website builder and visual editor. Starts with a free ho…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "neocities",
+    "title": "Neocities",
+    "url": "https://neocities.org",
+    "category": "Cloud & Hosting",
+    "description": "Static, 1 GB free storage with 200 GB Bandwidth.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "netlify",
+    "title": "Netlify",
+    "url": "https://www.netlify.com/",
+    "category": "Cloud & Hosting",
+    "description": "Host static sites and serverless functions with free SSL, CI/CD, and generous bandwidth.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pagehaus",
+    "title": "Pagehaus",
+    "url": "https://pagehaus.app",
+    "category": "Cloud & Hosting",
+    "description": "Hosting for plain HTML sites, uploaded over SFTP or in the browser. Free plan: 1 site, 250 MB storage, 20 GB transfer…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pandastack",
+    "title": "PandaStack",
+    "url": "https://www.pandastack.io/",
+    "category": "Cloud & Hosting",
+    "description": "An eco-system for developers includes web hosting in different formats (static web hosting, container based web hosti…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pantheonio",
+    "title": "pantheon.io",
+    "url": "https://pantheon.io/",
+    "category": "Cloud & Hosting",
+    "description": "Drupal and WordPress hosting, automated DevOps, and scalable infrastructure. Free for developers and agencies. No cus…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "qoddi",
+    "title": "Qoddi",
+    "url": "https://qoddi.com",
+    "category": "Cloud & Hosting",
+    "description": "PaaS service similar to Heroku with a developer-centric approach and all-inclusive features. Free tier for static ass…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "readthedocscom",
+    "title": "readthedocs.com",
+    "url": "https://readthedocs.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free documentation hosting with versioning, PDF generation, and more",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "reliant",
+    "title": "Reliant",
+    "url": "https://reliantlabs.io",
+    "category": "Cloud & Hosting",
+    "description": "Host, monitor, and deploy your services with production best practices. Tracing, continuous profiling, metrics, and l…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rendercom",
+    "title": "render.com",
+    "url": "https://render.com",
+    "category": "Cloud & Hosting",
+    "description": "Unified cloud to build and run apps and sites with free SSL, a global CDN, private networks, auto-deploys from Git, a…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shipstatic",
+    "title": "ShipStatic",
+    "url": "https://shipstatic.com",
+    "category": "Cloud & Hosting",
+    "description": "Static hosting your AI agent can drive itself: npx @shipstatic/ship ./dist and the site is live, with no install, no …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "solta",
+    "title": "Solta",
+    "url": "https://solta.now",
+    "category": "Cloud & Hosting",
+    "description": "Solta turns a file into a site with its own link. Paste HTML, drop a folder or a PDF, and share it. The MCP connector…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sourceforge",
+    "title": "SourceForge",
+    "url": "https://sourceforge.net/",
+    "category": "Cloud & Hosting",
+    "description": "Find, Create, and Publish Open Source software for free",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "surgesh",
+    "title": "surge.sh",
+    "url": "https://surge.sh/",
+    "category": "Cloud & Hosting",
+    "description": "Static web publishing for Front-End developers. Unlimited sites with custom domain support",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tildacc",
+    "title": "tilda.cc",
+    "url": "https://tilda.cc/",
+    "category": "Cloud & Hosting",
+    "description": "One site, 50 pages, 50 MB storage, only the main pre-defined blocks among 170+ available, no fonts, no favicon, and n…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vercel",
+    "title": "Vercel",
+    "url": "https://vercel.com/",
+    "category": "Cloud & Hosting",
+    "description": "Ship web projects in minutes with global edge deployments and a free hobby tier.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "versoly",
+    "title": "Versoly",
+    "url": "https://versoly.com/",
+    "category": "Cloud & Hosting",
+    "description": "SaaS-focused website builder - unlimited websites, 70+ blocks, five templates, custom CSS, favicon, SEO and forms. No…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stormkit",
+    "title": "Stormkit",
+    "url": "https://www.stormkit.io",
+    "category": "Cloud & Hosting",
+    "description": "Self-hostable Vercel alternative for building, hosting, and deploying modern frontend and JavaScript applications. Fr…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "1111",
+    "title": "1.1.1.1",
+    "url": "https://developers.cloudflare.com/1.1.1.1/",
+    "category": "Cloud & Hosting",
+    "description": "Free public DNS Resolver, which is fast and secure (encrypt your DNS query), provided by Cloudflare. Useful to bypass…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "1984is",
+    "title": "1984.is",
+    "url": "https://www.1984.is/product/freedns/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS service with API and lots of other free DNS features included.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudnsnet",
+    "title": "cloudns.net",
+    "url": "https://www.cloudns.net/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting up to 1 domain with 50 records",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "desec",
+    "title": "deSEC",
+    "url": "https://desec.io",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting with API support, designed with security in mind. Runs on open-source software and is supported by SSE.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dnshenet",
+    "title": "dns.he.net",
+    "url": "https://dns.he.net/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting service with Dynamic DNS Support",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dnspodcom",
+    "title": "dnspod.com",
+    "url": "https://www.dnspod.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dnsvivo",
+    "title": "DNSvivo",
+    "url": "https://dnsvivo.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free managed DNS with automatic failover, weighted load balancing, and Dynamic DNS (DDNS). Includes 2 domains, 5 IP a…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "duckdnsorg",
+    "title": "duckdns.org",
+    "url": "https://www.duckdns.org/",
+    "category": "Cloud & Hosting",
+    "description": "Free DDNS with up to 5 domains on the free tier. With configuration guides for various setups.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dynv6com",
+    "title": "Dynv6.com",
+    "url": "https://dynv6.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free DDNS service with API support and management of a lot of dns record types (like CNAME, MX, SPF, SRV, TXT and oth…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "freednsafraidorg",
+    "title": "freedns.afraid.org",
+    "url": "https://freedns.afraid.org/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting. Also, provide free subdomains based on numerous public user contributed domains. Get free subdomain…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "glauca",
+    "title": "Glauca",
+    "url": "https://docs.glauca.digital/hexdns/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting for up to 3 domains and DNSSEC support",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hetzner",
+    "title": "Hetzner",
+    "url": "https://www.hetzner.com/dns-console",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting from Hetzner with API support.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "huaweicloudcom",
+    "title": "huaweicloud.com",
+    "url": "https://www.huaweicloud.com/intl/en-us/product/dns.html",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting by Huawei",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "luadnscom",
+    "title": "luadns.com",
+    "url": "https://www.luadns.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting, three domains, all features with reasonable limits",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "namecheapcom",
+    "title": "namecheap.com",
+    "url": "https://www.namecheap.com/domains/freedns/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS. No limit on the number of domains",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nextdnsio",
+    "title": "nextdns.io",
+    "url": "https://nextdns.io",
+    "category": "Cloud & Hosting",
+    "description": "DNS-based firewall, 300K free queries monthly",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "noipat",
+    "title": "noip.at",
+    "url": "https://noip.at/",
+    "category": "Cloud & Hosting",
+    "description": "Free DDNS service without registration, tracking, logging or advertising. No limit to domains.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "noip",
+    "title": "noip",
+    "url": "https://www.noip.com/",
+    "category": "Cloud & Hosting",
+    "description": "a dynamic DNS service that allows up to 3 hostnames free with confirmation every 30 days",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nomadns",
+    "title": "Nomadns",
+    "url": "https://nomadns.net",
+    "category": "Cloud & Hosting",
+    "description": "Free and open-source DDNS service. 3 subdomains per account, up to 10 device hostnames per subdomain, IPv4/IPv6, HTTP…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nipio",
+    "title": "nip.io",
+    "url": "https://nip.io/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS service that when queried with a hostname with an embedded IP address returns that IP address.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zilorecom",
+    "title": "zilore.com",
+    "url": "https://zilore.com/en/dns",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting for 5 domains.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zoneeditcom",
+    "title": "zoneedit.com",
+    "url": "https://www.zoneedit.com/free-dns/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting with Dynamic DNS Support.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zonomi",
+    "title": "Zonomi",
+    "url": "https://zonomi.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free DNS hosting service with instant DNS propagation. Free plan: 1 DNS zone (domain name) with up to 10 DNS records.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "digitalplat",
+    "title": "DigitalPlat",
+    "url": "https://domain.digitalplat.org",
+    "category": "Cloud & Hosting",
+    "description": "Free subdomains.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dnshe",
+    "title": "DNSHE",
+    "url": "https://www.dnshe.com/",
+    "category": "Cloud & Hosting",
+    "description": "Free subdomain registration across multiple domain suffixes, with custom nameserver support.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "isrootin",
+    "title": "isroot.in",
+    "url": "https://isroot.in",
+    "category": "Cloud & Hosting",
+    "description": "Free isroot.in subdomains.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ppua",
+    "title": "pp.ua",
+    "url": "https://nic.ua/",
+    "category": "Cloud & Hosting",
+    "description": "Free pp.ua subdomains.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "4everland",
+    "title": "4EVERLAND",
+    "url": "https://www.4everland.org/",
+    "category": "Cloud & Hosting",
+    "description": "Compatible with AWS S3 - APIs, interface operations, CLI, and other upload methods, upload and store files from the I…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "backblazecom",
+    "title": "backblaze.com",
+    "url": "https://www.backblaze.com/b2/",
+    "category": "Cloud & Hosting",
+    "description": "Backblaze B2 cloud storage. Free 10 GB (Amazon S3-like) object storage for unlimited time",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "filebasecom",
+    "title": "filebase.com",
+    "url": "https://filebase.com/",
+    "category": "Cloud & Hosting",
+    "description": "S3 Compatible Object Storage Powered by Blockchain. 5 GB free storage for an unlimited duration.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "instabox",
+    "title": "InstaBox",
+    "url": "https://instabox.sh/",
+    "category": "Cloud & Hosting",
+    "description": "Cloud Linux machine for AI agents and developers, running on Firecracker microVMs with Docker and common toolchains p…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "modal",
+    "title": "Modal",
+    "url": "https://modal.com",
+    "category": "Cloud & Hosting",
+    "description": "AI-driven IaaS; offers $30 of free monthly credits; first TB-month of persistent storage never costs credits",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "outplane",
+    "title": "Out Plane",
+    "url": "https://outplane.com",
+    "category": "Cloud & Hosting",
+    "description": "Cloud sandboxes for coding agents (Hangars) plus app hosting in Germany. Free: Hangars, cloud machines where agents l…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "8basecom",
+    "title": "8base.com",
+    "url": "https://www.8base.com/",
+    "category": "Cloud & Hosting",
+    "description": "8base is a full-stack low-code development platform built for JavaScript developers built on top of MySQL and GraphQL…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "airtablecom",
+    "title": "airtable.com",
+    "url": "https://airtable.com/",
+    "category": "Cloud & Hosting",
+    "description": "Looks like a spreadsheet, but it's a relational database unlimited bases, 1,200 rows/base, and 1,000 API requests/month",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "aiven",
+    "title": "Aiven",
+    "url": "https://aiven.io/",
+    "category": "Cloud & Hosting",
+    "description": "Aiven offers free PostgreSQL and Valkey (Redis compatible) plans on its open-source data platform. Single node, 1 CPU…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "backupdrill",
+    "title": "BackupDrill",
+    "url": "https://backupdrill.com",
+    "category": "Cloud & Hosting",
+    "description": "Backs up Supabase projects to your own S3/R2/B2 bucket, then runs scheduled restore drills to prove backups restore. …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cockroachdbcloud",
+    "title": "CockroachDB Cloud",
+    "url": "https://www.cockroachlabs.com/pricing/",
+    "category": "Cloud & Hosting",
+    "description": "Free tier offers 50 million RUs and 10 GiB of storage (same as 15$ worth) free per month. (What's the Request Units)",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codehooksio",
+    "title": "codehooks.io",
+    "url": "https://codehooks.io/",
+    "category": "Cloud & Hosting",
+    "description": "Easy to use JavaScript serverless API/backend and NoSQL database service with functions, Mongdb-ish queries, key/valu…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "couchbasecapella",
+    "title": "Couchbase Capella",
+    "url": "https://www.couchbase.com/products/capella/",
+    "category": "Cloud & Hosting",
+    "description": "deploy a forever free tier fully managed database cluster with 1 node and 8GB storage, built for developers to create…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cratedb",
+    "title": "CrateDB",
+    "url": "https://cratedb.com/",
+    "category": "Cloud & Hosting",
+    "description": "Distributed Open Source SQL database for real-time analytics. Free Tier CRFREE: One-node with 2 CPUs, 2 GiB of memory…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "filessio",
+    "title": "filess.io",
+    "url": "https://filess.io",
+    "category": "Cloud & Hosting",
+    "description": "filess.io is a platform where you can create two databases with up to 10 MB per database of the following DBMS for fr…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "influxdb",
+    "title": "InfluxDB",
+    "url": "https://www.influxdata.com/",
+    "category": "Cloud & Hosting",
+    "description": "Timeseries database, free up to 3MB/5 minutes writes, 30MB/5 minutes reads and 10,000 cardinalities series",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "layerbase",
+    "title": "Layerbase",
+    "url": "https://layerbase.com/",
+    "category": "Cloud & Hosting",
+    "description": "2 free managed databases, pick from: Postgres, MariaDB, Redis, Valkey, DuckDB, SQLite, libSQL, and TypeDB. All with T…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "memcachier",
+    "title": "MemCachier",
+    "url": "https://www.memcachier.com/",
+    "category": "Cloud & Hosting",
+    "description": "Managed Memcache service. Free for up to 25MB, 1 Proxy Server, and basic analytics",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mongodbatlas",
+    "title": "MongoDB Atlas",
+    "url": "https://www.mongodb.com/cloud/atlas",
+    "category": "Cloud & Hosting",
+    "description": "free tier gives 512 MB",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "neo4jaura",
+    "title": "Neo4j Aura",
+    "url": "https://neo4j.com/cloud/aura/",
+    "category": "Cloud & Hosting",
+    "description": "Managed native Graph DBMS / analytics platform with a Cypher query language and a REST API. Limits on graph size (200…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "neon",
+    "title": "Neon",
+    "url": "https://neon.com",
+    "category": "Cloud & Hosting",
+    "description": "Managed Postgres, 0.5 GB of storage per project, 100 projects, 10 branches per project, 100 CU-hours of compute per p…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nile",
+    "title": "Nile",
+    "url": "https://www.thenile.dev/",
+    "category": "Cloud & Hosting",
+    "description": "A Postgres platform for B2B apps. Unlimited databases, Always available with no shutdown, 1GB of storage (total), 50 …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "prismapostgres",
+    "title": "Prisma Postgres",
+    "url": "https://prisma.io/postgres",
+    "category": "Cloud & Hosting",
+    "description": "Super fast hosted Postgres (PostgreSQL 17) built on unikernels and running on bare metal, with zero cold starts. Free…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "qdrant",
+    "title": "Qdrant",
+    "url": "https://qdrant.tech/",
+    "category": "Cloud & Hosting",
+    "description": "Vector Database for embedding data, single node cluster with 0.5 vCPU, 1GB RAM, and 4GB disk.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "raff",
+    "title": "Raff",
+    "url": "https://rafftechnologies.com/products/managed-databases",
+    "category": "Cloud & Hosting",
+    "description": "Managed PostgreSQL, MySQL and Valkey, 1 free database per account with no expiry, 1 vCPU, 1 GB RAM and 2 GB storage (…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "restdbio",
+    "title": "restdb.io",
+    "url": "https://restdb.io/",
+    "category": "Cloud & Hosting",
+    "description": "a fast and straightforward NoSQL cloud database service. With restdb.io you get schema, relations, automatic REST API…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "revivedb",
+    "title": "ReviveDB",
+    "url": "https://revivedb.dev/",
+    "category": "Cloud & Hosting",
+    "description": "A way back for your Supabase app. ReviveDB keeps recovery points of your database and Auth, Storage files, Edge Funct…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "seatable",
+    "title": "SeaTable",
+    "url": "https://seatable.com/",
+    "category": "Cloud & Hosting",
+    "description": "Flexible, Spreadsheet-like Database built by the Seafile team. unlimited tables, 2,000 lines, 1-month versioning, up …",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "skyviacom",
+    "title": "skyvia.com",
+    "url": "https://skyvia.com/",
+    "category": "Cloud & Hosting",
+    "description": "Cloud Data Platform offers a free tier and all plans are completely free while in beta",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stackby",
+    "title": "StackBy",
+    "url": "https://stackby.com/",
+    "category": "Cloud & Hosting",
+    "description": "One tool that combines spreadsheets' flexibility, databases' power, and built-in integrations with your favorite busi…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tinybird",
+    "title": "Tinybird",
+    "url": "https://tinybird.co",
+    "category": "Cloud & Hosting",
+    "description": "A serverless managed ClickHouse with connection-less data ingest over HTTP and lets you publish SQL queries as manage…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tursobychiselstrike",
+    "title": "Turso by ChiselStrike",
+    "url": "https://turso.tech/",
+    "category": "Cloud & Hosting",
+    "description": "Turso is SQLite Developer Experience in an Edge Database. Turso provides a Free Forever starter plan, 9 GB of total s…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "upstash",
+    "title": "Upstash",
+    "url": "https://upstash.com/",
+    "category": "Cloud & Hosting",
+    "description": "Serverless Redis with free tier up to 500K monthly commands, 256MB max database size, and 20 concurrent connections",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "powerupstack",
+    "title": "PowerUpStack",
+    "url": "https://powerupstack.com",
+    "category": "Cloud & Hosting",
+    "description": "Host game servers with per-second billing, monthly cap, auto-backups, DDoS protection.",
+    "tags": [
+      "cloud-hosting",
+      "gaming"
+    ],
+    "price": "Freemium"
+  }
+]

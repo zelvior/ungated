@@ -1,0 +1,12 @@
+{
+  "id": "europeana",
+  "title": "Europeana",
+  "url": "https://pro.europeana.eu/resources/apis/search",
+  "category": "APIs",
+  "description": "European Museum and Galleries content",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

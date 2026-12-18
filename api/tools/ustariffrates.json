@@ -1,0 +1,12 @@
+{
+  "id": "ustariffrates",
+  "title": "USTariffRates",
+  "url": "https://api.ustariffrates.com/openapi.json",
+  "category": "APIs",
+  "description": "US HTS lookup and origin-specific tariff breakdowns with source context",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

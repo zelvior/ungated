@@ -1,0 +1,12 @@
+{
+  "id": "driveturlshortener",
+  "title": "Drivet URL Shortener",
+  "url": "https://wiki.drivet.xyz/en/url-shortener/add-links",
+  "category": "APIs",
+  "description": "Shorten a long URL easily and fast",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

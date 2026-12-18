@@ -1,0 +1,12 @@
+{
+  "id": "dicebearavatars",
+  "title": "Dicebear Avatars",
+  "url": "https://avatars.dicebear.com/",
+  "category": "APIs",
+  "description": "Generate random pixel-art avatars",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

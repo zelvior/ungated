@@ -1,0 +1,12 @@
+{
+  "id": "doccheap",
+  "title": "DocCheap",
+  "url": "https://doc.cheap/docs",
+  "category": "APIs",
+  "description": "Read passports, ID cards and driver's licences into JSON, $0.01 per recognised document",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

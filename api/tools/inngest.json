@@ -1,0 +1,11 @@
+{
+  "id": "inngest",
+  "title": "Inngest",
+  "url": "https://www.inngest.com",
+  "category": "AI Tools",
+  "description": "Durable execution and event-driven workflows for TypeScript, Python, and Go. Hobby plan is free with 50k executions/m…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

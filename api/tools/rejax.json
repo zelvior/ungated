@@ -1,0 +1,12 @@
+{
+  "id": "rejax",
+  "title": "Rejax",
+  "url": "https://rejax.io/",
+  "category": "APIs",
+  "description": "Reverse AJAX service to notify clients",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

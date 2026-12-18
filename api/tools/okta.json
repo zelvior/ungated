@@ -1,0 +1,11 @@
+{
+  "id": "okta",
+  "title": "Okta",
+  "url": "https://developer.okta.com/signup/",
+  "category": "Productivity",
+  "description": "User management, authentication and authorization. Free for up to 100 monthly active users.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

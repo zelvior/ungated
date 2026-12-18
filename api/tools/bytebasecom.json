@@ -1,0 +1,11 @@
+{
+  "id": "bytebasecom",
+  "title": "bytebase.com",
+  "url": "https://www.bytebase.com/",
+  "category": "Developer Tools",
+  "description": "Database CI/CD and DevOps. Free under 20 users and ten database instances",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rofi",
+  "title": "rofi",
+  "url": "https://github.com/davatorium/rofi",
+  "category": "GitHub Repos",
+  "description": "Application launcher",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

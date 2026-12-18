@@ -1,0 +1,11 @@
+{
+  "id": "curlhub",
+  "title": "CurlHub",
+  "url": "https://curlhub.io",
+  "category": "AI Tools",
+  "description": "Proxy service for inspecting and debugging API calls. The free plan includes 10,000 requests per month.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

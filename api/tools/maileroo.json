@@ -1,0 +1,11 @@
+{
+  "id": "maileroo",
+  "title": "Maileroo",
+  "url": "https://maileroo.com",
+  "category": "Productivity",
+  "description": "SMTP relay and email API for developers. 5,000 emails per month, unlimited domains, free email verification, blacklis…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

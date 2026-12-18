@@ -1,0 +1,12 @@
+{
+  "id": "regulationsgov",
+  "title": "Regulations.gov",
+  "url": "https://open.gsa.gov/api/regulationsgov/",
+  "category": "APIs",
+  "description": "US federal rulemaking comments and dockets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

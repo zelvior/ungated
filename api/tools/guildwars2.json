@@ -1,0 +1,12 @@
+{
+  "id": "guildwars2",
+  "title": "Guild Wars 2",
+  "url": "https://wiki.guildwars2.com/wiki/API:Main",
+  "category": "APIs",
+  "description": "Guild Wars 2 Game Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

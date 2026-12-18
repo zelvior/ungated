@@ -1,0 +1,12 @@
+{
+  "id": "visualcrossing",
+  "title": "Visual Crossing",
+  "url": "https://www.visualcrossing.com/weather-api",
+  "category": "APIs",
+  "description": "Global historical and weather forecast data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

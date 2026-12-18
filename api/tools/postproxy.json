@@ -1,0 +1,12 @@
+{
+  "id": "postproxy",
+  "title": "Postproxy",
+  "url": "https://postproxy.dev/getting-started/quickstart/",
+  "category": "APIs",
+  "description": "Publish posts, comments, DMs, and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

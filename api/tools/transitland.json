@@ -1,0 +1,12 @@
+{
+  "id": "transitland",
+  "title": "TransitLand",
+  "url": "https://www.transit.land/documentation/datastore/api-endpoints.html",
+  "category": "APIs",
+  "description": "Transit Aggregation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

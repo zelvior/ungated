@@ -1,0 +1,11 @@
+{
+  "id": "azurekubernetesservice",
+  "title": "Azure Kubernetes Service",
+  "url": "https://azure.microsoft.com/services/kubernetes-service/",
+  "category": "Cloud & Hosting",
+  "description": "Managed Kubernetes service, free cluster management",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

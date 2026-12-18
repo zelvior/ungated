@@ -1,0 +1,12 @@
+{
+  "id": "verifier",
+  "title": "Verifier",
+  "url": "https://verifier.meetchopra.com/docs#/",
+  "category": "APIs",
+  "description": "Verifies that a given email is real",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

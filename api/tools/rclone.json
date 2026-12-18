@@ -1,0 +1,12 @@
+{
+  "id": "rclone",
+  "title": "rclone",
+  "url": "https://github.com/rclone/rclone",
+  "category": "GitHub Repos",
+  "description": "rsync for cloud storage",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "riotgames",
+  "title": "Riot Games",
+  "url": "https://developer.riotgames.com/",
+  "category": "APIs",
+  "description": "League of Legends Game Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

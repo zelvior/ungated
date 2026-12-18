@@ -1,0 +1,12 @@
+{
+  "id": "kalenderblick",
+  "title": "Kalenderblick",
+  "url": "https://kalenderblick.de/api/",
+  "category": "APIs",
+  "description": "Public holidays and school holidays for Germany, Austria and Switzerland as static JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

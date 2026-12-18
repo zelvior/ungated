@@ -1,0 +1,12 @@
+{
+  "id": "filterlists",
+  "title": "FilterLists",
+  "url": "https://filterlists.com",
+  "category": "APIs",
+  "description": "Lists of filters for adblockers and firewalls",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

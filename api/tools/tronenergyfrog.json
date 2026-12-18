@@ -1,0 +1,12 @@
+{
+  "id": "tronenergyfrog",
+  "title": "TronEnergyFrog",
+  "url": "https://api.tronenergyfrog.com/v1/docs",
+  "category": "APIs",
+  "description": "TRON Energy rental prices with 7-day history and the TRX burn they replace",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

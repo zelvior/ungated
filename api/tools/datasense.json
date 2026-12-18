@@ -1,0 +1,11 @@
+{
+  "id": "datasense",
+  "title": "Datasense",
+  "url": "https://usedatasense.com/",
+  "category": "Freebies",
+  "description": "Web analytics with JavaScript error tracking, goals, and revenue attribution. Free plan: 1 site, 5,000 events per month.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

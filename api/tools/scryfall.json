@@ -1,0 +1,12 @@
+{
+  "id": "scryfall",
+  "title": "Scryfall",
+  "url": "https://scryfall.com/docs/api",
+  "category": "APIs",
+  "description": "Magic: The Gathering database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

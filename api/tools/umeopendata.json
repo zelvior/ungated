@@ -1,0 +1,12 @@
+{
+  "id": "umeopendata",
+  "title": "Umeå Open Data",
+  "url": "https://opendata.umea.se/api/",
+  "category": "APIs",
+  "description": "Open data of the city Umeå in northen Sweden",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

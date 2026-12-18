@@ -1,0 +1,12 @@
+{
+  "id": "socrata",
+  "title": "Socrata",
+  "url": "https://dev.socrata.com/",
+  "category": "APIs",
+  "description": "Access to Open Data from Governments, Non-profits and NGOs around the world",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

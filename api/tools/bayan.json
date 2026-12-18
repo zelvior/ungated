@@ -1,0 +1,12 @@
+{
+  "id": "bayan",
+  "title": "Bayan",
+  "url": "https://bayan.alwa7i.com/api",
+  "category": "APIs",
+  "description": "Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

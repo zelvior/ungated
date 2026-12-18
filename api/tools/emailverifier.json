@@ -1,0 +1,12 @@
+{
+  "id": "emailverifier",
+  "title": "Email Verifier",
+  "url": "https://emailverifier.dev/docs/api",
+  "category": "APIs",
+  "description": "Verify emails for deliverability, disposable domains, role addresses and typos",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

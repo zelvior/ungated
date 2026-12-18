@@ -1,0 +1,12 @@
+{
+  "id": "bobsburgers",
+  "title": "Bob's Burgers",
+  "url": "https://bobs-burgers-api-ui.herokuapp.com",
+  "category": "APIs",
+  "description": "Bob's Burgers API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

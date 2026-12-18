@@ -1,0 +1,12 @@
+{
+  "id": "cryptonator",
+  "title": "Cryptonator",
+  "url": "https://www.cryptonator.com/api/",
+  "category": "APIs",
+  "description": "Cryptocurrencies Exchange Rates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

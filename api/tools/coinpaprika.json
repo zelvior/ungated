@@ -1,0 +1,12 @@
+{
+  "id": "coinpaprika",
+  "title": "Coinpaprika",
+  "url": "https://api.coinpaprika.com",
+  "category": "APIs",
+  "description": "Cryptocurrencies prices, volume and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

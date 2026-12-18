@@ -1,0 +1,12 @@
+{
+  "id": "bitcoinhalving",
+  "title": "Bitcoin Halving",
+  "url": "https://why21million.com/halving-api/",
+  "category": "APIs",
+  "description": "Halving era, block reward, and schedule arithmetic for any Bitcoin block height",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

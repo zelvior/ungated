@@ -1,0 +1,11 @@
+{
+  "id": "jsonplaceholder",
+  "title": "JSONPlaceholder",
+  "url": "https://jsonplaceholder.typicode.com/",
+  "category": "Freebies",
+  "description": "Some REST API endpoints that return some fake data in JSON format. The source code is also available if you would lik…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

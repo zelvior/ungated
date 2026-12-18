@@ -1,0 +1,12 @@
+{
+  "id": "yandexmapsgeocoder",
+  "title": "Yandex.Maps Geocoder",
+  "url": "https://yandex.com/dev/maps/geocoder",
+  "category": "APIs",
+  "description": "Use geocoding to get an object's coordinates from its address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "storj",
+  "title": "Storj",
+  "url": "https://docs.storj.io/dcs/",
+  "category": "APIs",
+  "description": "Decentralized Open-Source Cloud Storage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

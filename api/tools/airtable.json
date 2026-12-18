@@ -1,0 +1,12 @@
+{
+  "id": "airtable",
+  "title": "Airtable",
+  "url": "https://airtable.com/api",
+  "category": "APIs",
+  "description": "Integrate with Airtable",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

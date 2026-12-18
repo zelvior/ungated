@@ -1,0 +1,12 @@
+{
+  "id": "starport",
+  "title": "Starport",
+  "url": "https://starport.im/data/api",
+  "category": "APIs",
+  "description": "Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

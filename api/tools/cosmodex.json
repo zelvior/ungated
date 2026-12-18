@@ -1,0 +1,12 @@
+{
+  "id": "cosmodex",
+  "title": "CosmoDex",
+  "url": "https://cosmodex.nuttakul-sv.workers.dev/",
+  "category": "APIs",
+  "description": "Galaxies, star systems, planets and moons with sizes, distances, atmospheres and sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

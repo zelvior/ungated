@@ -1,0 +1,12 @@
+{
+  "id": "mistralai",
+  "title": "Mistral AI",
+  "url": "https://docs.mistral.ai/api/",
+  "category": "APIs",
+  "description": "High-performance LLM API by Mistral AI including Mistral and Mixtral models, with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "transcriptyt",
+  "title": "TranscriptYT",
+  "url": "https://transcript-yt.com/docs",
+  "category": "APIs",
+  "description": "YouTube transcripts as JSON, text, SRT or VTT in 150+ languages, with AI fallback",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

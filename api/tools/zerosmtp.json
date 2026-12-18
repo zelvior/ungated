@@ -1,0 +1,12 @@
+{
+  "id": "zerosmtp",
+  "title": "ZeroSMTP",
+  "url": "https://github.com/msgwing/ZeroSMTP",
+  "category": "GitHub Repos",
+  "description": "Free SMTP relay on the msgwing.com domain, up to 200 emails/day, no paid tier. Sends from a shared @msgwing.com addre…",
+  "tags": [
+    "productivity",
+    "github"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "messengerxio",
+  "title": "MessengerX.io",
+  "url": "https://messengerx.rtfd.io",
+  "category": "APIs",
+  "description": "A FREE API for developers to build and monetize personalized ML based chat apps",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

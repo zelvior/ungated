@@ -1,0 +1,12 @@
+{
+  "id": "changelogsmd",
+  "title": "Changelogs.md",
+  "url": "https://changelogs.md",
+  "category": "APIs",
+  "description": "Structured changelog metadata from open source projects",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

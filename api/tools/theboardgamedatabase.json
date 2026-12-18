@@ -1,0 +1,12 @@
+{
+  "id": "theboardgamedatabase",
+  "title": "The Board Game Database",
+  "url": "https://docs.theboardgamedb.com/",
+  "category": "APIs",
+  "description": "Board games in 7 languages: players, play time, designers, publishers, awards and rules",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

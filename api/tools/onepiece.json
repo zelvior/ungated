@@ -1,0 +1,12 @@
+{
+  "id": "onepiece",
+  "title": "One Piece",
+  "url": "https://www.onepieceapi.com/documentation",
+  "category": "APIs",
+  "description": "One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

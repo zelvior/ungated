@@ -1,0 +1,12 @@
+{
+  "id": "tmux",
+  "title": "tmux",
+  "url": "https://github.com/tmux/tmux",
+  "category": "GitHub Repos",
+  "description": "Terminal multiplexer.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

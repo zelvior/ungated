@@ -1,0 +1,12 @@
+{
+  "id": "disclosedcapitol",
+  "title": "Disclosed Capitol",
+  "url": "https://www.disclosedcapitol.com/data-files/api",
+  "category": "APIs",
+  "description": "US congressional & executive-branch stock trade disclosures (STOCK Act + OGE)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

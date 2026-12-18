@@ -1,0 +1,12 @@
+{
+  "id": "sapling",
+  "title": "Sapling",
+  "url": "https://sapling.ai/docs/",
+  "category": "APIs",
+  "description": "Grammar and spell checking, AI-generated text detection, paraphrasing and other writing APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

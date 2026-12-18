@@ -1,0 +1,12 @@
+{
+  "id": "aisense",
+  "title": "AI SENSE",
+  "url": "https://aisense.no/free-public-apis",
+  "category": "APIs",
+  "description": "Utility endpoints: time, hashing, encoding, QR, JSON, images, webhooks, temporary storage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

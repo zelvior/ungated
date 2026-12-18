@@ -1,0 +1,11 @@
+{
+  "id": "gitterim",
+  "title": "gitter.im",
+  "url": "https://gitter.im/",
+  "category": "Productivity",
+  "description": "Chat, for GitHub. Unlimited public and private rooms, free for teams of up to 25",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

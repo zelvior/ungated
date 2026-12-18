@@ -1,0 +1,12 @@
+{
+  "id": "callofdutymobile",
+  "title": "Call of Duty Mobile",
+  "url": "https://callofdutymobile.vercel.app/",
+  "category": "APIs",
+  "description": "Unofficial API for CODM player data and daily cache claiming",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

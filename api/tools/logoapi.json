@@ -1,0 +1,12 @@
+{
+  "id": "logoapi",
+  "title": "Logoapi",
+  "url": "https://logoapi.sh/docs",
+  "category": "APIs",
+  "description": "SVG logos by domain, stock ticker or crypto symbol, plus favicons and search by name. No signup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

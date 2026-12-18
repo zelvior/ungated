@@ -1,0 +1,11 @@
+{
+  "id": "datadoghqcom",
+  "title": "datadoghq.com",
+  "url": "https://www.datadoghq.com/",
+  "category": "Developer Tools",
+  "description": "Free for up to 5 nodes",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

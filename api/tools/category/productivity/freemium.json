@@ -1,0 +1,3654 @@
+[
+  {
+    "id": "3cols",
+    "title": "3Cols",
+    "url": "https://3cols.com/",
+    "category": "Productivity",
+    "description": "A free cloud-based code snippet manager for personal and collaborative code.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bookmarkoscom",
+    "title": "BookmarkOS.com",
+    "url": "https://bookmarkos.com",
+    "category": "Productivity",
+    "description": "Free all-on-one bookmark manager, tab manager, and task manager in a customizable online desktop with folder collabor…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "braid",
+    "title": "Braid",
+    "url": "https://www.braidchat.com/",
+    "category": "Productivity",
+    "description": "Chat app designed for teams. Free for public access group, unlimited users, history, and integrations. also, it provi…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "calendly",
+    "title": "Calendly",
+    "url": "https://calendly.com",
+    "category": "Productivity",
+    "description": "Calendly is the tool for connecting and scheduling meetings. The free plan provides 1 Calendar connection per user an…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "callycom",
+    "title": "cally.com",
+    "url": "https://cally.com/",
+    "category": "Productivity",
+    "description": "Find the perfect time and date for a meeting. Simple to use, works great for small and large groups.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cdox",
+    "title": "cDox",
+    "url": "https://cdox.ca",
+    "category": "Productivity",
+    "description": "Private document editor hosted in Canada. Write, format, collaborate, and publish documents with clean public links. …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "chantycom",
+    "title": "Chanty.com",
+    "url": "https://chanty.com/",
+    "category": "Productivity",
+    "description": "Chanty is another alternative to Slack. It has a free forever plan for small teams (up to 10) with unlimited public a…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "devtoollab",
+    "title": "DevToolLab",
+    "url": "https://devtoollab.com",
+    "category": "Productivity",
+    "description": "Online developer tools offering free access to all basic tools, with the ability to auto save one entry per tool, sta…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dexio",
+    "title": "Dexio",
+    "url": "https://dexio.wiki",
+    "category": "Productivity",
+    "description": "Shared wiki that all your AI agents read and write, so each one starts with the same context and you can see what the…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dubble",
+    "title": "Dubble",
+    "url": "https://dubble.so/",
+    "category": "Productivity",
+    "description": "Free Step-by-Step Guide creator. Take screenshots, document processes and collaborate with your team. Also supports a…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "duckly",
+    "title": "Duckly",
+    "url": "https://duckly.com/",
+    "category": "Productivity",
+    "description": "Talk and collaborate in real time with your team. Pair programming with IDE, terminal sharing, voice, video, and scre…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "elementio",
+    "title": "element.io",
+    "url": "https://element.io/",
+    "category": "Productivity",
+    "description": "A decentralized and open-source communication tool built on Matrix. Group chats, direct messaging, encrypted file tra…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "enchant",
+    "title": "Enchant",
+    "url": "https://www.enchant.com",
+    "category": "Productivity",
+    "description": "Omnichannel customer communication platform. Free tier includes chat widgets, email newsletters, link-in-bio hub & more.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "evernotecom",
+    "title": "evernote.com",
+    "url": "https://evernote.com/",
+    "category": "Productivity",
+    "description": "Tool for organizing information. Share your notes and work together with others",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fibery",
+    "title": "Fibery",
+    "url": "https://fibery.com/",
+    "category": "Productivity",
+    "description": "Connected workspace platform. Free for single users, up to 2 GB disk space.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fibo",
+    "title": "Fibo",
+    "url": "https://fibo.dev",
+    "category": "Productivity",
+    "description": "A free online realtime scrum poker tool for agile teams that lets unlimited members estimate story points for faster …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fizzy",
+    "title": "Fizzy",
+    "url": "https://www.fizzy.do/",
+    "category": "Productivity",
+    "description": "Kanban-based platform for project management and issue tracking. Create public boards, set up webhooks, use card stam…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flatsocial",
+    "title": "flat.social",
+    "url": "https://flat.social",
+    "category": "Productivity",
+    "description": "Interactive customizable spaces for team meetings & happy hours socials. Unlimited meetings, free up to 8 concurrent …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flockcom",
+    "title": "flock.com",
+    "url": "https://flock.com",
+    "category": "Productivity",
+    "description": "A faster way for your team to communicate. Free Unlimited Messages, Channels, Users, Apps & Integrations",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ghostchat",
+    "title": "GhostChat",
+    "url": "https://ghostchat.dev",
+    "category": "Productivity",
+    "description": "Privacy-first live chat widget for websites (~15KB, no cookies, no tracking). Free plan includes 1 site, unlimited me…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gitbook",
+    "title": "GitBook",
+    "url": "https://www.gitbook.com/",
+    "category": "Productivity",
+    "description": "Platform for capturing and documenting technical knowledge - from product docs to internal knowledge bases and APIs. …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gitdailies",
+    "title": "GitDailies",
+    "url": "https://gitdailies.com",
+    "category": "Productivity",
+    "description": "Daily reports of your team's Commit and Pull Request activity on GitHub. Includes Push visualizer, peer recognition s…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gitterim",
+    "title": "gitter.im",
+    "url": "https://gitter.im/",
+    "category": "Productivity",
+    "description": "Chat, for GitHub. Unlimited public and private rooms, free for teams of up to 25",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gokanbanio",
+    "title": "gokanban.io",
+    "url": "https://gokanban.io",
+    "category": "Productivity",
+    "description": "Syntax-based, no registration Kanban Board for fast use. Free with no limitations.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hackmdio",
+    "title": "Hackmd.io",
+    "url": "https://hackmd.io/",
+    "category": "Productivity",
+    "description": "Real time collaboration & writing tool for markdown format docs/files. Like Google Docs but for markdown files. Free …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "huly",
+    "title": "Huly",
+    "url": "https://huly.io/",
+    "category": "Productivity",
+    "description": "All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion) - unlimited users, 10GB s…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "keybase",
+    "title": "Keybase",
+    "url": "https://keybase.io/",
+    "category": "Productivity",
+    "description": "Keybase is a FOSS alternative to Slack; it keeps everyone's chats and files safe, from families to communities to com…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "knocket",
+    "title": "Knocket",
+    "url": "https://trtc.io/solutions/knocket",
+    "category": "Productivity",
+    "description": "Free-forever contact layer for indie developers and small teams: live chat widget for websites and mobile apps (iOS/A…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "linkinize",
+    "title": "Linkinize",
+    "url": "https://linkinize.com",
+    "category": "Productivity",
+    "description": "Bookmark manager for teams with tagging, multi-workspaces, and collaboration. Free plan includes 4 workspaces and 10 …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lockitbot",
+    "title": "Lockitbot",
+    "url": "https://www.lockitbot.com/",
+    "category": "Productivity",
+    "description": "Reserve and lock shared resources within Slack like Rooms, Dev environments , servers etc. Free for upto 2 resources",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "meetjitsi",
+    "title": "meet.jit.si",
+    "url": "https://meet.jit.si/",
+    "category": "Productivity",
+    "description": "One-click video conversations, and screen sharing, for free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mergeme",
+    "title": "MergeMe",
+    "url": "https://mergeme.dev/",
+    "category": "Productivity",
+    "description": "MergeMe brings GitHub/GitLab PRs/MRs directly into Slack as 1 constantly updating card. It adds CI status, mirrored c…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "miro",
+    "title": "Miro",
+    "url": "https://miro.com/",
+    "category": "Productivity",
+    "description": "Scalable, secure, cross-device, and enterprise-ready collaboration whiteboard for distributed teams. With a freemium …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "notion",
+    "title": "Notion",
+    "url": "https://www.notion.com/",
+    "category": "Productivity",
+    "description": "Notion is a note-taking and collaboration application with markdown support that integrates tasks, wikis, and databas…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nuclino",
+    "title": "Nuclino",
+    "url": "https://www.nuclino.com",
+    "category": "Productivity",
+    "description": "A lightweight and collaborative wiki for all your team's knowledge, docs, and notes. Free plan with all essential fea…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "onlineinterviewio",
+    "title": "OnlineInterview.io",
+    "url": "https://onlineinterview.io/",
+    "category": "Productivity",
+    "description": "Free code interview platform with embedded video chat, drawing board, and online code editor where you can compile an…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pastesh",
+    "title": "paste.sh",
+    "url": "https://paste.sh/",
+    "category": "Productivity",
+    "description": "This is a JavaScript and the Crypto based simple paste site.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pastefy",
+    "title": "Pastefy",
+    "url": "https://pastefy.app/",
+    "category": "Productivity",
+    "description": "Beautiful and simple Pastebin with optional Client-Encryption, Multitab-Pastes, an API, a highlighted Editor and more.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pendulums",
+    "title": "Pendulums",
+    "url": "https://pendulums.io/",
+    "category": "Productivity",
+    "description": "Pendulums is a free time tracking tool that helps you manage your time in a better manner with an easy-to-use interfa…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pinfeed",
+    "title": "Pin Feed",
+    "url": "https://pinfeed.io/",
+    "category": "Productivity",
+    "description": "Pin Feed is a website feedback tool to comment on live client website. Free for up to 3 projects with 500 MB storage.…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "protonpass",
+    "title": "Proton Pass",
+    "url": "https://proton.me/pass",
+    "category": "Productivity",
+    "description": "Password manager with built-in email aliases, 2FA authenticator, sharing and passkeys. Available on web, browser exte…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pullflow",
+    "title": "Pullflow",
+    "url": "https://pullflow.com",
+    "category": "Productivity",
+    "description": "Pullflow offers an AI-enhanced platform for code review collaboration across GitHub, Slack, and VS Code.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pumble",
+    "title": "Pumble",
+    "url": "https://pumble.com",
+    "category": "Productivity",
+    "description": "Free team chat app. Unlimited users and message history, free forever.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "raindropio",
+    "title": "Raindrop.io",
+    "url": "https://raindrop.io",
+    "category": "Productivity",
+    "description": "Private and secure bookmarking app for macOS, Windows, Android, iOS, and Web. Free Unlimited Bookmarks and Collaborat…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "reeznio",
+    "title": "Reezn.io",
+    "url": "https://reezn.io/",
+    "category": "Productivity",
+    "description": "Spec-driven development workflow for teams: shifts review left so problems get caught before code is written, instead…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stoat",
+    "title": "Stoat",
+    "url": "https://stoat.chat/",
+    "category": "Productivity",
+    "description": "An OpenSource alternative forDiscord, that respects your privacy. It also have most proprietary features from discord…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rocketchat",
+    "title": "Rocket.Chat",
+    "url": "https://rocket.chat/",
+    "category": "Productivity",
+    "description": "Open-source communication platform with Omnichannel features, Matrix Federation, Bridge with others apps, Unlimited m…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ruttlcom",
+    "title": "ruttl.com",
+    "url": "https://ruttl.com/",
+    "category": "Productivity",
+    "description": "The best all-in-one feedback tool to collect digital feedback and review websites, PDFs, and images.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "screensharingviabrowser",
+    "title": "Screen Sharing via Browser",
+    "url": "https://screensharing.net",
+    "category": "Productivity",
+    "description": "Free screen sharing tool, share your screen with collabrators right from your browser, no download or registration ne…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "seafilecom",
+    "title": "seafile.com",
+    "url": "https://www.seafile.com/",
+    "category": "Productivity",
+    "description": "Private or cloud storage, file sharing, sync, discussions. The cloud version has just 1 GB",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sharry",
+    "title": "Sharry",
+    "url": "https://sharry.live/",
+    "category": "Productivity",
+    "description": "Screen sharing via the browser, no downloads, no installs. Useful for pair programming, presentations or remote suppo…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sitedots",
+    "title": "SiteDots",
+    "url": "https://sitedots.com/",
+    "category": "Productivity",
+    "description": "Share feedback for website projects directly on your website, no emulation, canvas or workarounds. Completely functio…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "slab",
+    "title": "Slab",
+    "url": "https://slab.com/",
+    "category": "Productivity",
+    "description": "A modern knowledge management service for teams. Free for up to 10 users.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "slackcom",
+    "title": "slack.com",
+    "url": "https://slack.com/",
+    "category": "Productivity",
+    "description": "Free for unlimited users with some feature limitations",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "specgit",
+    "title": "specgit",
+    "url": "https://specgit.com/",
+    "category": "Productivity",
+    "description": "Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and board…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "statuspile",
+    "title": "StatusPile",
+    "url": "https://www.statuspile.com/",
+    "category": "Productivity",
+    "description": "A status page of status pages. Could you track the status pages of your upstream providers?",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stickies",
+    "title": "Stickies",
+    "url": "https://stickies.app/",
+    "category": "Productivity",
+    "description": "Visual collaboration app used for brainstorming, content curation, and notes. Free for up to 3 Walls, unlimited users…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "meetbackdrops",
+    "title": "MeetBackdrops",
+    "url": "https://meetbackdrops.com",
+    "category": "Productivity",
+    "description": "Free HD virtual backgrounds for video calls on Zoom, Microsoft Teams, and Google Meet. 1,000+ studio-designed environ…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "talkyio",
+    "title": "talky.io",
+    "url": "https://talky.io/",
+    "category": "Productivity",
+    "description": "Free group video chat. Anonymous. Peer‑to‑peer. No plugins, signup, or payment required",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "teamcamp",
+    "title": "Teamcamp",
+    "url": "https://www.teamcamp.app",
+    "category": "Productivity",
+    "description": "All-in-one project management application for software development companies.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "teamhood",
+    "title": "Teamhood",
+    "url": "https://teamhood.com/",
+    "category": "Productivity",
+    "description": "Free Project, Task, and Issue-tracking software. Supports Kanban with Swimlanes and full Scrum implementation. Has in…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "teamplify",
+    "title": "Teamplify",
+    "url": "https://teamplify.com",
+    "category": "Productivity",
+    "description": "improve team development processes with Team Analytics and Smart Daily Standup. Includes full-featured Time Off manag…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "teamsort",
+    "title": "TeamSort",
+    "url": "https://teamsort.world",
+    "category": "Productivity",
+    "description": "Free tool to vote on a shared list and rank items together. Create a ranked-choice poll in seconds - no signup.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "telegram",
+    "title": "Telegram",
+    "url": "https://telegram.org/",
+    "category": "Productivity",
+    "description": "Telegram is for everyone who wants fast, reliable messaging and calls. Business users and small teams may like the la…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tencentrtc",
+    "title": "Tencent RTC",
+    "url": "https://trtc.io/",
+    "category": "Productivity",
+    "description": "Tencent Real-Time Communication (TRTC) offers solutions for group audio/video calls.10,000 free minutes/month for the…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "timecamp",
+    "title": "TimeCamp",
+    "url": "https://www.timecamp.com/",
+    "category": "Productivity",
+    "description": "Free time tracking software for unlimited users. Easily integrates with PM tools like Jira, Trello, Asana, etc.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tldrawcom",
+    "title": "tldraw.com",
+    "url": "https://tldraw.com",
+    "category": "Productivity",
+    "description": "Free open-source white-boarding and diagramming tool with intelligent arrows, snapping, sticky notes, and SVG export …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "transfernow",
+    "title": "transfernow",
+    "url": "https://www.transfernow.net/",
+    "category": "Productivity",
+    "description": "simplest, fastest and safest interface to transfer and share files. Send photos, videos and other large files without…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "twistcom",
+    "title": "twist.com",
+    "url": "https://twist.com",
+    "category": "Productivity",
+    "description": "An asynchronous-friendly team communication app where conversations stay organized and on-topic. Free and Unlimited p…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "userforgecom",
+    "title": "userforge.com",
+    "url": "https://userforge.com/",
+    "category": "Productivity",
+    "description": "Interconnected online personas, user stories and context mapping.  Helps keep design and dev in sync free for up to 3…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "usernote",
+    "title": "UserNote",
+    "url": "https://getusernote.com/",
+    "category": "Productivity",
+    "description": "A user feedback tool to capture most wanted features, free supports up to 50 feature ideas and unlimited votes.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "visualdebug",
+    "title": "Visual Debug",
+    "url": "https://visualdebug.com",
+    "category": "Productivity",
+    "description": "A Visual feedback tool for better client-dev communication",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webex",
+    "title": "Webex",
+    "url": "https://www.webex.com/",
+    "category": "Productivity",
+    "description": "Video meetings with a free plan offering 40 minutes per meeting with 100 attendees.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webvizio",
+    "title": "Webvizio",
+    "url": "https://webvizio.com",
+    "category": "Productivity",
+    "description": "Website feedback tool, website review software, and bug reporting tool for streamlining web development collaboration…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wherebycom",
+    "title": "whereby.com",
+    "url": "https://whereby.com/",
+    "category": "Productivity",
+    "description": "One-click video conversations, for free (formerly known as appear.in)",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "windmilldev",
+    "title": "windmill.dev",
+    "url": "https://windmill.dev/",
+    "category": "Productivity",
+    "description": "Windmill is an open-source developer platform to quickly build production-grade multi-step automation and internal ap…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wistiacom",
+    "title": "wistia.com",
+    "url": "https://wistia.com/",
+    "category": "Productivity",
+    "description": "Video hosting with viewer analytics, HD video delivery, and marketing tools to help understand your visitors, 25 vide…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wormholorg",
+    "title": "wormhol.org",
+    "url": "https://www.wormhol.org/",
+    "category": "Productivity",
+    "description": "Straightforward file sharing service. Share unlimited files up to 5GB with as many peers as you want.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wormhole",
+    "title": "Wormhole",
+    "url": "https://wormhole.app/",
+    "category": "Productivity",
+    "description": "Share files up to 5GB with end-to-end encryption for up to 24hours. For files larger than 5 GB, it uses peer-to-peer …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zoom",
+    "title": "zoom",
+    "url": "https://zoom.com/",
+    "category": "Productivity",
+    "description": "Secure Video and Web conferencing add-ons available. The free plan is limited to 40 minutes.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zulip",
+    "title": "Zulip",
+    "url": "https://zulip.com/",
+    "category": "Productivity",
+    "description": "Real-time chat with a unique email-like threading model. The free plan includes 10,000 messages of search history and…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rightfeature",
+    "title": "RightFeature",
+    "url": "https://rightfeature.com/",
+    "category": "Productivity",
+    "description": "Easily collect feedback from your customers, turn customer feedback into your product roadmap. Collect, prioritize, a…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "contentful",
+    "title": "Contentful",
+    "url": "https://www.contentful.com/",
+    "category": "Productivity",
+    "description": "Headless CMS. Content management and delivery APIs in the cloud. Comes with one free Community space that includes fi…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cosmic",
+    "title": "Cosmic",
+    "url": "https://www.cosmicjs.com/",
+    "category": "Productivity",
+    "description": "Headless CMS and API toolkit. Free personal plans for developers.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "crystallize",
+    "title": "Crystallize",
+    "url": "https://crystallize.com",
+    "category": "Productivity",
+    "description": "Headless PIM with ecommerce support. Built-in GraphQL API. The free version includes unlimited users, 1000 catalog it…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "datocms",
+    "title": "DatoCMS",
+    "url": "https://www.datocms.com/",
+    "category": "Productivity",
+    "description": "Offers free tier for small projects. DatoCMS is a GraphQL-based CMS. On the lower tier, you have 100k/month calls.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hygraph",
+    "title": "Hygraph",
+    "url": "https://hygraph.com/",
+    "category": "Productivity",
+    "description": "Offers free tier for small projects. GraphQL first API. Move away from legacy solutions to the GraphQL native Headles…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "prismic",
+    "title": "Prismic",
+    "url": "https://www.prismic.io/",
+    "category": "Productivity",
+    "description": "Headless CMS. Content management interface with fully hosted and scalable API. The Community Plan provides unlimited …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sanityio",
+    "title": "Sanity.io",
+    "url": "https://www.sanity.io/",
+    "category": "Productivity",
+    "description": "Platform for structured content with an open-source editing environment and a real-time hosted data store. Unlimited …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "squidex",
+    "title": "Squidex",
+    "url": "https://squidex.io/",
+    "category": "Productivity",
+    "description": "Offers free tier for small projects. API / GraphQL first. Open source and based on event sourcing (versing every chan…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "storyblok",
+    "title": "Storyblok",
+    "url": "https://www.storyblok.com",
+    "category": "Productivity",
+    "description": "A Headless CMS for developers and marketers that works with all modern frameworks. The Community (free) tier offers M…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tinacms",
+    "title": "TinaCMS",
+    "url": "https://tina.io/",
+    "category": "Productivity",
+    "description": "Replacing Forestry.io. Open source Git-backed headless CMS that supports Markdown, MDX, and JSON. The basic offer is …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wpjack",
+    "title": "WPJack",
+    "url": "https://wpjack.com",
+    "category": "Productivity",
+    "description": "Set up WordPress on any cloud in less than 5 minutes! The free tier includes 1 server, 2 sites, free SSL certificates…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "360username",
+    "title": "360username",
+    "url": "https://360username.com/",
+    "category": "Productivity",
+    "description": "A free tool to search a username across 90+ social platforms to find matching profiles.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "aserto",
+    "title": "Aserto",
+    "url": "https://www.aserto.com",
+    "category": "Productivity",
+    "description": "Fine-grained authorization as a service for applications and APIs. Free up to 1000 MAUs and 100 authorizer instances.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "asgardeoio",
+    "title": "asgardeo.io",
+    "url": "https://wso2.com/asgardeo",
+    "category": "Productivity",
+    "description": "Seamless Integration of SSO, MFA, passwordless auth and more. Includes SDKs for frontend and backend apps. Free up to…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "auth0",
+    "title": "Auth0",
+    "url": "https://auth0.com/",
+    "category": "Productivity",
+    "description": "Hosted SSO. The free plan includes 25,000 MAUs, unlimited Social Connections, a custom domain, and more.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "authgear",
+    "title": "Authgear",
+    "url": "https://www.authgear.com",
+    "category": "Productivity",
+    "description": "Bring Passwordless, OTPs, 2FA, SSO to your apps in minutes. All Front-end included. Free up to 5000 MAUs.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "authress",
+    "title": "Authress",
+    "url": "https://authress.io/",
+    "category": "Productivity",
+    "description": "Authentication login and access control, unlimited identity providers for any project. Facebook, Google, Twitter and …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "authy",
+    "title": "Authy",
+    "url": "https://authy.com",
+    "category": "Productivity",
+    "description": "Two-factor authentication (2FA) on multiple devices, with backups. Drop-in replacement for Google Authenticator. Free…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cerboshub",
+    "title": "Cerbos Hub",
+    "url": "https://www.cerbos.dev/product-cerbos-hub",
+    "category": "Productivity",
+    "description": "A complete authorization management system for authoring, testing, and deploying access policies. Fine-grained author…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "clerk",
+    "title": "Clerk",
+    "url": "https://clerk.com",
+    "category": "Productivity",
+    "description": "User management, authentication, 2FA/MFA, prebuilt UI components for sign-in, sign-up, user profiles, and more. Free …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudiam",
+    "title": "Cloud-IAM",
+    "url": "https://www.cloud-iam.com/",
+    "category": "Productivity",
+    "description": "Keycloak Identity and Access Management as a Service. Free up to 100 users and one realm.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "descope",
+    "title": "Descope",
+    "url": "https://www.descope.com/",
+    "category": "Productivity",
+    "description": "Highly customizable AuthN flows, has both a no-code and API/SDK approach, Free 7,500 active users/month, 50 tenants (…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "duocom",
+    "title": "duo.com",
+    "url": "https://duo.com/",
+    "category": "Productivity",
+    "description": "Two-factor authentication (2FA) for website or app. Free for ten users, all authentication methods, unlimited, integr…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "frontegg",
+    "title": "Frontegg",
+    "url": "https://frontegg.com",
+    "category": "Productivity",
+    "description": "Customer identity for B2B SaaS: authentication, SSO/SCIM, MFA, RBAC and multi-tenant user management. The free plan i…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kinde",
+    "title": "Kinde",
+    "url": "https://kinde.com/",
+    "category": "Productivity",
+    "description": "Simple, robust authentication you can integrate with your product in minutes.  Everything you need to get started wit…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "logintccom",
+    "title": "logintc.com",
+    "url": "https://www.logintc.com/",
+    "category": "Productivity",
+    "description": "Two-factor authentication (2FA) by push notifications, free for ten users, VPN, Websites, and SSH",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "logto",
+    "title": "Logto",
+    "url": "https://logto.io/",
+    "category": "Productivity",
+    "description": "Develop, secure, and manage user identities of your product - for both authentication and authorization. Free for up …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mojoauth",
+    "title": "MojoAuth",
+    "url": "https://mojoauth.com/",
+    "category": "Productivity",
+    "description": "MojoAuth makes it easy to implement Passwordless authentication on your web, mobile, or any application in minutes.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "okta",
+    "title": "Okta",
+    "url": "https://developer.okta.com/signup/",
+    "category": "Productivity",
+    "description": "User management, authentication and authorization. Free for up to 100 monthly active users.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ory",
+    "title": "Ory",
+    "url": "https://ory.sh/",
+    "category": "Productivity",
+    "description": "AuthN/AuthZ/OAuth2.0/Zero Trust managed security platform. Forever free developer accounts with all security features…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "permitio",
+    "title": "Permit.io",
+    "url": "https://permit.io",
+    "category": "Productivity",
+    "description": "Auhtorization-as-a-service provider platform enabling RBAC, ABAC, and ReBAC for scalable microservices with real-time…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "phasetwo",
+    "title": "Phase Two",
+    "url": "https://phasetwo.io",
+    "category": "Productivity",
+    "description": "Keycloak Open Source Identity and Access Management. Free realm up to 1000 users, up to 10 SSO connections, leveragin…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "propelauth",
+    "title": "PropelAuth",
+    "url": "https://propelauth.com",
+    "category": "Productivity",
+    "description": "A Sell to companies of any size immediately with a few lines of code, free up to 200 users and 10k Transactional Emai…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "scalekit",
+    "title": "Scalekit",
+    "url": "https://scalekit.com",
+    "category": "Productivity",
+    "description": "Enterprise SSO (SAML, OIDC), SCIM provisioning, and social logins for B2B SaaS. Free tier includes 1 million MAU, 100…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hexclave",
+    "title": "Hexclave",
+    "url": "https://stack-auth.com",
+    "category": "Productivity",
+    "description": "Open-source authentication that doesn't suck. The most developer-friendly solution, getting you started in just five …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "stytch",
+    "title": "Stytch",
+    "url": "https://www.stytch.com/",
+    "category": "Productivity",
+    "description": "An all-in-one platform that provides APIs and SDKs for authentication and fraud prevention. The free plan includes 10…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "supertokens",
+    "title": "SuperTokens",
+    "url": "https://supertokens.com/",
+    "category": "Productivity",
+    "description": "Open source user authentication that natively integrates into your app - enabling you to get started quickly while co…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "unkey",
+    "title": "Unkey",
+    "url": "https://www.unkey.com/",
+    "category": "Productivity",
+    "description": "Open-source API key management and rate-limiting platform. Free for up to 100,000 requests per month and 100 active A…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "workos",
+    "title": "WorkOS",
+    "url": "https://workos.com/",
+    "category": "Productivity",
+    "description": "Free user management and authentication for up to 1 Million MAUs. Support email + password, social auth, Magic Auth, …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zitadelcloud",
+    "title": "ZITADEL Cloud",
+    "url": "https://zitadel.com",
+    "category": "Productivity",
+    "description": "A turnkey user and access management that works for you and supports multi-tenant (B2B) use cases. Free for up to 25,…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "apphost",
+    "title": "Appho.st",
+    "url": "https://appho.st",
+    "category": "Productivity",
+    "description": "Mobile app hosting platform. The free plan includes five apps, 50 monthly downloads, and a maximum file size of 100 MB.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "betalobby",
+    "title": "BetaLobby",
+    "url": "https://betalobby.com",
+    "category": "Productivity",
+    "description": "Closed testing platform for Android developers to distribute pre-release Google Play builds across 16-developer teams…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "diawi",
+    "title": "Diawi",
+    "url": "https://www.diawi.com",
+    "category": "Productivity",
+    "description": "Deploy iOS & Android apps directly to devices. Free plan: app uploads, password-protected links, 1-day expiration, te…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "getupdraft",
+    "title": "GetUpdraft",
+    "url": "https://www.getupdraft.com",
+    "category": "Productivity",
+    "description": "Distribute mobile apps for testing. The free plan includes one app project, three app versions, 500 MB storage, and 1…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "installonair",
+    "title": "InstallOnAir",
+    "url": "https://www.installonair.com",
+    "category": "Productivity",
+    "description": "Distribute iOS & Android apps over the air. Free plan: unlimited uploads, private links, 2-day expiration for guests,…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "loadly",
+    "title": "Loadly",
+    "url": "https://loadly.io",
+    "category": "Productivity",
+    "description": "iOS & Android beta apps distribution service offers completely free services with unlimited downloads, high-speed dow…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "distapp",
+    "title": "DistApp",
+    "url": "https://distapp.app",
+    "category": "Productivity",
+    "description": "Manage and distribute Android, iOS and Desktop apps. Useful for tester or self distribution. Try it for free with 2 a…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wishkit",
+    "title": "WishKit",
+    "url": "https://www.wishkit.io",
+    "category": "Productivity",
+    "description": "In-app feature request and feedback board for iOS and web apps where users submit and vote on features. Free forever …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bitnamicom",
+    "title": "bitnami.com",
+    "url": "https://bitnami.com/",
+    "category": "Productivity",
+    "description": "Deploy prepared apps on IaaS. Management of 1 AWS micro instance free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "esper",
+    "title": "Esper",
+    "url": "https://esper.io",
+    "category": "Productivity",
+    "description": "MDM and MAM for Android Devices with DevOps. One hundred devices free with one user license and 25 MB Application Sto…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jamfcom",
+    "title": "jamf.com",
+    "url": "https://www.jamf.com/",
+    "category": "Productivity",
+    "description": "Device management for iPads, iPhones, and Macs, three devices free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "miradore",
+    "title": "Miradore",
+    "url": "https://miradore.com",
+    "category": "Productivity",
+    "description": "Device Management service. Stay up-to-date with your device fleet and secure unlimited devices for free. The free pla…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ploiio",
+    "title": "ploi.io",
+    "url": "https://ploi.io/",
+    "category": "Productivity",
+    "description": "Server management tool to easily manage and deploy your servers & sites. Free for one server.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "runcloudio",
+    "title": "runcloud.io",
+    "url": "https://runcloud.io/",
+    "category": "Productivity",
+    "description": "Server management focusing mainly on PHP projects. Free for up to 1 server.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "serveravatarcom",
+    "title": "serveravatar.com",
+    "url": "https://serveravatar.com",
+    "category": "Productivity",
+    "description": "Manage and monitor PHP-based web servers with automated configurations. Free for one server.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "xcloudhost",
+    "title": "xcloud.host",
+    "url": "https://xcloud.host",
+    "category": "Productivity",
+    "description": "Server management and deployment platform with a user-friendly interface. Free tier available for one server.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ably",
+    "title": "Ably",
+    "url": "https://www.ably.com/",
+    "category": "Productivity",
+    "description": "Realtime messaging service with presence, persistence and guaranteed delivery. The free plan includes 3m messages per…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudamqpcom",
+    "title": "cloudamqp.com",
+    "url": "https://www.cloudamqp.com/",
+    "category": "Productivity",
+    "description": "RabbitMQ as a Service. Little Lemur plan: max 1 million messages/month, max 20 concurrent connections, max 100 queues…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "couriercom",
+    "title": "courier.com",
+    "url": "https://www.courier.com/",
+    "category": "Productivity",
+    "description": "Single API for push, in-app, email, chat, SMS, and other messaging channels with template management and other featur…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emqxserverless",
+    "title": "EMQX Serverless",
+    "url": "https://www.emqx.com/en/cloud/serverless-mqtt",
+    "category": "Productivity",
+    "description": "Scalable and secure serverless MQTT broker you can get in seconds. 1M session minutes/month free forever (no credit c…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "engage",
+    "title": "Engage",
+    "url": "https://engage.so/",
+    "category": "Productivity",
+    "description": "All-in-one Customer Engagement and Automation Tool (email, push, SMS, product tours, banners and more) for SaaS. Free…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gravexchat",
+    "title": "GravEx Chat",
+    "url": "https://chat.gravex.app/en/",
+    "category": "Productivity",
+    "description": "Free chat sdk that works for any client, like web, Android, iOS or whatever. Create API key and hand it over to your …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hivemq",
+    "title": "HiveMQ",
+    "url": "https://www.hivemq.com/mqtt-cloud-broker/",
+    "category": "Productivity",
+    "description": "Connect your MQTT devices to the Cloud Native IoT Messaging Broker.  Free to connect up to 100 devices (no credit car…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "httpsms",
+    "title": "httpSMS",
+    "url": "https://httpsms.com",
+    "category": "Productivity",
+    "description": "Send and receive text messages using your Android phone as an SMS Gateway. Free to send and receive up to 200 message…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "knockapp",
+    "title": "knock.app",
+    "url": "https://knock.app",
+    "category": "Productivity",
+    "description": "Notifications infrastructure for developers. Send to multiple channels like in-app, email, SMS, Slack, and push with …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "notifyspherenet",
+    "title": "notifysphere.net",
+    "url": "https://notifysphere.net/",
+    "category": "Productivity",
+    "description": "All-in-one Customer Engagement and Automation Tool ( push notifications, whatsapp messages, helpdesk, tracker link an…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "novuco",
+    "title": "Novu.co",
+    "url": "https://novu.co",
+    "category": "Productivity",
+    "description": "The open-source notification infrastructure for developers. Simple components and APIs for managing all communication…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ntailio",
+    "title": "ntail.io",
+    "url": "https://ntail.io/",
+    "category": "Productivity",
+    "description": "Serverless Apache Kafka streaming service. The free plan includes 200 KiB/s in, 400 KiB/s out, 1-day retention and up…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pingramio",
+    "title": "Pingram.io",
+    "url": "https://www.pingram.io/",
+    "category": "Productivity",
+    "description": "Communication infrastructure in 5 minutes. Free tier includes: 100 SMS and calls, 3000 Emails, Push, Slack, MS Teams,…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pocketalert",
+    "title": "Pocket Alert",
+    "url": "https://pocketalert.app",
+    "category": "Productivity",
+    "description": "Send push notifications to your iOS and Android devices. Effortlessly integrate via API or Webhooks and maintain full…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pubnubcom",
+    "title": "pubnub.com",
+    "url": "https://www.pubnub.com/",
+    "category": "Productivity",
+    "description": "Swift, Kotlin, and React messaging at 1 million transactions each month. Transactions may contain multiple messages.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pushercom",
+    "title": "pusher.com",
+    "url": "https://pusher.com/",
+    "category": "Productivity",
+    "description": "Realtime messaging service. Free for up to 100 simultaneous connections and 200,000 messages/day",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "scaledronecom",
+    "title": "scaledrone.com",
+    "url": "https://www.scaledrone.com/",
+    "category": "Productivity",
+    "description": "Realtime messaging service. Free for up to 20 simultaneous connections and 100,000 events/day",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "smsgate",
+    "title": "SMSGate",
+    "url": "https://sms-gate.app",
+    "category": "Productivity",
+    "description": "SMS Gateway for Android™ enables sending and receiving SMS messages through your devices using cloud routing. Complet…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "suprsend",
+    "title": "SuprSend",
+    "url": "https://www.suprsend.com/",
+    "category": "Productivity",
+    "description": "SuprSend is a notification infrastructure that streamlines your product notifications with an API-first approach. Cre…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "synadiacom",
+    "title": "synadia.com",
+    "url": "https://synadia.com/ngs",
+    "category": "Productivity",
+    "description": "NATS.io as a service. Global, AWS, GCP, and Azure. Free forever with 4k msg size, 50 active connections, and 5GB of d…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "textbeedev",
+    "title": "textbee.dev",
+    "url": "https://textbee.dev",
+    "category": "Productivity",
+    "description": "Open-source Android SMS gateway. Send and receive SMS through your own Android device with a REST API and webhooks. F…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webpushr",
+    "title": "webpushr",
+    "url": "https://www.webpushr.com/",
+    "category": "Productivity",
+    "description": "Web Push Notifications - Free for upto 10k subscribers, unlimited push notifications, in-browser messaging",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vask",
+    "title": "vask",
+    "url": "https://vask.dev",
+    "category": "Productivity",
+    "description": "Realtime messaging service, Pusher-compatible. Dev tier is limited to local development only and free with 100 concur…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "autolocalisecom",
+    "title": "AutoLocalise.com",
+    "url": "https://www.autolocalise.com/",
+    "category": "Productivity",
+    "description": "Instantly localize without managing translation files. Free for up to 10,000 characters/month, unlimited languages.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "crowdincom",
+    "title": "crowdin.com",
+    "url": "https://crowdin.com/",
+    "category": "Productivity",
+    "description": "Unlimited projects, unlimited strings, and collaborators for Open Source",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "freepoeditor",
+    "title": "Free PO editor",
+    "url": "https://pofile.net/free-po-editor",
+    "category": "Productivity",
+    "description": "Free for everybody",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lingodev",
+    "title": "Lingo.dev",
+    "url": "https://lingo.dev",
+    "category": "Productivity",
+    "description": "Open-source AI-powered CLI for web & mobile localization. Bring your own LLM, or use 10,000 free words every month vi…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lingohubcom",
+    "title": "lingohub.com",
+    "url": "https://lingohub.com/",
+    "category": "Productivity",
+    "description": "Free up to 3 users, always free for Open Source",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localheroai",
+    "title": "Localhero.ai",
+    "url": "https://localhero.ai",
+    "category": "Productivity",
+    "description": "Automatic on-brand translations on every pull request, with glossary and translation memory. Free for 1 project, 250 …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localazycom",
+    "title": "localazy.com",
+    "url": "https://localazy.com",
+    "category": "Productivity",
+    "description": "Free for 1000 source language strings, unlimited languages, unlimited contributors, startup and open source deals",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localit",
+    "title": "Localit",
+    "url": "https://localit.io",
+    "category": "Productivity",
+    "description": "Fast, developer-friendly localization platform with seamless and free GitHub/GitLab integration, AI-assisted and manu…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "localizelycom",
+    "title": "localizely.com",
+    "url": "https://localizely.com/",
+    "category": "Productivity",
+    "description": "Free for Open Source",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "loco",
+    "title": "Loco",
+    "url": "https://localise.biz/",
+    "category": "Productivity",
+    "description": "Free up to 2000 translations, Unlimited translators, ten languages/project, 1000 translatable assets/project",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "poeditor",
+    "title": "POEditor",
+    "url": "https://poeditor.com/",
+    "category": "Productivity",
+    "description": "Free up to 1000 strings",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "simplelocalize",
+    "title": "SimpleLocalize",
+    "url": "https://simplelocalize.io/",
+    "category": "Productivity",
+    "description": "Free up to 100 translation keys, unlimited strings, unlimited languages, startup deals",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "texterify",
+    "title": "Texterify",
+    "url": "https://texterify.com/",
+    "category": "Productivity",
+    "description": "Free for a single user",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tolgee",
+    "title": "Tolgee",
+    "url": "https://tolgee.io",
+    "category": "Productivity",
+    "description": "Free SaaS offering with limited translations, forever-free self-hosted version",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "transifexcom",
+    "title": "transifex.com",
+    "url": "https://www.transifex.com/",
+    "category": "Productivity",
+    "description": "Free for Open Source",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bylinecv",
+    "title": "BylineCV",
+    "url": "https://bylinecv.com/",
+    "category": "Productivity",
+    "description": "Form-based CV and cover letter builder to pass ATS filters and organize all your versions in one place. Free forever …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cisconetworkingacademy",
+    "title": "Cisco Networking Academy",
+    "url": "https://netacad.com/",
+    "category": "Productivity",
+    "description": "Offers free certification-aligned courses in topics like cybersecurity, networking, and Python.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudcertprep",
+    "title": "CloudCertPrep",
+    "url": "https://cloudcertprep.io",
+    "category": "Productivity",
+    "description": "Free, open-source AWS certification practice exams with 1,050+ questions for CLF-C02. Features timed mock exams, doma…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "codetrain",
+    "title": "CodeTrain",
+    "url": "https://codetrain.ai",
+    "category": "Productivity",
+    "description": "AI coding tutor that teaches you on your own codebase and never writes the code for you. Free tier: 10 in-browser les…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deeplearningaishortcourses",
+    "title": "DeepLearning.AI Short Courses",
+    "url": "https://www.deeplearning.ai/short-courses/",
+    "category": "Productivity",
+    "description": "Free short courses from industry-leading experts to get hands-on experience with the latest generative AI tools and t…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "devopslesson",
+    "title": "DevOpsLesson",
+    "url": "https://devopslesson.com/",
+    "category": "Productivity",
+    "description": "Free DevOps tutorials, cheatsheets, troubleshooting guides, roadmaps, interview preparation and DevOps tools: Dockerf…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "devnetacademy",
+    "title": "DevNet Academy",
+    "url": "https://devnet-academy.com/",
+    "category": "Productivity",
+    "description": "Free, self-paced training for the Cisco DevNet Expert / CCIE Automation certification. Covers Python Click and Flask-…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "djangotutorialdev",
+    "title": "Django-tutorial.dev",
+    "url": "https://django-tutorial.dev",
+    "category": "Productivity",
+    "description": "Free online guides for learning Django as their first framework & gives free dofollow backlink to articles written by…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "edx",
+    "title": "edX",
+    "url": "https://www.edx.org/",
+    "category": "Productivity",
+    "description": "Offers access to over 4,000 free online courses from 250 leading institutions, including Harvard and MIT, specializin…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "exercism",
+    "title": "Exercism",
+    "url": "https://exercism.org",
+    "category": "Productivity",
+    "description": "Free, open-source programming education in over 75 programming languages, with human mentoring. A nonprofit organisat…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "freeprofessionalresumetemplateseditor",
+    "title": "Free Professional Resume Templates & Editor",
+    "url": "https://www.overleaf.com/latex/templates/tagged/cv",
+    "category": "Productivity",
+    "description": "Free platform with lots of Resume templates of Experienced Professionals, ready to clone and edit fully and download,…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "freecodecamp",
+    "title": "FreeCodeCamp",
+    "url": "https://www.freecodecamp.org/",
+    "category": "Productivity",
+    "description": "Open-source platform offering free courses and certifications in Data Analysis, Information Security, Web Development…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fullstackopen",
+    "title": "Full Stack Open",
+    "url": "https://fullstackopen.com/en/",
+    "category": "Productivity",
+    "description": "Free university-level course on modern web development with React, Node.js, GraphQL, TypeScript, and more. Fully onli…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "interactivecv",
+    "title": "Interactive CV",
+    "url": "https://interactive-cv.com",
+    "category": "Productivity",
+    "description": "AI-powered resume builder with real-time editing and ATS optimization. Free tier includes automatic CV conversion to …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "khanacademy",
+    "title": "Khan Academy",
+    "url": "https://www.khanacademy.org/computing/computer-programming",
+    "category": "Productivity",
+    "description": "Free online guides for learning basic and advanced HTML/CSS, JavaScript and SQL.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "labex",
+    "title": "LabEx",
+    "url": "https://labex.io",
+    "category": "Productivity",
+    "description": "Develop skills in Linux, DevOps, Cybersecurity, Programming, Data Science, and more through interactive labs and real…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mitopencourseware",
+    "title": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/",
+    "category": "Productivity",
+    "description": "MIT OpenCourseWare is an online publication of materials from over 2,500 MIT courses, freely sharing knowledge with l…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ralue",
+    "title": "Ralue",
+    "url": "https://ralue.app",
+    "category": "Productivity",
+    "description": "Centralized career profile syncing LinkedIn, GitHub, Credly, WordPress, and Jira, with per-job resume branching, AI j…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "reactiveresume",
+    "title": "Reactive Resume",
+    "url": "https://rxresu.me",
+    "category": "Productivity",
+    "description": "Free, open-source resume builder with dozens of templates. Exports to PDF, DOCX and also provides a publicly shareabl…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "roadmapsh",
+    "title": "Roadmap.sh",
+    "url": "https://roadmap.sh",
+    "category": "Productivity",
+    "description": "Free learning roadmaps covering all aspects of development from Blockchain to UX Design.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sharpskill",
+    "title": "SharpSkill",
+    "url": "https://sharpskill.dev/",
+    "category": "Productivity",
+    "description": "Free tier of a technical interview preparation platform including cheatsheets, flashcards, tests and code review exer…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tcmacademyfreetier",
+    "title": "TCM Academy Free Tier",
+    "url": "https://tcm-sec.com/academy/tcm-academy-free-tier/",
+    "category": "Productivity",
+    "description": "Free, full six course tier with over 40 hours of training for IT beginners.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "theodinproject",
+    "title": "The Odin Project",
+    "url": "https://www.theodinproject.com/",
+    "category": "Productivity",
+    "description": "Free, open-source platform with a curriculum focused on JavaScript and Ruby for web development.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "w3schools",
+    "title": "W3Schools",
+    "url": "https://www.w3schools.com/",
+    "category": "Productivity",
+    "description": "Offers free tutorials on web development technologies like HTML, CSS, JavaScript, and more.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webtermlearn",
+    "title": "WebTerm Learn",
+    "url": "https://learn.webterm.app",
+    "category": "Productivity",
+    "description": "Learn the Linux terminal, Git and Vim in a simulated terminal in the browser. All 129 lessons are free; the first les…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "unitpost",
+    "title": "Unitpost",
+    "url": "https://www.unitpost.com/",
+    "category": "Productivity",
+    "description": "AI-First Transactional & Marketing Email Service. Free tier: 5,000 emails/mo, 200 emails/day, 10,000 contacts, 5 doma…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "10minutemail",
+    "title": "10minutemail",
+    "url": "https://10minutemail.com",
+    "category": "Productivity",
+    "description": "Free, temporary email for testing.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ahasend",
+    "title": "AhaSend",
+    "url": "https://ahasend.com",
+    "category": "Productivity",
+    "description": "Transactional email service, free for 1000 emails per month, with unlimited domains, team members, webhooks and messa…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "aliasmail",
+    "title": "AliasMail",
+    "url": "https://aliasmail.space/",
+    "category": "Productivity",
+    "description": "Privacy-preserving email forwarding and alias service with HMAC-SHA256 signed webhooks and custom alias handles. Free…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "addyio",
+    "title": "addy.io",
+    "url": "https://addy.io",
+    "category": "Productivity",
+    "description": "Open-source anonymous email forwarding, create unlimited email aliases for free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "anonlialias",
+    "title": "anon.li Alias",
+    "url": "https://anon.li/alias",
+    "category": "Productivity",
+    "description": "Open source, anonymous email alias/forwarding solution with PGP encryption, reply capability, 10 random & 1 custom al…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "antideo",
+    "title": "Antideo",
+    "url": "https://www.antideo.com",
+    "category": "Productivity",
+    "description": "10 API requests per hour for email verification, IP, and phone number validation in the free tier. No Credit Cards ar…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "anypost",
+    "title": "Anypost",
+    "url": "https://anypost.com",
+    "category": "Productivity",
+    "description": "transactional and broadcast email API. 3,000 emails/month free, then as low as 8¢ per 1k",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "atomicmail",
+    "title": "Atomic Mail",
+    "url": "https://atomicmail.ai",
+    "category": "Productivity",
+    "description": "Email built for AI agents, entirely free. Programmatic inbox creation, custom domains, and full send/receive over the…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "automasend",
+    "title": "automasend",
+    "url": "https://automasend.com",
+    "category": "Productivity",
+    "description": "Custom domain email forwarding to Gmail, Outlook, Slack, Discord, Telegram, Microsoft Teams, and HMAC-SHA256 webhooks…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "brevo",
+    "title": "Brevo",
+    "url": "https://www.brevo.com/",
+    "category": "Productivity",
+    "description": "9,000 emails/month, 300 emails/day free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "aliasemail",
+    "title": "Alias Email",
+    "url": "https://alias.email",
+    "category": "Productivity",
+    "description": "Free 10 Bump email addresses, one custom domain",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "burnermail",
+    "title": "Burnermail",
+    "url": "https://burnermail.io/",
+    "category": "Productivity",
+    "description": "Free 5 Burner Email Addresses, 1 Mailbox, 7-day Mailbox History",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "buttondown",
+    "title": "Buttondown",
+    "url": "https://buttondown.com/",
+    "category": "Productivity",
+    "description": "Newsletter service. Up to 100 subscribers free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cannypigeons",
+    "title": "Canny Pigeons",
+    "url": "https://cannypigeons.com/",
+    "category": "Productivity",
+    "description": "DMARC monitoring platform with DNS drift alerts, IP threat intel and unlimited users. First domain is free - no credi…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "conduit",
+    "title": "Conduit",
+    "url": "https://conduit.email/",
+    "category": "Productivity",
+    "description": "Turn incoming emails into webhooks to trigger your API from emails. The service is completely free.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "contactdo",
+    "title": "Contact.do",
+    "url": "https://contact.do/",
+    "category": "Productivity",
+    "description": "Contact form in a link (bitly for contact forms)",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "debugmailio",
+    "title": "debugmail.io",
+    "url": "https://debugmail.io/",
+    "category": "Productivity",
+    "description": "Easy to use testing mail server for developers",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "disbanio",
+    "title": "disban.io",
+    "url": "https://disban.io/",
+    "category": "Productivity",
+    "description": "Protect user signups from disposable emails, or just validate an email against disposable service. Free 2000 check cr…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dkimvalidatorcom",
+    "title": "dkimvalidator.com",
+    "url": "https://dkimvalidator.com/",
+    "category": "Productivity",
+    "description": "Test if the email's DNS/SPF/DKIM/DMARC settings are correct, free service by roundsphere.com",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dmarcmetric",
+    "title": "DMARCmetric",
+    "url": "https://dmarcmetric.com/",
+    "category": "Productivity",
+    "description": "DMARC report monitoring with named sending sources, SPF/DKIM alignment and plain-English summaries. Free for 1 domain…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dnsexit",
+    "title": "DNSExit",
+    "url": "https://dnsexit.com/",
+    "category": "Productivity",
+    "description": "Up to 2 Email addresses under your domain for free with 100MB of storage space. IMAP, POP3, SMTP, SPF/DKIM support.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "domaincanary",
+    "title": "DomainCanary",
+    "url": "https://domaincanary.com",
+    "category": "Productivity",
+    "description": "DMARC enforcement service that protects your domain from email spoofing. First domain is free with 90 days of report …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "eforward",
+    "title": "eForward",
+    "url": "https://eforward.com",
+    "category": "Productivity",
+    "description": "Email forwarding for custom domains. Free plan includes 1 domain, 1 mailbox, 10 aliases (catch-all ones count too), c…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emailspamtester",
+    "title": "Email Spam Tester",
+    "url": "https://email-spam-tester.com/",
+    "category": "Productivity",
+    "description": "Tests the technical part, content, link authority and overall score of your email. Also tests where your email will l…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emailguard",
+    "title": "EmailGuard",
+    "url": "https://emailguard.lazrek.com/",
+    "category": "Productivity",
+    "description": "Block disposable emails, catch typos, and validate MX records via a simple API. 100 free requests/month.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emailjs",
+    "title": "EmailJS",
+    "url": "https://www.emailjs.com/",
+    "category": "Productivity",
+    "description": "This is not an entire email server; this is just an email client that you can use to send emails right from the clien…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emaillabsio",
+    "title": "EmailLabs.io",
+    "url": "https://emaillabs.io/en",
+    "category": "Productivity",
+    "description": "Send up to 9,000 Emails for free every month, up to 300 emails daily.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emailqoemailinfrastructuregrader",
+    "title": "EmailQo Email Infrastructure Grader",
+    "url": "https://emailqo.com/email-grader",
+    "category": "Productivity",
+    "description": "Free email infrastructure grader that checks SPF, DKIM, DMARC and mail server configuration. Scores any domain out of…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emailoctopus",
+    "title": "EmailOctopus",
+    "url": "https://emailoctopus.com",
+    "category": "Productivity",
+    "description": "Up to 2,500 subscribers and 10,000 emails per month free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emailvalidationio",
+    "title": "Emailvalidation.io",
+    "url": "https://emailvalidation.io",
+    "category": "Productivity",
+    "description": "100 free email verifications per month",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "emitlo",
+    "title": "Emitlo",
+    "url": "https://emitlo.com",
+    "category": "Productivity",
+    "description": "free 12,000 emails/month, Email API and SMTP, SPF/DKIM/DMARC support, No Credit Cards are required.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "etherealmail",
+    "title": "EtherealMail",
+    "url": "https://ethereal.email",
+    "category": "Productivity",
+    "description": "Ethereal is a fake SMTP service, mainly aimed at Nodemailer and EmailEngine users (but not limited to). It's an entir…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flatinbox",
+    "title": "FlatInbox",
+    "url": "https://flatinbox.com",
+    "category": "Productivity",
+    "description": "Free business email on your own domain: 500 emails sent and 5,000 received a month, 10 GB storage, unlimited team mem…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "forwardemailnet",
+    "title": "forwardemail.net",
+    "url": "https://forwardemail.net",
+    "category": "Productivity",
+    "description": "Free email forwarding for custom domains. Create and forward an unlimited amount of email addresses with your domain …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "frostyverify",
+    "title": "FrostyVerify",
+    "url": "https://frostyverify.com",
+    "category": "Productivity",
+    "description": "Email verification, usable through a web app, a REST API and an MCP server + 1,000 Free Email verifications a month, …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "groundmail",
+    "title": "Groundmail",
+    "url": "https://groundmail.dev",
+    "category": "Productivity",
+    "description": "Transactional email API and SMTP relay. 3,000 emails/month free (100/day), three domains, three agent mailboxes, inbo…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "imitateemail",
+    "title": "Imitate Email",
+    "url": "https://imitate.email",
+    "category": "Productivity",
+    "description": "Sandbox Email Server for testing email functionality across build/qa and ci/cd. Free accounts get 15 emails a day for…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "improvmx",
+    "title": "ImprovMX",
+    "url": "https://improvmx.com",
+    "category": "Productivity",
+    "description": "Free email forwarding.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "inboxesapp",
+    "title": "Inboxes App",
+    "url": "https://inboxesapp.com",
+    "category": "Productivity",
+    "description": "Create up to 3 temporary emails a day, then delete them when you're done from within a handy Chrome extension. Perfec…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "inboxkittencom",
+    "title": "inboxkitten.com",
+    "url": "https://inboxkitten.com/",
+    "category": "Productivity",
+    "description": "Free temporary/disposable email inbox, with up to 3-day email auto-deletes. Open source and can be self-hosted.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "isitdisposable",
+    "title": "Is It Disposable",
+    "url": "https://isitdisposable.com/",
+    "category": "Productivity",
+    "description": "Detect and block disposable email addresses. Free plan of 250 lookups a month and no card required.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kaimail",
+    "title": "KaiMail",
+    "url": "https://kaimail.net",
+    "category": "Productivity",
+    "description": "Email forwarding for custom domains with ARC/DKIM signing. Free plan includes 1 domain, 1 mailbox, 300 emails/month, …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailtestercom",
+    "title": "mail-tester.com",
+    "url": "https://www.mail-tester.com",
+    "category": "Productivity",
+    "description": "Test if the email's DNS/SPF/DKIM/DMARC settings are correct, 20 free/month.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailpasseddmarcmonitoring",
+    "title": "Mailpassed DMARC monitoring",
+    "url": "https://mailpassed.com/monitor",
+    "category": "Productivity",
+    "description": "A dashboard that explains DMARC reports in plain English. Free forever for one domain with a 30-day view and 13 month…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "maileroo",
+    "title": "Maileroo",
+    "url": "https://maileroo.com",
+    "category": "Productivity",
+    "description": "SMTP relay and email API for developers. 5,000 emails per month, unlimited domains, free email verification, blacklis…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailcatcherme",
+    "title": "mailcatcher.me",
+    "url": "https://mailcatcher.me/",
+    "category": "Productivity",
+    "description": "Catches mail and serves it through a web interface.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailchannelscom",
+    "title": "mailchannels.com",
+    "url": "https://www.mailchannels.com",
+    "category": "Productivity",
+    "description": "Email API with REST API and SMTP integrations, free for upto 3,000 emails/month.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "usercheck",
+    "title": "UserCheck",
+    "url": "https://www.usercheck.com",
+    "category": "Productivity",
+    "description": "Prevent users to sign up with temporary email addresses, 120 requests/hour (~86,400 per month)",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "maildroppa",
+    "title": "Maildroppa",
+    "url": "https://maildroppa.com",
+    "category": "Productivity",
+    "description": "Up to 100 subscribers and unlimited emails as well as automations for free.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailerlitecom",
+    "title": "MailerLite.com",
+    "url": "https://www.mailerlite.com",
+    "category": "Productivity",
+    "description": "1,000 subscribers/month, 12,000 emails/month free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailersendcom",
+    "title": "MailerSend.com",
+    "url": "https://www.mailersend.com",
+    "category": "Productivity",
+    "description": "Email API, SMTP, 500 emails/month free for transactional emails, 100 API requests/day",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailinatorcom",
+    "title": "mailinator.com",
+    "url": "https://www.mailinator.com/",
+    "category": "Productivity",
+    "description": "Free, public email system where you can use any inbox you want",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailjet",
+    "title": "Mailjet",
+    "url": "https://www.mailjet.com/",
+    "category": "Productivity",
+    "description": "6,000 emails/month free (200 emails daily sending limit)",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailkube",
+    "title": "Mailkube",
+    "url": "https://mailkube.com/",
+    "category": "Productivity",
+    "description": "Email infrastructure for developers, 4,000 emails/month free, unlimited domains included",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailsaccom",
+    "title": "mailsac.com",
+    "url": "https://mailsac.com",
+    "category": "Productivity",
+    "description": "Free API for temporary email testing, free public email hosting, outbound capture, email-to-slack/websocket/webhook (…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mailtrapio",
+    "title": "Mailtrap.io",
+    "url": "https://mailtrap.io/",
+    "category": "Productivity",
+    "description": "Email API and SMTP with 4,000 emails/month free, limited to 150 emails/day. Email Marketing includes 500 contacts and…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mutantmail",
+    "title": "Mutant Mail",
+    "url": "https://www.mutantmail.com/",
+    "category": "Productivity",
+    "description": "Free 10 Email IDs, 1 Domain, 1 Mailbox. Single Mailbox for All Email IDs.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mxraven",
+    "title": "mxRaven",
+    "url": "https://mxraven.com/",
+    "category": "Productivity",
+    "description": "Programmable inbound email infrastructure with webhook, forward, and auto-reply routing, plus a durable pull-based ev…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "onesignal",
+    "title": "OneSignal",
+    "url": "https://onesignal.com/",
+    "category": "Productivity",
+    "description": "10,000 emails/month,No Credit Cards are required.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "orbisearch",
+    "title": "Orbisearch",
+    "url": "https://orbisearch.com",
+    "category": "Productivity",
+    "description": "Free bulk email validator, 100 validations per day, no signup required.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "parsioio",
+    "title": "Parsio.io",
+    "url": "https://parsio.io",
+    "category": "Productivity",
+    "description": "Free email parser (Forward email, extract the data, send it to your server)",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pharos",
+    "title": "Pharos",
+    "url": "https://pharos.email",
+    "category": "Productivity",
+    "description": "Transactional email API and SMTP relay service for developers. 3,000 emails a month free.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "plunk",
+    "title": "Plunk",
+    "url": "https://useplunk.com",
+    "category": "Productivity",
+    "description": "3K emails/month for free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "postmark",
+    "title": "Postmark",
+    "url": "https://postmarkapp.com/",
+    "category": "Productivity",
+    "description": "100 emails/month free, unlimited DMARC weekly digests.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "protonmail",
+    "title": "Proton Mail",
+    "url": "https://proton.me/mail",
+    "category": "Productivity",
+    "description": "Free secure email account service provider with built-in end-to-end encryption. Free 1GB storage.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "reloop",
+    "title": "Reloop",
+    "url": "https://reloop.sh",
+    "category": "Productivity",
+    "description": "Transactional email API and SMTP for developers. Free plan: 3,000 emails/month, 200 emails/day, one custom domain and…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "resend",
+    "title": "Resend",
+    "url": "https://resend.com",
+    "category": "Productivity",
+    "description": "Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, three custom domains.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sender",
+    "title": "Sender",
+    "url": "https://www.sender.net",
+    "category": "Productivity",
+    "description": "Up to 15,000 emails/month, up to 2,500 subscribers",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sendpulse",
+    "title": "Sendpulse",
+    "url": "https://sendpulse.com",
+    "category": "Productivity",
+    "description": "500 subscribers/month, 15,000 emails/month free",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sendraven",
+    "title": "SendRaven",
+    "url": "https://sendraven.ai",
+    "category": "Productivity",
+    "description": "SendRaven provides an email API for transactional email and agent-driven conversations, including inbound replies and…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sendstreak",
+    "title": "SendStreak",
+    "url": "https://www.sendstreak.com/",
+    "category": "Productivity",
+    "description": "Email framework as a service, that adds templates, automations, history, etc to your own SMTP server (E.g. AWS, Maile…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "simplelogin",
+    "title": "SimpleLogin",
+    "url": "https://simplelogin.io/",
+    "category": "Productivity",
+    "description": "Open source, self-hostable email alias/forwarding solution. Free 10 Aliases, unlimited bandwidth, unlimited reply/sen…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "smtpfast",
+    "title": "SMTPfast",
+    "url": "https://smtpfa.st/",
+    "category": "Productivity",
+    "description": "SMTPfast is a simple email API for developers with a free tier that includes 3,000 emails/month, 1 domain, and 1,000 …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "substack",
+    "title": "Substack",
+    "url": "https://substack.com",
+    "category": "Productivity",
+    "description": "Unlimited free newsletter service. Start paying when you charge for it.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "suped",
+    "title": "Suped",
+    "url": "https://www.suped.com/",
+    "category": "Productivity",
+    "description": "A user-friendly DMARC monitoring platform. The free plan covers one domain with up to 1,000 emails per month.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sweego",
+    "title": "Sweego",
+    "url": "https://www.sweego.io/",
+    "category": "Productivity",
+    "description": "European transactional emails API for developers. 100 emails/day free.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tempmailio",
+    "title": "temp-mail.io",
+    "url": "https://temp-mail.io",
+    "category": "Productivity",
+    "description": "Free disposable temporary email service with multiple emails at once and forwarding",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tempmailorg",
+    "title": "Temp-Mail.org",
+    "url": "https://temp-mail.org/en/",
+    "category": "Productivity",
+    "description": "Temporary / Disposable Mail Gen Utilizing a range variety of domain. Email Address refreshes every time the page is r…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tempmaildetectorcom",
+    "title": "TempMailDetector.com",
+    "url": "https://tempmaildetector.com/",
+    "category": "Productivity",
+    "description": "Verify up to 200 emails a month for free and see if an email is temporary or not.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "turbosmtp",
+    "title": "turboSMTP",
+    "url": "https://serversmtp.com",
+    "category": "Productivity",
+    "description": "SMTP relay service, free for 200 emails per day or 6000 emails per month, free forever, no time limit, no expiry. Web…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tuta",
+    "title": "Tuta",
+    "url": "https://tuta.com/",
+    "category": "Productivity",
+    "description": "Free secure email account service provider with built-in end-to-end encryption, no ads, no tracking. Free 1GB storage…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vaelmail",
+    "title": "VaelMail",
+    "url": "https://vaelmail.com",
+    "category": "Productivity",
+    "description": "Privacy-first webmail with deterministic 16-digit account keys and zero phone verification. Free tier includes 50 MB …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "verifalia",
+    "title": "Verifalia",
+    "url": "https://verifalia.com/email-verification-api",
+    "category": "Productivity",
+    "description": "Real-time email verification API with mailbox confirmation and disposable email address detector; 25 free email verif…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "verificaremails",
+    "title": "VerificarEmails",
+    "url": "https://www.verificaremails.com/en/",
+    "category": "Productivity",
+    "description": "Email verification service, you can validate each email address by form, on bulk by using forms, API or MCP in your A…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "verimailio",
+    "title": "verimail.io",
+    "url": "https://verimail.io/",
+    "category": "Productivity",
+    "description": "Bulk and API email verification service. 100 free verifications/month",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "waitlio",
+    "title": "Waitlio",
+    "url": "https://waitlio.com/",
+    "category": "Productivity",
+    "description": "Waitlist management software for product launches. Create branded waitlist pages, collect and verify email subscriber…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wraps",
+    "title": "Wraps",
+    "url": "https://wraps.dev",
+    "category": "Productivity",
+    "description": "Email infrastructure deployed to your own AWS account (SES), with a dashboard. Pay AWS directly for sending. Free pla…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "backforms",
+    "title": "Backforms",
+    "url": "https://backforms.com",
+    "category": "Productivity",
+    "description": "Multi-channel headless form backend offering 300 submissions per month, spam protection, and instant alerts via Whats…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bootform",
+    "title": "BootForm",
+    "url": "https://bootform.com/",
+    "category": "Productivity",
+    "description": "Form backend for builders. Free plan: 250 submissions a month with unlimited forms. Email and Discord notifications, …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fabform",
+    "title": "FabForm",
+    "url": "https://fabform.io/",
+    "category": "Productivity",
+    "description": "Form backend platform for intelligent developers. The free plan allows 250 form submissions per month. Friendly moder…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "feathery",
+    "title": "Feathery",
+    "url": "https://feathery.io",
+    "category": "Productivity",
+    "description": "Powerful, developer-friendly form builder. Build signup & login, user onboarding, payment flows, complex financial ap…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "feedbackfish",
+    "title": "feedback.fish",
+    "url": "https://feedback.fish/",
+    "category": "Productivity",
+    "description": "Free plan allows collecting 25 total feedback submissions. Easy to integrate with React and Vue components provided.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fluidforms",
+    "title": "FluidForms",
+    "url": "https://fluidforms.ai/",
+    "category": "Productivity",
+    "description": "Form builder and backend with AI-driven logic. Free plan includes 100 responses per month, unlimited forms (including…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formtaxi",
+    "title": "Form.taxi",
+    "url": "https://form.taxi/",
+    "category": "Productivity",
+    "description": "Endpoint for HTML forms submissions. With notifications, spam blockers, and GDPR-compliant data processing. Free plan…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formboostapp",
+    "title": "Formboost.app",
+    "url": "https://formboost.app",
+    "category": "Productivity",
+    "description": "Developer-first form backend with simple HTTP endpoints, 500 free submissions/month, spam protection, email notificat…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formcarrycom",
+    "title": "Formcarry.com",
+    "url": "https://formcarry.com",
+    "category": "Productivity",
+    "description": "HTTP POST Form endpoint, Free plan allows 100 monthly submissions.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formestercom",
+    "title": "Formester.com",
+    "url": "https://formester.com",
+    "category": "Productivity",
+    "description": "Share and embed unique-looking forms on your website-no limits on the number of forms created or features restricted …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formgong",
+    "title": "Formgong",
+    "url": "https://formgong.com/",
+    "category": "Productivity",
+    "description": "Multilingual form backend for generated websites that need contact or other forms. Free tier: 250 submissions/month, …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "forminit",
+    "title": "Forminit",
+    "url": "https://forminit.com/",
+    "category": "Productivity",
+    "description": "Headless form backend for websites and apps. The free plan includes 250 submissions per month, file uploads with 100 …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formkeepcom",
+    "title": "FormKeep.com",
+    "url": "https://www.formkeep.com/",
+    "category": "Productivity",
+    "description": "Unlimited forms with 50 monthly submissions, spam protection, email notification, and a drag-and-drop designer that c…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formkove",
+    "title": "Formkove",
+    "url": "https://formkove.com/",
+    "category": "Productivity",
+    "description": "Form backend for HTML and JS forms with AI spam filtering, honeypot and Turnstile support, email notifications, CSV e…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formplume",
+    "title": "Form Plume",
+    "url": "https://formplume.com",
+    "category": "Productivity",
+    "description": "Form Plume is a form backend for HTML and JavaScript forms. One endpoint gets you spam filtering, email notifications…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formlane",
+    "title": "Formlane",
+    "url": "https://smallwerk.com/formlane",
+    "category": "Productivity",
+    "description": "Formlane is a form backend for static websites, site builders or AI-built apps. One endpoint gets email notifications…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formletscom",
+    "title": "formlets.com",
+    "url": "https://formlets.com/",
+    "category": "Productivity",
+    "description": "Online forms, unlimited single page forms/month, 100 submissions/month, email notifications.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formsapp",
+    "title": "forms.app",
+    "url": "https://forms.app/",
+    "category": "Productivity",
+    "description": "Create online forms with powerful features like conditional logic, automatic score calculator, and AI. Collect up to …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formsparkio",
+    "title": "formspark.io",
+    "url": "https://formspark.io/",
+    "category": "Productivity",
+    "description": "Form to Email service, free plan allows unlimited forms, 250 submissions per month, support by Customer assistance team.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formspreeio",
+    "title": "Formspree.io",
+    "url": "https://formspree.io/",
+    "category": "Productivity",
+    "description": "Send email using an HTTP POST request. The free tier limits to 50 submissions per form per month.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formsubmitco",
+    "title": "Formsubmit.co",
+    "url": "https://formsubmit.co/",
+    "category": "Productivity",
+    "description": "Easy form endpoints for your HTML forms. Free Forever. No registration is required.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formtango",
+    "title": "FormTango",
+    "url": "https://formtango.com",
+    "category": "Productivity",
+    "description": "Form backend for static sites and AI-built apps. Free plan: 100 submissions a month, unlimited forms, spam filtering …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formwareio",
+    "title": "Formware.io",
+    "url": "https://formware.io/",
+    "category": "Productivity",
+    "description": "Create fully-responsive and captivating forms in seconds, without knowing how to code, and collect unlimited response…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "herotofucom",
+    "title": "HeroTofu.com",
+    "url": "https://herotofu.com/",
+    "category": "Productivity",
+    "description": "Forms backend with bot detection and encrypted archive. Forward submissions via UI to email, Slack, or Zapier. Use yo…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "heyformnet",
+    "title": "HeyForm.net",
+    "url": "https://heyform.net/",
+    "category": "Productivity",
+    "description": "Drag and drop online form builder. The free tier lets you create unlimited forms and collect unlimited submissions. C…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jotformcom",
+    "title": "Jotform.com",
+    "url": "https://jotform.com/",
+    "category": "Productivity",
+    "description": "Create online forms for free, collect submissions, accept payments, automate workflows, and get documents signed with…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kwesio",
+    "title": "Kwes.io",
+    "url": "https://kwesforms.com/",
+    "category": "Productivity",
+    "description": "Feature rich form endpoint. Works great with static sites. The free plan includes up to 1 website with up to 50 month…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lucidforms",
+    "title": "Lucid Forms",
+    "url": "https://lucidforms.co/",
+    "category": "Productivity",
+    "description": "Form endpoint for websites. Add working contact forms to any HTML, JS framework, or no-code site without building a b…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "makeform",
+    "title": "Makeform",
+    "url": "https://www.makeform.ai/",
+    "category": "Productivity",
+    "description": "Chat-based form builder. The free form builder with unlimited forms and submissions. 99% of the features are free, in…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nisuform",
+    "title": "Nisuform",
+    "url": "https://nisuform.com",
+    "category": "Productivity",
+    "description": "Simple, Easy and Secure form backend for any websites with beautiful form template and intuitive form builder. AI rea…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pageclip",
+    "title": "Pageclip",
+    "url": "https://pageclip.co/",
+    "category": "Productivity",
+    "description": "The free plan allows one site, one form, and 1,000 monthly submissions.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "simplepdfeu",
+    "title": "SimplePDF.eu",
+    "url": "https://simplepdf.eu/embed",
+    "category": "Productivity",
+    "description": "Embed a PDF editor on your website and turn any PDF into a fillable form. The free plan allows unlimited PDFs with th…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "smartformsdev",
+    "title": "smartforms.dev",
+    "url": "https://smartforms.dev/",
+    "category": "Productivity",
+    "description": "Powerful and easy form backend for your website, forever free plan allows 50 submissions per month, 250MB file storag…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "staticformsdev",
+    "title": "staticforms.dev",
+    "url": "https://www.staticforms.dev/",
+    "category": "Productivity",
+    "description": "Integrate HTML forms easily without any server-side code for free. After the user submits the form, an email with the…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "survicate",
+    "title": "Survicate",
+    "url": "https://survicate.com/",
+    "category": "Productivity",
+    "description": "Pull feedback from all sources and send follow-up surveys with one tool. Automatically analyze feedback and extract i…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tallyso",
+    "title": "Tally.so",
+    "url": "https://tally.so/",
+    "category": "Productivity",
+    "description": "99% of all the features are free. The free tier lets you have: unlimited forms, unlimited submissions, email notifica…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "typeformcom",
+    "title": "Typeform.com",
+    "url": "https://www.typeform.com/",
+    "category": "Productivity",
+    "description": "Include beautifully designed forms on websites.  The free plan allows only ten fields per form and 100 monthly respon…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vidhook",
+    "title": "Vidhook",
+    "url": "https://vidhook.io/",
+    "category": "Productivity",
+    "description": "Collect feedback using delightful surveys with high response rates. Free plan includes 1 active survey, 25 responses …",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "waivercat",
+    "title": "WaiverCat",
+    "url": "https://waivercat.com",
+    "category": "Productivity",
+    "description": "Electronic Signature platform with a REST API. You can receive notifications with webhooks. Free plan watermarks sign…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "web3forms",
+    "title": "Web3Forms",
+    "url": "https://web3forms.com",
+    "category": "Productivity",
+    "description": "Contact forms for Static & JAMStack Websites without writing backend code. The free plan allows Unlimited Forms, Unli…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "whatayarn",
+    "title": "whatayarn",
+    "url": "https://whatayarn.com/",
+    "category": "Productivity",
+    "description": "Online form builder. Unlimited forms and responses on Free, subject to fair use.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wufoo",
+    "title": "Wufoo",
+    "url": "https://www.wufoo.com/",
+    "category": "Productivity",
+    "description": "Quick forms to use on websites. The free plan has a limit of 100 submissions each month.",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formnx",
+    "title": "FormNX",
+    "url": "https://FormNX.com/",
+    "category": "Productivity",
+    "description": "Create unlimited forms get unlimited submissions free of cost. Use professionally created 1000+ form templates or cre…",
+    "tags": [
+      "productivity"
+    ],
+    "price": "Freemium"
+  }
+]

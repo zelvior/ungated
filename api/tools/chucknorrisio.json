@@ -1,0 +1,12 @@
+{
+  "id": "chucknorrisio",
+  "title": "chucknorris.io",
+  "url": "https://api.chucknorris.io",
+  "category": "APIs",
+  "description": "JSON API for hand curated Chuck Norris jokes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

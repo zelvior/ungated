@@ -1,0 +1,12 @@
+{
+  "id": "pitfinancialstate",
+  "title": "PIT Financial State",
+  "url": "https://agent-economy-pit-evaluation.onrender.com/docs",
+  "category": "APIs",
+  "description": "Point-in-time quarterly revenue for 20 U.S. issuers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

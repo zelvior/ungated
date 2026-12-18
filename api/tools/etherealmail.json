@@ -1,0 +1,11 @@
+{
+  "id": "etherealmail",
+  "title": "EtherealMail",
+  "url": "https://ethereal.email",
+  "category": "Productivity",
+  "description": "Ethereal is a fake SMTP service, mainly aimed at Nodemailer and EmailEngine users (but not limited to). It's an entir…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

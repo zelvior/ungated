@@ -1,0 +1,12 @@
+{
+  "id": "attestwire",
+  "title": "Attestwire",
+  "url": "https://api.attestwire.com/docs",
+  "category": "APIs",
+  "description": "Validate EN 16931 e-invoices: XRechnung, ZUGFeRD, Factur-X, Peppol BIS",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

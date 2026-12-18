@@ -1,0 +1,12 @@
+{
+  "id": "scrapingdog",
+  "title": "ScrapingDog",
+  "url": "https://www.scrapingdog.com/",
+  "category": "APIs",
+  "description": "Proxy API for Web scraping",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "stackexchange",
+  "title": "StackExchange",
+  "url": "https://api.stackexchange.com/",
+  "category": "APIs",
+  "description": "Q&A forum for developers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rendobar",
+  "title": "Rendobar",
+  "url": "https://rendobar.com",
+  "category": "APIs",
+  "description": "Hosted media processing over REST: transcode, caption, watermark video",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

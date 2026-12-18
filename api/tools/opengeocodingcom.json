@@ -1,0 +1,11 @@
+{
+  "id": "opengeocodingcom",
+  "title": "opengeocoding.com",
+  "url": "https://opengeocoding.com",
+  "category": "Freebies",
+  "description": "Source-available geocoder in Rust: address search, autocomplete and reverse geocoding on open data. Self-host it or u…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

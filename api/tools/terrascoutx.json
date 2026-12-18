@@ -1,0 +1,12 @@
+{
+  "id": "terrascoutx",
+  "title": "TerraScoutX",
+  "url": "https://terrascoutx.com/developers/",
+  "category": "APIs",
+  "description": "US property records by address: parcel, owner, appraised value, tax, flood zone and nearby schools",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "microjaymock",
+  "title": "micro-jaymock",
+  "url": "https://micro-jaymock.now.sh/",
+  "category": "Freebies",
+  "description": "Tiny API mocking microservice for generating fake JSON data.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

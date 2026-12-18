@@ -1,0 +1,12 @@
+{
+  "id": "azure-machine-learning",
+  "title": "Azure Machine Learning",
+  "url": "https://agenticskills.io/skills/azure-machine-learning",
+  "category": "Agentic Skills",
+  "description": "Train, deploy, and monitor ML models on Azure ML: workspaces, compute, pipelines.",
+  "tags": [
+    "agentic-skills",
+    "ai-ml"
+  ],
+  "price": "Free"
+}

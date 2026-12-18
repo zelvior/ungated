@@ -1,0 +1,12 @@
+{
+  "id": "zenquotes",
+  "title": "Zen Quotes",
+  "url": "https://zenquotes.io/",
+  "category": "APIs",
+  "description": "Large collection of Zen quotes for inspiration",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

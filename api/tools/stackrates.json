@@ -1,0 +1,12 @@
+{
+  "id": "stackrates",
+  "title": "StackRates",
+  "url": "https://stackrates.ai/ask/",
+  "category": "APIs",
+  "description": "VPS and cloud server prices from 46 providers, read daily from their own pricing pages and APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

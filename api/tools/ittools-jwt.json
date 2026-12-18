@@ -1,0 +1,13 @@
+{
+  "id": "ittools-jwt",
+  "title": "IT-Tools JWT Decoder",
+  "url": "https://it-tools.tech/jwt-parser",
+  "category": "Developer Tools",
+  "description": "Decode and inspect JWT tokens entirely in your browser with zero data sent to external servers.",
+  "tags": [
+    "jwt",
+    "security",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

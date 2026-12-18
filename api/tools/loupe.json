@@ -1,0 +1,12 @@
+{
+  "id": "loupe",
+  "title": "Loupe",
+  "url": "https://loupe.legal/data#agents",
+  "category": "APIs",
+  "description": "US case citations: does one exist, which case does it name, is the pin cite inside the opinion",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "merriamwebster",
+  "title": "Merriam-Webster",
+  "url": "https://dictionaryapi.com/",
+  "category": "APIs",
+  "description": "Dictionary and Thesaurus Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

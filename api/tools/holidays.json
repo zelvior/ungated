@@ -1,0 +1,12 @@
+{
+  "id": "holidays",
+  "title": "Holidays",
+  "url": "https://holidayapi.com/",
+  "category": "APIs",
+  "description": "Historical data regarding holidays",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "presetcloud",
+  "title": "Preset Cloud",
+  "url": "https://preset.io/",
+  "category": "AI Tools",
+  "description": "A hosted Apache Superset service. Forever free for teams of up to 5 users, featuring unlimited dashboards and charts,…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

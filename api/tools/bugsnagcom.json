@@ -1,0 +1,11 @@
+{
+  "id": "bugsnagcom",
+  "title": "bugsnag.com",
+  "url": "https://www.bugsnag.com/",
+  "category": "Developer Tools",
+  "description": "Free for up to 2,000 errors/month after the initial trial",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

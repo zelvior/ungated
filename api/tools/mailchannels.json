@@ -1,0 +1,12 @@
+{
+  "id": "mailchannels",
+  "title": "MailChannels",
+  "url": "https://www.mailchannels.com/email-api/",
+  "category": "APIs",
+  "description": "Send transactional email over HTTPS with official JavaScript, Python and PHP SDKs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

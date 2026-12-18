@@ -1,0 +1,12 @@
+{
+  "id": "descriptorapi",
+  "title": "DescriptorAPI",
+  "url": "https://descriptorapi.com/docs",
+  "category": "APIs",
+  "description": "Turn raw card statement lines into clean merchant data, Arabic script included",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

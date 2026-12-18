@@ -1,0 +1,11 @@
+{
+  "id": "logintccom",
+  "title": "logintc.com",
+  "url": "https://www.logintc.com/",
+  "category": "Productivity",
+  "description": "Two-factor authentication (2FA) by push notifications, free for ten users, VPN, Websites, and SSH",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

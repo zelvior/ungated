@@ -1,0 +1,12 @@
+{
+  "id": "openquran",
+  "title": "OpenQuran",
+  "url": "https://openquran.app/en/developers",
+  "category": "APIs",
+  "description": "Free AI search that returns Quran surah and verse references from a plain-language query",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

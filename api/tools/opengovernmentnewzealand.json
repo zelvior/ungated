@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentnewzealand",
+  "title": "Open Government, New Zealand",
+  "url": "https://www.data.govt.nz/",
+  "category": "APIs",
+  "description": "New Zealand Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "certobserverctsearch",
+  "title": "CertObserver CT Search",
+  "url": "https://certobserver.com/ct-search",
+  "category": "Developer Tools",
+  "description": "Find public SSL/TLS certificates recorded in Certificate Transparency logs. CT search is free but CT monitoring is not.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

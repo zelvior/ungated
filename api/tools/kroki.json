@@ -1,0 +1,12 @@
+{
+  "id": "kroki",
+  "title": "Kroki",
+  "url": "https://kroki.io",
+  "category": "APIs",
+  "description": "Creates diagrams from textual descriptions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

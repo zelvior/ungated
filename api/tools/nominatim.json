@@ -1,0 +1,12 @@
+{
+  "id": "nominatim",
+  "title": "Nominatim",
+  "url": "https://nominatim.org/release-docs/latest/api/Overview/",
+  "category": "APIs",
+  "description": "Provides worldwide forward / reverse geocoding",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

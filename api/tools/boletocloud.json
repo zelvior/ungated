@@ -1,0 +1,12 @@
+{
+  "id": "boletocloud",
+  "title": "Boleto.Cloud",
+  "url": "https://boleto.cloud/",
+  "category": "APIs",
+  "description": "A api to generate boletos in Brazil",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

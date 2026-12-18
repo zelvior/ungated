@@ -1,0 +1,11 @@
+{
+  "id": "duocom",
+  "title": "duo.com",
+  "url": "https://duo.com/",
+  "category": "Productivity",
+  "description": "Two-factor authentication (2FA) for website or app. Free for ten users, all authentication methods, unlimited, integr…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

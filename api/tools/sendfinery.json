@@ -1,0 +1,12 @@
+{
+  "id": "sendfinery",
+  "title": "Sendfinery",
+  "url": "https://sendfinery.com/docs",
+  "category": "APIs",
+  "description": "Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "formboostapp",
+  "title": "Formboost.app",
+  "url": "https://formboost.app",
+  "category": "Productivity",
+  "description": "Developer-first form backend with simple HTTP endpoints, 500 free submissions/month, spam protection, email notificat…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

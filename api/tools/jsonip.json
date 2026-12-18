@@ -1,0 +1,11 @@
+{
+  "id": "jsonip",
+  "title": "JSON IP",
+  "url": "https://getjsonip.com",
+  "category": "AI Tools",
+  "description": "Returns the Public IP address of the client it is requested from. No registration is required for the free tier. Usin…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "carboninterface",
+  "title": "Carbon Interface",
+  "url": "https://docs.carboninterface.com/",
+  "category": "APIs",
+  "description": "API to calculate carbon (C02) emissions estimates for common C02 emitting activities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

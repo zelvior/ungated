@@ -1,0 +1,12 @@
+{
+  "id": "japanalternativedataedinet",
+  "title": "Japan Alternative Data (EDINET)",
+  "url": "https://vivlica.vivlica.workers.dev/docs/api",
+  "category": "APIs",
+  "description": "EDINET filings, large-holding reports and tender offers for Japanese listed companies as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

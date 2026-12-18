@@ -1,0 +1,12 @@
+{
+  "id": "tcgdex",
+  "title": "TCGdex",
+  "url": "https://tcgdex.dev/",
+  "category": "APIs",
+  "description": "Multi languages Pokémon TCG Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

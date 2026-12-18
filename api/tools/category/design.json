@@ -1,0 +1,196 @@
+[
+  {
+    "id": "befonts",
+    "title": "Befonts",
+    "url": "https://befonts.com/",
+    "category": "Design",
+    "description": "Provides several unique fonts for personal or commercial use.",
+    "tags": [
+      "design"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bunny",
+    "title": "Bunny",
+    "url": "https://fonts.bunny.net",
+    "category": "Design",
+    "description": "Privacy oriented Google Fonts",
+    "tags": [
+      "design"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dafont",
+    "title": "dafont",
+    "url": "https://www.dafont.com/",
+    "category": "Design",
+    "description": "The fonts presented on this website are their authors' property and are either freeware, shareware, demo versions, or…",
+    "tags": [
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "everythingfonts",
+    "title": "Everything Fonts",
+    "url": "https://everythingfonts.com/",
+    "category": "Design",
+    "description": "Offers multiple tools; @font-face, Units Converter, Font Hinter and Font Submitter.",
+    "tags": [
+      "design"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fontsquirrel",
+    "title": "Font Squirrel",
+    "url": "https://www.fontsquirrel.com/",
+    "category": "Design",
+    "description": "Freeware fonts licensed for commercial work. Hand-selected these typefaces and presented them in an easy-to-use format.",
+    "tags": [
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "fontget",
+    "title": "FontGet",
+    "url": "https://www.fontget.com/",
+    "category": "Design",
+    "description": "Has a variety of fonts available to download and sorted neatly with tags.",
+    "tags": [
+      "design"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fontsxzstyle",
+    "title": "fonts.xz.style",
+    "url": "https://fonts.xz.style/",
+    "category": "Design",
+    "description": "free and open source service for delivering font families to websites using CSS.",
+    "tags": [
+      "design"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fontsensei",
+    "title": "Fontsensei",
+    "url": "https://fontsensei.com/",
+    "category": "Design",
+    "description": "Opensourced Google fonts tagged by users. With CJK (Chinese,Japanese, Korean) font tags.",
+    "tags": [
+      "design"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fontshare",
+    "title": "Fontshare",
+    "url": "https://www.fontshare.com/",
+    "category": "Design",
+    "description": "is a free fonts service. It’s a growing collection of professional-grade fonts, 100% free for personal and commercial…",
+    "tags": [
+      "design"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "googlefonts",
+    "title": "Google Fonts",
+    "url": "https://fonts.google.com/",
+    "category": "Design",
+    "description": "Many free fonts are easy and quick to install on a website via a download or a link to Google's CDN.",
+    "tags": [
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "squoosh",
+    "title": "Squoosh",
+    "url": "https://squoosh.app",
+    "category": "Design",
+    "description": "Ultimate image optimizer - compress and compare codecs in browser.",
+    "tags": [
+      "design",
+      "image"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "removebg",
+    "title": "remove.bg",
+    "url": "https://remove.bg",
+    "category": "Design",
+    "description": "Remove image backgrounds automatically.",
+    "tags": [
+      "design",
+      "image"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cleanup-pictures",
+    "title": "Cleanup.pictures",
+    "url": "https://cleanup.pictures",
+    "category": "Design",
+    "description": "Remove objects, people, text, defects from photos for free.",
+    "tags": [
+      "design",
+      "image"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "unscreen",
+    "title": "Unscreen",
+    "url": "https://unscreen.com",
+    "category": "Design",
+    "description": "Remove video backgrounds automatically.",
+    "tags": [
+      "design",
+      "video"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "shots-so",
+    "title": "shots.so",
+    "url": "https://shots.so",
+    "category": "Design",
+    "description": "Free mockup generator - iPhone, Android, MacBook, browser frames, animated mockups.",
+    "tags": [
+      "design",
+      "mockup"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "smartmockups",
+    "title": "Smartmockups",
+    "url": "https://smartmockups.com",
+    "category": "Design",
+    "description": "Create product mockups in browser.",
+    "tags": [
+      "design",
+      "mockup"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "penpot",
+    "title": "Penpot",
+    "url": "https://penpot.app",
+    "category": "Design",
+    "description": "Open-source design platform for teams - design, code, AI workflows.",
+    "tags": [
+      "design",
+      "open-source"
+    ],
+    "price": "Free"
+  }
+]

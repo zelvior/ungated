@@ -1,0 +1,12 @@
+{
+  "id": "ip2location",
+  "title": "IP2Location",
+  "url": "https://www.ip2location.com/web-service/ip2location",
+  "category": "APIs",
+  "description": "IP geolocation web service to get more than 55 parameters",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

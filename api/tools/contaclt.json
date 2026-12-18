@@ -1,0 +1,12 @@
+{
+  "id": "contaclt",
+  "title": "ContaCLT",
+  "url": "https://contaclt.com/dados/api/",
+  "category": "APIs",
+  "description": "Brazilian payroll and labor calculations: net salary, INSS, IRRF, unemployment insurance",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "namedesk",
+  "title": "Namedesk",
+  "url": "https://namedesk.app/docs/api/stats",
+  "category": "APIs",
+  "description": "Domain name registration statistics by TLD, registry and registrar",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "auodds",
+  "title": "AU Odds",
+  "url": "https://lucasfox.dev/odds/docs/",
+  "category": "APIs",
+  "description": "Timestamped odds from 11 Australian bookmakers, with line history and devigged consensus",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

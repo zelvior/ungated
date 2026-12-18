@@ -1,0 +1,12 @@
+{
+  "id": "tabretake",
+  "title": "TabRetake",
+  "url": "https://agenticskills.io/skills/tabretake",
+  "category": "Agentic Skills",
+  "description": "Records a walkthrough of your web app once, then replays it to remake README GIFs and portrait launch videos.",
+  "tags": [
+    "agentic-skills",
+    "marketing"
+  ],
+  "price": "Free"
+}

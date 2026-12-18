@@ -1,0 +1,12 @@
+{
+  "id": "solematica",
+  "title": "Solematica",
+  "url": "https://www.solematica.it/sviluppatori",
+  "category": "APIs",
+  "description": "Compare Italian solar (photovoltaic) installer offers, energy prices (PUN/ARERA) and satellite roof data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

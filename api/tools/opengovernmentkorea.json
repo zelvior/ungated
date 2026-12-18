@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentkorea",
+  "title": "Open Government, Korea",
+  "url": "https://www.data.go.kr/",
+  "category": "APIs",
+  "description": "Korea Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

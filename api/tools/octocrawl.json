@@ -1,0 +1,12 @@
+{
+  "id": "octocrawl",
+  "title": "Octocrawl",
+  "url": "https://octocrawl.dev/docs/reference/",
+  "category": "APIs",
+  "description": "Web pages as Markdown or JSON with an Evidence Record: final URL, HTTP status, robots.txt, hashes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

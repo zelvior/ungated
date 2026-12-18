@@ -1,0 +1,11 @@
+{
+  "id": "keploy",
+  "title": "Keploy",
+  "url": "https://keploy.io/",
+  "category": "Developer Tools",
+  "description": "Keploy is a functional testing toolkit for developers. Recording API calls generates E2E tests for APIs (KTests) and …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

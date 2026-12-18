@@ -1,0 +1,12 @@
+{
+  "id": "cyclecalcs",
+  "title": "CycleCalcs",
+  "url": "https://www.cyclecalcs.com/api.html",
+  "category": "APIs",
+  "description": "Interpreted astronomy: sun and moon times, moon phases, planets, eclipses, seasons",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

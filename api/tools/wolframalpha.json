@@ -1,0 +1,12 @@
+{
+  "id": "wolframalpha",
+  "title": "WolframAlpha",
+  "url": "https://www.wolframalpha.com",
+  "category": "Freebies",
+  "description": "Computational knowledge engine for math, science, engineering, linguistics.",
+  "tags": [
+    "freebies",
+    "compute"
+  ],
+  "price": "Freemium"
+}

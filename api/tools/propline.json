@@ -1,0 +1,12 @@
+{
+  "id": "propline",
+  "title": "PropLine",
+  "url": "https://prop-line.com",
+  "category": "APIs",
+  "description": "Real-time player-props betting odds with graded prop resolution across 13 books",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

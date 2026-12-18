@@ -1,0 +1,12 @@
+{
+  "id": "odweather",
+  "title": "ODWeather",
+  "url": "http://api.oceandrivers.com/static/docs.html",
+  "category": "APIs",
+  "description": "Weather and weather webcams",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

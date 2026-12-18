@@ -1,0 +1,11 @@
+{
+  "id": "plunk",
+  "title": "Plunk",
+  "url": "https://useplunk.com",
+  "category": "Productivity",
+  "description": "3K emails/month for free",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

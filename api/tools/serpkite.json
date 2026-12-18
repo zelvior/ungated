@@ -1,0 +1,12 @@
+{
+  "id": "serpkite",
+  "title": "SerpKite",
+  "url": "https://serpkite.com/docs",
+  "category": "APIs",
+  "description": "Google Search, News, Maps, Images, Scholar and Patents results as JSON or Markdown for AI agents",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

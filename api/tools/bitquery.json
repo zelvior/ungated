@@ -1,0 +1,12 @@
+{
+  "id": "bitquery",
+  "title": "Bitquery",
+  "url": "https://graphql.bitquery.io/ide",
+  "category": "APIs",
+  "description": "Onchain GraphQL APIs & DEX APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

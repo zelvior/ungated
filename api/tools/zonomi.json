@@ -1,0 +1,11 @@
+{
+  "id": "zonomi",
+  "title": "Zonomi",
+  "url": "https://zonomi.com/",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS hosting service with instant DNS propagation. Free plan: 1 DNS zone (domain name) with up to 10 DNS records.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

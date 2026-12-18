@@ -1,0 +1,12 @@
+{
+  "id": "shrtcode",
+  "title": "Shrtcode",
+  "url": "https://shrtco.de/docs",
+  "category": "APIs",
+  "description": "URl Shortener with multiple Domains",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

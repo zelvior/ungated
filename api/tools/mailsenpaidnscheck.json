@@ -1,0 +1,12 @@
+{
+  "id": "mailsenpaidnscheck",
+  "title": "MailSenpai DNS Check",
+  "url": "https://en.mailsenpai.com/dns-check-api/",
+  "category": "APIs",
+  "description": "Check a domain's SPF, DKIM, DMARC and MX records and get what to fix, with the values to publish",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

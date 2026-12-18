@@ -1,0 +1,12 @@
+{
+  "id": "edamamrecipes",
+  "title": "Edamam recipes",
+  "url": "https://developer.edamam.com/edamam-docs-recipe-api",
+  "category": "APIs",
+  "description": "Recipe Search",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

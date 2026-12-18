@@ -1,0 +1,11 @@
+{
+  "id": "fivetran",
+  "title": "Fivetran",
+  "url": "https://www.fivetran.com/",
+  "category": "Freebies",
+  "description": "Reverse ETL & Operational Analytics Platform. Sync 10 fields from your data warehouse to 60+ SaaS like Salesforce, Ze…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

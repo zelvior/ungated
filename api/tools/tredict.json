@@ -1,0 +1,12 @@
+{
+  "id": "tredict",
+  "title": "Tredict",
+  "url": "https://www.tredict.com/blog/oauth_docs/",
+  "category": "APIs",
+  "description": "Get and set activities, health data and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

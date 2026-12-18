@@ -1,0 +1,11 @@
+{
+  "id": "skypack",
+  "title": "Skypack",
+  "url": "https://www.skypack.dev/",
+  "category": "Cloud & Hosting",
+  "description": "The 100% Native ES Module JavaScript CDN. Free for 1 million requests per domain per month.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "fofa",
+  "title": "FOFA",
+  "url": "https://en.fofa.info/api",
+  "category": "APIs",
+  "description": "Search engine for Internet connected assets and devices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

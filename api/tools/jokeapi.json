@@ -1,0 +1,12 @@
+{
+  "id": "jokeapi",
+  "title": "JokeAPI",
+  "url": "https://v2.jokeapi.dev/",
+  "category": "APIs",
+  "description": "Programmable jokes in multiple languages with filtering options",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

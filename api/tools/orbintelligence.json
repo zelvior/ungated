@@ -1,0 +1,12 @@
+{
+  "id": "orbintelligence",
+  "title": "ORB Intelligence",
+  "url": "https://api.orb-intelligence.com/docs/",
+  "category": "APIs",
+  "description": "Company lookup",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

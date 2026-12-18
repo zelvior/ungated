@@ -1,0 +1,11 @@
+{
+  "id": "androidstudio",
+  "title": "Android Studio",
+  "url": "https://developer.android.com/studio",
+  "category": "Freebies",
+  "description": "Android Studio provides the fastest tools for building apps on every type of Android device. Open Source IDE is free …",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hostio",
+  "title": "Host.io",
+  "url": "https://host.io",
+  "category": "APIs",
+  "description": "Domains Data API for Developers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "creativecommonscatalog",
+  "title": "Creative Commons Catalog",
+  "url": "https://api.creativecommons.engineering/",
+  "category": "APIs",
+  "description": "Search among openly licensed and public domain works",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

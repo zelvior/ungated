@@ -1,0 +1,11 @@
+{
+  "id": "tailscale",
+  "title": "Tailscale",
+  "url": "https://tailscale.com/",
+  "category": "Developer Tools",
+  "description": "Zero config VPN, using the open-source WireGuard protocol. Installs on MacOS, iOS, Windows, Linux, and Android device…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "restdbio",
+  "title": "restdb.io",
+  "url": "https://restdb.io/",
+  "category": "Cloud & Hosting",
+  "description": "a fast and straightforward NoSQL cloud database service. With restdb.io you get schema, relations, automatic REST API…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

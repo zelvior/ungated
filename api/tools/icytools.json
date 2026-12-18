@@ -1,0 +1,12 @@
+{
+  "id": "icytools",
+  "title": "icy.tools",
+  "url": "https://developers.icy.tools/",
+  "category": "APIs",
+  "description": "GraphQL based NFT API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

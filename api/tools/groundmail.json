@@ -1,0 +1,11 @@
+{
+  "id": "groundmail",
+  "title": "Groundmail",
+  "url": "https://groundmail.dev",
+  "category": "Productivity",
+  "description": "Transactional email API and SMTP relay. 3,000 emails/month free (100/day), three domains, three agent mailboxes, inbo…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "krakenkeys",
+  "title": "KrakenKeys",
+  "url": "https://krakenkeys.com/api-docs",
+  "category": "APIs",
+  "description": "Steam game key price comparison across 20+ stores, deals, and price history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

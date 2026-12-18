@@ -1,0 +1,12 @@
+{
+  "id": "transportforbelgium",
+  "title": "Transport for Belgium",
+  "url": "https://docs.irail.be/",
+  "category": "APIs",
+  "description": "The iRail API is a third-party API for Belgian public transport by train",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

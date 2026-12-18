@@ -1,0 +1,12 @@
+{
+  "id": "cdnjs",
+  "title": "CDNJS",
+  "url": "https://api.cdnjs.com/libraries/jquery",
+  "category": "APIs",
+  "description": "Library info on CDNJS",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

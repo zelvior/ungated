@@ -1,0 +1,12 @@
+{
+  "id": "north7agent",
+  "title": "NORTH7 Agent",
+  "url": "https://north7.ai/v1/docs",
+  "category": "APIs",
+  "description": "Trading signals, market analysis and geopolitical intelligence",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

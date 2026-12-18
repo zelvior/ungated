@@ -1,0 +1,11 @@
+{
+  "id": "ontarionetcacntest",
+  "title": "OntarioNet.ca CN Test",
+  "url": "https://cntest.ontarionet.ca",
+  "category": "Developer Tools",
+  "description": "Check if a website is blocked in China by the Great Firewall. It identifies DNS pollution by comparing DNS results an…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

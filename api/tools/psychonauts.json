@@ -1,0 +1,12 @@
+{
+  "id": "psychonauts",
+  "title": "Psychonauts",
+  "url": "https://psychonauts-api.netlify.app/",
+  "category": "APIs",
+  "description": "Psychonauts World Characters Information and PSI Powers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

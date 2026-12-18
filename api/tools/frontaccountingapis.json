@@ -1,0 +1,12 @@
+{
+  "id": "frontaccountingapis",
+  "title": "Front Accounting APIs",
+  "url": "https://frontaccounting.com/fawiki/index.php?n=Devel.SimpleAPIModule",
+  "category": "APIs",
+  "description": "Front accounting is multilingual and multicurrency software for small businesses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

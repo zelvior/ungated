@@ -1,0 +1,12 @@
+{
+  "id": "universalis",
+  "title": "Universalis",
+  "url": "https://universalis.app/docs/index.html",
+  "category": "APIs",
+  "description": "Final Fantasy XIV market board data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

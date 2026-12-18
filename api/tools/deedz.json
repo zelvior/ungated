@@ -1,0 +1,12 @@
+{
+  "id": "deedz",
+  "title": "Deedz",
+  "url": "https://www.deedz.fr/developpeurs",
+  "category": "APIs",
+  "description": "French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

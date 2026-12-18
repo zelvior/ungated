@@ -1,0 +1,12 @@
+{
+  "id": "pexels",
+  "title": "Pexels",
+  "url": "https://www.pexels.com/api/",
+  "category": "APIs",
+  "description": "Free Stock Photos and Videos",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

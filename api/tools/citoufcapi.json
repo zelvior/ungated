@@ -1,0 +1,12 @@
+{
+  "id": "citoufcapi",
+  "title": "Cito UFC API",
+  "url": "https://citoapi.com/ufc-api/",
+  "category": "APIs",
+  "description": "UFC and MMA fight data: fighters, cards, round stats, rankings and live state",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

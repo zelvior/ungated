@@ -1,0 +1,11 @@
+{
+  "id": "zoho",
+  "title": "Zoho",
+  "url": "https://www.zoho.com",
+  "category": "Cloud & Hosting",
+  "description": "Started as an e-mail provider but now provides a suite of services, some of which have free plans. List of services h…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

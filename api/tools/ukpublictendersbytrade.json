@@ -1,0 +1,12 @@
+{
+  "id": "ukpublictendersbytrade",
+  "title": "UK Public Tenders by Trade",
+  "url": "https://tools.gptshopltd.com/api/uk-tenders/",
+  "category": "APIs",
+  "description": "Live open UK public sector tenders by trade from Find a Tender and Contracts Finder (OGL v3.0)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

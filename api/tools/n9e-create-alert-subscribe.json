@@ -1,0 +1,12 @@
+{
+  "id": "n9e-create-alert-subscribe",
+  "title": "n9e-create-alert-subscribe",
+  "url": "https://skills.rest/skill/n9e-create-alert-subscribe",
+  "category": "Agentic Skills",
+  "description": "Create alert subscription rules in Nightingale using severity, tags, and business groups.",
+  "tags": [
+    "agentic-skills",
+    "software-engineering"
+  ],
+  "price": "Free"
+}

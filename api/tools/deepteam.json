@@ -1,0 +1,12 @@
+{
+  "id": "deepteam",
+  "title": "DeepTeam",
+  "url": "https://github.com/confident-ai/deepteam",
+  "category": "GitHub Repos",
+  "description": "LLM Red Teaming framework to simulate jailbreaks and prompt injections on AI agents.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

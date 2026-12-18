@@ -1,0 +1,11 @@
+{
+  "id": "snapshooter",
+  "title": "SnapShooter",
+  "url": "https://snapshooter.com/",
+  "category": "Freebies",
+  "description": "Backup solution for DigitalOcean, AWS, LightSail, Hetzner, and Exoscale, with support for direct database, file syste…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

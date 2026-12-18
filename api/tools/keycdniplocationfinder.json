@@ -1,0 +1,12 @@
+{
+  "id": "keycdniplocationfinder",
+  "title": "keycdn IP Location Finder",
+  "url": "https://tools.keycdn.com/geo",
+  "category": "APIs",
+  "description": "Get the IP geolocation data through the simple REST API. All the responses are JSON encoded",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

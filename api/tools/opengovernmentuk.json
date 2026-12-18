@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentuk",
+  "title": "Open Government, UK",
+  "url": "https://data.gov.uk/",
+  "category": "APIs",
+  "description": "UK Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

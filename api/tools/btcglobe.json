@@ -1,0 +1,12 @@
+{
+  "id": "btcglobe",
+  "title": "BTCGlobe",
+  "url": "https://btcglobe.live/join#makers",
+  "category": "APIs",
+  "description": "Bitcoin height, fees, mempool and peer data served live from two self-hosted nodes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

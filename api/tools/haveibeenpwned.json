@@ -1,0 +1,11 @@
+{
+  "id": "haveibeenpwned",
+  "title": "Have I been pwned?",
+  "url": "https://haveibeenpwned.com",
+  "category": "Developer Tools",
+  "description": "REST API for fetching the information on the breaches.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

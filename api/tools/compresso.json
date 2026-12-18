@@ -1,0 +1,12 @@
+{
+  "id": "compresso",
+  "title": "Compresso",
+  "url": "https://compresso.space/developers",
+  "category": "APIs",
+  "description": "Visually lossless image compression for PNG, JPEG and WebP",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "fixragent",
+  "title": "fixRAgent",
+  "url": "https://fixragent.com/docs",
+  "category": "APIs",
+  "description": "Triage a building maintenance photo: asset, urgency, trade to call and a line for the resident",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

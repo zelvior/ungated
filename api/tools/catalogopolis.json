@@ -1,0 +1,12 @@
+{
+  "id": "catalogopolis",
+  "title": "Catalogopolis",
+  "url": "https://api.catalogopolis.xyz/docs/",
+  "category": "APIs",
+  "description": "Doctor Who API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

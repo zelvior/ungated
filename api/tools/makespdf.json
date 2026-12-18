@@ -1,0 +1,12 @@
+{
+  "id": "makespdf",
+  "title": "makesPDF",
+  "url": "https://makespdf.com/docs/api",
+  "category": "APIs",
+  "description": "Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

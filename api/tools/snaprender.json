@@ -1,0 +1,12 @@
+{
+  "id": "snaprender",
+  "title": "SnapRender",
+  "url": "https://snap-render.com/docs",
+  "category": "APIs",
+  "description": "Website screenshots as PNG, JPEG, WebP or PDF, and page content as markdown, with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

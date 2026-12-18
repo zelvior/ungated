@@ -1,0 +1,12 @@
+{
+  "id": "pm25opendataportal",
+  "title": "PM2.5 Open Data Portal",
+  "url": "https://pm25.lass-net.org/#apis",
+  "category": "APIs",
+  "description": "Open low-cost PM2.5 sensor data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

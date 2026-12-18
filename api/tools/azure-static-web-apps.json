@@ -1,0 +1,12 @@
+{
+  "id": "azure-static-web-apps",
+  "title": "Azure Static Web Apps",
+  "url": "https://agenticskills.io/skills/azure-static-web-apps",
+  "category": "Agentic Skills",
+  "description": "Deploy static frontends + serverless APIs to Azure Static Web Apps: routing, auth providers.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

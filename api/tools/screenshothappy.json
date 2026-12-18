@@ -1,0 +1,12 @@
+{
+  "id": "screenshothappy",
+  "title": "Screenshot Happy",
+  "url": "https://screenshot-api-production-ffd7.up.railway.app/docs",
+  "category": "APIs",
+  "description": "Website screenshot API (PNG/JPEG/PDF) with full-page capture and visual-diff monitors",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

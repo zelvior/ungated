@@ -1,0 +1,12 @@
+{
+  "id": "qrcodebylifestep",
+  "title": "QR Code by LifeStep",
+  "url": "https://qr.lifestep.io",
+  "category": "APIs",
+  "description": "Generate QR codes as PNG or SVG with size, border and color options",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

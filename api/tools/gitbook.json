@@ -1,0 +1,11 @@
+{
+  "id": "gitbook",
+  "title": "GitBook",
+  "url": "https://www.gitbook.com/",
+  "category": "Productivity",
+  "description": "Platform for capturing and documenting technical knowledge - from product docs to internal knowledge bases and APIs. …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

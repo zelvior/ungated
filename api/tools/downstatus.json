@@ -1,0 +1,12 @@
+{
+  "id": "downstatus",
+  "title": "DownStatus",
+  "url": "https://isitdownstatus.com",
+  "category": "APIs",
+  "description": "Real-time status for GitHub, AWS, Discord and 90+ services",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

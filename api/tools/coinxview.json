@@ -1,0 +1,12 @@
+{
+  "id": "coinxview",
+  "title": "CoinXview",
+  "url": "https://coinxview.com/en/api-mien-phi",
+  "category": "APIs",
+  "description": "Real-time crypto prices aggregated from 22 exchanges, OHLC, market stats, Fear & Greed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

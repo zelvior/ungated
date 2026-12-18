@@ -1,0 +1,12 @@
+{
+  "id": "drint",
+  "title": "Drint",
+  "url": "https://drint.io/developers",
+  "category": "APIs",
+  "description": "3D packaging mockups and print-ready dielines (FEFCO, ECMA) at any size",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

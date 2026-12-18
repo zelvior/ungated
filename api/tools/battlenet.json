@@ -1,0 +1,12 @@
+{
+  "id": "battlenet",
+  "title": "Battle.net",
+  "url": "https://develop.battle.net/documentation/guides/getting-started",
+  "category": "APIs",
+  "description": "Diablo III, Hearthstone, StarCraft II and World of Warcraft game data APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

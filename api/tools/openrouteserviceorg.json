@@ -1,0 +1,12 @@
+{
+  "id": "openrouteserviceorg",
+  "title": "openrouteservice.org",
+  "url": "https://openrouteservice.org/",
+  "category": "APIs",
+  "description": "Directions, POIs, isochrones, geocoding (+reverse), elevation, and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

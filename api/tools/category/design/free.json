@@ -1,0 +1,83 @@
+[
+  {
+    "id": "dafont",
+    "title": "dafont",
+    "url": "https://www.dafont.com/",
+    "category": "Design",
+    "description": "The fonts presented on this website are their authors' property and are either freeware, shareware, demo versions, or…",
+    "tags": [
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "fontsquirrel",
+    "title": "Font Squirrel",
+    "url": "https://www.fontsquirrel.com/",
+    "category": "Design",
+    "description": "Freeware fonts licensed for commercial work. Hand-selected these typefaces and presented them in an easy-to-use format.",
+    "tags": [
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "googlefonts",
+    "title": "Google Fonts",
+    "url": "https://fonts.google.com/",
+    "category": "Design",
+    "description": "Many free fonts are easy and quick to install on a website via a download or a link to Google's CDN.",
+    "tags": [
+      "design"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "squoosh",
+    "title": "Squoosh",
+    "url": "https://squoosh.app",
+    "category": "Design",
+    "description": "Ultimate image optimizer - compress and compare codecs in browser.",
+    "tags": [
+      "design",
+      "image"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "cleanup-pictures",
+    "title": "Cleanup.pictures",
+    "url": "https://cleanup.pictures",
+    "category": "Design",
+    "description": "Remove objects, people, text, defects from photos for free.",
+    "tags": [
+      "design",
+      "image"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "shots-so",
+    "title": "shots.so",
+    "url": "https://shots.so",
+    "category": "Design",
+    "description": "Free mockup generator - iPhone, Android, MacBook, browser frames, animated mockups.",
+    "tags": [
+      "design",
+      "mockup"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "penpot",
+    "title": "Penpot",
+    "url": "https://penpot.app",
+    "category": "Design",
+    "description": "Open-source design platform for teams - design, code, AI workflows.",
+    "tags": [
+      "design",
+      "open-source"
+    ],
+    "price": "Free"
+  }
+]

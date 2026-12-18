@@ -1,0 +1,12 @@
+{
+  "id": "hackerone",
+  "title": "HackerOne",
+  "url": "https://api.hackerone.com/",
+  "category": "APIs",
+  "description": "The industry’s first hacker API that helps increase productivity towards creative bug bounty hunting",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

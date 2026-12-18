@@ -1,0 +1,12 @@
+{
+  "id": "vornamencheck",
+  "title": "Vornamencheck",
+  "url": "https://vornamencheck.de/#api",
+  "category": "APIs",
+  "description": "Gender probability for a first name, optionally per country; documentation in German",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

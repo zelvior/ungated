@@ -1,0 +1,12 @@
+{
+  "id": "hotstoks",
+  "title": "Hotstoks",
+  "url": "https://hotstoks.com?utm_source=public-apis",
+  "category": "APIs",
+  "description": "Stock market data powered by SQL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

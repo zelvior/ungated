@@ -1,0 +1,12 @@
+{
+  "id": "velibmetropolisparisfrance",
+  "title": "Velib metropolis, Paris, France",
+  "url": "https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole",
+  "category": "APIs",
+  "description": "Velib Open Data API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

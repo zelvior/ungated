@@ -1,0 +1,12 @@
+{
+  "id": "geracode",
+  "title": "GeraCode",
+  "url": "https://www.geracodigo.com.br/api-codigo-de-barras",
+  "category": "APIs",
+  "description": "Barcode (EAN-13, UPC-A, Code 128, ITF-14) and QR code images, PNG or SVG. Docs in Portuguese",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

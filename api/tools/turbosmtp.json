@@ -1,0 +1,11 @@
+{
+  "id": "turbosmtp",
+  "title": "turboSMTP",
+  "url": "https://serversmtp.com",
+  "category": "Productivity",
+  "description": "SMTP relay service, free for 200 emails per day or 6000 emails per month, free forever, no time limit, no expiry. Web…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

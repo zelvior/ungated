@@ -1,0 +1,12 @@
+{
+  "id": "boardgamegeek",
+  "title": "Board Game Geek",
+  "url": "https://boardgamegeek.com/wiki/page/BGG_XML_API2",
+  "category": "APIs",
+  "description": "Board games, RPG and videogames",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

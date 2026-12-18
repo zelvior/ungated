@@ -1,0 +1,11 @@
+{
+  "id": "stormkit",
+  "title": "Stormkit",
+  "url": "https://www.stormkit.io",
+  "category": "Cloud & Hosting",
+  "description": "Self-hostable Vercel alternative for building, hosting, and deploying modern frontend and JavaScript applications. Fr…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

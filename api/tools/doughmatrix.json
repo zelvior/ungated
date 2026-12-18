@@ -1,0 +1,12 @@
+{
+  "id": "doughmatrix",
+  "title": "DoughMatrix",
+  "url": "https://doughmatrix.com",
+  "category": "APIs",
+  "description": "Sourdough and pizza dough formula calculators: true hydration, DDT, fermentation windows",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "musicbrainz",
+  "title": "MusicBrainz",
+  "url": "https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2",
+  "category": "APIs",
+  "description": "Music",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

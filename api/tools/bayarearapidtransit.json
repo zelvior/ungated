@@ -1,0 +1,12 @@
+{
+  "id": "bayarearapidtransit",
+  "title": "Bay Area Rapid Transit",
+  "url": "http://api.bart.gov",
+  "category": "APIs",
+  "description": "Stations and predicted arrivals for BART",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

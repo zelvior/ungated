@@ -1,0 +1,11 @@
+{
+  "id": "activepieces",
+  "title": "Activepieces",
+  "url": "https://www.activepieces.com",
+  "category": "Cloud & Hosting",
+  "description": "Build automation flows to connect several apps together in your app's backend. For example, send a Slack message or a…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "austinsdomain",
+  "title": "AustinsDomain",
+  "url": "https://austinsdomain.com/api/v1/",
+  "category": "APIs",
+  "description": "Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

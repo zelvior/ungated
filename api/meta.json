@@ -1,0 +1,47 @@
+{
+  "total": 5054,
+  "categories": [
+    {
+      "name": "Cloud & Hosting",
+      "slug": "cloud-and-hosting"
+    },
+    {
+      "name": "AI Tools",
+      "slug": "ai-tools"
+    },
+    {
+      "name": "Developer Tools",
+      "slug": "developer-tools"
+    },
+    {
+      "name": "Productivity",
+      "slug": "productivity"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Freebies",
+      "slug": "freebies"
+    },
+    {
+      "name": "APIs",
+      "slug": "apis"
+    },
+    {
+      "name": "GitHub Repos",
+      "slug": "github-repos"
+    },
+    {
+      "name": "Agentic Skills",
+      "slug": "agentic-skills"
+    }
+  ],
+  "prices": [
+    "Free",
+    "Freemium"
+  ],
+  "generated": "2026-12-18T20:11:03.404Z",
+  "source": "https://github.com/Zelvior-Labs/ungated"
+}

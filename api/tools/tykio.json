@@ -1,0 +1,11 @@
+{
+  "id": "tykio",
+  "title": "tyk.io",
+  "url": "https://tyk.io/",
+  "category": "Cloud & Hosting",
+  "description": "API management with authentication, quotas, monitoring and analytics. Free cloud offering",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

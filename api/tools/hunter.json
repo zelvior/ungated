@@ -1,0 +1,12 @@
+{
+  "id": "hunter",
+  "title": "Hunter",
+  "url": "https://hunter.io/api",
+  "category": "APIs",
+  "description": "API for domain search, professional email finder, author finder and email verifier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

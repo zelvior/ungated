@@ -1,0 +1,12 @@
+{
+  "id": "lemmy",
+  "title": "Lemmy",
+  "url": "https://join-lemmy.org/api/main",
+  "category": "APIs",
+  "description": "Federated link aggregator and forum; read posts, comments and communities on any instance",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

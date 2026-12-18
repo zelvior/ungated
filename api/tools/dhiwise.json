@@ -1,0 +1,11 @@
+{
+  "id": "dhiwise",
+  "title": "DhiWise",
+  "url": "https://www.dhiwise.com/",
+  "category": "Developer Tools",
+  "description": "Converts Figma designs into dynamic Flutter and React applications. Its code generation technology is designed to opt…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

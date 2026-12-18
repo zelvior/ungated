@@ -1,0 +1,12 @@
+{
+  "id": "nothumansearch",
+  "title": "Not Human Search",
+  "url": "https://nothumansearch.ai/openapi.yaml",
+  "category": "APIs",
+  "description": "AI tool discovery with agentic scoring for 8,600+ tools and MCP servers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

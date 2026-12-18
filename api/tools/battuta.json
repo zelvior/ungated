@@ -1,0 +1,12 @@
+{
+  "id": "battuta",
+  "title": "Battuta",
+  "url": "http://battuta.medunes.net",
+  "category": "APIs",
+  "description": "A (country/region/city) in-cascade location API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

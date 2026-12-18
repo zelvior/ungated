@@ -1,0 +1,12 @@
+{
+  "id": "jsonfabrica",
+  "title": "JsonFabrica",
+  "url": "https://jsonfabrica.com/docs/api-reference",
+  "category": "APIs",
+  "description": "Generate realistic relational synthetic JSON test data from reusable templates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

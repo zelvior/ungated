@@ -1,0 +1,12 @@
+{
+  "id": "arcjet",
+  "title": "Arcjet",
+  "url": "https://github.com/arcjet/arcjet-js",
+  "category": "GitHub Repos",
+  "description": "Security SDK for rate limiting, bot detection, email validation.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

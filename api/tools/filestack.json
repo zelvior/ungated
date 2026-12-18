@@ -1,0 +1,12 @@
+{
+  "id": "filestack",
+  "title": "Filestack",
+  "url": "https://www.filestack.com",
+  "category": "APIs",
+  "description": "Filestack File Uploader & File Upload API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "chucknorrisdatabase",
+  "title": "Chuck Norris Database",
+  "url": "http://www.icndb.com/api/",
+  "category": "APIs",
+  "description": "Jokes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

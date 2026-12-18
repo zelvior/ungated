@@ -1,0 +1,12 @@
+{
+  "id": "openaq",
+  "title": "OpenAQ",
+  "url": "https://docs.openaq.org/",
+  "category": "APIs",
+  "description": "Open air quality data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

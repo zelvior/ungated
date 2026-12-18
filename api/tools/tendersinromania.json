@@ -1,0 +1,12 @@
+{
+  "id": "tendersinromania",
+  "title": "Tenders in Romania",
+  "url": "https://tenders.guru/ro/api",
+  "category": "APIs",
+  "description": "Get data for procurements in Romania in JSON format",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

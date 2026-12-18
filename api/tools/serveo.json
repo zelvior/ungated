@@ -1,0 +1,11 @@
+{
+  "id": "serveo",
+  "title": "serveo",
+  "url": "https://serveo.net/",
+  "category": "Developer Tools",
+  "description": "Expose local servers to the internet. No installation, no signup. Free subdomain, no limits.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gnews",
+  "title": "GNews",
+  "url": "https://gnews.io/",
+  "category": "APIs",
+  "description": "Search for news from various sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

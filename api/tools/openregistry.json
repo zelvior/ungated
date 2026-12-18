@@ -1,0 +1,12 @@
+{
+  "id": "openregistry",
+  "title": "OpenRegistry",
+  "url": "https://openregistry.sophymarine.com",
+  "category": "APIs",
+  "description": "Real-time queries to 80+ national company registries (UK, FR, DE, IT, ES, KR and more)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

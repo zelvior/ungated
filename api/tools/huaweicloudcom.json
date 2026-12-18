@@ -1,0 +1,11 @@
+{
+  "id": "huaweicloudcom",
+  "title": "huaweicloud.com",
+  "url": "https://www.huaweicloud.com/intl/en-us/product/dns.html",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS hosting by Huawei",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

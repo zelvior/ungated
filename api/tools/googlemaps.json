@@ -1,0 +1,12 @@
+{
+  "id": "googlemaps",
+  "title": "Google Maps",
+  "url": "https://developers.google.com/maps/",
+  "category": "APIs",
+  "description": "Create/customize digital maps based on Google Maps data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

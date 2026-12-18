@@ -1,0 +1,12 @@
+{
+  "id": "lyricsfeastcharts",
+  "title": "LyricsFeast Charts",
+  "url": "https://lyricsfeast.com/charts-api.html",
+  "category": "APIs",
+  "description": "Trending songs and Apple Music charts with links to lyrics in 8 languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

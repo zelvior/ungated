@@ -1,0 +1,12 @@
+{
+  "id": "ibmtexttospeech",
+  "title": "IBM Text to Speech",
+  "url": "https://cloud.ibm.com/docs/text-to-speech/getting-started.html",
+  "category": "APIs",
+  "description": "Convert text to speech",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pdffleet",
+  "title": "PDFFleet",
+  "url": "https://pdffleet.com",
+  "category": "APIs",
+  "description": "HTML and URL to PDF API with templates and a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "gtmetrixcom",
+  "title": "gtmetrix.com",
+  "url": "https://gtmetrix.com/",
+  "category": "Developer Tools",
+  "description": "Reports and thorough recommendations to optimize websites",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

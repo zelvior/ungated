@@ -1,0 +1,12 @@
+{
+  "id": "supabase-postgres-best-practices",
+  "title": "Supabase Postgres Best Practices",
+  "url": "https://agenticskills.io/skills/supabase-postgres",
+  "category": "Agentic Skills",
+  "description": "PostgreSQL optimization across 8 categories including indexing, RLS policies, and migrations.",
+  "tags": [
+    "agentic-skills",
+    "database"
+  ],
+  "price": "Free"
+}

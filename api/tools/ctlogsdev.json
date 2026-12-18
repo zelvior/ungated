@@ -1,0 +1,11 @@
+{
+  "id": "ctlogsdev",
+  "title": "ctlogs.dev",
+  "url": "https://ctlogs.dev/",
+  "category": "Developer Tools",
+  "description": "Search the public Certificate Transparency record for TLS certificates by domain, subdomain, organization, IP address…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

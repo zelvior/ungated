@@ -1,0 +1,12 @@
+{
+  "id": "spotify",
+  "title": "Spotify",
+  "url": "https://beta.developer.spotify.com/documentation/web-api/",
+  "category": "APIs",
+  "description": "View Spotify music catalog, manage users' libraries, get recommendations and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "deploymentio",
+  "title": "deployment.io",
+  "url": "https://deployment.io",
+  "category": "Cloud & Hosting",
+  "description": "Deployment.io helps developers automate deployments on AWS. On our free tier, a developer (single user) can deploy un…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

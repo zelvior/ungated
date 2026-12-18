@@ -1,0 +1,12 @@
+{
+  "id": "goldbean",
+  "title": "GoldBean",
+  "url": "https://goldbean-api.xyz/docs",
+  "category": "APIs",
+  "description": "OCR, Translation, NLP & ERNIE LLM via Baidu AI (free tier available)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

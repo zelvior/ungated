@@ -1,0 +1,12 @@
+{
+  "id": "jcdecauxbike",
+  "title": "JCDecaux Bike",
+  "url": "https://developer.jcdecaux.com/",
+  "category": "APIs",
+  "description": "JCDecaux's self-service bicycles",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

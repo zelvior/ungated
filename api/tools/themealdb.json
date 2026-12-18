@@ -1,0 +1,12 @@
+{
+  "id": "themealdb",
+  "title": "TheMealDB",
+  "url": "https://www.themealdb.com/api.php",
+  "category": "APIs",
+  "description": "Meal Recipes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

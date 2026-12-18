@@ -1,0 +1,11 @@
+{
+  "id": "scalrcom",
+  "title": "scalr.com",
+  "url": "https://scalr.com/",
+  "category": "Cloud & Hosting",
+  "description": "Scalr is a Terraform Automation and COllaboration (TACO) product used to better collaboration and automation on infra…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

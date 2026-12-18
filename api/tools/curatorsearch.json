@@ -1,0 +1,12 @@
+{
+  "id": "curatorsearch",
+  "title": "CuratorSearch",
+  "url": "https://curatorsearch.com/developers",
+  "category": "APIs",
+  "description": "Museum and gallery jobs from 400+ institutions' own careers pages, with advertised salaries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

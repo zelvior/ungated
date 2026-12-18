@@ -1,0 +1,12 @@
+{
+  "id": "graphify",
+  "title": "Graphify",
+  "url": "https://www.skills.sh/howell5/willhong-skills/graphify",
+  "category": "Agentic Skills",
+  "description": "Turn codebase into knowledge graph for agent queries.",
+  "tags": [
+    "agentic-skills",
+    "coding"
+  ],
+  "price": "Free"
+}

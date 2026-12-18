@@ -1,0 +1,11 @@
+{
+  "id": "sandboxhttpsmscom",
+  "title": "sandbox.httpsms.com",
+  "url": "https://sandbox.httpsms.com",
+  "category": "Freebies",
+  "description": "Send and receive test SMS messages for free.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

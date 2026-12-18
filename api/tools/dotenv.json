@@ -1,0 +1,11 @@
+{
+  "id": "dotenv",
+  "title": "Dotenv",
+  "url": "https://dotenv.org/",
+  "category": "Developer Tools",
+  "description": "Sync your .env files, quickly & securely. Stop sharing your .env files over insecure channels like Slack and email, a…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

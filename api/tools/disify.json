@@ -1,0 +1,12 @@
+{
+  "id": "disify",
+  "title": "Disify",
+  "url": "https://www.disify.com/",
+  "category": "APIs",
+  "description": "Validate and detect disposable and temporary email addresses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

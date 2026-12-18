@@ -1,0 +1,12 @@
+{
+  "id": "imagegen",
+  "title": "ImageGen",
+  "url": "https://agenticskills.io/skills/imagegen",
+  "category": "Agentic Skills",
+  "description": "Generate and edit images using OpenAI's Image API for visual projects and prototyping.",
+  "tags": [
+    "agentic-skills",
+    "ai-ml-development"
+  ],
+  "price": "Free"
+}

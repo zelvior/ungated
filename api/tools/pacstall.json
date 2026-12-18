@@ -1,0 +1,12 @@
+{
+  "id": "pacstall",
+  "title": "pacstall",
+  "url": "https://github.com/pacstall/pacstall",
+  "category": "GitHub Repos",
+  "description": "AUR-inspired package manager for Ubuntu",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

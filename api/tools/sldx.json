@@ -1,0 +1,12 @@
+{
+  "id": "sldx",
+  "title": "SLDX",
+  "url": "https://api.sldx.com.br/docs/",
+  "category": "APIs",
+  "description": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

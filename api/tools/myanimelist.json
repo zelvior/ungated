@@ -1,0 +1,12 @@
+{
+  "id": "myanimelist",
+  "title": "MyAnimeList",
+  "url": "https://myanimelist.net/clubs.php?cid=13727",
+  "category": "APIs",
+  "description": "Anime and Manga Database and Community",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

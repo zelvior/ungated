@@ -1,0 +1,12 @@
+{
+  "id": "wsystemeubusinessdata",
+  "title": "W System EU Business Data",
+  "url": "https://api.wsystem.dev/docs",
+  "category": "APIs",
+  "description": "EU VAT (VIES) and EORI validation, company registers, EU/UN/OFAC/UK sanctions screening",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

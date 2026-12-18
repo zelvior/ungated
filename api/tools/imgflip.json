@@ -1,0 +1,12 @@
+{
+  "id": "imgflip",
+  "title": "Imgflip",
+  "url": "https://imgflip.com/api",
+  "category": "APIs",
+  "description": "Gets an array of popular memes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kurtaxe",
+  "title": "Kurtaxe",
+  "url": "https://keyset.cloud/kurtaxe/api/",
+  "category": "APIs",
+  "description": "German tourist tax (Kurtaxe) rates by municipality, each quoted from the municipal statute",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

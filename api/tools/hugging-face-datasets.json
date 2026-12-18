@@ -1,0 +1,12 @@
+{
+  "id": "hugging-face-datasets",
+  "title": "Hugging Face Datasets",
+  "url": "https://agenticskills.io/skills/hugging-face-datasets",
+  "category": "Agentic Skills",
+  "description": "Create and manage datasets with configs and SQL querying on the Hugging Face Hub.",
+  "tags": [
+    "agentic-skills",
+    "ai-ml"
+  ],
+  "price": "Free"
+}

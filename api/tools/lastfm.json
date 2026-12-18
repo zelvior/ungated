@@ -1,0 +1,12 @@
+{
+  "id": "lastfm",
+  "title": "LastFm",
+  "url": "https://www.last.fm/api",
+  "category": "APIs",
+  "description": "Music",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "crunchbase",
+  "title": "Crunchbase",
+  "url": "https://www.crunchbase.com",
+  "category": "Freebies",
+  "description": "Discover private company data, funding insights, and AI-powered predictions.",
+  "tags": [
+    "freebies",
+    "startup"
+  ],
+  "price": "Freemium"
+}

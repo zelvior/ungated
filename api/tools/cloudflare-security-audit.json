@@ -1,0 +1,12 @@
+{
+  "id": "cloudflare-security-audit",
+  "title": "Cloudflare Security Audit",
+  "url": "https://agenticskills.io/skills/cloudflare-security-audit",
+  "category": "Agentic Skills",
+  "description": "Cloudflare's security review skill: answers security questions, reviews a change before merge, or audits a codebase.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

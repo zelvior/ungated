@@ -1,0 +1,11 @@
+{
+  "id": "syncdate",
+  "title": "SYNCDATE",
+  "url": "https://syncdate.app",
+  "category": "Freebies",
+  "description": "Two-way Google Calendar sync. Free tier: 2 accounts, unlimited events.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

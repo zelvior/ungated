@@ -1,0 +1,12 @@
+{
+  "id": "mailfornet",
+  "title": "Mailfornet",
+  "url": "https://mailfornet.com/api",
+  "category": "APIs",
+  "description": "Disposable inboxes for end-to-end signup tests, with long-polling and HMAC-signed webhooks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

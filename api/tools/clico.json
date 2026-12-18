@@ -1,0 +1,12 @@
+{
+  "id": "clico",
+  "title": "Clico",
+  "url": "https://cli.com/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config",
+  "category": "APIs",
+  "description": "URL shortener service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "plotly",
+  "title": "plot.ly",
+  "url": "https://plot.ly/",
+  "category": "Freebies",
+  "description": "Graph and share your data. The free tier includes unlimited public files and ten private files",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

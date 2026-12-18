@@ -1,0 +1,11 @@
+{
+  "id": "manageenginelog360cloud",
+  "title": "ManageEngine Log360 Cloud",
+  "url": "https://www.manageengine.com/cloud-siem/",
+  "category": "Developer Tools",
+  "description": "Log Management service powered by Manage Engine. Free Plan offers 50 GB storage with 15 days Storage Retention and 7 …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

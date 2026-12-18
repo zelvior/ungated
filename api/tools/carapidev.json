@@ -1,0 +1,11 @@
+{
+  "id": "carapidev",
+  "title": "CarAPI.dev",
+  "url": "https://carapi.dev",
+  "category": "AI Tools",
+  "description": "Comprehensive automotive data API with VIN decoding, stolen vehicle checks, vehicle valuation, inspection data, and m…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

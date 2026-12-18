@@ -1,0 +1,12 @@
+{
+  "id": "serpent",
+  "title": "Serpent",
+  "url": "https://apiserpent.com/docs",
+  "category": "APIs",
+  "description": "Google and Bing search results as JSON, plus News, Images and Maps; 10 free calls to start",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

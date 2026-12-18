@@ -1,0 +1,12 @@
+{
+  "id": "techy",
+  "title": "Techy",
+  "url": "https://techy-api.vercel.app/",
+  "category": "APIs",
+  "description": "JSON and Plaintext API for tech-savvy sounding phrases",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

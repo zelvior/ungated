@@ -1,0 +1,12 @@
+{
+  "id": "ipscanner",
+  "title": "IPScanner",
+  "url": "https://ipscanner.io/api-documentation",
+  "category": "APIs",
+  "description": "IP network class (residential, mobile, hosting, VPN, residential proxy, Tor) with a confidence score",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

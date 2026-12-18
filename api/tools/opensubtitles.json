@@ -1,0 +1,12 @@
+{
+  "id": "opensubtitles",
+  "title": "OpenSubtitles",
+  "url": "https://www.opensubtitles.com/",
+  "category": "APIs",
+  "description": "Search and download subtitles for movies and TV shows",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

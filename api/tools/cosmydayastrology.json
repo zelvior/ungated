@@ -1,0 +1,12 @@
+{
+  "id": "cosmydayastrology",
+  "title": "CosmyDay Astrology",
+  "url": "https://cosmyday.com/api-docs",
+  "category": "APIs",
+  "description": "Natal charts and sky events computed from Swiss Ephemeris",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

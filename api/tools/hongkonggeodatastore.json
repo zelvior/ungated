@@ -1,0 +1,12 @@
+{
+  "id": "hongkonggeodatastore",
+  "title": "Hong Kong GeoData Store",
+  "url": "https://geodata.gov.hk/gs/",
+  "category": "APIs",
+  "description": "API for accessing geo-data of Hong Kong",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

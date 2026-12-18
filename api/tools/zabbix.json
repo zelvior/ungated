@@ -1,0 +1,12 @@
+{
+  "id": "zabbix",
+  "title": "Zabbix",
+  "url": "https://github.com/zabbix/zabbix",
+  "category": "GitHub Repos",
+  "description": "Enterprise-grade monitoring that can track thousands of devices as a distributed “monitoring net.”",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

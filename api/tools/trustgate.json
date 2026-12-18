@@ -1,0 +1,12 @@
+{
+  "id": "trustgate",
+  "title": "TrustGate",
+  "url": "https://trustgate.getingeniousai.com/openapi.json",
+  "category": "APIs",
+  "description": "MCP server trust monitoring: rug-pull & toxic-combination diffs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

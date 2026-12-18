@@ -1,0 +1,12 @@
+{
+  "id": "naver-shopping-search",
+  "title": "naver-shopping-search",
+  "url": "https://skills.rest/skill/naver-shopping-search",
+  "category": "Agentic Skills",
+  "description": "Search Naver Shopping for comparable products and pricing via Open API or public BFF endpoint.",
+  "tags": [
+    "agentic-skills",
+    "marketing---sales"
+  ],
+  "price": "Free"
+}

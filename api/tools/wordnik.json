@@ -1,0 +1,12 @@
+{
+  "id": "wordnik",
+  "title": "Wordnik",
+  "url": "https://developer.wordnik.com",
+  "category": "APIs",
+  "description": "Dictionary Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

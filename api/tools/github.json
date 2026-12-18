@@ -1,0 +1,12 @@
+{
+  "id": "github",
+  "title": "GitHub",
+  "url": "https://github.com/",
+  "category": "GitHub Repos",
+  "description": "Unlimited public repos and private repos with unlimited collaborators, plus CI/CD and static hosting.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

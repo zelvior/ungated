@@ -1,0 +1,12 @@
+{
+  "id": "llmharbor",
+  "title": "LLM Harbor",
+  "url": "https://llmharbor.vercel.app",
+  "category": "AI Tools",
+  "description": "LLM playground by Zelvior.",
+  "tags": [
+    "ai-tools",
+    "playground"
+  ],
+  "price": "Free"
+}

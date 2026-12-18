@@ -1,0 +1,12 @@
+{
+  "id": "censusev",
+  "title": "Census EV",
+  "url": "https://censusev.com/api/v1",
+  "category": "APIs",
+  "description": "Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

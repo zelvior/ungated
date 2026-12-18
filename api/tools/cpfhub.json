@@ -1,0 +1,12 @@
+{
+  "id": "cpfhub",
+  "title": "CPFHub",
+  "url": "https://cpfhub.io",
+  "category": "APIs",
+  "description": "Brazilian CPF lookup — returns full name, birth date, and gender for any CPF",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

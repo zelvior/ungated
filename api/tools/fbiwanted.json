@@ -1,0 +1,12 @@
+{
+  "id": "fbiwanted",
+  "title": "FBI Wanted",
+  "url": "https://www.fbi.gov/wanted/api",
+  "category": "APIs",
+  "description": "Access information on the FBI Wanted program",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

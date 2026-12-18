@@ -1,0 +1,12 @@
+{
+  "id": "mercedesbenz",
+  "title": "Mercedes-Benz",
+  "url": "https://developer.mercedes-benz.com/apis",
+  "category": "APIs",
+  "description": "Telematics data, remotely access vehicle functions, car configurator, locate service dealers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cloudflare",
+  "title": "Cloudflare",
+  "url": "https://developers.cloudflare.com/api/",
+  "category": "APIs",
+  "description": "Manage DNS, CDN, Workers and other services; documented with an official OpenAPI 3.0 spec",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

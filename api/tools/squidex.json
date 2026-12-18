@@ -1,0 +1,11 @@
+{
+  "id": "squidex",
+  "title": "Squidex",
+  "url": "https://squidex.io/",
+  "category": "Productivity",
+  "description": "Offers free tier for small projects. API / GraphQL first. Open source and based on event sourcing (versing every chan…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

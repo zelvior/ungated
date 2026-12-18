@@ -1,0 +1,12 @@
+{
+  "id": "theysaidsoquotes",
+  "title": "They Said So Quotes",
+  "url": "https://theysaidso.com/api/",
+  "category": "APIs",
+  "description": "Quotes Trusted by many fortune brands around the world",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

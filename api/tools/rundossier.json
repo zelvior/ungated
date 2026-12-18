@@ -1,0 +1,12 @@
+{
+  "id": "rundossier",
+  "title": "RunDossier",
+  "url": "https://rundossier.com/docs/api",
+  "category": "APIs",
+  "description": "Pre-meeting briefing on a person from public professional and web sources, as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

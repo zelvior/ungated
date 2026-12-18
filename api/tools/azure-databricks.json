@@ -1,0 +1,12 @@
+{
+  "id": "azure-databricks",
+  "title": "Azure Databricks",
+  "url": "https://agenticskills.io/skills/azure-databricks",
+  "category": "Agentic Skills",
+  "description": "Run Spark, Delta Lake, and ML workloads on Azure Databricks: workspaces, clusters, Unity Catalog.",
+  "tags": [
+    "agentic-skills",
+    "data-science"
+  ],
+  "price": "Free"
+}

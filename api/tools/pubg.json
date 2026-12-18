@@ -1,0 +1,12 @@
+{
+  "id": "pubg",
+  "title": "PUBG",
+  "url": "https://developer.pubg.com/",
+  "category": "APIs",
+  "description": "Access in-game PUBG data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

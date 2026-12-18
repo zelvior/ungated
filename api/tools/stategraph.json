@@ -1,0 +1,11 @@
+{
+  "id": "stategraph",
+  "title": "Stategraph",
+  "url": "https://stategraph.com",
+  "category": "Developer Tools",
+  "description": "GitOps-first Terraform automation with pull request-driven workflows, project isolation via self-hosted runners, and …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

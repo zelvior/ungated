@@ -1,0 +1,12 @@
+{
+  "id": "gorest",
+  "title": "Gorest",
+  "url": "https://gorest.co.in/",
+  "category": "APIs",
+  "description": "Online REST API for Testing and Prototyping",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

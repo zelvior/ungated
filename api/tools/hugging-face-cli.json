@@ -1,0 +1,12 @@
+{
+  "id": "hugging-face-cli",
+  "title": "Hugging Face CLI",
+  "url": "https://agenticskills.io/skills/hugging-face-cli",
+  "category": "Agentic Skills",
+  "description": "HF Hub CLI for managing models, datasets, repos, and compute jobs on Hugging Face.",
+  "tags": [
+    "agentic-skills",
+    "ai-ml"
+  ],
+  "price": "Free"
+}

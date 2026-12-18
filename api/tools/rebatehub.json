@@ -1,0 +1,12 @@
+{
+  "id": "rebatehub",
+  "title": "RebateHub",
+  "url": "https://rebatehub.ca/data",
+  "category": "APIs",
+  "description": "Canadian home energy rebate, grant and loan programs with status, deadlines and official sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

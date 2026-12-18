@@ -1,0 +1,12 @@
+{
+  "id": "quarantine",
+  "title": "Quarantine",
+  "url": "https://quarantine.country/coronavirus/api/",
+  "category": "APIs",
+  "description": "Coronavirus API with free COVID-19 live updates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

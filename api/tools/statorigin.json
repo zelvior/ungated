@@ -1,0 +1,12 @@
+{
+  "id": "statorigin",
+  "title": "StatOrigin",
+  "url": "https://statorigin.org/docs/api",
+  "category": "APIs",
+  "description": "Industry statistics, each traced to its primary source with a verbatim quote, CC BY 4.0",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

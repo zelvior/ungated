@@ -1,0 +1,11 @@
+{
+  "id": "checkly",
+  "title": "Checkly",
+  "url": "https://checklyhq.com",
+  "category": "Developer Tools",
+  "description": "Code-first synthetic monitoring for modern DevOps. Monitor your APIs and apps at a fraction of the price of legacy pr…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

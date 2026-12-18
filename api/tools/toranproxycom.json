@@ -1,0 +1,11 @@
+{
+  "id": "toranproxycom",
+  "title": "toranproxy.com",
+  "url": "https://toranproxy.com/",
+  "category": "Cloud & Hosting",
+  "description": "Proxy for Packagist and GitHub. Never fail CD. Free for personal use, one developer, no support",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

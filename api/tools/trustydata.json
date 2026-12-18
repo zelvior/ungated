@@ -1,0 +1,12 @@
+{
+  "id": "trustydata",
+  "title": "TrustyData",
+  "url": "https://trustydata.fr/docs/",
+  "category": "APIs",
+  "description": "French address checks, INSEE company search and routing on official open data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

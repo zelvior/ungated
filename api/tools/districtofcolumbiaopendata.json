@@ -1,0 +1,12 @@
+{
+  "id": "districtofcolumbiaopendata",
+  "title": "District of Columbia Open Data",
+  "url": "http://opendata.dc.gov/pages/using-apis",
+  "category": "APIs",
+  "description": "Contains D.C. government public datasets, including crime, GIS, financial data, and so on",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

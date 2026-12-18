@@ -1,0 +1,12 @@
+{
+  "id": "sbom",
+  "title": "sbom",
+  "url": "https://skills.rest/skill/sbom-nvidia",
+  "category": "Agentic Skills",
+  "description": "Generate CycloneDX SBOMs with Syft, resolve licenses, and export CSV reports.",
+  "tags": [
+    "agentic-skills",
+    "legal---compliance"
+  ],
+  "price": "Free"
+}

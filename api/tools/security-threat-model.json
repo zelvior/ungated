@@ -1,0 +1,12 @@
+{
+  "id": "security-threat-model",
+  "title": "Security Threat Model",
+  "url": "https://agenticskills.io/skills/security-threat-model",
+  "category": "Agentic Skills",
+  "description": "Generate repo-specific threat models identifying trust boundaries and attack surfaces.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "langbly",
+  "title": "Langbly",
+  "url": "https://langbly.com/docs",
+  "category": "APIs",
+  "description": "Context-aware text translation and language detection for 100+ languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

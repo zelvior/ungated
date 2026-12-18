@@ -1,0 +1,12 @@
+{
+  "id": "rappi",
+  "title": "Rappi",
+  "url": "https://dev-portal.rappi.com/",
+  "category": "APIs",
+  "description": "Manage orders from Rappi's app",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

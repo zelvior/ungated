@@ -1,0 +1,11 @@
+{
+  "id": "uppcoder",
+  "title": "Uppcoder",
+  "url": "https://portal.uppcoder.com/",
+  "category": "Cloud & Hosting",
+  "description": "Full stack development environment hosted on own infrastructure with selectable framework, db engine behind https wit…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

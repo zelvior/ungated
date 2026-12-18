@@ -1,0 +1,11 @@
+{
+  "id": "ssllabscom",
+  "title": "ssllabs.com",
+  "url": "https://www.ssllabs.com/ssltest/",
+  "category": "Developer Tools",
+  "description": "Intense analysis of the configuration of any SSL web server",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

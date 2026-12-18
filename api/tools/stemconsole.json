@@ -1,0 +1,12 @@
+{
+  "id": "stemconsole",
+  "title": "StemConsole",
+  "url": "https://stemconsole.ai/developers/",
+  "category": "APIs",
+  "description": "Split songs into vocals, drums, bass and other stems with AI",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

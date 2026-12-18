@@ -1,0 +1,12 @@
+{
+  "id": "solanajsonrpc",
+  "title": "Solana JSON RPC",
+  "url": "https://docs.solana.com/developing/clients/jsonrpc-api",
+  "category": "APIs",
+  "description": "Provides various endpoints to interact with the Solana Blockchain",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

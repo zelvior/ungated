@@ -1,0 +1,12 @@
+{
+  "id": "yandexweather",
+  "title": "Yandex.Weather",
+  "url": "https://yandex.com/dev/weather/",
+  "category": "APIs",
+  "description": "Assesses weather condition in specific locations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

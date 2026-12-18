@@ -1,0 +1,12 @@
+{
+  "id": "eli",
+  "title": "ELI",
+  "url": "https://nlp.insightera.co.th/docs/v1.0",
+  "category": "APIs",
+  "description": "Natural Language Processing Tools for Thai Language",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "llamaindex",
+  "title": "LlamaIndex",
+  "url": "https://github.com/run-llama/llama_index",
+  "category": "GitHub Repos",
+  "description": "Data indexing and retrieval framework for LLMs; query your documents with AI.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "textgenerationwebui",
+  "title": "text-generation-webui",
+  "url": "https://github.com/oobabooga/text-generation-webui",
+  "category": "GitHub Repos",
+  "description": "A Gradio web UI for running LLMs with advanced sampling and tuning options.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

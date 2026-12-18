@@ -1,0 +1,12 @@
+{
+  "id": "billplz",
+  "title": "Billplz",
+  "url": "https://www.billplz.com/api",
+  "category": "APIs",
+  "description": "Payment platform",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

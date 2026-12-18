@@ -1,0 +1,11 @@
+{
+  "id": "fibery",
+  "title": "Fibery",
+  "url": "https://fibery.com/",
+  "category": "Productivity",
+  "description": "Connected workspace platform. Free for single users, up to 2 GB disk space.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

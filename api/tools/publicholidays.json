@@ -1,0 +1,12 @@
+{
+  "id": "publicholidays",
+  "title": "Public Holidays",
+  "url": "https://www.abstractapi.com/holidays-api",
+  "category": "APIs",
+  "description": "Data on national, regional, and religious holidays via API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "updraftsapp",
+  "title": "Updrafts.app",
+  "url": "https://updrafts.app",
+  "category": "Freebies",
+  "description": "WYSIWYG website builder for tailwindcss-based designs. Free for non-commercial usage.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

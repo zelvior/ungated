@@ -1,0 +1,11 @@
+{
+  "id": "staxa",
+  "title": "Staxa",
+  "url": "https://staxa.dev/",
+  "category": "Cloud & Hosting",
+  "description": "Multi-tenant app hosting: each tenant gets its own app, database, subdomain and TLS in an isolated Kubernetes namespa…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

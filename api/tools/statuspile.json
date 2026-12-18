@@ -1,0 +1,11 @@
+{
+  "id": "statuspile",
+  "title": "StatusPile",
+  "url": "https://www.statuspile.com/",
+  "category": "Productivity",
+  "description": "A status page of status pages. Could you track the status pages of your upstream providers?",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "wrapapicom",
+  "title": "wrapapi.com",
+  "url": "https://wrapapi.com/",
+  "category": "AI Tools",
+  "description": "Turn any website into a parameterized API. 30k API calls per month.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "remoteok",
+  "title": "RemoteOK",
+  "url": "https://remoteok.com/api",
+  "category": "APIs",
+  "description": "Remote job board for digital nomads",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

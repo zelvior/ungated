@@ -1,0 +1,11 @@
+{
+  "id": "xirsys",
+  "title": "Xirsys",
+  "url": "https://www.xirsys.com/pricing/",
+  "category": "Developer Tools",
+  "description": "Unlimited STUN usage + 500 MB monthly TURN bandwidth, capped bandwidth, single geographic region.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

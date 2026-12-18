@@ -1,0 +1,11 @@
+{
+  "id": "obscura",
+  "title": "Obscura",
+  "url": "https://obscura.xyz",
+  "category": "Developer Tools",
+  "description": "Developer productivity tools.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Free"
+}

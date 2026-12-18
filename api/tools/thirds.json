@@ -1,0 +1,12 @@
+{
+  "id": "thirds",
+  "title": "Thirds",
+  "url": "https://thirds.ai/docs/api",
+  "category": "APIs",
+  "description": "Create branded PDFs and images from HTML or reusable templates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

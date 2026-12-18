@@ -1,0 +1,12 @@
+{
+  "id": "cratesio",
+  "title": "crates.io",
+  "url": "https://crates.io/data-access",
+  "category": "APIs",
+  "description": "Rust crate versions, downloads and dependency metadata",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

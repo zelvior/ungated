@@ -1,0 +1,12 @@
+{
+  "id": "ansible",
+  "title": "ansible",
+  "url": "https://github.com/ansible/ansible",
+  "category": "GitHub Repos",
+  "description": "Ansible is a radically simple IT automation platform.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

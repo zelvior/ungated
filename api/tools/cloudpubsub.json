@@ -1,0 +1,11 @@
+{
+  "id": "cloudpubsub",
+  "title": "Cloud Pub/Sub",
+  "url": "https://cloud.google.com/pubsub",
+  "category": "Cloud & Hosting",
+  "description": "10GB of messages per month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

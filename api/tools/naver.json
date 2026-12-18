@@ -1,0 +1,12 @@
+{
+  "id": "naver",
+  "title": "NAVER",
+  "url": "https://developers.naver.com/main/",
+  "category": "APIs",
+  "description": "NAVER Login, Share on NAVER, Social Plugins and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

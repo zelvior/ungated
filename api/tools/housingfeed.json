@@ -1,0 +1,12 @@
+{
+  "id": "housingfeed",
+  "title": "HousingFeed",
+  "url": "https://housingfeed.com/docs",
+  "category": "APIs",
+  "description": "US rental listings from property managers' own websites, verified weekly",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

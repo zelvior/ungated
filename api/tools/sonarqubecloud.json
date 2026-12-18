@@ -1,0 +1,11 @@
+{
+  "id": "sonarqubecloud",
+  "title": "SonarQube Cloud",
+  "url": "https://sonarsource.com",
+  "category": "Developer Tools",
+  "description": "Automated source code analysis for Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy and e…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

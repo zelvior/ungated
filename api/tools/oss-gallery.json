@@ -1,0 +1,12 @@
+{
+  "id": "oss-gallery",
+  "title": "OSS Gallery",
+  "url": "https://oss.gallery",
+  "category": "Developer Tools",
+  "description": "Collection of open-source projects built with Dub.",
+  "tags": [
+    "developer-tools",
+    "open-source"
+  ],
+  "price": "Free"
+}

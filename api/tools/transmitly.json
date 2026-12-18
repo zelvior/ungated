@@ -1,0 +1,12 @@
+{
+  "id": "transmitly",
+  "title": "Transmitly",
+  "url": "https://transmitly.io/docs/api-reference",
+  "category": "APIs",
+  "description": "Transactional email API and SMTP relay with inbound inboxes and delivery states",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "randomfox",
+  "title": "RandomFox",
+  "url": "https://randomfox.ca/floof/",
+  "category": "APIs",
+  "description": "Random pictures of foxes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

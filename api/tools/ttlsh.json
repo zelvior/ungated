@@ -1,0 +1,11 @@
+{
+  "id": "ttlsh",
+  "title": "ttl.sh",
+  "url": "https://ttl.sh/",
+  "category": "Freebies",
+  "description": "Anonymous & ephemeral Docker image registry",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "openwebui",
+  "title": "Open WebUI",
+  "url": "https://github.com/open-webui/open-webui",
+  "category": "GitHub Repos",
+  "description": "ChatGPT-like self-hosted web UI for Ollama and OpenAI-compatible APIs.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

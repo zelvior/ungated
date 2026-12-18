@@ -1,0 +1,759 @@
+/*
+ * UNGATED — main UI logic
+ * Renders cards from data.js in bounded chunks (48 at a time) so the grid
+ * stays smooth with thousands of sites. Search + category pills filter a
+ * pre-computed index; bookmark state syncs with IndexedDB (db.js). No backend.
+ */
+
+// ---------- state ----------
+const state = {
+  query: "",
+  category: "All", // "All" | "Saved" | a category name
+  price: "All", // "All" | "Free" | "Freemium" | "Paid"
+  saved: new Set(), // ids of bookmarked sites (mirrors IndexedDB)
+};
+
+const $ = (sel) => document.querySelector(sel);
+
+// load-data.js loads SITES asynchronously from multiple source files.
+// Uses window.onSitesLoaded so multiple consumers can register callbacks.
+function whenSitesReady(cb) {
+  if (typeof SITES !== "undefined" && Array.isArray(SITES)) cb(SITES);
+  else if (window.onSitesLoaded) window.onSitesLoaded.push(cb);
+}
+
+// Pre-compute: O(1) site lookup + lowercase search haystack (built once, not per keystroke)
+function buildIndex() {
+  window.byId = new Map(SITES.map((s) => [s.id, s]));
+  SITES.forEach((s) => {
+    s._hay = `${s.title} ${s.category} ${s.description} ${s.tags.join(" ")}`.toLowerCase();
+  });
+}
+
+// DOM refs (populated in init, after DOM is ready). Pills/price-pills only
+// exist on index.html (search.html reuses this file without the sidebar) —
+// every handler below guards for their absence.
+let grid, pillsEl, loadMoreBtn;
+
+// ---------- favicon helper ----------
+// Google's favicon service: fetches the live icon for any domain at request time.
+// shortcut: no onerror fallback, acceptable for a static showcase directory.
+function faviconFor(url) {
+  try {
+    return `https://www.google.com/s2/favicons?domain=${new URL(url).hostname}&sz=64`;
+  } catch {
+    return "";
+  }
+}
+
+// Escape HTML for safe interpolation into innerHTML (titles/descriptions come from data files)
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+// ---------- icons ----------
+// Lucide icon paths inlined (MIT) — no icon library, just SVG markup.
+const LUCIDE = {
+  bookmark: '<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>',
+  external: '<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',
+  search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+  x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+  list: '<line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>',
+  "chevron-left": '<path d="m15 18-6-6 6-6"/>',
+  "chevron-right": '<path d="m9 18 6-6-6-6"/>',
+};
+const icon = (name, { size = 16, fill = "none" } = {}) =>
+  `<svg class="lucide${fill === "currentColor" ? " lucide-filled" : ""}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="${fill}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LUCIDE[name]}</svg>`;
+
+// ---------- skeleton + view-transition + toast helpers ----------
+// boot placeholder: shimmering app-row stacks matching the real layout
+const skelRow = () => {
+  const stack = [0, 1, 2].map(() => `<div class="app-row" style="width:300px"><div class="skel skel-img"></div><div class="skel-lines"><div class="skel skel-line title"></div><div class="skel skel-line"></div><div class="skel skel-line short"></div></div><div class="skel skel-pill"></div></div>`).join("");
+  return `<div class="store-row">${`<div class="app-stack" aria-hidden="true" style="width:300px">${stack}</div>`.repeat(3)}</div>`;
+};
+
+const prefersReduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+// Wrap a DOM-mutating callback in a View Transition when supported, so filters/modal
+// crossfade instead of snapping. Falls back to running it directly.
+function withVT(fn) {
+  if (document.startViewTransition && !prefersReduced()) document.startViewTransition(fn);
+  else fn();
+}
+
+let toastsEl;
+function toast(msg, undoFn) {
+  if (!toastsEl) return;
+  const el = document.createElement("div");
+  el.className = "toast";
+  el.innerHTML = `<span class="toast-msg">${esc(msg)}</span>`;
+  if (undoFn) {
+    const btn = document.createElement("button");
+    btn.className = "toast-undo";
+    btn.textContent = "Undo";
+    el.appendChild(btn);
+  }
+  toastsEl.appendChild(el);
+  const dismiss = () => {
+    el.classList.add("out");
+    setTimeout(() => el.remove(), 200);
+  };
+  const timer = setTimeout(dismiss, 4000);
+  if (undoFn) el.querySelector(".toast-undo").addEventListener("click", () => { clearTimeout(timer); undoFn(); dismiss(); });
+}
+
+// ---------- App Store row rendering (maps title/description/url/category/price straight from data) ----------
+function rowTemplate(site) {
+  const price = site.price || "Freemium";
+  return `
+    <div class="app-row" data-id="${site.id}" tabindex="0" role="button" aria-label="${esc(site.title)} — ${esc(site.category)}">
+      <img class="app-icon" src="${faviconFor(site.url)}" alt="" loading="lazy" />
+      <div class="app-info">
+        <div class="app-title">${esc(site.title)}</div>
+        <div class="app-sub">${esc(site.description)}</div>
+        <div class="app-meta"><span class="app-cat">${esc(site.category)}</span><span class="card-price price-${price.toLowerCase()}">${esc(price)}</span></div>
+      </div>
+      <button class="app-open" type="button">Open</button>
+    </div>`;
+}
+
+// ---------- App Store-style sections: swipable carousels of stacked app rows ----------
+const STACK = 3; // rows per column (classic "Top Charts" stack)
+const ROWS_PER_SECTION = 6; // per load-more depth
+let rowDepth = 1;
+
+// Section plan: [title, sites, showSeeAll] — grouped when "All", single section otherwise
+function storeSections(sites) {
+  if (state.category === "All") {
+    const groups = new Map();
+    for (const s of sites) {
+      if (!groups.has(s.category)) groups.set(s.category, []);
+      groups.get(s.category).push(s);
+    }
+    return [...groups.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([t, l]) => [t, l, true]);
+  }
+  if (state.category === "Saved") return [["Saved", sites, false]];
+  const q = state.query.trim();
+  return [[q ? `Results for “${q}”` : state.category, sites, false]];
+}
+
+// HTML for the stacked columns covering rows [from, to) of a list
+function stacksHTML(list, from, to) {
+  const out = [];
+  for (let i = from; i < to; i += STACK) {
+    out.push(`<div class="app-stack" style="width:300px">${list.slice(i, i + STACK).map(rowTemplate).join("")}</div>`);
+  }
+  return out.join("");
+}
+
+function storeMarkup(sites, depth) {
+  const per = depth * ROWS_PER_SECTION;
+  let shownTotal = 0;
+  const html = storeSections(sites)
+    .map(([title, list, seeAll]) => {
+      const to = Math.min(per, list.length);
+      shownTotal += to;
+      return `
+      <section class="store-section">
+        <header class="store-head"><h2>${esc(title)}</h2>${seeAll ? `<button class="see-all" data-cat="${esc(title)}" type="button">See All ›</button>` : ""}</header>
+        <div class="store-wrap">
+          <button class="row-arrow row-arrow-prev" type="button" aria-label="Previous">${icon("chevron-left", { size: 18 })}</button>
+          <div class="store-row">${stacksHTML(list, 0, to)}</div>
+          <button class="row-arrow row-arrow-next" type="button" aria-label="Next">${icon("chevron-right", { size: 18 })}</button>
+        </div>
+      </section>`;
+    })
+    .join("");
+  return { html, shownTotal };
+}
+
+// ---------- filtering + chunked rendering ----------
+let visible = [];
+let firstRender = true;
+
+function computeVisible() {
+  const q = state.query.trim().toLowerCase();
+  const words = q ? q.split(/\s+/) : null;
+  return SITES.filter((site) => {
+    if (state.category === "Saved" && !state.saved.has(site.id)) return false;
+    if (state.category !== "All" && state.category !== "Saved" && site.category !== state.category) return false;
+    if (state.price !== "All" && (site.price || "Freemium") !== state.price) return false;
+    return words ? words.every((w) => site._hay.includes(w)) : true;
+  });
+}
+
+// Arrows + edge shadows + horizontal lazy-load.
+// Every .store-row fires this on scroll; we keep a tiny per-row state so we
+// only append once per section when the user scrolls near the right edge.
+function markScrollable() {
+  grid.querySelectorAll(".store-wrap").forEach((wrap) => {
+    const row = wrap.querySelector(".store-row");
+    if (!row) return;
+    const overflow = row.scrollWidth > row.clientWidth + 4;
+    wrap.classList.toggle("scrollable", overflow);
+    if (!overflow) return;
+    const atStart = row.scrollLeft <= 4;
+    const atEnd = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4;
+    wrap.classList.toggle("at-start", atStart);
+    wrap.classList.toggle("at-end", atEnd);
+  });
+}
+
+// Render: full rebuild (first paint, category/price/search change).
+// We start each section at depth=1 (6 stacks) and lazy-load more as the user scrolls right.
+function render() {
+  visible = computeVisible();
+  rowDepth = 1;
+  const doRender = () => {
+    const { html } = storeMarkup(visible, rowDepth);
+    grid.innerHTML = html;
+    $("#empty").hidden = visible.length > 0;
+    markScrollable();
+    if (typeof wireDrag === "function") wireDrag();
+    // Horizontal lazy-load: each row appends its own next batch when scrolled near the end.
+    grid.querySelectorAll(".store-row").forEach((row, i) => {
+      const section = storeSections(visible)[i];
+      if (!section) return;
+      const [, list] = section;
+      let appended = rowDepth * ROWS_PER_SECTION;
+      row.addEventListener("scroll", () => {
+        // Lazy-load next stacks for this section when within ~300px of the end
+        if (row.scrollLeft + row.clientWidth >= row.scrollWidth - 300) {
+          if (appended >= list.length) return;
+          const next = Math.min(appended + ROWS_PER_SECTION, list.length);
+          row.insertAdjacentHTML("beforeend", stacksHTML(list, appended, next));
+          appended = next;
+          markScrollable(); // re-evaluate edge state on new width
+        }
+        // Update at-start/at-end for edge shadows on every scroll
+        const wrap = row.closest(".store-wrap");
+        if (!wrap) return;
+        const atStart = row.scrollLeft <= 4;
+        const atEnd = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4;
+        wrap.classList.toggle("at-start", atStart);
+        wrap.classList.toggle("at-end", atEnd);
+      }, { passive: true });
+    });
+  };
+  if (firstRender) doRender(); else withVT(doRender);
+  firstRender = false;
+}
+
+function loadMore() {
+  rowDepth++;
+  const { html, shownTotal } = storeMarkup(visible, rowDepth);
+  grid.innerHTML = html;
+  markScrollable();
+  if (typeof wireDrag === "function") wireDrag();
+  // Re-bind horizontal lazy-load listeners for the new depth
+  grid.querySelectorAll(".store-row").forEach((row, i) => {
+    const section = storeSections(visible)[i];
+    if (!section) return;
+    const [, list] = section;
+    let appended = rowDepth * ROWS_PER_SECTION;
+    row.addEventListener("scroll", () => {
+      if (row.scrollLeft + row.clientWidth >= row.scrollWidth - 300) {
+        if (appended >= list.length) return;
+        const next = Math.min(appended + ROWS_PER_SECTION, list.length);
+        row.insertAdjacentHTML("beforeend", stacksHTML(list, appended, next));
+        appended = next;
+        markScrollable();
+      }
+      const wrap = row.closest(".store-wrap");
+      if (!wrap) return;
+      const atStart = row.scrollLeft <= 4;
+      const atEnd = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4;
+      wrap.classList.toggle("at-start", atStart);
+      wrap.classList.toggle("at-end", atEnd);
+    }, { passive: true });
+  });
+  loadMoreBtn.hidden = shownTotal >= visible.length;
+}
+
+// ---------- category pills (computed after SITES loads) ----------
+let categoryCounts;
+let priceCounts;
+let allCategories;
+let pricePillsEl;
+
+function computeCounts() {
+  categoryCounts = new Map();
+  priceCounts = new Map();
+  for (const s of SITES) {
+    categoryCounts.set(s.category, (categoryCounts.get(s.category) || 0) + 1);
+    const p = s.price || "Freemium";
+    priceCounts.set(p, (priceCounts.get(p) || 0) + 1);
+  }
+  allCategories = ["All", "Saved ❤️", ...Array.from(categoryCounts.keys()).sort()];
+}
+
+function buildPills() {
+  pillsEl.innerHTML = allCategories
+    .map((label) => {
+      const cat = label === "Saved ❤️" ? "Saved" : label;
+      const count = cat === "All" ? SITES.length : (cat === "Saved" ? state.saved.size : categoryCounts.get(cat) || 0);
+      const text = cat === "Saved" ? "Saved" : label;
+      const svg = cat === "Saved" ? icon("bookmark", { size: 14 }) : "";
+      return `<button class="pill${label === "All" ? " active" : ""}" data-cat="${esc(cat)}">${svg}<span>${esc(text)}</span><span class="pill-count">${count}</span></button>`;
+    })
+    .join("");
+}
+
+function buildPricePills() {
+  const PRICE_OPTIONS = ["All", "Free", "Freemium", "Paid"];
+  pricePillsEl.innerHTML = PRICE_OPTIONS
+    .map((p) => {
+      const count = p === "All" ? SITES.length : priceCounts.get(p) || 0;
+      const label = p === "All" ? "All prices" : p;
+      return `<button class="pill pill-price${p === "All" ? " active" : ""}" data-price="${p}"><span>${esc(label)}</span><span class="pill-count">${count}</span></button>`;
+    })
+    .join("");
+}
+
+// Sync both pills and sidebar to current category
+function syncCategoryUI() {
+  const on = state.category === "Saved";
+  $("#saved-toggle").setAttribute("aria-pressed", on);
+  pillsEl.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p.dataset.cat === state.category));
+  // Refresh "Saved" pill count
+  const savedPill = pillsEl.querySelector('[data-cat="Saved"] .pill-count');
+  if (savedPill) savedPill.textContent = state.saved.size;
+}
+
+// ---------- boot ----------
+whenSitesReady(async () => {
+  console.log("[Ungated] boot: SITES=", typeof SITES, SITES?.length);
+  grid = $("#grid");
+  loadMoreBtn = $("#load-more");
+  pillsEl = $("#pills");
+  pricePillsEl = $("#price-pills");
+  toastsEl = $("#toasts");
+  // Pre-render shimmer placeholders so the grid isn't blank while IndexedDB resolves
+  grid.innerHTML = skelRow().repeat(3);
+
+  // SEO: honor ?q= so /?q=... deep links (and the SearchAction schema) open pre-searched
+  const q = new URLSearchParams(location.search).get("q");
+  if (q) {
+    state.query = q;
+    $("#search").value = q;
+  }
+  computeCounts();
+  buildIndex();
+  buildPills();
+  buildPricePills();
+  console.log("[Ungated] pills built");
+  const bookmarks = await BookmarkDB.getAll();
+  console.log("[Ungated] bookmarks loaded:", bookmarks.length);
+  state.saved = new Set(bookmarks.map((b) => b.id));
+  window.SavedSet = state.saved; // exposed for chat.js result cards
+  $("#saved-count").textContent = state.saved.size;
+  render();
+
+  // Sidebar toggle (mobile/desktop collapse)
+  const sidebarToggle = $("#sidebar-toggle");
+  const sidebarBody = $("#sidebar-body");
+  // Mobile starts collapsed: sync the toggle's aria state to the hidden body
+  if (matchMedia("(max-width: 1023px)").matches) sidebarToggle.setAttribute("aria-expanded", "false");
+  sidebarToggle.addEventListener("click", () => {
+    const open = sidebarToggle.getAttribute("aria-expanded") === "false";
+    sidebarToggle.setAttribute("aria-expanded", open);
+    sidebarBody.setAttribute("aria-hidden", !open);
+    sidebarBody.classList.toggle("collapsed", !open);
+  });
+
+  // Pills are now in sidebar — single click handler for both desktop and mobile
+  pillsEl.addEventListener("click", (e) => {
+    const pill = e.target.closest(".pill");
+    if (!pill) return;
+    state.category = pill.dataset.cat;
+    pillsEl.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p === pill));
+    syncCategoryUI();
+    render();
+    // Mobile: collapse the filter sidebar so the results are visible
+    if (matchMedia("(max-width: 1023px)").matches) {
+      sidebarToggle.setAttribute("aria-expanded", "false");
+      sidebarBody.setAttribute("aria-hidden", "true");
+      sidebarBody.classList.add("collapsed");
+    }
+  });
+
+  pricePillsEl.addEventListener("click", (e) => {
+    const pill = e.target.closest(".pill-price");
+    if (!pill) return;
+    state.price = pill.dataset.price;
+    pricePillsEl.querySelectorAll(".pill-price").forEach((p) => p.classList.toggle("active", p === pill));
+    render();
+  });
+
+  // Central bookmark toggle — OPTIMISTIC: update UI + in-memory set first, persist to
+  // IndexedDB in the background; roll back + toast on failure. Unsave shows an Undo toast.
+  async function toggleBookmark(site, cardBtn) {
+    const saving = !state.saved.has(site.id);
+    // 1) optimistic UI + memory (user sees the change instantly)
+    if (saving) state.saved.add(site.id); else state.saved.delete(site.id);
+    if (cardBtn) {
+      cardBtn.classList.toggle("saved", saving);
+      cardBtn.setAttribute("aria-pressed", saving);
+      cardBtn.querySelector(".lucide").outerHTML = icon("bookmark", { fill: saving ? "currentColor" : "none" });
+      cardBtn.querySelector(".save-label").textContent = saving ? "Saved" : "Save";
+    }
+    syncDetailSaveBtn(site.id);
+    $("#saved-count").textContent = state.saved.size;
+    syncCategoryUI();
+    if (state.category === "Saved") render();
+
+    // 2) persist; on error roll back the memory state so it can't drift from disk
+    try {
+      if (saving) await BookmarkDB.save({ id: site.id, url: site.url, title: site.title, savedAt: Date.now() });
+      else {
+        await BookmarkDB.remove(site.id);
+        toast(`Removed “${site.title}”`, () => toggleBookmark(site, cardBtn));
+      }
+    } catch {
+      // roll back
+      if (saving) state.saved.delete(site.id); else state.saved.add(site.id);
+      if (cardBtn) {
+        cardBtn.classList.toggle("saved", !saving);
+        cardBtn.setAttribute("aria-pressed", !saving);
+        cardBtn.querySelector(".lucide").outerHTML = icon("bookmark", { fill: !saving ? "currentColor" : "none" });
+        cardBtn.querySelector(".save-label").textContent = !saving ? "Saved" : "Save";
+      }
+      syncDetailSaveBtn(site.id);
+      $("#saved-count").textContent = state.saved.size;
+      syncCategoryUI();
+      if (state.category === "Saved") render();
+      toast(`Couldn't ${saving ? "save" : "remove"} “${site.title}” — change rolled back`, null);
+    }
+  }
+
+  // Tap a row → detail modal; the "Open" pill opens the detail directly (stop so the row's own click doesn't double-fire)
+  grid.addEventListener("click", (e) => {
+    const seeAll = e.target.closest(".see-all");
+    if (seeAll) {
+      state.category = seeAll.dataset.cat;
+      state.price = "All";
+      syncCategoryUI();
+      pricePillsEl.querySelectorAll(".pill-price").forEach((p) => p.classList.toggle("active", p.dataset.price === "All"));
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    const row = e.target.closest(".app-row");
+    if (row) {
+      // a drag-to-scroll ended here: suppress the click that opens the modal
+      const wrap = row.closest(".store-wrap");
+      if (wrap && wrap.querySelector(".store-row")?.dataset.dragged) return;
+      if (e.target.closest(".app-open")) e.stopPropagation();
+      openDetail(row.dataset.id);
+    }
+  });
+
+  // rows are role="button" — Enter/Space must activate them like a real button
+  grid.addEventListener("keydown", (e) => {
+    if ((e.key === "Enter" || e.key === " ") && e.target.classList?.contains("app-row")) {
+      e.preventDefault();
+      openDetail(e.target.dataset.id);
+    }
+  });
+
+  $("#saved-toggle").addEventListener("click", () => {
+    state.category = state.category === "Saved" ? "All" : "Saved";
+    syncCategoryUI();
+    render();
+  });
+
+  // Debounce: 1,400+ sites × full-grid re-render per keystroke was the main source of jank
+  let searchTimer;
+  $("#search").addEventListener("input", (e) => {
+    state.query = e.target.value;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(render, 120);
+  });
+
+  // Detail modal — card click shows site info in full
+  const detailModal = $("#detail-modal");
+  const detailSaveBtn = $("#detail-save");
+  let detailSite = null; // site currently open in the detail modal
+
+  function syncDetailSaveBtn(id) {
+    const saving = state.saved.has(id);
+    detailSaveBtn.textContent = saving ? "Saved" : "Save";
+    detailSaveBtn.classList.toggle("btn-primary", saving);
+    detailSaveBtn.classList.toggle("btn-ghost", !saving);
+  }
+
+  window.openSiteDetail = openDetail; // exposed for chat.js result cards
+
+  // On-demand live enrichment: fetch the site's own HTML and extract its real
+  // <title>/<meta description>. Direct fetch first (works on CORS-friendly
+  // sites); if that's blocked, retry through a keyless public proxy.
+  // shortcut: allorigins proxy may rate-limit under heavy use; fine for a
+  // per-click flow. Cache per URL so re-opening a modal is instant.
+  const liveCache = new Map();
+
+  async function fetchLiveMeta(url) {
+    if (liveCache.has(url)) return liveCache.get(url);
+    const text = await fetch(url).then((r) => r.text());
+    const doc = new DOMParser().parseFromString(text, "text/html");
+    const title = (doc.querySelector("title")?.textContent || "").trim();
+    const desc = doc.querySelector('meta[name="description"]')?.content?.trim() || "";
+    const result = { title: title || null, desc: desc || null, live: true };
+    liveCache.set(url, result);
+    return result;
+  }
+
+  async function enrichLive(site) {
+    const el = $("#detail-live");
+    el.hidden = false;
+    el.textContent = "Fetching live details…";
+    try {
+      let meta;
+      try {
+        meta = await fetchLiveMeta(site.url);
+      } catch {
+        // CORS blocked: retry via keyless public proxy
+        const text = await fetch("https://api.allorigins.win/raw?url=" + encodeURIComponent(site.url)).then((r) => r.text());
+        const doc = new DOMParser().parseFromString(text, "text/html");
+        meta = {
+          title: (doc.querySelector("title")?.textContent || "").trim() || null,
+          desc: doc.querySelector('meta[name="description"]')?.content?.trim() || null,
+          live: true,
+        };
+        liveCache.set(site.url, meta);
+      }
+      if (!meta.desc && !meta.title) {
+        el.textContent = "Live details unavailable — this site hides its metadata (bot protection).";
+        return;
+      }
+      el.textContent =
+        (meta.title ? `“${meta.title}” — ` : "") + (meta.desc || "No live description found.");
+      el.classList.add("loaded");
+    } catch {
+      el.textContent = "Couldn't fetch live details (site unreachable or proxy blocked). The description above is from our catalog.";
+    }
+  }
+
+  function openDetail(id) {
+    const site = byId.get(id);
+    if (!site) return;
+    detailSite = site;
+    $("#detail-favicon").src = faviconFor(site.url);
+    $("#detail-title").textContent = site.title;
+    $("#detail-desc").textContent = site.description;
+    $("#detail-url").textContent = site.url;
+    $("#detail-visit").href = site.url;
+    const live = $("#detail-live");
+    live.hidden = true;
+    live.classList.remove("loaded");
+    live.textContent = "";
+    if (liveCache.has(site.url)) {
+      const m = liveCache.get(site.url);
+      live.hidden = false;
+      live.classList.add("loaded");
+      live.textContent = (m.title ? `“${m.title}” — ` : "") + (m.desc || "No live description found.");
+    } else {
+      enrichLive(site);
+    }
+    $("#detail-tags").innerHTML =
+      `<span class="card-tag">${esc(site.category)}</span>` +
+      `<span class="card-price price-${(site.price || "freemium").toLowerCase()}">${esc(site.price || "Freemium")}</span>` +
+      (site.tags || []).map((t) => `<span class="detail-tag">${esc(t)}</span>`).join("");
+    syncDetailSaveBtn(id);
+    withVT(() => {
+      detailModal.hidden = false;
+      $("#detail-close").focus();
+    });
+  }
+
+  function closeDetail() {
+    withVT(() => {
+      detailModal.hidden = true;
+      detailSite = null;
+    });
+  }
+
+  // Swipe down to dismiss the detail sheet (touch only)
+  {
+    const sheet = detailModal.querySelector(".modal");
+    let startY = null, dy = 0;
+    sheet.addEventListener("touchstart", (e) => { startY = e.touches[0].clientY; dy = 0; sheet.style.transition = "none"; }, { passive: true });
+    sheet.addEventListener("touchmove", (e) => {
+      if (startY === null) return;
+      dy = e.touches[0].clientY - startY;
+      if (dy > 0) sheet.style.transform = `translateY(${dy * 0.6}px)`;
+    }, { passive: true });
+    sheet.addEventListener("touchend", () => {
+      sheet.style.transition = "transform 0.2s ease";
+      if (dy > 80) closeDetail();
+      sheet.style.transform = "";
+      startY = null;
+    });
+  }
+
+  $("#detail-close").addEventListener("click", closeDetail);
+  detailModal.addEventListener("click", (e) => e.target === detailModal && closeDetail());
+  document.addEventListener("keydown", (e) => e.key === "Escape" && !detailModal.hidden && closeDetail());
+  detailSaveBtn.addEventListener("click", async () => {
+    if (detailSite) await toggleBookmark(detailSite, null);
+  });
+
+  // Submit modal
+  const modal = $("#modal");
+  function openModal() { withVT(() => { modal.hidden = false; $("#modal-close").focus(); }); }
+  function closeModal() { withVT(() => { modal.hidden = true; }); }
+  $("#submit-btn").addEventListener("click", openModal);
+  $("#modal-close").addEventListener("click", closeModal);
+  modal.addEventListener("click", (e) => e.target === modal && closeModal());
+  document.addEventListener("keydown", (e) => e.key === "Escape" && !modal.hidden && closeModal());
+
+  // ---------- command menu (Ctrl/Cmd+K) + global shortcuts ----------
+  const cmdk = $("#cmdk");
+  const cmdkInput = $("#cmdk-input");
+  const cmdkResults = $("#cmdk-results");
+  let cmdkSel = 0;
+
+  function cmdkCommands() {
+    const cmds = [
+      { label: "Search", sub: "focus search", run: () => { state.query = ""; $("#search").value = ""; $("#search").focus(); } },
+      { label: "Saved", sub: "filter saved sites", run: () => { state.category = "Saved"; syncCategoryUI(); render(); } },
+      { label: "All", sub: "show all sites", run: () => { state.category = "All"; state.price = "All"; syncCategoryUI(); render(); } },
+      { label: "Free only", sub: "filter by price", run: () => { state.price = "Free"; render(); } },
+      { label: "Submit a site", sub: "open form", run: openModal },
+      { label: "Ask the assistant", sub: "open chat", run: () => { $("#chat-toggle").click(); } },
+    ];
+    for (const s of SITES.slice(0, 200)) {
+      cmds.push({ label: s.title, sub: "open " + s.category, run: () => openDetail(s.id), site: s });
+    }
+    return cmds;
+  }
+  const CMD_ALL = cmdkCommands();
+
+  function renderCmdk(query) {
+    const q = query.trim().toLowerCase();
+    const list = q ? CMD_ALL.filter((c) => c.label.toLowerCase().includes(q) || c.sub.toLowerCase().includes(q)) : CMD_ALL.slice(0, 12);
+    cmdkSel = 0;
+    if (!list.length) { cmdkResults.innerHTML = `<div class="cmdk-empty">No matches for “${esc(query)}”</div>`; return; }
+    cmdkResults.innerHTML = list
+      .map(
+        (c, i) => `<div class="cmdk-item" role="option" data-i="${i}" aria-selected="${i === cmdkSel}">
+          <span class="cmdk-ico">${icon("search", { size: 15 })}</span>
+          <span class="cmdk-title">${esc(c.label)}</span>
+          <span class="cmdk-sub">${esc(c.sub)}</span>
+        </div>`
+      )
+      .join("");
+    cmdkResults._list = list; // the runnable entries, indexed by data-i
+    Array.from(cmdkResults.children).forEach((el) => {
+      el.addEventListener("click", () => { const item = cmdkResults._list[+el.dataset.i]; if (item) item.run(); closeCmdk(); });
+    });
+  }
+
+  function selectCmdk(i) {
+    cmdkSel = i;
+    Array.from(cmdkResults.children).forEach((el, k) => el.setAttribute("aria-selected", String(k === i)));
+    const sel = cmdkResults.children[i];
+    if (sel) sel.scrollIntoView({ block: "nearest" });
+  }
+  function openCmdk() {
+    cmdk.hidden = false;
+    cmdkInput.value = "";
+    renderCmdk("");
+    cmdkInput.focus();
+  }
+  function closeCmdk() {
+    cmdk.hidden = true;
+    cmdkResults._list = null;
+  }
+
+  cmdkInput.addEventListener("input", () => renderCmdk(cmdkInput.value));
+  cmdkInput.addEventListener("keydown", (e) => {
+    const n = cmdkResults.children.length;
+    if (e.key === "ArrowDown") { e.preventDefault(); if (n) selectCmdk((cmdkSel + 1) % n); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); if (n) selectCmdk((cmdkSel - 1 + n) % n); }
+    else if (e.key === "Enter") { e.preventDefault(); const item = cmdkResults._list?.[cmdkSel]; if (item) { item.run(); closeCmdk(); } }
+    else if (e.key === "Escape") { e.preventDefault(); closeCmdk(); }
+  });
+  cmdk.addEventListener("click", (e) => e.target.dataset.cmdkClose !== undefined && closeCmdk());
+  document.addEventListener("keydown", (e) => {
+    const inField = /INPUT|TEXTAREA/.test(e.target.tagName);
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); cmdk.hidden ? openCmdk() : closeCmdk(); return; }
+    if (inField) return;
+    if (e.key === "/") { e.preventDefault(); $("#search").focus(); }
+    else if (e.key === "Escape") { if (!cmdk.hidden) closeCmdk(); }
+  });
+
+  // Floating bottom nav (mobile/tablet): Saved filters, Ask opens the chat panel
+  const fnav = $("#fnav");
+  if (fnav) {
+    fnav.addEventListener("click", (e) => {
+      const item = e.target.closest(".fnav-item");
+      if (!item) return;
+      if (item.tagName === "A") return; // plain link (about.html/home)
+      e.preventDefault();
+      if (item.dataset.fnav === "saved") {
+        state.category = state.category === "Saved" ? "All" : "Saved";
+        syncCategoryUI();
+        render();
+      } else if (item.dataset.fnav === "ask") {
+        if (window.toggleUngatedChat) window.toggleUngatedChat();
+        else $("#chat-toggle")?.click();
+      }
+    });
+  }
+
+  // Drag-to-scroll for horizontal carousels
+  function enableDragScroll(container) {
+    let isDown = false, startX, scrollLeft, moved;
+    container.addEventListener("mousedown", (e) => {
+      if (e.button !== 0) return;
+      if (e.target.closest("button, a")) return;
+      isDown = true;
+      moved = false;
+      container.classList.add("dragging");
+      startX = e.pageX - container.offsetLeft;
+      scrollLeft = container.scrollLeft;
+      e.preventDefault();
+    });
+    container.addEventListener("mouseleave", () => { isDown = false; container.classList.remove("dragging"); });
+    container.addEventListener("mouseup", () => { isDown = false; container.classList.remove("dragging"); });
+    container.addEventListener("mousemove", (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - container.offsetLeft;
+      const walk = (x - startX) * 1.5;
+      if (!moved && Math.abs(walk) > 5) {
+        moved = true;
+        // mark so the trailing click event doesn't open the detail modal after a drag
+        container.dataset.dragged = "true";
+        clearTimeout(container._dragTimer);
+        container._dragTimer = setTimeout(() => delete container.dataset.dragged, 200);
+      }
+      container.scrollLeft = scrollLeft - walk;
+    });
+    // Touch is handled natively by -webkit-overflow-scrolling: touch
+  }
+
+  // Carousel arrow buttons (delegated — no per-row binding needed)
+  grid.addEventListener("click", (e) => {
+    const arrow = e.target.closest(".row-arrow");
+    if (arrow) {
+      const wrap = arrow.closest(".store-wrap");
+      const row = wrap && wrap.querySelector(".store-row");
+      if (row) row.scrollBy({ left: (arrow.classList.contains("row-arrow-next") ? 1 : -1) * row.clientWidth * 0.8, behavior: prefersReduced() ? "auto" : "smooth" });
+    }
+  });
+
+  // Rows live inside .store-wrap, so a childList observer on grid alone won't see
+  // the rows that render() replaces — re-bind explicitly after every render/append
+  function wireDrag() {
+    grid.querySelectorAll(".store-row").forEach((row) => {
+      if (!row.dataset.dragEnabled) {
+        row.dataset.dragEnabled = "true";
+        enableDragScroll(row);
+      }
+    });
+  }
+  wireDrag();
+
+  // Auto-load the next batch when the button nears the viewport
+  new IntersectionObserver((entries) => entries[0].isIntersecting && loadMore(), { rootMargin: "600px" }).observe(loadMoreBtn);
+
+  console.log("[Ungated] first render done");
+}).catch((e) => console.error("[Ungated] init failed:", e));

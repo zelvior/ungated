@@ -1,0 +1,12 @@
+{
+  "id": "britishnationalbibliography",
+  "title": "British National Bibliography",
+  "url": "http://bnb.data.bl.uk/",
+  "category": "APIs",
+  "description": "Books",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

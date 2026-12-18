@@ -1,0 +1,11 @@
+{
+  "id": "simplescraper",
+  "title": "Simplescraper",
+  "url": "https://simplescraper.io",
+  "category": "AI Tools",
+  "description": "Trigger your webhook after each operation. The free plan includes 100 cloud scrape credits.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

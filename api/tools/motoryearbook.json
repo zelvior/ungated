@@ -1,0 +1,12 @@
+{
+  "id": "motoryearbook",
+  "title": "Motor Yearbook",
+  "url": "https://motoryearbook.com/developers",
+  "category": "APIs",
+  "description": "Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

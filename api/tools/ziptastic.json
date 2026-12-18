@@ -1,0 +1,12 @@
+{
+  "id": "ziptastic",
+  "title": "Ziptastic",
+  "url": "https://ziptasticapi.com/",
+  "category": "APIs",
+  "description": "Get the country, state, and city of any US zip-code",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

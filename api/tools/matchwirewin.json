@@ -1,0 +1,12 @@
+{
+  "id": "matchwirewin",
+  "title": "matchwire.win",
+  "url": "https://matchwire.win/docs/",
+  "category": "APIs",
+  "description": "Matched prediction-market games across Kalshi, Polymarket US/Intl and Predict.fun",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

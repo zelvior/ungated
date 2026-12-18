@@ -1,0 +1,12 @@
+{
+  "id": "semgrep-rule-creator",
+  "title": "Semgrep Rule Creator",
+  "url": "https://agenticskills.io/skills/semgrep-rule-creator",
+  "category": "Agentic Skills",
+  "description": "Create and refine custom Semgrep rules for automated vulnerability detection.",
+  "tags": [
+    "agentic-skills",
+    "security"
+  ],
+  "price": "Free"
+}

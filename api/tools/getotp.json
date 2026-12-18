@@ -1,0 +1,12 @@
+{
+  "id": "getotp",
+  "title": "GetOTP",
+  "url": "https://otp.dev/en/docs/",
+  "category": "APIs",
+  "description": "Implement OTP flow quickly",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

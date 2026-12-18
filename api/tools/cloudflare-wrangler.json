@@ -1,0 +1,12 @@
+{
+  "id": "cloudflare-wrangler",
+  "title": "Cloudflare Wrangler",
+  "url": "https://agenticskills.io/skills/cloudflare-wrangler",
+  "category": "Agentic Skills",
+  "description": "Run and troubleshoot Wrangler in existing Cloudflare projects that still use a Wrangler config.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

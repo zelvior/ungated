@@ -1,0 +1,11 @@
+{
+  "id": "topscanme",
+  "title": "Topscan.me",
+  "url": "https://topscan.me/free-plan",
+  "category": "Developer Tools",
+  "description": "SaaS vulnerability scanning platform. Free: a full infrastructure scan of one host every week, Discovery and Attack S…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

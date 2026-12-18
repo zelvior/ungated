@@ -1,0 +1,12 @@
+{
+  "id": "polybar",
+  "title": "polybar",
+  "url": "https://github.com/polybar/polybar",
+  "category": "GitHub Repos",
+  "description": "Customizable status bar",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

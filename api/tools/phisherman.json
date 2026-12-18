@@ -1,0 +1,12 @@
+{
+  "id": "phisherman",
+  "title": "Phisherman",
+  "url": "https://phisherman.gg/",
+  "category": "APIs",
+  "description": "IP/domain/URL reputation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

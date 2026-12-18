@@ -1,0 +1,11 @@
+{
+  "id": "modal",
+  "title": "Modal",
+  "url": "https://modal.com",
+  "category": "Cloud & Hosting",
+  "description": "AI-driven IaaS; offers $30 of free monthly credits; first TB-month of persistent storage never costs credits",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

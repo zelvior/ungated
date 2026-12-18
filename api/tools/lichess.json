@@ -1,0 +1,12 @@
+{
+  "id": "lichess",
+  "title": "Lichess",
+  "url": "https://lichess.org/api",
+  "category": "APIs",
+  "description": "Access to all data of users, games, puzzles and etc on Lichess",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

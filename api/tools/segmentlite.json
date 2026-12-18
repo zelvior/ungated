@@ -1,0 +1,12 @@
+{
+  "id": "segmentlite",
+  "title": "SegmentLite",
+  "url": "https://segmentlite-api-dfru.fly.dev",
+  "category": "APIs",
+  "description": "Lightweight event routing and webhook fan-out API alternative to Segment",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

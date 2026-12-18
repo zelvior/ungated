@@ -1,0 +1,11 @@
+{
+  "id": "storage",
+  "title": "Storage",
+  "url": "https://azure.microsoft.com/services/storage/",
+  "category": "Cloud & Hosting",
+  "description": "100GB LRS transactions (Azure Files), 5GB Blob storage, 10GB LRS Archive Storage, 2x64GB SSD (12mo)",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "watchgoose",
+  "title": "Watchgoose",
+  "url": "https://watchgoose.com",
+  "category": "Developer Tools",
+  "description": "Cron job and heartbeat monitoring and status pages for scheduled tasks, backups and background jobs, MCP server avail…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "secedgardata",
+  "title": "SEC EDGAR Data",
+  "url": "https://www.sec.gov/edgar/sec-api-documentation",
+  "category": "APIs",
+  "description": "API to access annual reports of public US companies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

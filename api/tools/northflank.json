@@ -1,0 +1,11 @@
+{
+  "id": "northflank",
+  "title": "Northflank",
+  "url": "https://northflank.com",
+  "category": "Cloud & Hosting",
+  "description": "Build and deploy microservices, jobs, and managed databases with a powerful UI, API & CLI. Seamlessly scale container…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

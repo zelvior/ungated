@@ -1,0 +1,12 @@
+{
+  "id": "stadiq",
+  "title": "Stadiq",
+  "url": "https://stadiq.app/developers",
+  "category": "APIs",
+  "description": "Road works, transit disruptions and air quality for Antwerp and Flanders",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

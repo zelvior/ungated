@@ -1,0 +1,11 @@
+{
+  "id": "pages",
+  "title": "Pages",
+  "url": "https://developers.cloudflare.com/pages/",
+  "category": "Cloud & Hosting",
+  "description": "Develop and deploy your web apps on Cloudflare's fast, secure global network. Five hundred monthly builds, 100 custom…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

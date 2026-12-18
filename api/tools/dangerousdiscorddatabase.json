@@ -1,0 +1,12 @@
+{
+  "id": "dangerousdiscorddatabase",
+  "title": "Dangerous Discord Database",
+  "url": "https://discord.riverside.rocks/docs/index.php",
+  "category": "APIs",
+  "description": "Database of malicious Discord accounts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

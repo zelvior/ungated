@@ -1,0 +1,12 @@
+{
+  "id": "radarcnpj",
+  "title": "Radar CNPJ",
+  "url": "https://radar-cnpj.com/api/",
+  "category": "APIs",
+  "description": "Brazilian companies (CNPJ) lookup and search, with a market check by area and monitoring",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

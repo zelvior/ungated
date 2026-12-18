@@ -1,0 +1,12 @@
+{
+  "id": "econdb",
+  "title": "Econdb",
+  "url": "https://www.econdb.com/api/",
+  "category": "APIs",
+  "description": "Global macroeconomic data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

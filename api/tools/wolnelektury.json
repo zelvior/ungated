@@ -1,0 +1,12 @@
+{
+  "id": "wolnelektury",
+  "title": "Wolne Lektury",
+  "url": "https://wolnelektury.pl/api/",
+  "category": "APIs",
+  "description": "API for obtaining information about e-books available on the WolneLektury.pl website",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

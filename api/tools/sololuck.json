@@ -1,0 +1,12 @@
+{
+  "id": "sololuck",
+  "title": "SoloLuck",
+  "url": "https://sololuck.io/api",
+  "category": "APIs",
+  "description": "Bitcoin solo mining pool stats, per-address miner stats and an open dataset of solo-mined blocks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

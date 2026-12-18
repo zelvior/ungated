@@ -1,0 +1,11 @@
+{
+  "id": "xcloudhost",
+  "title": "xcloud.host",
+  "url": "https://xcloud.host",
+  "category": "Productivity",
+  "description": "Server management and deployment platform with a user-friendly interface. Free tier available for one server.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

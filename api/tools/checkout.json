@@ -1,0 +1,11 @@
+{
+  "id": "checkout",
+  "title": "Checkout",
+  "url": "https://zoho.com/checkout",
+  "category": "Cloud & Hosting",
+  "description": "Product Billing management with 3 pages & up to 50 payments.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

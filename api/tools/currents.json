@@ -1,0 +1,12 @@
+{
+  "id": "currents",
+  "title": "Currents",
+  "url": "https://currentsapi.services/",
+  "category": "APIs",
+  "description": "Real-time and historical global news with multilingual support",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

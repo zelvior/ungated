@@ -1,0 +1,11 @@
+{
+  "id": "cloudbuild",
+  "title": "Cloud Build",
+  "url": "https://cloud.google.com/build",
+  "category": "Cloud & Hosting",
+  "description": "120 build-minutes per day",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

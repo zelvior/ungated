@@ -1,0 +1,11 @@
+{
+  "id": "mapricotcom",
+  "title": "mapricot.com",
+  "url": "https://mapricot.com/",
+  "category": "Freebies",
+  "description": "Free map tiles, plus geocoding, places, routing, and IP lookup APIs. 250,000 free requests every 30 days.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

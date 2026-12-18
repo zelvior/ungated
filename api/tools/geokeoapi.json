@@ -1,0 +1,11 @@
+{
+  "id": "geokeoapi",
+  "title": "Geokeo api",
+  "url": "https://geokeo.com",
+  "category": "Freebies",
+  "description": "Geocoding API with language correction and more. Worldwide coverage. 2,500 free daily queries",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "create-plan",
+  "title": "create-plan",
+  "url": "https://skills.rest/skill/create-plan-documenso",
+  "category": "Agentic Skills",
+  "description": "Create Markdown plan files with unique three-word identifiers and frontmatter.",
+  "tags": [
+    "agentic-skills",
+    "product---management"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pagertreecom",
+  "title": "pagertree.com",
+  "url": "https://pagertree.com/",
+  "category": "Developer Tools",
+  "description": "Simple interface for alerting and on-call management. Free up to 5 users.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

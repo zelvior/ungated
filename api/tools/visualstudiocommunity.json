@@ -1,0 +1,11 @@
+{
+  "id": "visualstudiocommunity",
+  "title": "Visual Studio Community",
+  "url": "https://visualstudio.microsoft.com/vs/community/",
+  "category": "Freebies",
+  "description": "Fully-featured IDE with thousands of extensions, cross-platform app development (Microsoft extensions available for d…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

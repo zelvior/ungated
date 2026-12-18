@@ -1,0 +1,11 @@
+{
+  "id": "tomosuai",
+  "title": "tomosu.ai",
+  "url": "https://tomosu.ai/",
+  "category": "Developer Tools",
+  "description": "Scores a repository or pull request with a 0-100 Production Reliability Index, plus fix suggestions and a merge verdi…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

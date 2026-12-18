@@ -1,0 +1,12 @@
+{
+  "id": "climatiq",
+  "title": "Climatiq",
+  "url": "https://docs.climatiq.io",
+  "category": "APIs",
+  "description": "Calculate the environmental footprint created by a broad range of emission-generating activities",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

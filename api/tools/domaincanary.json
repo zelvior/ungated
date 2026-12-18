@@ -1,0 +1,11 @@
+{
+  "id": "domaincanary",
+  "title": "DomainCanary",
+  "url": "https://domaincanary.com",
+  "category": "Productivity",
+  "description": "DMARC enforcement service that protects your domain from email spoofing. First domain is free with 90 days of report …",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

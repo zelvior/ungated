@@ -1,0 +1,12 @@
+{
+  "id": "crafatar",
+  "title": "Crafatar",
+  "url": "https://crafatar.com",
+  "category": "APIs",
+  "description": "API for Minecraft skins and faces",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

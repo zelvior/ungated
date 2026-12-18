@@ -1,0 +1,11 @@
+{
+  "id": "vercel",
+  "title": "Vercel",
+  "url": "https://vercel.com/",
+  "category": "Cloud & Hosting",
+  "description": "Ship web projects in minutes with global edge deployments and a free hobby tier.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

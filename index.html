@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ungated — Stop Gatekeeping. The Internet's Best Kept Secrets, Free.</title>
+  <meta name="description" content="Ungated is a free, open-source directory of 1,400+ hidden and gatekept websites: free-tier dev tools, AI platforms, design assets, and un-gated services. No sign-up, no paywall — stop gatekeeping." />
+  <meta name="keywords" content="free for developers, ungated tools, hidden websites, free tier, open source, developer tools, AI tools, free design assets" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Zelvior (Zelvior-Labs)" />
+  <meta name="theme-color" content="#faf9f5" />
+  <!-- TODO(SEO): replace every "ungated.example.com" below with your actual deploy domain (Vercel / subdomain / GitHub Pages) -->
+  <link rel="canonical" href="https://ungated.example.com/" />
+  <!-- Open Graph + X cards (social + AI-engine link previews) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ungated" />
+  <meta property="og:title" content="Ungated — Stop Gatekeeping. The Internet's Best Kept Secrets, Free." />
+  <meta property="og:description" content="1,400+ free-tier tools, hidden resources, and un-gated services in one open directory. No sign-up, no paywall." />
+  <meta property="og:url" content="https://ungated.example.com/" />
+  <meta property="og:image" content="https://ungated.example.com/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ungated — Stop Gatekeeping." />
+  <meta name="twitter:description" content="1,400+ free-tier tools and hidden resources in one open directory." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23faf9f5'/%3E%3Ctext%20x='32'%20y='46'%20font-family='Arial,sans-serif'%20font-size='38'%20font-weight='900'%20fill='%23cc785c'%20text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E" />
+  <!-- GridLine: used for every text (display + UI/body) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" />
+  <link rel="stylesheet" href="style.css?v=3" />
+  <!-- SEO/GEO: WebSite + SearchAction (lets AI engines call the live search) + publisher Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Ungated",
+    "alternateName": "Ungated Directory",
+    "description": "A free, static directory of hidden and gatekept websites: open-sourced tools, free-tier services, and un-gated resources.",
+    "url": "https://ungated.example.com/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Zelvior-Labs",
+      "url": "https://zelviorlabs.vercel.app",
+      "sameAs": [
+        "https://github.com/Zelvior-Labs",
+        "https://github.com/zelvior",
+        "https://www.npmjs.com/~zelnpm",
+        "https://orcid.org/0009-0009-2376-367X",
+        "https://youtube.com/@zelviorhere",
+        "https://x.com/zelviorhere",
+        "https://linktr.ee/zelvior",
+        "https://zelvior.blogspot.com",
+        "https://www.wikidata.org/wiki/Q142376942",
+        "https://www.wikidata.org/wiki/Q142377014"
+      ]
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": { "@type": "UrlTemplate", "urlTemplate": "https://ungated.example.com/?q={search_term_string}" },
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="nav">
+    <a class="brand" href="#">ungated<span class="brand-dot">.</span></a>
+    <div class="nav-right">
+      <a class="nav-link" href="api.html">API</a>
+      <a class="nav-link" href="about.html">About</a>
+      <button id="saved-toggle" class="saved-toggle" aria-pressed="false" title="Show only saved sites">
+        <svg class="lucide" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        Saved <span id="saved-count" class="saved-count">0</span>
+      </button>
+      <button id="submit-btn" class="btn btn-primary">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M12 5v14M5 12h14"/>
+        </svg>
+        Submit a Site
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <h1 class="hero-title">Stop Gatekeeping.</h1>
+    <p class="hero-subtitle">
+      The Internet's best kept secrets, free for everyone.
+      Hidden tools, open-sourced libraries, and un-gated resources — collected in one place.
+    </p>
+    <div class="search-wrap">
+      <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+      </svg>
+      <input id="search" type="search" placeholder="Search tools, descriptions, tags…" aria-label="Search websites" autocomplete="off" />
+    </div>
+  </section>
+
+  <!-- ===== MAIN LAYOUT ===== -->
+  <main class="container">
+    <aside id="sidebar" class="sidebar" aria-label="Filters">
+      <button id="sidebar-toggle" class="sidebar-toggle" aria-expanded="true" aria-label="Toggle filters">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/>
+          <line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
+        </svg>
+        Filters
+      </button>
+      <div class="sidebar-inner" id="sidebar-body" aria-hidden="true">
+        <div class="sidebar-group">
+          <h3 class="sidebar-title">Category</h3>
+          <nav id="pills" class="pills" aria-label="Filter by category"></nav>
+        </div>
+        <div class="sidebar-group">
+          <h3 class="sidebar-title">Price</h3>
+          <nav id="price-pills" class="price-pills" aria-label="Filter by price"></nav>
+        </div>
+      </div>
+    </aside>
+
+    <div class="content">
+      <div id="grid" class="grid"></div>
+      <p id="empty" class="empty" hidden>No sites match. Try a different search or category.</p>
+      <button id="load-more" class="btn btn-ghost" hidden>Load more…</button>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER: all public links + schema sameAs sources ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand">ungated<span class="brand-dot">.</span></span>
+        <p class="footer-tag">Stop gatekeeping. The Internet's best kept secrets, free for everyone. Open source — no sign-up, no paywall.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-group">
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="index.html">Catalog</a></li>
+            <li><a class="footer-link" href="api.html">API</a></li>
+            <li><a class="footer-link" href="about.html">About & Links</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-title">Zelvior</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="https://zelviorlabs.vercel.app" target="_blank" rel="noopener">Zelvior Labs</a></li>
+            <li><a class="footer-link" href="https://github.com/zelvior" target="_blank" rel="noopener">GitHub (zelvior)</a></li>
+            <li><a class="footer-link" href="https://github.com/Zelvior-Labs" target="_blank" rel="noopener">GitHub (Zelvior-Labs)</a></li>
+            <li><a class="footer-link" href="https://www.npmjs.com/~zelnpm" target="_blank" rel="noopener">npm (~zelnpm)</a></li>
+            <li><a class="footer-link" href="https://x.com/zelviorhere" target="_blank" rel="noopener">X / Twitter</a></li>
+            <li><a class="footer-link" href="https://youtube.com/@zelviorhere" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a class="footer-link" href="https://zelvior.blogspot.com" target="_blank" rel="noopener">Blog</a></li>
+            <li><a class="footer-link" href="https://linktr.ee/zelvior" target="_blank" rel="noopener">Linktree</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-title">Credentials</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="https://orcid.org/0009-0009-2376-367X" target="_blank" rel="noopener">ORCID</a></li>
+            <li><a class="footer-link" href="https://www.wikidata.org/wiki/Q142376942" target="_blank" rel="noopener">Wikidata (Zelvior)</a></li>
+            <li><a class="footer-link" href="https://www.wikidata.org/wiki/Q142377014" target="_blank" rel="noopener">Wikidata (Zelvior-Labs)</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-title">Community</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="https://discord.gg/UQfzQzymc" target="_blank" rel="noopener">Discord Server</a></li>
+            <li><a class="footer-link donate" href="https://nowpayments.io/donation/zelviorhere" target="_blank" rel="noopener">Donate</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SITE DETAIL MODAL ===== -->
+  <div id="detail-modal" class="modal-backdrop" hidden>
+    <div class="modal detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button id="detail-close" class="modal-close" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+      <div class="detail-head">
+        <img id="detail-favicon" class="detail-favicon" alt="" />
+        <div>
+          <h2 id="detail-title" class="detail-title"></h2>
+          <div id="detail-tags" class="detail-tags"></div>
+        </div>
+      </div>
+      <p id="detail-desc" class="detail-desc"></p>
+      <p id="detail-live" class="detail-live" hidden></p>
+      <p id="detail-url" class="detail-url"></p>
+      <div class="detail-actions">
+        <a id="detail-visit" class="btn btn-primary" target="_blank" rel="noopener">Visit site</a>
+        <button id="detail-save" class="btn btn-ghost">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SUBMIT MODAL ===== -->
+  <div id="modal" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+      <h2 id="modal-title">Submit a Site</h2>
+      <p>Since this site is a fully static repository, new listings are added through <strong>GitHub</strong>:</p>
+      <ol class="modal-steps">
+        <li>Open this repo on GitHub and go to the <strong>Issues</strong> tab — create an issue titled <code>[Submit] Site Name</code> with the URL, category, and what makes it hidden or gatekept.</li>
+        <li>…or send a <strong>Pull Request</strong>: copy <code>data.js</code>, add your site to the <code>SITES</code> array (same shape as the existing entries), and open a PR.</li>
+      </ol>
+      <p class="modal-note">After review, it ships to every visitor's browser on the next deploy. No sign-up, no paywall.</p>
+    </div>
+  </div>
+
+  <!-- ===== COMMAND MENU (Ctrl/Cmd+K) ===== -->
+  <div id="cmdk" class="cmdk" hidden>
+    <div class="cmdk-backdrop" data-cmdk-close></div>
+    <div class="cmdk-panel" role="dialog" aria-label="Command menu">
+      <input id="cmdk-input" type="text" placeholder="Search tools or run a command…" aria-label="Command" autocomplete="off" />
+      <div id="cmdk-results" class="cmdk-results" role="listbox"></div>
+      <div class="cmdk-foot"><span class="kbd">/</span><span class="kbd">⌘K</span> open · <span class="kbd">↵</span> run · <span class="kbd">esc</span> close</div>
+    </div>
+  </div>
+
+  <!-- ===== UNDO TOASTS ===== -->
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <!-- ===== FLOATING BOTTOM NAV (mobile/tablet) ===== -->
+  <nav id="fnav" class="fnav" aria-label="Quick navigation">
+    <a class="fnav-item active" data-fnav="home" href="index.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+      <span>Home</span>
+    </a>
+    <a class="fnav-item" data-fnav="api" href="api.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+      <span>API</span>
+    </a>
+    <a class="fnav-item" data-fnav="about" href="about.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+      <span>About</span>
+    </a>
+    <button class="fnav-item" data-fnav="saved" type="button">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+      <span>Saved</span>
+    </button>
+    <button class="fnav-item" data-fnav="ask" type="button">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Ask</span>
+    </button>
+  </nav>
+
+  <!-- ===== CHAT ASSISTANT ===== -->
+  <div id="chat-panel" class="chat-panel" role="dialog" aria-label="Ungated assistant">
+    <header class="chat-header">
+      <span class="chat-title">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Ungated Assistant
+      </span>
+      <span class="chat-sub">local · no API keys</span>
+    </header>
+    <div id="chat-log" class="chat-log"></div>
+    <div class="chat-input">
+      <input id="chat-input" type="text" placeholder="e.g. free AI image generator" aria-label="Ask the assistant" />
+      <button id="chat-send" class="chat-send" aria-label="Send">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+      </button>
+    </div>
+  </div>
+  <button id="chat-toggle" class="chat-toggle" aria-expanded="false" aria-label="Open assistant">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span class="chat-toggle-label">Ask</span>
+  </button>
+
+  <!-- Scripts: load-data (multi-source, fault-tolerant) → db → app → chat. ?v=5 busts the browser cache
+       — old cached app.js referenced .tile classes that no longer exist, breaking cards.
+       load-data.js is async: app.js waits for window.whenSitesReady before rendering. -->
+  <script src="load-data.js?v=5"></script>
+  <script src="db.js?v=3"></script>
+  <script src="app.js?v=3"></script>
+  <script src="chat.js?v=3"></script>
+</body>
+</html>

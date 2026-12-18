@@ -1,0 +1,12 @@
+{
+  "id": "indiagitags",
+  "title": "India GI Tags",
+  "url": "https://india-gi-tags-api.vercel.app/docs",
+  "category": "APIs",
+  "description": "Official IP India Geographical Indications registry covering 684 GI products across 34 states/UTs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

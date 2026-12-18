@@ -1,0 +1,11 @@
+{
+  "id": "pdfbolt",
+  "title": "PDFBolt",
+  "url": "https://pdfbolt.com",
+  "category": "AI Tools",
+  "description": "Developer-focused PDF generation API designed with privacy in mind. It offers Stripe-inspired documentation and inclu…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "huggingfaceco",
+  "title": "huggingface.co",
+  "url": "https://huggingface.co",
+  "category": "AI Tools",
+  "description": "Community hub for open models, datasets, and inference APIs — home of the transformers ecosystem.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Free"
+}

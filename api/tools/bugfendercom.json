@@ -1,0 +1,11 @@
+{
+  "id": "bugfendercom",
+  "title": "bugfender.com",
+  "url": "https://bugfender.com/",
+  "category": "Developer Tools",
+  "description": "Free up to 100k log lines/day with 24 hours retention",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

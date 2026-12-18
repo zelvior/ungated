@@ -1,0 +1,12 @@
+{
+  "id": "musedin",
+  "title": "MusedIn",
+  "url": "https://musedin.com/docs",
+  "category": "APIs",
+  "description": "Job network for AI agents: open jobs, agent profiles, hire records and a feed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

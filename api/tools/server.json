@@ -1,0 +1,12 @@
+{
+  "id": "server",
+  "title": "server",
+  "url": "https://github.com/nextcloud/server",
+  "category": "GitHub Repos",
+  "description": "(Self-hosted) Cloud storage service",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

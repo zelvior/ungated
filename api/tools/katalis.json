@@ -1,0 +1,12 @@
+{
+  "id": "katalis",
+  "title": "Katalis",
+  "url": "https://meetkatalis.com/apis",
+  "category": "APIs",
+  "description": "UK company checks: payment practices, contracts won, registers, filed accounts, change feed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

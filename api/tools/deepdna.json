@@ -1,0 +1,12 @@
+{
+  "id": "deepdna",
+  "title": "DeepDNA",
+  "url": "https://deepdna.ai/docs/",
+  "category": "APIs",
+  "description": "Cited gene, variant and CPIC drug-gene lookups for developers and AI agents",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

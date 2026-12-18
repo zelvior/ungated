@@ -1,0 +1,12 @@
+{
+  "id": "ipma",
+  "title": "IPMA",
+  "url": "https://api.ipma.pt/open-data/",
+  "category": "APIs",
+  "description": "Portuguese weather and climate data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

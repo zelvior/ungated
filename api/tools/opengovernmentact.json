@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentact",
+  "title": "Open Government, ACT",
+  "url": "https://www.data.act.gov.au/",
+  "category": "APIs",
+  "description": "Australian Capital Territory Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

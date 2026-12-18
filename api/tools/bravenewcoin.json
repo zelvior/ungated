@@ -1,0 +1,12 @@
+{
+  "id": "bravenewcoin",
+  "title": "Brave NewCoin",
+  "url": "https://bravenewcoin.com/developers",
+  "category": "APIs",
+  "description": "Real-time and historic crypto data from more than 200+ exchanges",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

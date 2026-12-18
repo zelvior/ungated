@@ -1,0 +1,12 @@
+{
+  "id": "tickerz",
+  "title": "Tickerz",
+  "url": "https://tickerz.com/docs",
+  "category": "APIs",
+  "description": "Daily indexes of real-world activity from public data, each reading timestamped in Bitcoin",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

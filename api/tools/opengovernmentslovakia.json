@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentslovakia",
+  "title": "Open Government, Slovakia",
+  "url": "https://data.gov.sk/en/",
+  "category": "APIs",
+  "description": "Slovakia Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

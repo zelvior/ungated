@@ -1,0 +1,12 @@
+{
+  "id": "graphsforcoronavirus",
+  "title": "Graphs for Coronavirus",
+  "url": "https://corona.dnsforfamily.com/api.txt",
+  "category": "APIs",
+  "description": "Each Country separately and Worldwide Graphs for Coronavirus. Daily updates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

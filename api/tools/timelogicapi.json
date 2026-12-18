@@ -1,0 +1,11 @@
+{
+  "id": "timelogicapi",
+  "title": "TimeLogic API",
+  "url": "https://timelogicapi.com",
+  "category": "AI Tools",
+  "description": "World time and timezone API with cryptographically signed JSON responses, so you can verify the time wasn't tampered …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

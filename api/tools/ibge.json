@@ -1,0 +1,12 @@
+{
+  "id": "ibge",
+  "title": "IBGE",
+  "url": "https://servicodados.ibge.gov.br/api/docs/",
+  "category": "APIs",
+  "description": "Aggregate services of IBGE (Brazilian Institute of Geography and Statistics)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

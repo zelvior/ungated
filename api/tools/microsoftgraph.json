@@ -1,0 +1,12 @@
+{
+  "id": "microsoftgraph",
+  "title": "Microsoft Graph",
+  "url": "https://docs.microsoft.com/en-us/graph/api/overview",
+  "category": "APIs",
+  "description": "Access the data and intelligence in Microsoft 365, Windows 10, and Enterprise Mobility",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

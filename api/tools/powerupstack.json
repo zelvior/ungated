@@ -1,0 +1,12 @@
+{
+  "id": "powerupstack",
+  "title": "PowerUpStack",
+  "url": "https://powerupstack.com",
+  "category": "Cloud & Hosting",
+  "description": "Host game servers with per-second billing, monthly cap, auto-backups, DDoS protection.",
+  "tags": [
+    "cloud-hosting",
+    "gaming"
+  ],
+  "price": "Freemium"
+}

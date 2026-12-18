@@ -1,0 +1,11 @@
+{
+  "id": "expose",
+  "title": "Expose",
+  "url": "https://expose.dev/",
+  "category": "Developer Tools",
+  "description": "Expose local sites via secure tunnels. The free plan includes an EU Server, Random subdomains, and Single users.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

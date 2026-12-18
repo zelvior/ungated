@@ -1,0 +1,12 @@
+{
+  "id": "optimistfiperps",
+  "title": "OptimistFi Perps",
+  "url": "https://optimistfi.com/perps/data",
+  "category": "APIs",
+  "description": "Funding, open interest, prices and leverage caps for perps on 40+ venues, in one schema",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

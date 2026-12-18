@@ -1,0 +1,12 @@
+{
+  "id": "rebrandly",
+  "title": "Rebrandly",
+  "url": "https://developers.rebrandly.com/v1/docs",
+  "category": "APIs",
+  "description": "Custom URL shortener for sharing branded links",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

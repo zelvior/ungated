@@ -1,0 +1,12 @@
+{
+  "id": "claudecookie",
+  "title": "claudecookie",
+  "url": "https://claudecookie.com/api/",
+  "category": "APIs",
+  "description": "Convert cookie formats, check Claude sessions and generate Claude Code credentials",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

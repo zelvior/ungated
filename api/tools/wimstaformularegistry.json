@@ -1,0 +1,12 @@
+{
+  "id": "wimstaformularegistry",
+  "title": "WIMSTA Formula Registry",
+  "url": "https://wimsta.com/registry/",
+  "category": "APIs",
+  "description": "Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

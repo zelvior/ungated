@@ -1,0 +1,11 @@
+{
+  "id": "metalama",
+  "title": "Metalama",
+  "url": "https://www.postsharp.net/metalama",
+  "category": "Developer Tools",
+  "description": "A C#-specific tool that generates boilerplate code on the fly during compilation to keep source code clean. It is fre…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

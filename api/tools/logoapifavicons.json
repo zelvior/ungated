@@ -1,0 +1,12 @@
+{
+  "id": "logoapifavicons",
+  "title": "Logoapi Favicons",
+  "url": "https://logoapi.sh/favicon",
+  "category": "APIs",
+  "description": "Favicon for any website by domain: curated SVG, else the site's own favicon, else a name tile",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

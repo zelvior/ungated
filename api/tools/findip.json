@@ -1,0 +1,12 @@
+{
+  "id": "findip",
+  "title": "FindIP",
+  "url": "https://www.findip.net/Docs/api-response",
+  "category": "APIs",
+  "description": "IP geolocation with VPN, proxy, Tor, datacenter and malicious IP detection, free",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

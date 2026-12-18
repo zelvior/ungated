@@ -1,0 +1,11 @@
+{
+  "id": "umami",
+  "title": "Umami",
+  "url": "https://umami.is/",
+  "category": "Freebies",
+  "description": "Simple, fast, privacy-focused, open-source alternative to Google Analytics.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

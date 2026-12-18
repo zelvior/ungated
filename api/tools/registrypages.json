@@ -1,0 +1,12 @@
+{
+  "id": "registrypages",
+  "title": "Registry Pages",
+  "url": "https://registrypages.com/developers",
+  "category": "APIs",
+  "description": "Companies in the official registers of France, the UK and Norway: lookup, name search, VAT check",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

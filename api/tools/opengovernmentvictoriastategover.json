@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentvictoriastategover",
+  "title": "Open Government, Victoria State Government",
+  "url": "https://www.data.vic.gov.au/",
+  "category": "APIs",
+  "description": "Victoria State Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

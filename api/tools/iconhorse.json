@@ -1,0 +1,12 @@
+{
+  "id": "iconhorse",
+  "title": "Icon Horse",
+  "url": "https://icon.horse",
+  "category": "APIs",
+  "description": "Favicons for any website, with fallbacks",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

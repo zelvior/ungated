@@ -1,0 +1,11 @@
+{
+  "id": "codeberg",
+  "title": "Codeberg",
+  "url": "https://codeberg.org/",
+  "category": "Developer Tools",
+  "description": "Unlimited public and private Git repos for free and open-source projects (with unlimited collaborators). Powered by F…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Free"
+}

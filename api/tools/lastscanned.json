@@ -1,0 +1,12 @@
+{
+  "id": "lastscanned",
+  "title": "lastscanned",
+  "url": "https://docs.lastscanned.com",
+  "category": "APIs",
+  "description": "Parcel and ocean-container tracking across 549 carriers with webhooks and a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

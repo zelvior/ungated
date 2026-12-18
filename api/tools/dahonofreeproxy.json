@@ -1,0 +1,12 @@
+{
+  "id": "dahonofreeproxy",
+  "title": "Dahono Free Proxy",
+  "url": "https://router.dahono.com/proxy/free",
+  "category": "APIs",
+  "description": "Live-tested HTTP/HTTPS/SOCKS4/SOCKS5 proxies with country, protocol, latency and uptime filters",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

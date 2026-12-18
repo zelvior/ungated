@@ -1,0 +1,11 @@
+{
+  "id": "wundergraph",
+  "title": "WunderGraph",
+  "url": "https://cloud.wundergraph.com",
+  "category": "Cloud & Hosting",
+  "description": "An open-source platform that allows you to  quickly build, ship and manage modern APIs. Built-in CI/CD, GitHub integr…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

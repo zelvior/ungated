@@ -1,0 +1,12 @@
+{
+  "id": "gh-address-comments",
+  "title": "GH Address Comments",
+  "url": "https://agenticskills.io/skills/gh-address-comments",
+  "category": "Agentic Skills",
+  "description": "Address review and issue comments on open GitHub PRs via CLI automation.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

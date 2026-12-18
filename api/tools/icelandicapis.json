@@ -1,0 +1,12 @@
+{
+  "id": "icelandicapis",
+  "title": "Icelandic APIs",
+  "url": "http://docs.apis.is/",
+  "category": "APIs",
+  "description": "Open APIs that deliver services in or regarding Iceland",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

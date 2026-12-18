@@ -1,0 +1,12 @@
+{
+  "id": "long-context",
+  "title": "long-context",
+  "url": "https://skills.rest/skill/long-context-orchestra-research",
+  "category": "Agentic Skills",
+  "description": "Extend transformer context windows using RoPE, YaRN, ALiBi, and position interpolation techniques.",
+  "tags": [
+    "agentic-skills",
+    "education---research"
+  ],
+  "price": "Free"
+}

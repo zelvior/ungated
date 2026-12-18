@@ -1,0 +1,11 @@
+{
+  "id": "componentsstudio",
+  "title": "Components.studio",
+  "url": "https://webcomponents.dev/",
+  "category": "Freebies",
+  "description": "Code components in isolation, visualize them in stories, test them, and publish them on npm.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

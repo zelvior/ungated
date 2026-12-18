@@ -1,0 +1,11 @@
+{
+  "id": "testingbotcom",
+  "title": "testingbot.com",
+  "url": "https://testingbot.com/",
+  "category": "Developer Tools",
+  "description": "Selenium Browser and Device Testing, free for Open Source",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

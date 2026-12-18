@@ -1,0 +1,11 @@
+{
+  "id": "supermaven",
+  "title": "Supermaven",
+  "url": "https://www.supermaven.com/",
+  "category": "Developer Tools",
+  "description": "A high-speed AI code completion plugin for VS Code, JetBrains, and Neovim. The free tier provides unlimited inline co…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

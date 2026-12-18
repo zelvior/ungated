@@ -1,0 +1,12 @@
+{
+  "id": "travelino",
+  "title": "Travelino",
+  "url": "https://travelino.com/developers/",
+  "category": "APIs",
+  "description": "Vacation rental listings, availability, price quotes and bookings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

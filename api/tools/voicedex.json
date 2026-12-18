@@ -1,0 +1,12 @@
+{
+  "id": "voicedex",
+  "title": "Voicedex",
+  "url": "https://voicedex.dev/docs",
+  "category": "APIs",
+  "description": "Speech-to-text and text-to-speech models from 120+ providers: prices, languages and shutdown dates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

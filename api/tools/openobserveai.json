@@ -1,0 +1,11 @@
+{
+  "id": "openobserveai",
+  "title": "openobserve.ai",
+  "url": "https://openobserve.ai/",
+  "category": "Developer Tools",
+  "description": "200 GB Ingestion/month free, 15 Days Retention",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hackmyip",
+  "title": "HackMyIP",
+  "url": "https://hackmyip.com/api",
+  "category": "APIs",
+  "description": "IP geolocation, ISP and privacy/VPN scoring, email breach checks, DNS and WHOIS lookups",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "edenai",
+  "title": "Eden AI",
+  "url": "https://www.edenai.co/docs/v3/quickstart/first-llm-call",
+  "category": "APIs",
+  "description": "Unified API for 500+ LLMs and expert models for OCR, speech and translation",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fileshotio",
+  "title": "FileShot.io",
+  "url": "https://fileshot.io",
+  "category": "Freebies",
+  "description": "Zero-knowledge encrypted file sharing. AES-256-GCM browser-side encryption ensures files are encrypted in-browser bef…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "computecomparison",
+  "title": "Compute Comparison",
+  "url": "https://computecomparison.com/api-docs",
+  "category": "APIs",
+  "description": "GPU rental prices, providers, models and price history across cloud providers",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

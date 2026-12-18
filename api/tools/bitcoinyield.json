@@ -1,0 +1,12 @@
+{
+  "id": "bitcoinyield",
+  "title": "BitcoinYield",
+  "url": "https://bitcoinyield.co/docs",
+  "category": "APIs",
+  "description": "Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

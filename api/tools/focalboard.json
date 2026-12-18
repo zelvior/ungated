@@ -1,0 +1,12 @@
+{
+  "id": "focalboard",
+  "title": "focalboard",
+  "url": "https://github.com/mattermost/focalboard",
+  "category": "GitHub Repos",
+  "description": "Project management tool alternative to Trello/Notion/Asana",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

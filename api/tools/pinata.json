@@ -1,0 +1,12 @@
+{
+  "id": "pinata",
+  "title": "Pinata",
+  "url": "https://docs.pinata.cloud/",
+  "category": "APIs",
+  "description": "IPFS Pinning Services API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

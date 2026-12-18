@@ -1,0 +1,11 @@
+{
+  "id": "tinypngcom",
+  "title": "tinypng.com",
+  "url": "https://tinypng.com/",
+  "category": "Freebies",
+  "description": "API to compress and resize PNG and JPEG images, offers 500 compressions for free each month",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "frenchaddresssearch",
+  "title": "French Address Search",
+  "url": "https://geo.api.gouv.fr/adresse",
+  "category": "APIs",
+  "description": "Address search via the French Government",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

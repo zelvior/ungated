@@ -1,0 +1,12 @@
+{
+  "id": "rickandmorty",
+  "title": "Rick and Morty",
+  "url": "https://rickandmortyapi.com",
+  "category": "APIs",
+  "description": "All the Rick and Morty information, including images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

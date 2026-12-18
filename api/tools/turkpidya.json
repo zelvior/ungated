@@ -1,0 +1,12 @@
+{
+  "id": "turkpidya",
+  "title": "Turkpidya",
+  "url": "https://turkpidya.com/developers/",
+  "category": "APIs",
+  "description": "Türkiye data: gold prices, lira rates, earthquakes, prayer times, fuel, duty pharmacies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

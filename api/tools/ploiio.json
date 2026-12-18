@@ -1,0 +1,11 @@
+{
+  "id": "ploiio",
+  "title": "ploi.io",
+  "url": "https://ploi.io/",
+  "category": "Productivity",
+  "description": "Server management tool to easily manage and deploy your servers & sites. Free for one server.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

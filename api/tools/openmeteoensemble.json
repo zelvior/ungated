@@ -1,0 +1,12 @@
+{
+  "id": "openmeteoensemble",
+  "title": "Open-Meteo Ensemble",
+  "url": "https://open-meteo.com/en/docs/ensemble-api",
+  "category": "APIs",
+  "description": "Weather ensemble forecasts from multiple models",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

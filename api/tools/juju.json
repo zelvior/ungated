@@ -1,0 +1,12 @@
+{
+  "id": "juju",
+  "title": "Juju",
+  "url": "http://www.juju.com/publisher/spec/",
+  "category": "APIs",
+  "description": "Job search engine",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

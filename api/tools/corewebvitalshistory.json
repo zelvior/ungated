@@ -1,0 +1,11 @@
+{
+  "id": "corewebvitalshistory",
+  "title": "Core Web Vitals History",
+  "url": "https://punits.dev/core-web-vitals-historical/",
+  "category": "Developer Tools",
+  "description": "Find Core Web Vitals history for a url or a website.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

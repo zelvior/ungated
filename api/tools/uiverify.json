@@ -1,0 +1,11 @@
+{
+  "id": "uiverify",
+  "title": "UI Verify",
+  "url": "https://uiverify.ai",
+  "category": "Developer Tools",
+  "description": "Visual regression testing for Storybook, Playwright and Vitest, built for coding agents. 10,000 snapshots per month f…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

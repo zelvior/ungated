@@ -1,0 +1,11 @@
+{
+  "id": "ipapi2",
+  "title": "ipapi",
+  "url": "https://ipapi.co/",
+  "category": "AI Tools",
+  "description": "IP Address Location API by Kloudend, Inc - A reliable geolocation API built on AWS, trusted by Fortune 500. The free …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

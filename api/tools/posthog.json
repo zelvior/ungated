@@ -1,0 +1,11 @@
+{
+  "id": "posthog",
+  "title": "PostHog",
+  "url": "https://posthog.com",
+  "category": "Freebies",
+  "description": "Full Product Analytics suite free for up to 1m tracked events per month. Also provides unlimited in-App Surveys with …",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

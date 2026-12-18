@@ -1,0 +1,11 @@
+{
+  "id": "w3schools",
+  "title": "W3Schools",
+  "url": "https://www.w3schools.com/",
+  "category": "Productivity",
+  "description": "Offers free tutorials on web development technologies like HTML, CSS, JavaScript, and more.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "freeipapi",
+  "title": "FreeIPAPI",
+  "url": "https://freeipapi.com",
+  "category": "AI Tools",
+  "description": "Free, Fast and Reliable IP Geolocation API for commercial and non-commercial users available in JSON",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

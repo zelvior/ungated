@@ -1,0 +1,12 @@
+{
+  "id": "squiggle",
+  "title": "Squiggle",
+  "url": "https://api.squiggle.com.au",
+  "category": "APIs",
+  "description": "Fixtures, results and predictions for Australian Football League matches",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

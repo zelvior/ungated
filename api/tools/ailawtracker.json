@@ -1,0 +1,12 @@
+{
+  "id": "ailawtracker",
+  "title": "AI Law Tracker",
+  "url": "https://ai-law-tracker.com/developers",
+  "category": "APIs",
+  "description": "AI regulation laws by jurisdiction (US, EU, global) as read-only JSON; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

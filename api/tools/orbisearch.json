@@ -1,0 +1,11 @@
+{
+  "id": "orbisearch",
+  "title": "Orbisearch",
+  "url": "https://orbisearch.com",
+  "category": "Productivity",
+  "description": "Free bulk email validator, 100 validations per day, no signup required.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

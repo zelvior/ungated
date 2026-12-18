@@ -1,0 +1,12 @@
+{
+  "id": "tinyurl",
+  "title": "TinyURL",
+  "url": "https://tinyurl.com/app/dev",
+  "category": "APIs",
+  "description": "Shorten long URLs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "xmath",
+  "title": "xMath",
+  "url": "https://x-math.herokuapp.com/",
+  "category": "APIs",
+  "description": "Random mathematical expressions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tradier",
+  "title": "Tradier",
+  "url": "https://developer.tradier.com",
+  "category": "APIs",
+  "description": "US equity/option market data (delayed, intraday, historical)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

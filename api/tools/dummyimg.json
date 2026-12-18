@@ -1,0 +1,12 @@
+{
+  "id": "dummyimg",
+  "title": "DummyImg",
+  "url": "https://www.dummyimg.in/",
+  "category": "APIs",
+  "description": "Generate placeholder images of any size with custom text, colors, fonts and formats",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

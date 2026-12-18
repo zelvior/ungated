@@ -1,0 +1,11 @@
+{
+  "id": "cloudfirestore",
+  "title": "Cloud Firestore",
+  "url": "https://cloud.google.com/firestore",
+  "category": "Cloud & Hosting",
+  "description": "1GB storage, 50,000 reads, 20,000 writes, 20,000 deletes per day",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

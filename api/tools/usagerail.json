@@ -1,0 +1,11 @@
+{
+  "id": "usagerail",
+  "title": "UsageRail",
+  "url": "https://usagerail.com/",
+  "category": "Freebies",
+  "description": "API keys, rate limits, quotas and usage-based billing for paid APIs, checked inside your own server with no gateway. …",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

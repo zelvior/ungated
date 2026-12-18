@@ -1,0 +1,11 @@
+{
+  "id": "corsdev",
+  "title": "cors.dev",
+  "url": "https://cors.dev/",
+  "category": "AI Tools",
+  "description": "CORS proxy for calling third-party APIs from frontend code: prefix any HTTPS URL with https://proxy.cors.dev/. Free w…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

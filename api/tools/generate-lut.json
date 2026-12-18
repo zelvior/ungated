@@ -1,0 +1,12 @@
+{
+  "id": "generate-lut",
+  "title": "Generate LUT",
+  "url": "https://agenticskills.io/skills/generate-lut",
+  "category": "Agentic Skills",
+  "description": "Turns a color-grading request into a validated .cube LUT, with before/after previews on your photo.",
+  "tags": [
+    "agentic-skills",
+    "design"
+  ],
+  "price": "Free"
+}

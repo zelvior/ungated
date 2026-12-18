@@ -1,0 +1,12 @@
+{
+  "id": "nerdulator",
+  "title": "Nerdulator",
+  "url": "https://nerdulator.com/api",
+  "category": "APIs",
+  "description": "Everything derivable from one value: numbers, dates, colours, UUIDs, cron expressions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

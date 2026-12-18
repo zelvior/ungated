@@ -1,0 +1,11 @@
+{
+  "id": "seafilecom",
+  "title": "seafile.com",
+  "url": "https://www.seafile.com/",
+  "category": "Productivity",
+  "description": "Private or cloud storage, file sharing, sync, discussions. The cloud version has just 1 GB",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

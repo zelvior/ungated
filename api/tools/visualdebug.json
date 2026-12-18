@@ -1,0 +1,11 @@
+{
+  "id": "visualdebug",
+  "title": "Visual Debug",
+  "url": "https://visualdebug.com",
+  "category": "Productivity",
+  "description": "A Visual feedback tool for better client-dev communication",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "-net-msbuild",
+  "title": ".NET MSBuild",
+  "url": "https://agenticskills.io/skills/dotnet-msbuild",
+  "category": "Agentic Skills",
+  "description": "Comprehensive MSBuild and .NET build skills: failure diagnosis, performance optimization.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "twzrdagentintel",
+  "title": "TWZRD Agent Intel",
+  "url": "https://intel.twzrd.xyz",
+  "category": "APIs",
+  "description": "Solana on-chain agent trust scoring via MCP; 4 free tools to score, resolve and verify AI agent wallets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

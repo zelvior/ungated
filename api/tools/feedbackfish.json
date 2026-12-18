@@ -1,0 +1,11 @@
+{
+  "id": "feedbackfish",
+  "title": "feedback.fish",
+  "url": "https://feedback.fish/",
+  "category": "Productivity",
+  "description": "Free plan allows collecting 25 total feedback submissions. Easy to integrate with React and Vue components provided.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

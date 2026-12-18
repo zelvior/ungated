@@ -1,0 +1,12 @@
+{
+  "id": "diagramsso",
+  "title": "Diagrams.so",
+  "url": "https://diagrams.so/developers",
+  "category": "APIs",
+  "description": "Generate editable draw.io architecture diagrams from text or infrastructure code",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "webhooksite",
+  "title": "webhook.site",
+  "url": "https://webhook.site",
+  "category": "Developer Tools",
+  "description": "Verify webhooks, outbound HTTP requests, or emails with a custom URL. A temporary URL and email address are always free.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

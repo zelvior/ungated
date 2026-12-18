@@ -1,0 +1,12 @@
+{
+  "id": "coinigy",
+  "title": "Coinigy",
+  "url": "https://coinigy.docs.apiary.io",
+  "category": "APIs",
+  "description": "Interacting with Coinigy Accounts and Exchange Directly",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

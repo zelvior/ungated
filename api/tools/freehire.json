@@ -1,0 +1,12 @@
+{
+  "id": "freehire",
+  "title": "freehire",
+  "url": "https://freehire.dev/docs/api",
+  "category": "APIs",
+  "description": "Open-source search engine aggregating tech jobs from company ATS boards",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

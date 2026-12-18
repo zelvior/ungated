@@ -1,0 +1,12 @@
+{
+  "id": "tickerinside",
+  "title": "TickerInside",
+  "url": "https://tickerinside.com/api/",
+  "category": "APIs",
+  "description": "Holdings of every US ETF, which ETFs hold a stock, and overlap between funds, each dated",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

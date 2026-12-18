@@ -1,0 +1,11 @@
+{
+  "id": "discord",
+  "title": "Discord",
+  "url": "https://discord.com/",
+  "category": "Productivity",
+  "description": "Chat with public/private rooms. Markdown text, voice, video, and screen sharing capabilities. Free for unlimited users.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Free"
+}

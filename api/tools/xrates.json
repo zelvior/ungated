@@ -1,0 +1,12 @@
+{
+  "id": "xrates",
+  "title": "XRates",
+  "url": "https://xratesapi.com/docs",
+  "category": "APIs",
+  "description": "Latest and historical exchange rates aggregated from ECB, CBR and open data feeds, 300+ currencies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

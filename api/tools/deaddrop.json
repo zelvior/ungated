@@ -1,0 +1,12 @@
+{
+  "id": "deaddrop",
+  "title": "dead-drop",
+  "url": "https://api.dead-drop.xyz/api/v1/docs",
+  "category": "APIs",
+  "description": "Ephemeral zero-knowledge encrypted data sharing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

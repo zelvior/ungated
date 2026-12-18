@@ -1,0 +1,12 @@
+{
+  "id": "ghost",
+  "title": "Ghost",
+  "url": "https://ghost.org/",
+  "category": "APIs",
+  "description": "Get Published content into your Website, App or other embedded media",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

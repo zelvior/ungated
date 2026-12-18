@@ -1,0 +1,12 @@
+{
+  "id": "usaspendinggov",
+  "title": "USAspending.gov",
+  "url": "https://api.usaspending.gov/",
+  "category": "APIs",
+  "description": "US federal spending data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

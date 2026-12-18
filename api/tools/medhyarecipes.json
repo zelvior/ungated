@@ -1,0 +1,12 @@
+{
+  "id": "medhyarecipes",
+  "title": "Medhya Recipes",
+  "url": "https://nourish.getmedhya.com/developers",
+  "category": "APIs",
+  "description": "Photographed recipes with nutrition, allergen and low-FODMAP filters, swaps and meal plans",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

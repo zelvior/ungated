@@ -1,0 +1,12 @@
+{
+  "id": "docstruct",
+  "title": "DocStruct",
+  "url": "https://docstruct.pages.dev",
+  "category": "APIs",
+  "description": "AI extraction of invoices, receipts, bank statements & contracts into structured JSON/CSV",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "paycrunch",
+  "title": "PayCrunch",
+  "url": "https://paycrunch.co/api.html",
+  "category": "APIs",
+  "description": "US wages for 1,008 occupations and by state, from BLS OEWS May 2025, static JSON, CC BY 4.0",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

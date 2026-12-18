@@ -1,0 +1,12 @@
+{
+  "id": "sportlistdata",
+  "title": "Sport List & Data",
+  "url": "https://developers.decathlon.com/products/sports",
+  "category": "APIs",
+  "description": "List of and resources related to sports",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tombaemailfinder",
+  "title": "Tomba email finder",
+  "url": "https://tomba.io/api",
+  "category": "APIs",
+  "description": "Email Finder for B2B sales and email marketing and email verifier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

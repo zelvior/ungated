@@ -1,0 +1,12 @@
+{
+  "id": "defencelevelindex",
+  "title": "DefenceLevel Index",
+  "url": "https://defencelevel.com/index/api",
+  "category": "APIs",
+  "description": "Daily cyber threat level (DEFCON 5 to 1) with open method, history in JSON/CSV and a badge",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

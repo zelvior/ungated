@@ -1,0 +1,11 @@
+{
+  "id": "bitnamicom",
+  "title": "bitnami.com",
+  "url": "https://bitnami.com/",
+  "category": "Productivity",
+  "description": "Deploy prepared apps on IaaS. Management of 1 AWS micro instance free",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

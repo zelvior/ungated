@@ -1,0 +1,11 @@
+{
+  "id": "heapio",
+  "title": "heap.io",
+  "url": "https://heap.io",
+  "category": "Freebies",
+  "description": "Automatically captures every user action in iOS or web apps. Free for up to 10K monthly sessions.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

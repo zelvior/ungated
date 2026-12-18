@@ -1,0 +1,11 @@
+{
+  "id": "vscodium",
+  "title": "VSCodium",
+  "url": "https://vscodium.com/",
+  "category": "Freebies",
+  "description": "Community-driven, without telemetry/tracking, and freely-licensed binary distribution of Microsoft’s editor VSCode",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

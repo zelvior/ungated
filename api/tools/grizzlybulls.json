@@ -1,0 +1,12 @@
+{
+  "id": "grizzlybulls",
+  "title": "Grizzly Bulls",
+  "url": "https://grizzlybulls.com/economic-data-api",
+  "category": "APIs",
+  "description": "U.S. GDP, CPI, unemployment, and payroll history",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

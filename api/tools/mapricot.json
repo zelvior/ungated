@@ -1,0 +1,12 @@
+{
+  "id": "mapricot",
+  "title": "Mapricot",
+  "url": "https://mapricot.com/docs/",
+  "category": "APIs",
+  "description": "Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

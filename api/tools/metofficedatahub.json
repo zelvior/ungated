@@ -1,0 +1,12 @@
+{
+  "id": "metofficedatahub",
+  "title": "Met Office DataHub",
+  "url": "https://datahub.metoffice.gov.uk/docs/",
+  "category": "APIs",
+  "description": "UK weather forecasts and climate data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

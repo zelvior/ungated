@@ -1,0 +1,12 @@
+{
+  "id": "fluxcd",
+  "title": "Flux CD",
+  "url": "https://github.com/fluxcd/flux2",
+  "category": "GitHub Repos",
+  "description": "GitOps toolkit for declarative, continuous delivery on Kubernetes.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bclaws",
+  "title": "BCLaws",
+  "url": "https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html",
+  "category": "APIs",
+  "description": "Access to the laws of British Columbia",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

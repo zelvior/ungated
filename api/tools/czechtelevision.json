@@ -1,0 +1,12 @@
+{
+  "id": "czechtelevision",
+  "title": "Czech Television",
+  "url": "http://www.ceskatelevize.cz/xml/tv-program/",
+  "category": "APIs",
+  "description": "TV programme of Czech TV",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

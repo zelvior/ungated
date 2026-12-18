@@ -1,0 +1,11 @@
+{
+  "id": "cloudamqpcom",
+  "title": "cloudamqp.com",
+  "url": "https://www.cloudamqp.com/",
+  "category": "Productivity",
+  "description": "RabbitMQ as a Service. Little Lemur plan: max 1 million messages/month, max 20 concurrent connections, max 100 queues…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

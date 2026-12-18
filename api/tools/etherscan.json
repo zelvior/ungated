@@ -1,0 +1,12 @@
+{
+  "id": "etherscan",
+  "title": "Etherscan",
+  "url": "https://etherscan.io/apis",
+  "category": "APIs",
+  "description": "Ethereum explorer API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

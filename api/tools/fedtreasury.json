@@ -1,0 +1,12 @@
+{
+  "id": "fedtreasury",
+  "title": "Fed Treasury",
+  "url": "https://fiscaldata.treasury.gov/api-documentation/",
+  "category": "APIs",
+  "description": "U.S. Department of the Treasury Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "r2",
+  "title": "R2",
+  "url": "https://developers.cloudflare.com/r2/",
+  "category": "Cloud & Hosting",
+  "description": "10 GB per month, 1 million Class A operations per month, 10 million Class B operations per month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

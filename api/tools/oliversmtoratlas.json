@@ -1,0 +1,12 @@
+{
+  "id": "oliversmtoratlas",
+  "title": "Oliver's mTOR Atlas",
+  "url": "https://mtor-atlas.org/api/",
+  "category": "APIs",
+  "description": "Curated mTOR research: studies by evidence type, pathway claims, open questions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "workers",
+  "title": "Workers",
+  "url": "https://developers.cloudflare.com/workers/",
+  "category": "Cloud & Hosting",
+  "description": "Deploy serverless code for free on Cloudflare's global network-100k daily requests.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cloudflareradar",
+  "title": "Cloudflare Radar",
+  "url": "https://developers.cloudflare.com/radar/",
+  "category": "APIs",
+  "description": "Internet traffic, attack, outage and domain ranking trends from Cloudflare's network",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

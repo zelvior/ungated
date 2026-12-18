@@ -1,0 +1,11 @@
+{
+  "id": "wakatimecom",
+  "title": "wakatime.com",
+  "url": "https://wakatime.com/",
+  "category": "Freebies",
+  "description": "Quantified self-metrics about your coding activity using text editor plugins, limited plan for free.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

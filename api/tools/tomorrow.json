@@ -1,0 +1,12 @@
+{
+  "id": "tomorrow",
+  "title": "Tomorrow",
+  "url": "https://docs.tomorrow.io",
+  "category": "APIs",
+  "description": "Weather API Powered by Proprietary Technology",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

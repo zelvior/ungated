@@ -1,0 +1,11 @@
+{
+  "id": "samplefiles",
+  "title": "Sample Files",
+  "url": "https://mzeeshan.me/tools/sample-files",
+  "category": "Developer Tools",
+  "description": "Collection of free test files across video, audio, document and archive formats, useful for testing and QA.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

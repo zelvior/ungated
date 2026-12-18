@@ -1,0 +1,12 @@
+{
+  "id": "kutt",
+  "title": "Kutt",
+  "url": "https://docs.kutt.it/",
+  "category": "APIs",
+  "description": "Free Modern URL Shortener",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

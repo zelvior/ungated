@@ -1,0 +1,12 @@
+{
+  "id": "chargealong",
+  "title": "ChargeAlong",
+  "url": "https://chargealong.io/docs/",
+  "category": "APIs",
+  "description": "EV charging sites in AU, NZ, US, UK and Canada, with nearby search and trip planning",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

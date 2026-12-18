@@ -1,0 +1,11 @@
+{
+  "id": "skylightio",
+  "title": "skylight.io",
+  "url": "https://www.skylight.io/",
+  "category": "Developer Tools",
+  "description": "Free for first 100,000 requests (Rails only)",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

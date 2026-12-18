@@ -1,0 +1,12 @@
+{
+  "id": "uspto",
+  "title": "USPTO",
+  "url": "https://www.uspto.gov/learning-and-resources/open-data-and-mobility",
+  "category": "APIs",
+  "description": "USA patent api services",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

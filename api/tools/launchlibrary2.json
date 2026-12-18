@@ -1,0 +1,12 @@
+{
+  "id": "launchlibrary2",
+  "title": "Launch Library 2",
+  "url": "https://thespacedevs.com/llapi",
+  "category": "APIs",
+  "description": "Spaceflight launches and events database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

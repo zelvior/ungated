@@ -1,0 +1,12 @@
+{
+  "id": "scoopkit",
+  "title": "Scoopkit",
+  "url": "https://scoopkit.dev",
+  "category": "APIs",
+  "description": "AI-industry news deduplicated into structured events with a versioned category taxonomy",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "whiskyhunter",
+  "title": "WhiskyHunter",
+  "url": "https://whiskyhunter.net/api/",
+  "category": "APIs",
+  "description": "Past online whisky auctions statistical data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

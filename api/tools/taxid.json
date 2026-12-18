@@ -1,0 +1,12 @@
+{
+  "id": "taxid",
+  "title": "TaxID",
+  "url": "https://www.taxid.dev/docs",
+  "category": "APIs",
+  "description": "EU VAT number validation with company name and address lookup across all 27 member states",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nasainsight",
+  "title": "NASA InSight",
+  "url": "https://api.nasa.gov/",
+  "category": "APIs",
+  "description": "Mars weather data from InSight lander",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

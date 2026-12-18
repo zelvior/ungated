@@ -1,0 +1,12 @@
+{
+  "id": "coinlib",
+  "title": "Coinlib",
+  "url": "https://coinlib.io/",
+  "category": "APIs",
+  "description": "Crypto Currency Prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

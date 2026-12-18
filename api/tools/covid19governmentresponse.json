@@ -1,0 +1,12 @@
+{
+  "id": "covid19governmentresponse",
+  "title": "Covid-19 Government Response",
+  "url": "https://covidtracker.bsg.ox.ac.uk",
+  "category": "APIs",
+  "description": "Government measures tracker to fight against the Covid-19 pandemic",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

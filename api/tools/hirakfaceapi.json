@@ -1,0 +1,12 @@
+{
+  "id": "hirakfaceapi",
+  "title": "Hirak FaceAPI",
+  "url": "https://faceapi.hirak.site/",
+  "category": "APIs",
+  "description": "Face detection, face recognition with age estimation/gender estimation, accurate, no quota limits",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

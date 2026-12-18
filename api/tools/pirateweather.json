@@ -1,0 +1,12 @@
+{
+  "id": "pirateweather",
+  "title": "Pirate Weather",
+  "url": "https://pirateweather.readthedocs.io/en/latest/",
+  "category": "APIs",
+  "description": "Free weather API with forecast data similar to Dark Sky",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

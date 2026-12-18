@@ -1,0 +1,11 @@
+{
+  "id": "honeybadgerio",
+  "title": "honeybadger.io",
+  "url": "https://www.honeybadger.io",
+  "category": "Developer Tools",
+  "description": "Exception, uptime, and cron monitoring. Free for small teams and open-source projects (12,000 errors/month).",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

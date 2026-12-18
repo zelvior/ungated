@@ -1,0 +1,12 @@
+{
+  "id": "swanumcomps",
+  "title": "Swanum Comps",
+  "url": "https://swanum.com/comps/docs",
+  "category": "APIs",
+  "description": "Sold resale prices from Vinted (7 European countries) and eBay US, with median and price range",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tidytools",
+  "title": "TidyTools",
+  "url": "https://tools.yukai.uk/llms.txt",
+  "category": "APIs",
+  "description": "Web page to clean Markdown and AI crawler robots.txt checks, free without a key (rate limited)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "transportforsweden",
+  "title": "Transport for Sweden",
+  "url": "https://www.trafiklab.se/api",
+  "category": "APIs",
+  "description": "Public Transport consumer",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

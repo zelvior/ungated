@@ -1,0 +1,12 @@
+{
+  "id": "minorplanetcenter",
+  "title": "Minor Planet Center",
+  "url": "http://www.asterank.com/mpc",
+  "category": "APIs",
+  "description": "Asterank.com Information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

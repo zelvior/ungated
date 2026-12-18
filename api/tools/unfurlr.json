@@ -1,0 +1,12 @@
+{
+  "id": "unfurlr",
+  "title": "unfurlr",
+  "url": "https://unfurlr.onrender.com/docs",
+  "category": "APIs",
+  "description": "Link-preview metadata for any URL: title, Open Graph, Twitter tags, favicon, oEmbed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

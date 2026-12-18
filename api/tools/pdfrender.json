@@ -1,0 +1,12 @@
+{
+  "id": "pdfrender",
+  "title": "pdfrender",
+  "url": "https://pdfrender.dev/docs",
+  "category": "APIs",
+  "description": "HTML and CSS to PDF with page headers, footers and page numbers, no headless browser",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

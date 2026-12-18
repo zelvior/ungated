@@ -1,0 +1,11 @@
+{
+  "id": "snapenv",
+  "title": "SnapEnv",
+  "url": "https://snapenv.io/",
+  "category": "Developer Tools",
+  "description": "Secure environment variable manager for dev teams. AES-256-GCM encryption at rest, CLI, Kubernetes operator, and audi…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

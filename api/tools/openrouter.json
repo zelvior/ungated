@@ -1,0 +1,11 @@
+{
+  "id": "openrouter",
+  "title": "OpenRouter",
+  "url": "https://openrouter.ai/models?q=free",
+  "category": "AI Tools",
+  "description": "Provides various free AI models including DeepSeek R1, V3, Llama, and Moonshot AI. These models excel in natural lang…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "smartcar",
+  "title": "Smartcar",
+  "url": "https://smartcar.com/docs/",
+  "category": "APIs",
+  "description": "Lock and unlock vehicles and get data like odometer reading and location. Works on most new cars",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

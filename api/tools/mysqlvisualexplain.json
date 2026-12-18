@@ -1,0 +1,11 @@
+{
+  "id": "mysqlvisualexplain",
+  "title": "MySQL Visual Explain",
+  "url": "https://mysqlexplain.com",
+  "category": "Freebies",
+  "description": "Easy-to-understand and free MySQL EXPLAIN output visualizer to optimize slow queries.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

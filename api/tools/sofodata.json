@@ -1,0 +1,11 @@
+{
+  "id": "sofodata",
+  "title": "Sofodata",
+  "url": "https://www.sofodata.com/",
+  "category": "AI Tools",
+  "description": "Create secure RESTful APIs from CSV files. Upload a CSV file and instantly access the data via its API allowing faste…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

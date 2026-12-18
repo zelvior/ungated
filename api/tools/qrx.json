@@ -1,0 +1,12 @@
+{
+  "id": "qrx",
+  "title": "QRX",
+  "url": "https://qrx.codes/developers",
+  "category": "APIs",
+  "description": "Artistic, branded QR codes from a text prompt and a link, checked to scan",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

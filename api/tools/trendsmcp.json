@@ -1,0 +1,12 @@
+{
+  "id": "trendsmcp",
+  "title": "TrendsMCP",
+  "url": "https://www.trendsmcp.ai/docs",
+  "category": "APIs",
+  "description": "Live keyword trend data from Google, TikTok, YouTube, Amazon and Reddit",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

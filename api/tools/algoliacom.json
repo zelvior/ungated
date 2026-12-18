@@ -1,0 +1,11 @@
+{
+  "id": "algoliacom",
+  "title": "algolia.com",
+  "url": "https://www.algolia.com/",
+  "category": "Developer Tools",
+  "description": "Hosted search solution with typo-tolerance, relevance, and UI libraries to easily create search experiences. The free…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

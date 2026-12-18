@@ -1,0 +1,11 @@
+{
+  "id": "wufoo",
+  "title": "Wufoo",
+  "url": "https://www.wufoo.com/",
+  "category": "Productivity",
+  "description": "Quick forms to use on websites. The free plan has a limit of 100 submissions each month.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

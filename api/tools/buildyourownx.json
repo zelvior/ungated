@@ -1,0 +1,12 @@
+{
+  "id": "buildyourownx",
+  "title": "build-your-own-x",
+  "url": "https://github.com/codecrafters-io/build-your-own-x",
+  "category": "GitHub Repos",
+  "description": "Tutorials on building your own DB, Shell, etc.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

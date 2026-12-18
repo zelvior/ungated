@@ -1,0 +1,12 @@
+{
+  "id": "numlookup",
+  "title": "Numlookup",
+  "url": "https://numlookupapi.com",
+  "category": "APIs",
+  "description": "Phone number validation and carrier lookup API with global coverage",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

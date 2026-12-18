@@ -1,0 +1,11 @@
+{
+  "id": "exchangerateapicom",
+  "title": "exchangerate-api.com",
+  "url": "https://www.exchangerate-api.com",
+  "category": "Freebies",
+  "description": "An easy-to-use currency conversion JSON API. The free tier updates once per day with a limit of 1,500 requests/month.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

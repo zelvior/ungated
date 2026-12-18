@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentargentina",
+  "title": "Open Government, Argentina",
+  "url": "https://datos.gob.ar/",
+  "category": "APIs",
+  "description": "Argentina Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

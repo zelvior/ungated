@@ -1,0 +1,12 @@
+{
+  "id": "bookrank",
+  "title": "BookRank",
+  "url": "https://openbookrank.com/en/open-data",
+  "category": "APIs",
+  "description": "Book rankings from open reader ratings: books, series, reading orders and authors",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

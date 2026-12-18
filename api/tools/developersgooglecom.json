@@ -1,0 +1,11 @@
+{
+  "id": "developersgooglecom",
+  "title": "developers.google.com",
+  "url": "https://developers.google.com/speed/libraries/",
+  "category": "Cloud & Hosting",
+  "description": "The Google Hosted Libraries is a content distribution network for the most popular Open Source JavaScript libraries",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

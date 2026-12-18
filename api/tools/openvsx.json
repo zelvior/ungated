@@ -1,0 +1,12 @@
+{
+  "id": "openvsx",
+  "title": "Open VSX",
+  "url": "https://open-vsx.org/",
+  "category": "APIs",
+  "description": "Search and access VS Code extensions from the Open VSX registry",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

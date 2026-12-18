@@ -1,0 +1,12 @@
+{
+  "id": "strombergquotes",
+  "title": "Stromberg Quotes",
+  "url": "https://www.stromberg-api.de/",
+  "category": "APIs",
+  "description": "Returns Stromberg quotes and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

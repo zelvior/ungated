@@ -1,0 +1,11 @@
+{
+  "id": "flaky",
+  "title": "flaky",
+  "url": "https://flakyapi.dev",
+  "category": "AI Tools",
+  "description": "A mock API where you can paste your JSON and simulate API problems like delays, errors, failed requests, and malforme…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

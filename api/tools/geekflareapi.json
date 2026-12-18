@@ -1,0 +1,11 @@
+{
+  "id": "geekflareapi",
+  "title": "Geekflare API",
+  "url": "https://geekflare.com/api/",
+  "category": "AI Tools",
+  "description": "Geekflare API lets you scrape websites into Markdown, take screenshots, perform TLS scans and DNS lookups, test load …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

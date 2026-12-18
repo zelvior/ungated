@@ -1,0 +1,12 @@
+{
+  "id": "ipapico",
+  "title": "ipapi.co",
+  "url": "https://ipapi.co/api/#introduction",
+  "category": "APIs",
+  "description": "Find IP address location information",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

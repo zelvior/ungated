@@ -1,0 +1,12 @@
+{
+  "id": "webump",
+  "title": "weBump",
+  "url": "https://developer.webump.app/",
+  "category": "APIs",
+  "description": "Connect games to nearby players' profiles, small saves and recent visitors with consent",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

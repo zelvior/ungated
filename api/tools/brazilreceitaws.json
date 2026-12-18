@@ -1,0 +1,12 @@
+{
+  "id": "brazilreceitaws",
+  "title": "Brazil Receita WS",
+  "url": "https://www.receitaws.com.br/",
+  "category": "APIs",
+  "description": "Consult companies by CNPJ for Brazilian companies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

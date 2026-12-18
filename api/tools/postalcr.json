@@ -1,0 +1,12 @@
+{
+  "id": "postalcr",
+  "title": "PostalCR",
+  "url": "https://postalcr.dev/en/api/",
+  "category": "APIs",
+  "description": "Costa Rica postal codes for every province, canton and district, plus towns and beaches",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

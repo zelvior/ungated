@@ -1,0 +1,12 @@
+{
+  "id": "devitjobsuk",
+  "title": "DevITjobs UK",
+  "url": "https://devitjobs.uk/job_feed.xml",
+  "category": "APIs",
+  "description": "Jobs with GraphQL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

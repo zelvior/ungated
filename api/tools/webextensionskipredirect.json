@@ -1,0 +1,12 @@
+{
+  "id": "webextensionskipredirect",
+  "title": "webextension-skip-redirect",
+  "url": "https://github.com/sblask-webextensions/webextension-skip-redirect",
+  "category": "GitHub Repos",
+  "description": "Skips directly to final URL",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

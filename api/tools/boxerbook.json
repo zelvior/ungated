@@ -1,0 +1,12 @@
+{
+  "id": "boxerbook",
+  "title": "Boxerbook",
+  "url": "https://boxerbook.com/developers",
+  "category": "APIs",
+  "description": "Professional boxing: boxers, bouts, schedule, results, world titles and rankings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

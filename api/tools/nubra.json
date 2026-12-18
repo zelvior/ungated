@@ -1,0 +1,12 @@
+{
+  "id": "nubra",
+  "title": "Nubra",
+  "url": "https://nubra.io/products/api/docs/",
+  "category": "APIs",
+  "description": "Indian broker API: orders, quotes, historical data, option chains with Greeks and live feeds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

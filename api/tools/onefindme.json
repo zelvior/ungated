@@ -1,0 +1,12 @@
+{
+  "id": "onefindme",
+  "title": "OneFindMe",
+  "url": "https://onefindme.com/mcp",
+  "category": "APIs",
+  "description": "Search AliExpress in any language: price, rating and orders for the delivery country",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

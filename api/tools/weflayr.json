@@ -1,0 +1,11 @@
+{
+  "id": "weflayr",
+  "title": "Weflayr",
+  "url": "https://weflayr.com/",
+  "category": "AI Tools",
+  "description": "Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "coronavirusintheuk",
+  "title": "Coronavirus in the UK",
+  "url": "https://coronavirus.data.gov.uk/details/developers-guide",
+  "category": "APIs",
+  "description": "UK Government coronavirus data, including deaths and cases by region",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

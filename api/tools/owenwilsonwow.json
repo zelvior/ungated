@@ -1,0 +1,12 @@
+{
+  "id": "owenwilsonwow",
+  "title": "Owen Wilson Wow",
+  "url": "https://owen-wilson-wow-api.herokuapp.com",
+  "category": "APIs",
+  "description": "API for actor Owen Wilson's \"wow\" exclamations in movies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

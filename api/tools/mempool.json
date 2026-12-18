@@ -1,0 +1,12 @@
+{
+  "id": "mempool",
+  "title": "Mempool",
+  "url": "https://mempool.space/api",
+  "category": "APIs",
+  "description": "Bitcoin API Service focusing on the transaction fee",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

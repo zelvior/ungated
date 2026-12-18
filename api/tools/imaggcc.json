@@ -1,0 +1,12 @@
+{
+  "id": "imaggcc",
+  "title": "imagg.cc",
+  "url": "https://imagg.cc/api/",
+  "category": "APIs",
+  "description": "Image hosting with direct image links and a free API key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

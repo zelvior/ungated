@@ -1,0 +1,12 @@
+{
+  "id": "buywhere",
+  "title": "BuyWhere",
+  "url": "https://buywhere.ai",
+  "category": "APIs",
+  "description": "Real-time product catalog API for AI agents across merchants in 7 countries (SG, MY, TH, VN, PH, ID, US)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gh-pulumi",
+  "title": "Pulumi",
+  "url": "https://github.com/pulumi/pulumi",
+  "category": "GitHub Repos",
+  "description": "Infrastructure as Code using real programming languages (TS, Python, Go).",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

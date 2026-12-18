@@ -1,0 +1,12 @@
+{
+  "id": "-net-test",
+  "title": ".NET Test",
+  "url": "https://agenticskills.io/skills/dotnet-test",
+  "category": "Agentic Skills",
+  "description": "Run .NET tests, write or repair them, review their quality, and check that they catch changes made.",
+  "tags": [
+    "agentic-skills",
+    "testing"
+  ],
+  "price": "Free"
+}

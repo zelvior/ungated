@@ -1,0 +1,12 @@
+{
+  "id": "koreanleaguestandings",
+  "title": "Korean League Standings",
+  "url": "https://thesportswave.net/developers",
+  "category": "APIs",
+  "description": "Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

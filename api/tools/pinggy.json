@@ -1,0 +1,11 @@
+{
+  "id": "pinggy",
+  "title": "Pinggy",
+  "url": "https://pinggy.io",
+  "category": "Developer Tools",
+  "description": "Public URLs for localhost with a single command, no downloads required. HTTPS / TCP / TLS tunnels. The free plan has …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

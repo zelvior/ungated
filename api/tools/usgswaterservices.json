@@ -1,0 +1,12 @@
+{
+  "id": "usgswaterservices",
+  "title": "USGS Water Services",
+  "url": "https://waterservices.usgs.gov/",
+  "category": "APIs",
+  "description": "Water quality and level info for rivers and lakes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

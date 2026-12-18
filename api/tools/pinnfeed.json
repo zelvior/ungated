@@ -1,0 +1,12 @@
+{
+  "id": "pinnfeed",
+  "title": "PinnFeed",
+  "url": "https://pinnfeed.io/docs",
+  "category": "APIs",
+  "description": "Real-time Pinnacle odds over REST and WebSocket, with no-vig prices, drops and closing lines",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fraudlabspro",
+  "title": "FraudLabs Pro",
+  "url": "https://www.fraudlabspro.com",
+  "category": "AI Tools",
+  "description": "Screen an order transaction for credit card payment fraud. This REST API will detect all possible fraud traits based …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

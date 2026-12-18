@@ -1,0 +1,12 @@
+{
+  "id": "emailrep",
+  "title": "EmailRep",
+  "url": "https://docs.emailrep.io/",
+  "category": "APIs",
+  "description": "Email address threat and risk prediction",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

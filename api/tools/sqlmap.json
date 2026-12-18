@@ -1,0 +1,12 @@
+{
+  "id": "sqlmap",
+  "title": "SQLMap",
+  "url": "https://github.com/sqlmapproject/sqlmap",
+  "category": "GitHub Repos",
+  "description": "Automatic SQL injection and database takeover tool.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

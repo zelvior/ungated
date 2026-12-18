@@ -1,0 +1,11 @@
+{
+  "id": "velixir",
+  "title": "velixir",
+  "url": "https://velixir.net/",
+  "category": "Cloud & Hosting",
+  "description": "EU-hosted PaaS that builds web apps from source in any language (Node.js, Python, Go, Ruby, PHP, Java, Elixir, Rust, …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

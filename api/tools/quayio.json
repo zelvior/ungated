@@ -1,0 +1,11 @@
+{
+  "id": "quayio",
+  "title": "quay.io",
+  "url": "https://quay.io/",
+  "category": "Freebies",
+  "description": "Build and store container images with unlimited free public repositories",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

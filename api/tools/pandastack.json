@@ -1,0 +1,11 @@
+{
+  "id": "pandastack",
+  "title": "PandaStack",
+  "url": "https://www.pandastack.io/",
+  "category": "Cloud & Hosting",
+  "description": "An eco-system for developers includes web hosting in different formats (static web hosting, container based web hosti…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

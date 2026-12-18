@@ -1,0 +1,12 @@
+{
+  "id": "thejobs",
+  "title": "The Jobs",
+  "url": "https://rapidapi.com/thejobsapi/api/the-jobs-api-us-canada-job-search",
+  "category": "APIs",
+  "description": "US and Canada employer jobs, search and change feeds; 250 free records per month",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pcloudcom",
+  "title": "pcloud.com",
+  "url": "https://www.pcloud.com/",
+  "category": "Freebies",
+  "description": "Cloud storage service. Up to 10 GB of free storage",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

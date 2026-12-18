@@ -1,0 +1,12 @@
+{
+  "id": "podio",
+  "title": "Podio",
+  "url": "https://developers.podio.com",
+  "category": "APIs",
+  "description": "File sharing and productivity",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "framejet",
+  "title": "Framejet",
+  "url": "https://framejet.dev/docs",
+  "category": "APIs",
+  "description": "Website screenshot API with cookie banners and chat widgets removed; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

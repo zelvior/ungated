@@ -1,0 +1,11 @@
+{
+  "id": "kogiqa",
+  "title": "kogiQA",
+  "url": "https://kogiqa.com",
+  "category": "Developer Tools",
+  "description": "A web UI automation tool that functions without the need for selectors. Every developer gets 500 actions per month fo…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

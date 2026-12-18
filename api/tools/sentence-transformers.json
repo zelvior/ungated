@@ -1,0 +1,12 @@
+{
+  "id": "sentence-transformers",
+  "title": "sentence-transformers",
+  "url": "https://skills.rest/skill/sentence-transformers",
+  "category": "Agentic Skills",
+  "description": "Generate sentence, text, and image embeddings with pre-trained transformer models.",
+  "tags": [
+    "agentic-skills",
+    "data---analytics"
+  ],
+  "price": "Free"
+}

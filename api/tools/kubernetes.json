@@ -1,0 +1,12 @@
+{
+  "id": "kubernetes",
+  "title": "kubernetes",
+  "url": "https://github.com/kubernetes/kubernetes",
+  "category": "GitHub Repos",
+  "description": "Production-Grade Container Scheduling and Management.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

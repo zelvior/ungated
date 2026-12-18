@@ -1,0 +1,12 @@
+{
+  "id": "aylientextanalysis",
+  "title": "Aylien Text Analysis",
+  "url": "https://docs.aylien.com/textapi/#getting-started",
+  "category": "APIs",
+  "description": "A collection of information retrieval and natural language APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

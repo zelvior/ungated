@@ -1,0 +1,11 @@
+{
+  "id": "lingodev",
+  "title": "Lingo.dev",
+  "url": "https://lingo.dev",
+  "category": "Productivity",
+  "description": "Open-source AI-powered CLI for web & mobile localization. Bring your own LLM, or use 10,000 free words every month vi…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

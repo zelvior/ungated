@@ -1,0 +1,12 @@
+{
+  "id": "tronalddump",
+  "title": "Tronald Dump",
+  "url": "https://www.tronalddump.io/",
+  "category": "APIs",
+  "description": "The dumbest things Donald Trump has ever said",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

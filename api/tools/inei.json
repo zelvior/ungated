@@ -1,0 +1,12 @@
+{
+  "id": "inei",
+  "title": "INEI",
+  "url": "http://iinei.inei.gob.pe/microdatos/",
+  "category": "APIs",
+  "description": "Peruvian Statistical Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

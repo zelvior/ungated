@@ -1,0 +1,11 @@
+{
+  "id": "gokanbanio",
+  "title": "gokanban.io",
+  "url": "https://gokanban.io",
+  "category": "Productivity",
+  "description": "Syntax-based, no registration Kanban Board for fast use. Free with no limitations.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

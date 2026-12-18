@@ -1,0 +1,12 @@
+{
+  "id": "speakai",
+  "title": "Speak AI",
+  "url": "https://docs.speakai.co",
+  "category": "APIs",
+  "description": "Transcribe and analyze audio and video in 100+ languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

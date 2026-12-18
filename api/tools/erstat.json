@@ -1,0 +1,12 @@
+{
+  "id": "erstat",
+  "title": "ERstat",
+  "url": "https://erstat.ca/developers",
+  "category": "APIs",
+  "description": "Live Canadian emergency room closures and service disruptions, by province",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

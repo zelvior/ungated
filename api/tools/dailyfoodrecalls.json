@@ -1,0 +1,12 @@
+{
+  "id": "dailyfoodrecalls",
+  "title": "Daily Food Recalls",
+  "url": "https://dailyfoodrecalls.com/api/",
+  "category": "APIs",
+  "description": "U.S. FDA and USDA food recalls, merged and normalized, updated daily",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

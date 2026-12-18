@@ -1,0 +1,12 @@
+{
+  "id": "potterdb",
+  "title": "PotterDB",
+  "url": "https://docs.potterdb.com/",
+  "category": "APIs",
+  "description": "Harry Potter universe database with characters, spells, potions and more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cloudiam",
+  "title": "Cloud-IAM",
+  "url": "https://www.cloud-iam.com/",
+  "category": "Productivity",
+  "description": "Keycloak Identity and Access Management as a Service. Free up to 100 users and one realm.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "frankfurter",
+  "title": "Frankfurter",
+  "url": "https://frankfurter.dev",
+  "category": "APIs",
+  "description": "Exchange rates, currency conversion and time series",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

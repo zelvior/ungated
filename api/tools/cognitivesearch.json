@@ -1,0 +1,11 @@
+{
+  "id": "cognitivesearch",
+  "title": "Cognitive Search",
+  "url": "https://azure.microsoft.com/services/search/#features",
+  "category": "Cloud & Hosting",
+  "description": "AI-based search and indexation service, free for 10,000 documents",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

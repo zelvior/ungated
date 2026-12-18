@@ -1,0 +1,12 @@
+{
+  "id": "artinstituteofchicago",
+  "title": "Art Institute of Chicago",
+  "url": "https://api.artic.edu/docs/",
+  "category": "APIs",
+  "description": "Art",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "buildpulse",
+  "title": "BuildPulse",
+  "url": "https://buildpulse.io/products/runners",
+  "category": "Developer Tools",
+  "description": "Faster runners for GitHub Actions, CircleCI and Semaphore. 3,000 free minutes every month, no credit card required.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

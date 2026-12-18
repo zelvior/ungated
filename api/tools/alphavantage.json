@@ -1,0 +1,12 @@
+{
+  "id": "alphavantage",
+  "title": "Alpha Vantage",
+  "url": "https://www.alphavantage.co/",
+  "category": "APIs",
+  "description": "Realtime and historical stock data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

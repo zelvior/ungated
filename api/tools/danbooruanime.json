@@ -1,0 +1,12 @@
+{
+  "id": "danbooruanime",
+  "title": "Danbooru Anime",
+  "url": "https://danbooru.donmai.us/wiki_pages/help:api",
+  "category": "APIs",
+  "description": "Thousands of anime artist database to find good anime art",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

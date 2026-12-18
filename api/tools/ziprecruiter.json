@@ -1,0 +1,12 @@
+{
+  "id": "ziprecruiter",
+  "title": "ZipRecruiter",
+  "url": "https://www.ziprecruiter.com/publishers",
+  "category": "APIs",
+  "description": "Job search app and website",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

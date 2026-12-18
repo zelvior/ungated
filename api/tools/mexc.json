@@ -1,0 +1,12 @@
+{
+  "id": "mexc",
+  "title": "Mexc",
+  "url": "https://www.mexc.com/api-docs",
+  "category": "APIs",
+  "description": "Cryptocurrency info, place order",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "quran",
+  "title": "Quran",
+  "url": "https://quran.api-docs.io/",
+  "category": "APIs",
+  "description": "RESTful Quran API with multiple languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

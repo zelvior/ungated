@@ -1,0 +1,12 @@
+{
+  "id": "googlesheets",
+  "title": "Google Sheets",
+  "url": "https://developers.google.com/sheets/api/reference/rest",
+  "category": "APIs",
+  "description": "API to read, write, and format Google Sheets data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

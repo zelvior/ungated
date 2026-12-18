@@ -1,0 +1,12 @@
+{
+  "id": "associatedpress",
+  "title": "Associated Press",
+  "url": "https://developer.ap.org/",
+  "category": "APIs",
+  "description": "Search for news and metadata from Associated Press",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "stanzavatvalidator",
+  "title": "Stanza VAT Validator",
+  "url": "https://stanzaapi.com/tools/vat-validator",
+  "category": "APIs",
+  "description": "Validate EU and UK VAT numbers with country formats, checksums, and VIES status",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

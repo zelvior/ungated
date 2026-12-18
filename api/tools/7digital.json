@@ -1,0 +1,12 @@
+{
+  "id": "7digital",
+  "title": "7digital",
+  "url": "https://docs.7digital.com/reference",
+  "category": "APIs",
+  "description": "Api of Music store 7digital",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

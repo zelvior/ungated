@@ -1,0 +1,12 @@
+{
+  "id": "transcapi",
+  "title": "TransCAPI",
+  "url": "https://www.transcapi.com/docs",
+  "category": "APIs",
+  "description": "Live bus and rail departures, vehicles, disruptions and journey planning for Great Britain",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

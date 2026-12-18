@@ -1,0 +1,12 @@
+{
+  "id": "playscan",
+  "title": "PlayScan",
+  "url": "https://developer.playscan.app/docs",
+  "category": "APIs",
+  "description": "Sheet music photos, scans and PDFs to MusicXML, MXL and MIDI (OMR)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "transportforswitzerland",
+  "title": "Transport for Switzerland",
+  "url": "https://opentransportdata.swiss/en/",
+  "category": "APIs",
+  "description": "Official Swiss Public Transport Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

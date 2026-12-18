@@ -1,0 +1,11 @@
+{
+  "id": "backblazecom",
+  "title": "backblaze.com",
+  "url": "https://www.backblaze.com/b2/",
+  "category": "Cloud & Hosting",
+  "description": "Backblaze B2 cloud storage. Free 10 GB (Amazon S3-like) object storage for unlimited time",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

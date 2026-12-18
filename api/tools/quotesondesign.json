@@ -1,0 +1,12 @@
+{
+  "id": "quotesondesign",
+  "title": "Quotes on Design",
+  "url": "https://quotesondesign.com/api/",
+  "category": "APIs",
+  "description": "Inspirational Quotes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

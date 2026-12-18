@@ -1,0 +1,12 @@
+{
+  "id": "fundingsignals",
+  "title": "Funding Signals",
+  "url": "https://fundingsignals.net/docs",
+  "category": "APIs",
+  "description": "Companies that just raised funding, scored as sales leads, from public SEC filings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

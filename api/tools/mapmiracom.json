@@ -1,0 +1,11 @@
+{
+  "id": "mapmiracom",
+  "title": "mapmira.com",
+  "url": "https://mapmira.com/",
+  "category": "Freebies",
+  "description": "Map tiles, geocoding, routing, and map matching APIs. Free each month: 25,000 map loads, 100,000 raw tiles, 30,000 se…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

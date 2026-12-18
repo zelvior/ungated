@@ -1,0 +1,12 @@
+{
+  "id": "nonobench",
+  "title": "Nonobench",
+  "url": "https://www.nonobench.com/how-it-works",
+  "category": "APIs",
+  "description": "Open-source benchmark of how well LLMs solve nonogram puzzles",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

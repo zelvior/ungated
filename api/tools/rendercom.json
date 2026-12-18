@@ -1,0 +1,11 @@
+{
+  "id": "rendercom",
+  "title": "render.com",
+  "url": "https://render.com",
+  "category": "Cloud & Hosting",
+  "description": "Unified cloud to build and run apps and sites with free SSL, a global CDN, private networks, auto-deploys from Git, a…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "usautocomplete",
+  "title": "US Autocomplete",
+  "url": "https://www.smarty.com/docs/cloud/us-autocomplete-pro-api",
+  "category": "APIs",
+  "description": "Enter address data quickly with real-time address suggestions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

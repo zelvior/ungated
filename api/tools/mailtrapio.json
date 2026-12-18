@@ -1,0 +1,11 @@
+{
+  "id": "mailtrapio",
+  "title": "Mailtrap.io",
+  "url": "https://mailtrap.io/",
+  "category": "Productivity",
+  "description": "Email API and SMTP with 4,000 emails/month free, limited to 150 emails/day. Email Marketing includes 500 contacts and…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

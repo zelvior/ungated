@@ -1,0 +1,12 @@
+{
+  "id": "dalanceprocs",
+  "title": "dalance/procs",
+  "url": "https://github.com/dalance/procs",
+  "category": "GitHub Repos",
+  "description": "A modern replacement for <code class=\"language-plaintext highlighter-rouge\">ps</code> written in Rust with colored output.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

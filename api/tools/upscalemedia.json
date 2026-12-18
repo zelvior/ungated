@@ -1,0 +1,12 @@
+{
+  "id": "upscalemedia",
+  "title": "Upscale Media",
+  "url": "https://www.upscale-media.ai/api-docs",
+  "category": "APIs",
+  "description": "Upscale photos and images up to 4x, rebuilding detail instead of stretching pixels",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

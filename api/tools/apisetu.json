@@ -1,0 +1,12 @@
+{
+  "id": "apisetu",
+  "title": "API Setu",
+  "url": "https://www.apisetu.gov.in/",
+  "category": "APIs",
+  "description": "An Indian Government platform that provides a lot of APIS for KYC, business, education & employment",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "prexview",
+  "title": "PrexView",
+  "url": "https://prexview.com",
+  "category": "APIs",
+  "description": "Data from XML or JSON to PDF, HTML or Image",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

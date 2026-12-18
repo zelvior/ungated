@@ -1,0 +1,12 @@
+{
+  "id": "hirakocr",
+  "title": "Hirak OCR",
+  "url": "https://ocr.hirak.site/",
+  "category": "APIs",
+  "description": "Image to text -text recognition- from image more than 100 language, accurate, unlimited requests",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

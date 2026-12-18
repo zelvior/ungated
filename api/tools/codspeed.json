@@ -1,0 +1,11 @@
+{
+  "id": "codspeed",
+  "title": "CodSpeed",
+  "url": "https://codspeed.io",
+  "category": "Developer Tools",
+  "description": "Automate performance tracking in your CI pipelines. Catch performance regressions before deployment, thanks to precis…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

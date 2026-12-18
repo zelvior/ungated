@@ -1,0 +1,12 @@
+{
+  "id": "shikimori",
+  "title": "Shikimori",
+  "url": "https://shikimori.one/api/doc",
+  "category": "APIs",
+  "description": "Anime discovery, tracking, forum, rates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "randomuselessfacts",
+  "title": "Random Useless Facts",
+  "url": "https://uselessfacts.jsph.pl/",
+  "category": "APIs",
+  "description": "Get useless, but true facts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

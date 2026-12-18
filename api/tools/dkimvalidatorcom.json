@@ -1,0 +1,11 @@
+{
+  "id": "dkimvalidatorcom",
+  "title": "dkimvalidator.com",
+  "url": "https://dkimvalidator.com/",
+  "category": "Productivity",
+  "description": "Test if the email's DNS/SPF/DKIM/DMARC settings are correct, free service by roundsphere.com",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

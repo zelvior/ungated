@@ -1,0 +1,11 @@
+{
+  "id": "codemagicio",
+  "title": "codemagic.io",
+  "url": "https://codemagic.io/",
+  "category": "Developer Tools",
+  "description": "Free 500 build minutes/month",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

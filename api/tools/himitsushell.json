@@ -1,0 +1,11 @@
+{
+  "id": "himitsushell",
+  "title": "HimitsuShell",
+  "url": "https://himitsushell.com",
+  "category": "Developer Tools",
+  "description": "A shell script DRM compiler that converts shell scripts into obfuscated binaries using an embedded shell interpreter …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

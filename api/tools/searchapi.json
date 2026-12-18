@@ -1,0 +1,12 @@
+{
+  "id": "searchapi",
+  "title": "SearchApi",
+  "url": "https://www.searchapi.io/docs/google",
+  "category": "APIs",
+  "description": "Google, Bing, YouTube, Amazon and Google Maps search results as structured JSON",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

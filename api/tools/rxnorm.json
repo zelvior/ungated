@@ -1,0 +1,12 @@
+{
+  "id": "rxnorm",
+  "title": "RxNorm",
+  "url": "https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html",
+  "category": "APIs",
+  "description": "Normalized drug names, RxCUIs and NDC codes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

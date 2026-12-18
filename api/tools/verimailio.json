@@ -1,0 +1,11 @@
+{
+  "id": "verimailio",
+  "title": "verimail.io",
+  "url": "https://verimail.io/",
+  "category": "Productivity",
+  "description": "Bulk and API email verification service. 100 free verifications/month",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "azure-pipelines",
+  "title": "Azure Pipelines",
+  "url": "https://agenticskills.io/skills/azure-pipelines",
+  "category": "Agentic Skills",
+  "description": "Author and operate CI/CD pipelines on Azure: YAML pipelines, multi-stage builds, environments.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

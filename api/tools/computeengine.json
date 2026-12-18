@@ -1,0 +1,11 @@
+{
+  "id": "computeengine",
+  "title": "Compute Engine",
+  "url": "https://cloud.google.com/compute",
+  "category": "Cloud & Hosting",
+  "description": "1 non-preemptible e2-micro, 30GB HDD, 5GB snapshot storage (restricted to certain regions), 1 GB network egress from …",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

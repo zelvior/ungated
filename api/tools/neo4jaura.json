@@ -1,0 +1,11 @@
+{
+  "id": "neo4jaura",
+  "title": "Neo4j Aura",
+  "url": "https://neo4j.com/cloud/aura/",
+  "category": "Cloud & Hosting",
+  "description": "Managed native Graph DBMS / analytics platform with a Cypher query language and a REST API. Limits on graph size (200…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "enterno",
+  "title": "Enterno",
+  "url": "https://enterno.io/en/api-docs",
+  "category": "APIs",
+  "description": "HTTP headers, DNS, SSL, WHOIS and redirect checks as plain text, JSON or CSV",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

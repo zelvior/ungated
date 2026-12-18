@@ -1,0 +1,11 @@
+{
+  "id": "fossa",
+  "title": "FOSSA",
+  "url": "https://fossa.com/",
+  "category": "Freebies",
+  "description": "Scalable, end-to-end management for third-party code, license compliance and vulnerabilities.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

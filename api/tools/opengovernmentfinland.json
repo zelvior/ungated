@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentfinland",
+  "title": "Open Government, Finland",
+  "url": "https://www.avoindata.fi/en",
+  "category": "APIs",
+  "description": "Finland Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "unplugg",
+  "title": "Unplugg",
+  "url": "https://unplu.gg/test_api.html",
+  "category": "APIs",
+  "description": "Forecasting API for timeseries data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

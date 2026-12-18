@@ -1,0 +1,12 @@
+{
+  "id": "stophy",
+  "title": "Stophy",
+  "url": "https://docs.stophy.dev",
+  "category": "APIs",
+  "description": "One API to search the web, read what people say, and look up products, places, jobs and homes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

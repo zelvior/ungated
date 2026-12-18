@@ -1,0 +1,12 @@
+{
+  "id": "onwater",
+  "title": "OnWater",
+  "url": "https://onwater.io/",
+  "category": "APIs",
+  "description": "Determine if a lat/lon is on water or land",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "usernote",
+  "title": "UserNote",
+  "url": "https://getusernote.com/",
+  "category": "Productivity",
+  "description": "A user feedback tool to capture most wanted features, free supports up to 50 feature ideas and unlimited votes.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

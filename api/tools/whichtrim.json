@@ -1,0 +1,12 @@
+{
+  "id": "whichtrim",
+  "title": "WhichTrim",
+  "url": "https://whichtrim.com/developers/",
+  "category": "APIs",
+  "description": "US vehicle recalls, complaints, fuel economy, crash ratings, service bulletins and VIN decoding",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

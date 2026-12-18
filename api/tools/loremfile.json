@@ -1,0 +1,12 @@
+{
+  "id": "loremfile",
+  "title": "loremfile",
+  "url": "https://loremfile.dev/docs/manifest",
+  "category": "APIs",
+  "description": "Hotlinkable CC0 sample files in 78 formats, each with a SHA-256 in a JSON manifest",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

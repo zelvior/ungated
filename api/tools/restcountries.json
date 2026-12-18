@@ -1,0 +1,12 @@
+{
+  "id": "restcountries",
+  "title": "REST Countries",
+  "url": "https://restcountries.com",
+  "category": "APIs",
+  "description": "Get information about countries via a RESTful API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

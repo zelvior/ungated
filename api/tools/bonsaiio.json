@@ -1,0 +1,11 @@
+{
+  "id": "bonsaiio",
+  "title": "bonsai.io",
+  "url": "https://bonsai.io/",
+  "category": "Developer Tools",
+  "description": "Free 1 GB memory and 1 GB storage",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "coverallsio",
+  "title": "coveralls.io",
+  "url": "https://coveralls.io/",
+  "category": "Developer Tools",
+  "description": "Display test coverage reports, free for Open Source",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

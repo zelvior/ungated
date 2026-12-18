@@ -1,0 +1,12 @@
+{
+  "id": "pictograph",
+  "title": "Pictograph",
+  "url": "https://pictograph.io/docs/api-reference",
+  "category": "APIs",
+  "description": "Train custom vision models and run them as real-time detection endpoints, with a free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

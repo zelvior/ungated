@@ -1,0 +1,11 @@
+{
+  "id": "convexdev",
+  "title": "convex.dev",
+  "url": "https://convex.dev/",
+  "category": "Cloud & Hosting",
+  "description": "Reactive backend as a service, hosting your data (documents with relationships & serializable ACID transactions), ser…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

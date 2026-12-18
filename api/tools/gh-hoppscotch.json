@@ -1,0 +1,12 @@
+{
+  "id": "gh-hoppscotch",
+  "title": "Hoppscotch",
+  "url": "https://github.com/hoppscotch/hoppscotch",
+  "category": "GitHub Repos",
+  "description": "Open-source API development ecosystem, an alternative to Postman/Insomnia.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

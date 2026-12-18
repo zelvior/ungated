@@ -1,0 +1,12 @@
+{
+  "id": "pdf",
+  "title": "PDF",
+  "url": "https://agenticskills.io/skills/pdf",
+  "category": "Agentic Skills",
+  "description": "Extract text/tables, create new PDFs, merge/split documents, handle forms and OCR.",
+  "tags": [
+    "agentic-skills",
+    "documents"
+  ],
+  "price": "Free"
+}

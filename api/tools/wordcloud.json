@@ -1,0 +1,12 @@
+{
+  "id": "wordcloud",
+  "title": "Word Cloud",
+  "url": "https://wordcloudapi.com/",
+  "category": "APIs",
+  "description": "Easily create word clouds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

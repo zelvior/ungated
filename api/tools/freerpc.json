@@ -1,0 +1,12 @@
+{
+  "id": "freerpc",
+  "title": "FreeRPC",
+  "url": "https://freerpc.com",
+  "category": "APIs",
+  "description": "Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

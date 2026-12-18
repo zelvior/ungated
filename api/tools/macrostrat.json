@@ -1,0 +1,12 @@
+{
+  "id": "macrostrat",
+  "title": "Macrostrat",
+  "url": "https://macrostrat.org/api",
+  "category": "APIs",
+  "description": "Geologic maps, rock columns and stratigraphy data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

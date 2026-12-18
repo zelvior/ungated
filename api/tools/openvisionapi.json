@@ -1,0 +1,12 @@
+{
+  "id": "openvisionapi",
+  "title": "OpenVisionAPI",
+  "url": "https://openvisionapi.com",
+  "category": "APIs",
+  "description": "Open source computer vision API based on open source models",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "coderabbitai",
+  "title": "coderabbit.ai",
+  "url": "https://coderabbit.ai",
+  "category": "Developer Tools",
+  "description": "AI-powered code review tool that integrates with GitHub/GitLab. Free tier includes 200 files/hour, 3 reviews per hour…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

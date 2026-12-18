@@ -1,0 +1,12 @@
+{
+  "id": "deep-research",
+  "title": "Deep Research",
+  "url": "https://agenticskills.io/skills/deep-research",
+  "category": "Agentic Skills",
+  "description": "Autonomous multi-step research using a Gemini Deep Research agent — produces thorough, cited reports.",
+  "tags": [
+    "agentic-skills",
+    "research"
+  ],
+  "price": "Free"
+}

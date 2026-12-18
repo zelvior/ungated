@@ -1,0 +1,12 @@
+{
+  "id": "pvgis",
+  "title": "PVGIS",
+  "url": "https://joint-research-centre.ec.europa.eu/pvgis-photovoltaic-geographical-information-system/getting-started-pvgis/api-non-interactive-service",
+  "category": "APIs",
+  "description": "EU solar radiation and photovoltaic performance estimates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

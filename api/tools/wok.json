@@ -1,0 +1,12 @@
+{
+  "id": "wok",
+  "title": "WOK",
+  "url": "https://woksteamapi.com/docs",
+  "category": "APIs",
+  "description": "Steam inventories, item prices and player profiles for CS2, Rust, TF2 and Dota 2",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

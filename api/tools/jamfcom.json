@@ -1,0 +1,11 @@
+{
+  "id": "jamfcom",
+  "title": "jamf.com",
+  "url": "https://www.jamf.com/",
+  "category": "Productivity",
+  "description": "Device management for iPads, iPhones, and Macs, three devices free",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ollama",
+  "title": "Ollama",
+  "url": "https://github.com/ollama/ollama",
+  "category": "GitHub Repos",
+  "description": "Run large language models (Llama 3.2, Mistral) locally.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

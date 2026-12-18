@@ -1,0 +1,11 @@
+{
+  "id": "mapboxcom",
+  "title": "mapbox.com",
+  "url": "https://www.mapbox.com/",
+  "category": "Freebies",
+  "description": "Maps, geospatial services and SDKs for displaying map data.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

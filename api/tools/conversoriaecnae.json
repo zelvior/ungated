@@ -1,0 +1,12 @@
+{
+  "id": "conversoriaecnae",
+  "title": "Conversor IAE CNAE",
+  "url": "https://www.conversoriaecnae.es/api/v1/docs",
+  "category": "APIs",
+  "description": "Spanish IAE/CNAE tax activity codes, 2009→2025 crosswalk and AEAT obligations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

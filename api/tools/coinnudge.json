@@ -1,0 +1,12 @@
+{
+  "id": "coinnudge",
+  "title": "CoinNudge",
+  "url": "https://coinnudge.site/data/api-docs",
+  "category": "APIs",
+  "description": "Current crypto market breadth, funding and open-interest research datasets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

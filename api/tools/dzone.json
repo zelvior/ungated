@@ -1,0 +1,12 @@
+{
+  "id": "dzone",
+  "title": "DZone",
+  "url": "https://dzone.com",
+  "category": "Freebies",
+  "description": "Developer community with articles, guides, and trends.",
+  "tags": [
+    "freebies",
+    "developer"
+  ],
+  "price": "Free"
+}

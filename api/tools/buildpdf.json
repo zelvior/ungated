@@ -1,0 +1,12 @@
+{
+  "id": "buildpdf",
+  "title": "BuildPDF",
+  "url": "https://buildpdf.co/api/docs",
+  "category": "APIs",
+  "description": "Convert HTML, images, and text to PDF",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

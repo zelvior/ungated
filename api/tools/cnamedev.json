@@ -1,0 +1,11 @@
+{
+  "id": "cnamedev",
+  "title": "cname.dev",
+  "url": "https://cname.dev/",
+  "category": "Developer Tools",
+  "description": "Free and secure dynamic reverse proxy service.",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

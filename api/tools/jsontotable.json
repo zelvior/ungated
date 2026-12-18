@@ -1,0 +1,11 @@
+{
+  "id": "jsontotable",
+  "title": "JSON to Table",
+  "url": "https://jsontotable.org",
+  "category": "AI Tools",
+  "description": "Convert JSON into an interactive table for quick viewing, editing, and sharing online.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

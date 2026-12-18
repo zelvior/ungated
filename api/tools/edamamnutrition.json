@@ -1,0 +1,12 @@
+{
+  "id": "edamamnutrition",
+  "title": "Edamam nutrition",
+  "url": "https://developer.edamam.com/edamam-docs-nutrition-api",
+  "category": "APIs",
+  "description": "Nutrition Analysis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

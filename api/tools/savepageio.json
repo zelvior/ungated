@@ -1,0 +1,12 @@
+{
+  "id": "savepageio",
+  "title": "SavePage.io",
+  "url": "https://www.savepage.io",
+  "category": "APIs",
+  "description": "A free, RESTful API used to screenshot any desktop, or mobile website",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "datalore",
+  "title": "Datalore",
+  "url": "https://datalore.jetbrains.com",
+  "category": "AI Tools",
+  "description": "Python notebooks by Jetbrains. Includes 10 GB of storage and 120 hours of runtime each month.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

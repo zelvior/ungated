@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ungated API — JSON Endpoints &amp; Reference</title>
+  <meta name="description" content="Ungated Developer API: a static JSON endpoint for all 1,400+ curated free-tier tools, categories, and metadata. No keys, no rate limits." />
+  <meta name="author" content="Zelvior (Zelvior-Labs)" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#faf9f5" />
+  <!-- TODO(SEO): replace "ungated.example.com" with your actual deploy domain -->
+  <link rel="canonical" href="https://ungated.example.com/api" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ungated" />
+  <meta property="og:title" content="Ungated API — Developer Endpoints" />
+  <meta property="og:description" content="Static JSON API for the full Ungated tool directory. No keys, no rate limits." />
+  <meta property="og:url" content="https://ungated.example.com/api" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23faf9f5'/%3E%3Ctext%20x='32'%20y='46'%20font-family='Arial,sans-serif'%20font-size='38'%20font-weight='900'%20fill='%23cc785c'%20text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E" />
+  <!-- GridLine: used for every text (display + UI/body) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" />
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">ungated<span class="brand-dot">.</span></a>
+    <div class="nav-right">
+      <a class="nav-link" href="api.html">API</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="btn btn-primary" href="https://nowpayments.io/donation/zelviorhere" target="_blank" rel="noopener">Donate</a>
+    </div>
+  </header>
+
+  <section class="about-hero">
+    <h1 class="hero-title">Ungated API</h1>
+    <p class="hero-subtitle">
+      A fully static JSON endpoint for every tool in the directory. No API keys, no rate limits, no backend — just fetch the files.
+    </p>
+  </section>
+
+  <main class="container" style="display: grid; gap: 0;">
+    <section class="api-section">
+      <h2 class="group-title">Getting started</h2>
+      <p class="api-hint">Everything lives under the <code>/api</code> path, served as plain JSON. Swap <code>ungated.example.com</code> for the live domain below, or use a relative path if you're on the site.</p>
+      <div class="code-block"><code>const cats = await fetch("/api/categories.json").then(r => r.json());
+const freeAI = await fetch("/api/tools/category/ai-tools/free.json").then(r => r.json());</code></div>
+      <p class="api-hint">Full reference in machine-readable form: <a href="api/index.json" target="_blank" rel="noopener" style="color: var(--accent);">/api/index.json</a></p>
+    </section>
+
+    <section class="api-section">
+      <h2 class="group-title">Endpoints</h2>
+      <div class="ep-row"><span class="ep-method">GET</span><span class="ep-path">/api/meta.json</span><span class="ep-desc">Totals, category slugs, price values, generation date</span></div>
+      <div class="ep-row"><span class="ep-method">GET</span><span class="ep-path">/api/categories.json</span><span class="ep-desc">[{ name, slug, count }] — one per category</span></div>
+      <div class="ep-row"><span class="ep-method">GET</span><span class="ep-path">/api/tools.json</span><span class="ep-desc">All 1,437 tools</span></div>
+      <div class="ep-row"><span class="ep-method">GET</span><span class="ep-path">/api/tools/category/{slug}.json</span><span class="ep-desc">Tools in a category, e.g. /api/tools/category/ai-tools.json</span></div>
+      <div class="ep-row"><span class="ep-method">GET</span><span class="ep-path">/api/tools/category/{slug}/{price}.json</span><span class="ep-desc">Category + price, e.g. /developer-tools/free.json</span></div>
+      <div class="ep-row"><span class="ep-method">GET</span><span class="ep-path">/api/tools/{id}.json</span><span class="ep-desc">A single tool by its id, e.g. /api/tools/googlecolab.json</span></div>
+      <div class="ep-row"><span class="ep-method">GET</span><span class="ep-path">/api/index.json</span><span class="ep-desc">Machine-readable endpoint documentation</span></div>
+    </section>
+
+    <section class="api-section">
+      <h2 class="group-title">Object shape</h2>
+      <div class="code-block"><code>{
+  "id": "googlecolab",
+  "title": "Google Colab",
+  "url": "https://colab.research.google.com/",
+  "category": "AI Tools",
+  "description": "Notebooks with free GPU/TPU runtime",
+  "tags": ["ai-code"],
+  "price": "Free"
+}</code></div>
+    </section>
+
+    <section class="api-section">
+      <h2 class="group-title">Categories</h2>
+      <div class="code-block"><code>cloud-and-hosting   250
+developer-tools     290
+productivity        334
+freebies            371
+ai-tools            182
+design              10</code></div>
+    </section>
+  </main>
+
+  <nav id="fnav" class="fnav" aria-label="Quick navigation">
+    <a class="fnav-item" data-fnav="home" href="index.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+      <span>Home</span>
+    </a>
+    <a class="fnav-item" data-fnav="about" href="about.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <span>About</span>
+    </a>
+    <a class="fnav-item active" data-fnav="api" href="api.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+      <span>API</span>
+    </a>
+    <button class="fnav-item" data-fnav="saved" type="button">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+      <span>Saved</span>
+    </button>
+    <button class="fnav-item" data-fnav="ask" type="button">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Ask</span>
+    </button>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand">ungated<span class="brand-dot">.</span></span>
+        <p class="footer-tag">Stop gatekeeping. The Internet's best kept secrets, free for everyone.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-group">
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="index.html">Catalog</a></li>
+            <li><a class="footer-link" href="about.html">About &amp; Links</a></li>
+            <li><a class="footer-link" href="api.html">API</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-title">Zelvior</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="https://zelviorlabs.vercel.app" target="_blank" rel="noopener">Zelvior Labs</a></li>
+            <li><a class="footer-link" href="https://github.com/zelvior" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a class="footer-link" href="https://www.npmjs.com/~zelnpm" target="_blank" rel="noopener">npm</a></li>
+            <li><a class="footer-link" href="https://x.com/zelviorhere" target="_blank" rel="noopener">X / Twitter</a></li>
+            <li><a class="footer-link" href="https://youtube.com/@zelviorhere" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a class="footer-link" href="https://zelvior.blogspot.com" target="_blank" rel="noopener">Blog</a></li>
+            <li><a class="footer-link" href="https://linktr.ee/zelvior" target="_blank" rel="noopener">Linktree</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-title">Credentials</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="https://orcid.org/0009-0009-2376-367X" target="_blank" rel="noopener">ORCID</a></li>
+            <li><a class="footer-link" href="https://www.wikidata.org/wiki/Q142376942" target="_blank" rel="noopener">Wikidata (Zelvior)</a></li>
+            <li><a class="footer-link" href="https://www.wikidata.org/wiki/Q142377014" target="_blank" rel="noopener">Wikidata (Zelvior-Labs)</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-title">Community</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="https://discord.gg/UQfzQzymc" target="_blank" rel="noopener">Discord</a></li>
+            <li><a class="footer-link donate" href="https://nowpayments.io/donation/zelviorhere" target="_blank" rel="noopener">Donate</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

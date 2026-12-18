@@ -1,0 +1,12 @@
+{
+  "id": "nutritionix",
+  "title": "Nutritionix",
+  "url": "https://developer.nutritionix.com/",
+  "category": "APIs",
+  "description": "Worlds largest verified nutrition database",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

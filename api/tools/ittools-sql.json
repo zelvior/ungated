@@ -1,0 +1,13 @@
+{
+  "id": "ittools-sql",
+  "title": "IT-Tools SQL Formatter",
+  "url": "https://it-tools.tech/sql-prettifier",
+  "category": "Developer Tools",
+  "description": "Format and beautify complex SQL queries instantly, supporting multiple dialects.",
+  "tags": [
+    "sql",
+    "formatter",
+    "database"
+  ],
+  "price": "Free"
+}

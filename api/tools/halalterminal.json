@@ -1,0 +1,12 @@
+{
+  "id": "halalterminal",
+  "title": "Halal Terminal",
+  "url": "https://api.halalterminal.com/docs",
+  "category": "APIs",
+  "description": "Shariah-compliant stock and ETF screening across 5 methodologies, zakat and purification",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

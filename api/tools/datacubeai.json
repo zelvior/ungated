@@ -1,0 +1,12 @@
+{
+  "id": "datacubeai",
+  "title": "DataCube AI",
+  "url": "https://www.datacubeai.space/en/tools/ai-news-api",
+  "category": "APIs",
+  "description": "Daily curated AI industry news, funding rounds and trends in 8 languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

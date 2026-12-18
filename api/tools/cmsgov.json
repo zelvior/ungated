@@ -1,0 +1,12 @@
+{
+  "id": "cmsgov",
+  "title": "CMS.gov",
+  "url": "https://data.cms.gov/provider-data/",
+  "category": "APIs",
+  "description": "Access to the data from the CMS - medicare.gov",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

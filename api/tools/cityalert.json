@@ -1,0 +1,12 @@
+{
+  "id": "cityalert",
+  "title": "CityAlert",
+  "url": "https://cityalert.live/developers",
+  "category": "APIs",
+  "description": "Live public-safety incidents: crime, fire, disaster, weather and news from 650+ official feeds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

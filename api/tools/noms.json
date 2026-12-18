@@ -1,0 +1,12 @@
+{
+  "id": "noms",
+  "title": "Noms",
+  "url": "https://noms.sh/docs",
+  "category": "APIs",
+  "description": "Nutrition data for 3.7M foods and 298K brands across 230 countries, with barcodes and images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

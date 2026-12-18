@@ -1,0 +1,11 @@
+{
+  "id": "microsoftajax",
+  "title": "Microsoft Ajax",
+  "url": "https://learn.microsoft.com/en-us/aspnet/ajax/cdn/overview",
+  "category": "Cloud & Hosting",
+  "description": "The Microsoft Ajax CDN hosts popular third-party JavaScript libraries such as jQuery and enables you to easily add th…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "geoiphub",
+  "title": "GeoIPHub",
+  "url": "https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings",
+  "category": "APIs",
+  "description": "IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

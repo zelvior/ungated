@@ -1,0 +1,12 @@
+{
+  "id": "rendlet",
+  "title": "Rendlet",
+  "url": "https://rendlet.com/docs.md",
+  "category": "APIs",
+  "description": "HTML or JSON templates (invoice, itinerary) to PDF; free tier 100 docs/month",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

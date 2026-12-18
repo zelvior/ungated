@@ -1,0 +1,11 @@
+{
+  "id": "paraiocom",
+  "title": "paraio.com",
+  "url": "https://paraio.com",
+  "category": "Cloud & Hosting",
+  "description": "Backend service API with flexible authentication, full-text search and caching. Free for one app, 1GB of app data.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

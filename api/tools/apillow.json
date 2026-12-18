@@ -1,0 +1,12 @@
+{
+  "id": "apillow",
+  "title": "APIllow",
+  "url": "https://apillow.co/docs.html",
+  "category": "APIs",
+  "description": "Zillow property data: 50+ fields per listing by address, URL, ZPID or ZIP, with sold data and comps",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

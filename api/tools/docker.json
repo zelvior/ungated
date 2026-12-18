@@ -1,0 +1,12 @@
+{
+  "id": "docker",
+  "title": "docker",
+  "url": "https://github.com/docker/docker-ce",
+  "category": "GitHub Repos",
+  "description": "Docker Community Edition.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

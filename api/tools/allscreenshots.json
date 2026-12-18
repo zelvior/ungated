@@ -1,0 +1,12 @@
+{
+  "id": "allscreenshots",
+  "title": "Allscreenshots",
+  "url": "https://allscreenshots.com",
+  "category": "APIs",
+  "description": "Website screenshots and PDFs with full-page capture, dark mode and ad blocking",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

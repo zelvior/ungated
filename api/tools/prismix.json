@@ -1,0 +1,11 @@
+{
+  "id": "prismix",
+  "title": "Prismix",
+  "url": "https://prismix.dev",
+  "category": "Developer Tools",
+  "description": "Free REST API (GET /api/v1/statuses) returning real-time operational status for 75+ AI services including OpenAI, Ant…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

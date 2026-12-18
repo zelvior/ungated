@@ -1,0 +1,12 @@
+{
+  "id": "scrapingant",
+  "title": "ScrapingAnt",
+  "url": "https://scrapingant.com",
+  "category": "APIs",
+  "description": "Headless Chrome scraping with a simple API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

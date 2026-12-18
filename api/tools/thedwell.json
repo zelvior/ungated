@@ -1,0 +1,12 @@
+{
+  "id": "thedwell",
+  "title": "The Dwell",
+  "url": "https://the-dwell.com/api",
+  "category": "APIs",
+  "description": "US port congestion: vessels waiting, container and rail dwell, port volumes and imports",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

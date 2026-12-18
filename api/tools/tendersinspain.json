@@ -1,0 +1,12 @@
+{
+  "id": "tendersinspain",
+  "title": "Tenders in Spain",
+  "url": "https://tenders.guru/es/api",
+  "category": "APIs",
+  "description": "Get data for procurements in Spain in JSON format",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "indiaevchargingstations",
+  "title": "India EV Charging Stations",
+  "url": "https://ev-charging-stations-api.vercel.app/docs",
+  "category": "APIs",
+  "description": "Directory of public EV charging stations across India with connector and power specs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

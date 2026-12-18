@@ -1,0 +1,11 @@
+{
+  "id": "formcarrycom",
+  "title": "Formcarry.com",
+  "url": "https://formcarry.com",
+  "category": "Productivity",
+  "description": "HTTP POST Form endpoint, Free plan allows 100 monthly submissions.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

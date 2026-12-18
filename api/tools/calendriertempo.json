@@ -1,0 +1,12 @@
+{
+  "id": "calendriertempo",
+  "title": "Calendrier Tempo",
+  "url": "https://www.calendrier-tempo.fr/api-tempo",
+  "category": "APIs",
+  "description": "French EDF Tempo tariff: today's and tomorrow's colour, kWh prices and 15-day colour forecasts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

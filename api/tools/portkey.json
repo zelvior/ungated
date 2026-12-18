@@ -1,0 +1,11 @@
+{
+  "id": "portkey",
+  "title": "Portkey",
+  "url": "https://portkey.ai/",
+  "category": "AI Tools",
+  "description": "Control panel for Gen AI apps featuring an observability suite & an AI gateway. Send & log up to 10,000 requests for …",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

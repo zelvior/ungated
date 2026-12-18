@@ -1,0 +1,12 @@
+{
+  "id": "mariokarttour",
+  "title": "Mario Kart Tour",
+  "url": "https://mario-kart-tour-api.herokuapp.com/",
+  "category": "APIs",
+  "description": "API for Drivers, Karts, Gliders and Courses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

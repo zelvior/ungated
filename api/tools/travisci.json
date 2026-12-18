@@ -1,0 +1,12 @@
+{
+  "id": "travisci",
+  "title": "Travis CI",
+  "url": "https://docs.travis-ci.com/api/",
+  "category": "APIs",
+  "description": "Sync your GitHub projects with Travis CI to test your code in minutes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

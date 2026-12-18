@@ -1,0 +1,12 @@
+{
+  "id": "crustdata",
+  "title": "Crustdata",
+  "url": "https://docs.crustdata.com",
+  "category": "APIs",
+  "description": "People and company data covering profiles, headcount, funding and contacts",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

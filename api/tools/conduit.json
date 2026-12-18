@@ -1,0 +1,11 @@
+{
+  "id": "conduit",
+  "title": "Conduit",
+  "url": "https://conduit.email/",
+  "category": "Productivity",
+  "description": "Turn incoming emails into webhooks to trigger your API from emails. The service is completely free.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

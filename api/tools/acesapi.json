@@ -1,0 +1,12 @@
+{
+  "id": "acesapi",
+  "title": "AcesAPI",
+  "url": "https://acesapi.com/docs",
+  "category": "APIs",
+  "description": "ATP and WTA tennis since 2007: match results, draws, rankings, head to head, surface Elo and odds",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

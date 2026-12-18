@@ -1,0 +1,12 @@
+{
+  "id": "currencyscoop",
+  "title": "CurrencyScoop",
+  "url": "https://currencyscoop.com/api-documentation",
+  "category": "APIs",
+  "description": "Real-time and historical currency rates JSON API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

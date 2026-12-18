@@ -1,0 +1,12 @@
+{
+  "id": "findsaunaplunge",
+  "title": "FindSaunaPlunge",
+  "url": "https://findsaunaplunge.com/api/",
+  "category": "APIs",
+  "description": "US cold plunge and sauna venues with dated, source-quoted temperatures and prices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

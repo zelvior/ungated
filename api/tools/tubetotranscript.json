@@ -1,0 +1,12 @@
+{
+  "id": "tubetotranscript",
+  "title": "TubeToTranscript",
+  "url": "https://www.tubetotranscript.com/youtube-transcript-api",
+  "category": "APIs",
+  "description": "Extract clean YouTube video transcripts via REST API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

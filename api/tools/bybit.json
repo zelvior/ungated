@@ -1,0 +1,12 @@
+{
+  "id": "bybit",
+  "title": "Bybit",
+  "url": "https://www.bybit.com/docs/v5/introduction",
+  "category": "APIs",
+  "description": "Cryptocurrency data feed and algorithmic trading",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

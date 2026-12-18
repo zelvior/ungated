@@ -1,0 +1,11 @@
+{
+  "id": "sns",
+  "title": "SNS",
+  "url": "https://aws.amazon.com/sns/",
+  "category": "Cloud & Hosting",
+  "description": "1 million publishes/month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

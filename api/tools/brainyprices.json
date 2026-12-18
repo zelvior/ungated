@@ -1,0 +1,12 @@
+{
+  "id": "brainyprices",
+  "title": "Brainy Prices",
+  "url": "https://prices.brainy.ae/developers.html",
+  "category": "APIs",
+  "description": "UAE living costs: KHDA fees, DLD rents, fuel, utilities, telecom and relocation, with dated sources",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

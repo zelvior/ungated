@@ -1,0 +1,12 @@
+{
+  "id": "replicate",
+  "title": "Replicate",
+  "url": "https://replicate.com/docs/reference/http",
+  "category": "APIs",
+  "description": "Run open-source AI models in the cloud including image generation, LLMs and audio models",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

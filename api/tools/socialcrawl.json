@@ -1,0 +1,12 @@
+{
+  "id": "socialcrawl",
+  "title": "SocialCrawl",
+  "url": "https://www.socialcrawl.dev/docs",
+  "category": "APIs",
+  "description": "Social and commerce data from 50+ platforms in one JSON schema",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

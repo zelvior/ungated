@@ -1,0 +1,12 @@
+{
+  "id": "answerline",
+  "title": "AnswerLine",
+  "url": "https://answerline.dev",
+  "category": "APIs",
+  "description": "Answers, citations and sources from AI assistants and Google surfaces through one API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

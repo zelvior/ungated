@@ -1,0 +1,12 @@
+{
+  "id": "charitysearch",
+  "title": "Charity Search",
+  "url": "http://charityapi.orghunter.com/",
+  "category": "APIs",
+  "description": "Non-profit charity data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

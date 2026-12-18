@@ -1,0 +1,11 @@
+{
+  "id": "newreliccom",
+  "title": "newrelic.com",
+  "url": "https://www.newrelic.com",
+  "category": "Developer Tools",
+  "description": "New Relic observability platform built to help engineers create more perfect software. From monoliths to serverless, …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

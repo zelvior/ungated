@@ -1,0 +1,12 @@
+{
+  "id": "randomdata",
+  "title": "Random Data",
+  "url": "https://random-data-api.com",
+  "category": "APIs",
+  "description": "Random data generator",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

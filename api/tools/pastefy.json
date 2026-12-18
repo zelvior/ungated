@@ -1,0 +1,11 @@
+{
+  "id": "pastefy",
+  "title": "Pastefy",
+  "url": "https://pastefy.app/",
+  "category": "Productivity",
+  "description": "Beautiful and simple Pastebin with optional Client-Encryption, Multitab-Pastes, an API, a highlighted Editor and more.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

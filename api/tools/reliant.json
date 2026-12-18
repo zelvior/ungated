@@ -1,0 +1,11 @@
+{
+  "id": "reliant",
+  "title": "Reliant",
+  "url": "https://reliantlabs.io",
+  "category": "Cloud & Hosting",
+  "description": "Host, monitor, and deploy your services with production best practices. Tracing, continuous profiling, metrics, and l…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

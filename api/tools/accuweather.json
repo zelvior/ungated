@@ -1,0 +1,12 @@
+{
+  "id": "accuweather",
+  "title": "AccuWeather",
+  "url": "https://developer.accuweather.com/apis",
+  "category": "APIs",
+  "description": "Weather and forecast data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

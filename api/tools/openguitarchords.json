@@ -1,0 +1,12 @@
+{
+  "id": "openguitarchords",
+  "title": "Open Guitar Chords",
+  "url": "https://openguitarchords.com/data",
+  "category": "APIs",
+  "description": "Free JSON data for guitar chords, scales and fretboard positions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

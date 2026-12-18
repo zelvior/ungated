@@ -1,0 +1,12 @@
+{
+  "id": "pumpfundata",
+  "title": "PumpFunData",
+  "url": "https://pumpfundata.com/docs",
+  "category": "APIs",
+  "description": "Historical Pump.fun and PumpSwap AMM swap data as hourly Parquet files",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

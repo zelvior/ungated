@@ -1,0 +1,12 @@
+{
+  "id": "lazada",
+  "title": "Lazada",
+  "url": "https://open.lazada.com/doc/doc.htm",
+  "category": "APIs",
+  "description": "Retrieve product ratings and seller performance metrics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

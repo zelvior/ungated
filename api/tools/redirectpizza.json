@@ -1,0 +1,11 @@
+{
+  "id": "redirectpizza",
+  "title": "redirect.pizza",
+  "url": "https://redirect.pizza/",
+  "category": "Freebies",
+  "description": "Easily manage redirects with HTTPS support. The free plan includes 10 sources and 100,000 hits per month.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

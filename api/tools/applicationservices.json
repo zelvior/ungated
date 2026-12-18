@@ -1,0 +1,11 @@
+{
+  "id": "applicationservices",
+  "title": "Application Services",
+  "url": "https://www.cloudflare.com/plans/",
+  "category": "Cloud & Hosting",
+  "description": "Free DNS for an unlimited number of domains, DDoS Protection, CDN along with free SSL, Firewall rules and page rules,…",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

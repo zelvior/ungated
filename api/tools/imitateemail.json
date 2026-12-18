@@ -1,0 +1,11 @@
+{
+  "id": "imitateemail",
+  "title": "Imitate Email",
+  "url": "https://imitate.email",
+  "category": "Productivity",
+  "description": "Sandbox Email Server for testing email functionality across build/qa and ci/cd. Free accounts get 15 emails a day for…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

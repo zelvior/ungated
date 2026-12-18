@@ -1,0 +1,12 @@
+{
+  "id": "prometheus",
+  "title": "prometheus",
+  "url": "https://github.com/prometheus/prometheus",
+  "category": "GitHub Repos",
+  "description": "Monitoring system & time series database.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

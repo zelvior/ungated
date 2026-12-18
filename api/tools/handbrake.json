@@ -1,0 +1,12 @@
+{
+  "id": "handbrake",
+  "title": "HandBrake",
+  "url": "https://github.com/HandBrake/HandBrake",
+  "category": "GitHub Repos",
+  "description": "Video transcoder",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

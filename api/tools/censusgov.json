@@ -1,0 +1,12 @@
+{
+  "id": "censusgov",
+  "title": "Census.gov",
+  "url": "https://www.census.gov/data/developers/data-sets.html",
+  "category": "APIs",
+  "description": "The US Census Bureau provides various APIs and data sets on demographics and businesses",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

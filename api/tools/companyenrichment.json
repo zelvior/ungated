@@ -1,0 +1,12 @@
+{
+  "id": "companyenrichment",
+  "title": "Company Enrichment",
+  "url": "https://dataandapis.com/apis/companies",
+  "category": "APIs",
+  "description": "Domain, URL or email to company name, industry, size, HQ, tickers and socials, 125k companies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "breedhealthscore",
+  "title": "Breed Health Score",
+  "url": "https://breedhealthscore.com/developers/",
+  "category": "APIs",
+  "description": "Dog breed health scores, median lifespans and conditions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

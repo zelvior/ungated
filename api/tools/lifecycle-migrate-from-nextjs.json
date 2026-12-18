@@ -1,0 +1,12 @@
+{
+  "id": "lifecycle-migrate-from-nextjs",
+  "title": "lifecycle/migrate-from-nextjs",
+  "url": "https://skills.rest/skill/lifecycle-migrate-from-nextjs",
+  "category": "Agentic Skills",
+  "description": "Migrate Next.js App Router projects to TanStack Start routes and server functions.",
+  "tags": [
+    "agentic-skills",
+    "software-engineering"
+  ],
+  "price": "Free"
+}

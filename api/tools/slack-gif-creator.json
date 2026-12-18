@@ -1,0 +1,12 @@
+{
+  "id": "slack-gif-creator",
+  "title": "Slack GIF Creator",
+  "url": "https://agenticskills.io/skills/slack-gif-creator",
+  "category": "Agentic Skills",
+  "description": "Generate animated GIFs optimized for Slack — handles dimension constraints (128x128 emoji, 480x480 messages).",
+  "tags": [
+    "agentic-skills",
+    "tools"
+  ],
+  "price": "Free"
+}

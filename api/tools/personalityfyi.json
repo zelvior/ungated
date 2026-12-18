@@ -1,0 +1,12 @@
+{
+  "id": "personalityfyi",
+  "title": "Personality.fyi",
+  "url": "https://personality.fyi/api",
+  "category": "APIs",
+  "description": "Free MBTI personality types and OEJTS test scoring",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

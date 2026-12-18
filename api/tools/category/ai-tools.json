@@ -1,0 +1,2064 @@
+[
+  {
+    "id": "googlecolab",
+    "title": "Google Colab",
+    "url": "https://colab.research.google.com/",
+    "category": "AI Tools",
+    "description": "Free Jupyter Notebooks development environment.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "kaggle",
+    "title": "Kaggle",
+    "url": "https://www.kaggle.com/",
+    "category": "AI Tools",
+    "description": "Notebook compute with 4 CPU cores and 30 GB RAM, free weekly limits, and public datasets.",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "googleaistudio",
+    "title": "Google AI Studio",
+    "url": "https://aistudio.google.com/",
+    "category": "AI Tools",
+    "description": "Get free access to Gemini 3.5 Flash, Gemini 3 Flash and Gemma 4 models. The free tier for Flash offers 5 requests per…",
+    "tags": [
+      "cloud-hosting"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "abstractapi",
+    "title": "Abstract API",
+    "url": "https://www.abstractapi.com",
+    "category": "AI Tools",
+    "description": "API suite for various use cases, including IP geolocation, phone number validation, or email validation.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "alphaai",
+    "title": "AlphaAI",
+    "url": "https://alphai.io/developers",
+    "category": "AI Tools",
+    "description": "Financial news API and MCP server. Every article gets per-ticker impact analysis, a category, and a 1-10 relevance sc…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "anyhook",
+    "title": "AnyHook",
+    "url": "https://anyhook.net",
+    "category": "AI Tools",
+    "description": "Inbound webhook relay: point a Stripe, GitHub or LINE bot webhook at it and it stores each event before delivering to…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "apify",
+    "title": "Apify",
+    "url": "https://www.apify.com/",
+    "category": "AI Tools",
+    "description": "Web scraping and automation platform to create an API for any website and extract data. Ready-made scrapers, integrat…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "apitemplateio",
+    "title": "APITemplate.io",
+    "url": "https://apitemplate.io",
+    "category": "AI Tools",
+    "description": "Auto-generate images and PDF documents with a simple API or automation tools like Zapier & Airtable. No CSS/HTML is r…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "apiverve",
+    "title": "APIVerve",
+    "url": "https://apiverve.com",
+    "category": "AI Tools",
+    "description": "Get instant access to over 430+ APIs, built with quality, consistency, and reliability in mind. The free plan include…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "appaigateway",
+    "title": "App AI Gateway",
+    "url": "https://appaigateway.com/",
+    "category": "AI Tools",
+    "description": "Gateway/proxy for calling AI providers from iOS applications without shipping provider keys or building your own back…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "assetfeed",
+    "title": "AssetFeed",
+    "url": "https://assetfeed.com/models",
+    "category": "AI Tools",
+    "description": "AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "beeceptor",
+    "title": "Beeceptor",
+    "url": "https://beeceptor.com",
+    "category": "AI Tools",
+    "description": "No-code, cloud-based platform for mocking and debugging multi-protocol APIs (REST, SOAP, gRPC & GraphQL), providing i…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "beliq",
+    "title": "Beliq",
+    "url": "https://beliq.eu",
+    "category": "AI Tools",
+    "description": "European REST API platform for e-invoicing, including generating, validating and delivering e-invoices. The free plan…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bigdatacloud",
+    "title": "BigDataCloud",
+    "url": "https://www.bigdatacloud.com/",
+    "category": "AI Tools",
+    "description": "Provides fast, accurate, and free (Unlimited or up to 10K-50K/month) APIs for modern web like IP Geolocation, Reverse…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "bravesearchapi",
+    "title": "Brave Search API",
+    "url": "https://brave.com/search/api/",
+    "category": "AI Tools",
+    "description": "Independent web, news, image, video search and AI/LLM context API, suitable for RAG pipelines and AI agents. Free tie…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "browseai",
+    "title": "Browse AI",
+    "url": "https://www.browse.ai",
+    "category": "AI Tools",
+    "description": "Extracting and monitoring data on the web. 1k credits per month for free, equals 1k concurrent requests.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "calendarific",
+    "title": "Calendarific",
+    "url": "https://calendarific.com",
+    "category": "AI Tools",
+    "description": "Enterprise-grade Public holiday API service for over 200 countries. The free plan includes 500 calls per month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "canopy",
+    "title": "Canopy",
+    "url": "https://www.canopyapi.co/",
+    "category": "AI Tools",
+    "description": "GraphQL API for Amazon.com product, search, and category data. The free plan includes 100 calls per month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "carapidev",
+    "title": "CarAPI.dev",
+    "url": "https://carapi.dev",
+    "category": "AI Tools",
+    "description": "Comprehensive automotive data API with VIN decoding, stolen vehicle checks, vehicle valuation, inspection data, and m…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "catchdoms",
+    "title": "CatchDoms",
+    "url": "https://catchdoms.com",
+    "category": "AI Tools",
+    "description": "Aggregator of expired and dropping domain listings from 16 marketplaces, with SEO enrichment (backlinks, Trust Flow, …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cloudmersive",
+    "title": "Cloudmersive",
+    "url": "https://cloudmersive.com/",
+    "category": "AI Tools",
+    "description": "Utility API platform with full access to expansive API Library including Document Conversion, Virus Scanning, and mor…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cometml",
+    "title": "CometML",
+    "url": "https://www.comet.com/site/",
+    "category": "AI Tools",
+    "description": "The MLOps platform for experiment tracking, model production management, model registry, and complete data lineage, c…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "commercelayer",
+    "title": "Commerce Layer",
+    "url": "https://commercelayer.io",
+    "category": "AI Tools",
+    "description": "Composable commerce API that can build, place, and manage orders from any front end. The developer plan allows 100 or…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "composio",
+    "title": "Composio",
+    "url": "https://composio.dev/",
+    "category": "AI Tools",
+    "description": "Integration platform for AI Agents and LLMs. Integrate over 200+ tools across the agentic internet.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "contextdev",
+    "title": "Context.dev",
+    "url": "https://www.context.dev/",
+    "category": "AI Tools",
+    "description": "Web scraping API with 1,000 API credits per month (1,000 standard scrapes) plus 10,000 one-time Logo Link requests, n…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "conversiontools",
+    "title": "Conversion Tools",
+    "url": "https://conversiontools.io/",
+    "category": "AI Tools",
+    "description": "Online File Converter for documents, images, video, audio, and eBooks. REST API is available. Libraries for Node.js, …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "corsdev",
+    "title": "cors.dev",
+    "url": "https://cors.dev/",
+    "category": "AI Tools",
+    "description": "CORS proxy for calling third-party APIs from frontend code: prefix any HTTPS URL with https://proxy.cors.dev/. Free w…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "countrystatecitymicroserviceapi",
+    "title": "Country-State-City Microservice API",
+    "url": "https://country-state-city.rebuscando.info/",
+    "category": "AI Tools",
+    "description": "API and Microservice to provides a wide range of information including countries, regions, provinces, cities, postal …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "coupler",
+    "title": "Coupler",
+    "url": "https://www.coupler.io/",
+    "category": "AI Tools",
+    "description": "Data integration tool that syncs between apps. It can create live dashboards and reports, transform and manipulate va…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "craftmypdf",
+    "title": "CraftMyPDF",
+    "url": "https://craftmypdf.com",
+    "category": "AI Tools",
+    "description": "Auto-Generate PDF documents from reusable templates with a drop-and-drop editor and a simple API. The free plan comes…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "crystalballmarketsratesapi",
+    "title": "Crystal Ball Markets rates API",
+    "url": "https://crystalballmarkets.com/markets/rates-api",
+    "category": "AI Tools",
+    "description": "Exchange rates, live market quotes and gold prices by country, as JSON. Free, no sign-up, up to 60 requests a minute.…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cube",
+    "title": "Cube",
+    "url": "https://cube.dev/",
+    "category": "AI Tools",
+    "description": "Cube helps data engineers and application developers access data from modern data stores, organize it into consistent…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "curlhub",
+    "title": "CurlHub",
+    "url": "https://curlhub.io",
+    "category": "AI Tools",
+    "description": "Proxy service for inspecting and debugging API calls. The free plan includes 10,000 requests per month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "currencybeacon",
+    "title": "CurrencyBeacon",
+    "url": "https://currencybeacon.com/",
+    "category": "AI Tools",
+    "description": "Realtime currency data API for fintech apps. The free plan includes 5,000 calls per month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "customjs",
+    "title": "CustomJS",
+    "url": "https://www.customjs.space",
+    "category": "AI Tools",
+    "description": "HTML to PDF or PDF to PNG/Text & PDF merging/extraction/merging APIs. Free tier has 600 calls a month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "datafetcher",
+    "title": "Data Fetcher",
+    "url": "https://datafetcher.com",
+    "category": "AI Tools",
+    "description": "Connect Airtable to any application or API with no code. Postman-like interface for running API requests in Airtable.…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dataimporterio",
+    "title": "Dataimporter.io",
+    "url": "https://www.dataimporter.io",
+    "category": "AI Tools",
+    "description": "Tool for connecting, cleaning, and importing data into Salesforce. Free Plan includes up to 20,000 records per month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "datalore",
+    "title": "Datalore",
+    "url": "https://datalore.jetbrains.com",
+    "category": "AI Tools",
+    "description": "Python notebooks by Jetbrains. Includes 10 GB of storage and 120 hours of runtime each month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dbdesigner",
+    "title": "DB Designer",
+    "url": "https://www.dbdesigner.net/",
+    "category": "AI Tools",
+    "description": "Cloud-based Database schema design and modeling tool with a free starter plan of 2 Database models and ten tables per…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dbip",
+    "title": "DB-IP",
+    "url": "https://db-ip.com/api/free",
+    "category": "AI Tools",
+    "description": "Free IP geolocation API with 1k request per IP per day.lite database under the CC-BY 4.0 License is free too.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deepar",
+    "title": "DeepAR",
+    "url": "https://developer.deepar.ai",
+    "category": "AI Tools",
+    "description": "Augmented reality face filters for any platform with one SDK. The free plan provides up to 10 monthly active users (M…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "deepnote",
+    "title": "Deepnote",
+    "url": "https://deepnote.com",
+    "category": "AI Tools",
+    "description": "A new data science notebook. Jupyter is compatible with real-time collaboration and running in the cloud. The free ti…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "diseasesh",
+    "title": "Disease.sh",
+    "url": "https://disease.sh/",
+    "category": "AI Tools",
+    "description": "A free API providing accurate data for building the Covid-19 related useful Apps.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "docspring",
+    "title": "DocSpring",
+    "url": "https://docspring.com",
+    "category": "AI Tools",
+    "description": "Fill out PDF forms, generate PDFs and Word documents, and collect e-signatures. Free developer plan includes unlimite…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "doczilla",
+    "title": "Doczilla",
+    "url": "https://www.doczilla.app/",
+    "category": "AI Tools",
+    "description": "SaaS API empowering the generation of screenshots or PDFs directly from HTML/CSS/JS code. The free plan allows 250 do…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "doppio",
+    "title": "Doppio",
+    "url": "https://doppio.sh/",
+    "category": "AI Tools",
+    "description": "Managed API to generate and privately store PDFs and Screenshots using top rendering technology. The free plan allows…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "doqlo",
+    "title": "Doqlo",
+    "url": "https://doqlo.com/",
+    "category": "AI Tools",
+    "description": "Bulk fill and mail merge PDF forms from CSV using the web app or Public API. The free plan includes 100 output PDFs/m…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dynamicdocumentapi",
+    "title": "Dynamic Document API",
+    "url": "https://dynamicdocumentapi.com/",
+    "category": "AI Tools",
+    "description": "Turn data into pixel-perfect PDFs and images. The free plan includes 50 renders per month and access to 2 templates f…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "dynamicdocs",
+    "title": "DynamicDocs",
+    "url": "https://advicement.io",
+    "category": "AI Tools",
+    "description": "Generate PDF documents with JSON to PDF API based on LaTeX templates. The free plan allows 50 API calls per month and…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "earningsfeed",
+    "title": "Earnings Feed",
+    "url": "https://earningsfeed.com/api",
+    "category": "AI Tools",
+    "description": "Real-time SEC filings, insider trades, and institutional holdings API. Free tier includes 15 requests per minute.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "estuary",
+    "title": "Estuary",
+    "url": "https://estuary.dev/",
+    "category": "AI Tools",
+    "description": "Real-time data integration platform for CDC, streaming, and batch data integration with 200+ managed connectors. Free…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "exportsdk",
+    "title": "Export SDK",
+    "url": "https://exportsdk.com",
+    "category": "AI Tools",
+    "description": "PDF generator API with drag-and-drop template editor that provides an SDK and no-code integrations. The free plan has…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "financialdata",
+    "title": "Financial Data",
+    "url": "https://financialdata.net/",
+    "category": "AI Tools",
+    "description": "Stock market and financial data API. Free plan allows 300 requests per day.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "finlight",
+    "title": "finlight",
+    "url": "https://finlight.me",
+    "category": "AI Tools",
+    "description": "Real-time financial news API with entity resolution (tickers, ISIN) and sentiment tagging, available over REST, WebSo…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "firecrawl",
+    "title": "Firecrawl",
+    "url": "https://www.firecrawl.dev/",
+    "category": "AI Tools",
+    "description": "API that crawls websites and converts them into clean, LLM-ready markdown or structured data, handling JavaScript ren…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "flaky",
+    "title": "flaky",
+    "url": "https://flakyapi.dev",
+    "category": "AI Tools",
+    "description": "A mock API where you can paste your JSON and simulate API problems like delays, errors, failed requests, and malforme…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "formfeed",
+    "title": "Formfeed",
+    "url": "https://formfeed.dev",
+    "category": "AI Tools",
+    "description": "API for PDF and image generation from JSON with a simple API or automation tools like Zapier & Make. The free plan in…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "fraudlabspro",
+    "title": "FraudLabs Pro",
+    "url": "https://www.fraudlabspro.com",
+    "category": "AI Tools",
+    "description": "Screen an order transaction for credit card payment fraud. This REST API will detect all possible fraud traits based …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "freeipapi",
+    "title": "FreeIPAPI",
+    "url": "https://freeipapi.com",
+    "category": "AI Tools",
+    "description": "Free, Fast and Reliable IP Geolocation API for commercial and non-commercial users available in JSON",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "geolocatedio",
+    "title": "Geolocated.io",
+    "url": "https://geolocated.io",
+    "category": "AI Tools",
+    "description": "IP Geolocation API with multi-continent servers, offering a free plan with 2,000 requests per day.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hex",
+    "title": "Hex",
+    "url": "https://hex.tech/",
+    "category": "AI Tools",
+    "description": "a collaborative data platform for notebooks, data apps, and knowledge libraries. Free community tier with up to five …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hook0",
+    "title": "Hook0",
+    "url": "https://www.hook0.com/",
+    "category": "AI Tools",
+    "description": "Hook0 is an open-source Webhooks-as-a-service (WaaS) that makes it easy for online products to provide webhooks. Disp…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "hsping",
+    "title": "HS Ping",
+    "url": "https://hsping.com",
+    "category": "AI Tools",
+    "description": "A multi-country HS (Harmonized System) and HTS (Harmonized Tariff System) code lookup API, with a free plan offering …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "huggingfaceco",
+    "title": "huggingface.co",
+    "url": "https://huggingface.co",
+    "category": "AI Tools",
+    "description": "Community hub for open models, datasets, and inference APIs — home of the transformers ecosystem.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "inngest",
+    "title": "Inngest",
+    "url": "https://www.inngest.com",
+    "category": "AI Tools",
+    "description": "Durable execution and event-driven workflows for TypeScript, Python, and Go. Hobby plan is free with 50k executions/m…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "invantivecloud",
+    "title": "Invantive Cloud",
+    "url": "https://cloud.invantive.com/",
+    "category": "AI Tools",
+    "description": "Access over 70 (cloud)platforms such as Exact Online, Twinfield, ActiveCampaign or Visma using Invantive SQL or OData…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipgeolocationapibyipwhoorg",
+    "title": "IP Geolocation API by ipwho.org",
+    "url": "https://ipwho.org/",
+    "category": "AI Tools",
+    "description": "2,000 free requests per day. Fast, enterprise grade API at non-enterprise prices. Trusted by developers, corporate, g…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipgeolocationapi",
+    "title": "IP Geolocation API",
+    "url": "https://www.abstractapi.com/ip-geolocation-api",
+    "category": "AI Tools",
+    "description": "IP Geolocation API from Abstract - Allows 1,000 free requests.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipgeolocationio",
+    "title": "IPGeolocation.io",
+    "url": "https://ipgeolocation.io/",
+    "category": "AI Tools",
+    "description": "IP Geolocation API - The free Developer plan includes 1,000 API credits per day and allows production and commercial …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipapi",
+    "title": "ip-api",
+    "url": "https://ip-api.com",
+    "category": "AI Tools",
+    "description": "IP Geolocation API, Free for non-commercial use, no API key required, limited to 45 req/minute from the same IP addre…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipcity",
+    "title": "IP.City",
+    "url": "https://ip.city",
+    "category": "AI Tools",
+    "description": "100 Free IP geolocation requests per day",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ip2locationio",
+    "title": "IP2Location.io",
+    "url": "https://www.ip2location.io/",
+    "category": "AI Tools",
+    "description": "Freemium, fast, and reliable IP geolocation API. Get data like city, coordinates, ISP, ASN, AS data and more. The fre…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ip2geodev",
+    "title": "ip2geo.dev",
+    "url": "https://ip2geo.dev",
+    "category": "AI Tools",
+    "description": "IP geolocation API to convert IP addresses into location data including city, country, timezone, ASN, and currency. T…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ip99",
+    "title": "IP99",
+    "url": "https://ip99.com/",
+    "category": "AI Tools",
+    "description": "IP risk and geolocation API with passive DNS and certificate transparency. Free without a key: 500 IP lookups/day; 10…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipaddresssh",
+    "title": "ipaddress.sh",
+    "url": "https://ipaddress.sh",
+    "category": "AI Tools",
+    "description": "Simple service to get a public IP address in different formats.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipapiis",
+    "title": "ipapi.is",
+    "url": "https://ipapi.is/",
+    "category": "AI Tools",
+    "description": "A reliable IP Address API from Developers for Developers with the best Hosting Detection capabilities that exist. The…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipapi2",
+    "title": "ipapi",
+    "url": "https://ipapi.co/",
+    "category": "AI Tools",
+    "description": "IP Address Location API by Kloudend, Inc - A reliable geolocation API built on AWS, trusted by Fortune 500. The free …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipbasecom",
+    "title": "ipbase.com",
+    "url": "https://ipbase.com",
+    "category": "AI Tools",
+    "description": "IP Geolocation API - Forever free plan that spans 150 monthly requests.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipdatum",
+    "title": "IPDatum",
+    "url": "https://www.ipdatum.com",
+    "category": "AI Tools",
+    "description": "IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/anycast classification API with confidence radius. Free…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ipinfo",
+    "title": "IPinfo",
+    "url": "https://ipinfo.io/",
+    "category": "AI Tools",
+    "description": "Fast, accurate, and free (up to 50k/month) IP address data API. Offers APIs with details on geolocation, companies, c…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "iplocate",
+    "title": "IPLocate",
+    "url": "https://www.iplocate.io",
+    "category": "AI Tools",
+    "description": "IP Geolocation API, free up to 1,000 requests/day. Includes proxy/VPN/hosting detection, ASN data, IP to Company, and…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "iptrace",
+    "title": "IPTrace",
+    "url": "https://iptrace.io",
+    "category": "AI Tools",
+    "description": "An embarrassingly simple API that provides your business with reliable and helpful IP geolocation data with 50,000 fr…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jsonip",
+    "title": "JSON IP",
+    "url": "https://getjsonip.com",
+    "category": "AI Tools",
+    "description": "Returns the Public IP address of the client it is requested from. No registration is required for the free tier. Usin…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jsontotable",
+    "title": "JSON to Table",
+    "url": "https://jsontotable.org",
+    "category": "AI Tools",
+    "description": "Convert JSON into an interactive table for quick viewing, editing, and sharing online.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "json2video",
+    "title": "JSON2Video",
+    "url": "https://json2video.com",
+    "category": "AI Tools",
+    "description": "A video editing API to automate video marketing and social media videos, programmatically or with no code.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jsoning",
+    "title": "JSONing",
+    "url": "https://jsoning.com/api/",
+    "category": "AI Tools",
+    "description": "Create a fake REST API from a JSON object, and customize HTTP status codes, headers, and response bodies.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "jsonpage",
+    "title": "Jsonpage",
+    "url": "https://jsonpage.com/en/",
+    "category": "AI Tools",
+    "description": "Company data API for France and 13 other countries (SIREN, SIRET, VAT check). Free plan: 1,000 requests per day, no c…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "kardinal",
+    "title": "Kardinal",
+    "url": "https://kardinal.ai/",
+    "category": "AI Tools",
+    "description": "Route optimization API for delivery and field service fleets: multi-vehicle routing with time windows, vehicle capaci…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "labelixa",
+    "title": "Labelixa",
+    "url": "https://labelixa.com",
+    "category": "AI Tools",
+    "description": "Zebra ZPL label rendering and validation API and browser viewer. Free tier includes an anonymous rendering quota and …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "layercall",
+    "title": "LayerCall",
+    "url": "https://www.layercall.com",
+    "category": "AI Tools",
+    "description": "Fraud and trust scoring for an IP, email, phone, domain or device in one call, plus authorization and Web Bot Auth ve…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "loginllama",
+    "title": "LoginLlama",
+    "url": "https://loginllama.app",
+    "category": "AI Tools",
+    "description": "A login security API to detect fraudulent and suspicious logins and notify your customers. Free for 1,000 logins per …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "marketdataapi",
+    "title": "Market Data API",
+    "url": "https://www.marketdata.app",
+    "category": "AI Tools",
+    "description": "Provides real-time and historical financial data for stocks, options, mutual funds, and more. The Free Forever API ti…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "maximai",
+    "title": "Maxim AI",
+    "url": "https://getmaxim.ai/",
+    "category": "AI Tools",
+    "description": "Simulate, evaluate, and observe your AI agents. Maxim is an end-to-end evaluation and observability platform, helping…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "microlinkio",
+    "title": "microlink.io",
+    "url": "https://microlink.io/",
+    "category": "AI Tools",
+    "description": "It turns any website into data such as metatags normalization, beauty link previews, scraping capabilities, or screen…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mintlify",
+    "title": "Mintlify",
+    "url": "https://mintlify.com",
+    "category": "AI Tools",
+    "description": "Modern standard for API documentation. Beautiful and easy-to-maintain UI components, in-app search, and interactive p…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mockapi",
+    "title": "MockAPI",
+    "url": "https://www.mockapi.io/",
+    "category": "AI Tools",
+    "description": "MockAPI is a simple tool that lets you quickly mock up APIs, generate custom data, and perform operations using a RES…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mockerito",
+    "title": "Mockerito",
+    "url": "https://mockerito.com/",
+    "category": "AI Tools",
+    "description": "Free mock REST API service providing realistic data across 9 domains (e-commerce, finance, healthcare, education, rec…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mockfly",
+    "title": "Mockfly",
+    "url": "https://www.mockfly.dev/",
+    "category": "AI Tools",
+    "description": "Mockfly is a trusted development tool for API mocking and feature flag management. Quickly generate and control mock …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mockodev",
+    "title": "Mocko.dev",
+    "url": "https://mocko.dev/",
+    "category": "AI Tools",
+    "description": "Proxy your API, choose which endpoints to mock in the cloud and inspect traffic, for free. Speed up your development …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "multiexitipaddresschecker",
+    "title": "Multi-Exit IP Address Checker",
+    "url": "https://ip.alstra.ca/",
+    "category": "AI Tools",
+    "description": "A free and simple tool to check your exit IP address across multiple nodes and understand how your IP appears to diff…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nasdisksdrivedataapi",
+    "title": "NASdisks Drive Data API",
+    "url": "https://www.nasdisks.com/data/",
+    "category": "AI Tools",
+    "description": "Free, no-key, CORS-enabled API for NAS HDD/SSD specifications, per-model CMR/SMR classification, and annualized failu…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "networkdatalabs",
+    "title": "Network Data Labs",
+    "url": "https://www.networkdatalabs.com",
+    "category": "AI Tools",
+    "description": "An IP geolocation API with accuracy radius and confidence level, ASN, and Tor, known VPN, privacy relay and hosting s…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "newsapi",
+    "title": "News API",
+    "url": "https://newsapi.org",
+    "category": "AI Tools",
+    "description": "Search news on the web with code, and get JSON results. Developers get 100 queries free each day. Articles have a 24 …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "nosocialembedapi",
+    "title": "nosocial Embed API",
+    "url": "https://nosocial.eu/api-docs",
+    "category": "AI Tools",
+    "description": "A free API for developers to embed public posts from X, Instagram, TikTok, YouTube, Bluesky, Threads, Facebook, Teleg…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ocrspace",
+    "title": "OCR.Space",
+    "url": "https://ocr.space/",
+    "category": "AI Tools",
+    "description": "An OCR API parses image and pdf files that return the text results in JSON format. 25,000 requests per month are free…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "onyxcinepdfapi",
+    "title": "Onyxcine PDF API",
+    "url": "https://onyxcine.com/pdf",
+    "category": "AI Tools",
+    "description": "Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "openapi3designer",
+    "title": "OpenAPI3 Designer",
+    "url": "https://openapidesigner.com/",
+    "category": "AI Tools",
+    "description": "Visually create Open API 3 definitions for free.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "openfingerprint",
+    "title": "OpenFingerprint",
+    "url": "https://openfingerprint.com",
+    "category": "AI Tools",
+    "description": "Open source browser fingerprinting and signup abuse checks, server side included. Self-host it or use the hosted API.…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "orshot",
+    "title": "Orshot",
+    "url": "https://orshot.com",
+    "category": "AI Tools",
+    "description": "Automate Videos, PDFs and Images from templates via API, n8n, Zapier and AI Agents. Design templates in a visual edit…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "ogcut",
+    "title": "ogcut",
+    "url": "https://ogcut.rjdp.space",
+    "category": "AI Tools",
+    "description": "Screenshots and Open Graph images from a URL. 100 renders a month free, and cached repeats do not count.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "parseur",
+    "title": "Parseur",
+    "url": "https://parseur.com",
+    "category": "AI Tools",
+    "description": "20 free pages/month: Extract data from PDFs, emails. AI powered. Full API access.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pdfapiio",
+    "title": "PDF-API.io",
+    "url": "https://pdf-api.io",
+    "category": "AI Tools",
+    "description": "PDF Automation API, visual template editor or HTML to PDF, dynamic data integration, and PDF rendering with an API. T…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pdfbolt",
+    "title": "PDFBolt",
+    "url": "https://pdfbolt.com",
+    "category": "AI Tools",
+    "description": "Developer-focused PDF generation API designed with privacy in mind. It offers Stripe-inspired documentation and inclu…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pexafy",
+    "title": "Pexafy",
+    "url": "https://docs.pexafy.com",
+    "category": "AI Tools",
+    "description": "Semantic image search API across 9 free photo sources (Unsplash, Pexels, Pixabay, Kaboompics & more), 9M+ photos unde…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pixela",
+    "title": "Pixela",
+    "url": "https://pixe.la/",
+    "category": "AI Tools",
+    "description": "Free daystream database service. All operations are performed by API. Visualization with heat maps and line graphs is…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "planvortex",
+    "title": "PlanVortex",
+    "url": "https://planvortex.com",
+    "category": "AI Tools",
+    "description": "Publishing API: Post, schedule, read comments or DMs in all your social networks (Instagram, Facebook, TikTok, YouTub…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "polydoc",
+    "title": "PolyDoc",
+    "url": "https://polydoc.tech",
+    "category": "AI Tools",
+    "description": "REST API for HTML to PDF and screenshot generation. Including templates, PDF/A and PDF/UA output, privacy-focused, an…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "posthook",
+    "title": "Posthook",
+    "url": "https://posthook.io",
+    "category": "AI Tools",
+    "description": "Schedule webhooks to fire at a future time with automatic retries, delivery tracking, and failure alerting. Free plan…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "prefectcloud",
+    "title": "PrefectCloud",
+    "url": "https://www.prefect.io/cloud/",
+    "category": "AI Tools",
+    "description": "A complete platform for dataflow automation. Free plan includes 5 deployed workflows and 500 minutes of serverless co…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "presetcloud",
+    "title": "Preset Cloud",
+    "url": "https://preset.io/",
+    "category": "AI Tools",
+    "description": "A hosted Apache Superset service. Forever free for teams of up to 5 users, featuring unlimited dashboards and charts,…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "publora",
+    "title": "Publora",
+    "url": "https://publora.com",
+    "category": "AI Tools",
+    "description": "Publishing API: post or schedule to 10 social networks with one HTTPS call, or from an AI agent over MCP. Free foreve…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "reducto",
+    "title": "Reducto",
+    "url": "https://reducto.ai",
+    "category": "AI Tools",
+    "description": "Turn any unstructured documents (PDF, XLSX, JPG, PPTX, etc.) into structured JSON data. Parse, extract data, and edit…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rendi",
+    "title": "Rendi",
+    "url": "https://rendi.dev",
+    "category": "AI Tools",
+    "description": "FFmpeg API - A REST API for FFmpeg, run FFmpeg online without handling the infrastructure. Free tier with monthly pro…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "revecto",
+    "title": "Revecto",
+    "url": "https://revecto.dev",
+    "category": "AI Tools",
+    "description": "HTML to PDF API. Includes 500 PDFs/month, 2 templates.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "rizamo",
+    "title": "Rizamo",
+    "url": "https://rizamo.com",
+    "category": "AI Tools",
+    "description": "Social media publishing API: schedule and publish to Instagram, Facebook, TikTok, Threads, YouTube and more over REST…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "roicai",
+    "title": "ROIC.ai",
+    "url": "https://www.roic.ai/",
+    "category": "AI Tools",
+    "description": "Financial Data API: income statements, balance sheets and cash flows, and earnings call transcripts (with audio and s…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "simplescraper",
+    "title": "Simplescraper",
+    "url": "https://simplescraper.io",
+    "category": "AI Tools",
+    "description": "Trigger your webhook after each operation. The free plan includes 100 cloud scrape credits.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "geekflareapi",
+    "title": "Geekflare API",
+    "url": "https://geekflare.com/api/",
+    "category": "AI Tools",
+    "description": "Geekflare API lets you scrape websites into Markdown, take screenshots, perform TLS scans and DNS lookups, test load …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "smartparse",
+    "title": "SmartParse",
+    "url": "https://smartparse.io",
+    "category": "AI Tools",
+    "description": "SmartParse is a data migration and CSV to API platform that offers time- and cost-saving developer tools. The Free ti…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "sofodata",
+    "title": "Sofodata",
+    "url": "https://www.sofodata.com/",
+    "category": "AI Tools",
+    "description": "Create secure RESTful APIs from CSV files. Upload a CSV file and instantly access the data via its API allowing faste…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "svix",
+    "title": "Svix",
+    "url": "https://www.svix.com/",
+    "category": "AI Tools",
+    "description": "Webhooks as a Service. Send up to 50,000 messages/month for free.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tavilyai",
+    "title": "Tavily AI",
+    "url": "https://tavily.com/",
+    "category": "AI Tools",
+    "description": "API for online search and rapid insights and comprehensive research, with the capability of organization of research …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "templatefox",
+    "title": "TemplateFox",
+    "url": "https://templatefox.com",
+    "category": "AI Tools",
+    "description": "PDF generation API with a visual template editor, dynamic data merging, and SDKs for 7 languages. Free plan includes …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "theipapi",
+    "title": "The IP API",
+    "url": "https://theipapi.com/",
+    "category": "AI Tools",
+    "description": "IP Geolocation API with 1000 free requests / day. Provides information about the location of an IP address, including…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "timelogicapi",
+    "title": "TimeLogic API",
+    "url": "https://timelogicapi.com",
+    "category": "AI Tools",
+    "description": "World time and timezone API with cryptographically signed JSON responses, so you can verify the time wasn't tampered …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "timezoneio",
+    "title": "timezone.io",
+    "url": "https://www.timezone.io/docs/worldtimeapi",
+    "category": "AI Tools",
+    "description": "Current time, UTC offset and DST for any time zone or IP address, compatible with the shut-down WorldTimeAPI (clients…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tinymce",
+    "title": "TinyMCE",
+    "url": "https://www.tiny.cloud",
+    "category": "AI Tools",
+    "description": "rich text editing API. Core features are free for unlimited usage.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tomorrowioweatherapi",
+    "title": "Tomorrow.io Weather API",
+    "url": "https://www.tomorrow.io/weather-api/",
+    "category": "AI Tools",
+    "description": "Offers free plan of weather API. Provides accurate and up-to-date weather forecasting with global coverage, historica…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tradingcalendars",
+    "title": "TradingCalendars",
+    "url": "https://tradingcalendars.com",
+    "category": "AI Tools",
+    "description": "Offers a free plan for Market Holidays API (10 API calls a day, no card). FX, bank, payment-system, and exchange cale…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "treblle",
+    "title": "Treblle",
+    "url": "https://www.treblle.com",
+    "category": "AI Tools",
+    "description": "Treblle helps teams build, ship, and govern APIs. With advanced API log aggregation, observability, docs, and debuggi…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "trophy",
+    "title": "Trophy",
+    "url": "https://trophy.so",
+    "category": "AI Tools",
+    "description": "Trophy is the gamification layer for consumer apps. Use pre-built APIs and open-source UI components to ship achievem…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "unirateapi",
+    "title": "UniRateAPI",
+    "url": "https://unirateapi.com",
+    "category": "AI Tools",
+    "description": "Real-time exchange rates for 590+ currencies and crypto. Unlimited API calls on the free plan, perfect for developers…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "urlpipe",
+    "title": "URLpipe",
+    "url": "https://urlpipe.dev",
+    "category": "AI Tools",
+    "description": "Read any page after its JavaScript runs: Markdown, screenshots, metadata, console errors and Lighthouse audits. Free …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vatcheckapicom",
+    "title": "vatcheckapi.com",
+    "url": "https://vatcheckapi.com",
+    "category": "AI Tools",
+    "description": "Simple and free VAT number validation API. 150 free validations per month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vatnode",
+    "title": "vatnode",
+    "url": "https://vatnode.dev",
+    "category": "AI Tools",
+    "description": "EU VAT number validation REST API with VIES and national tax-registry fallback, returning the official VIES consultat…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "vpndetection",
+    "title": "VPNDetection",
+    "url": "https://vpndetection.io",
+    "category": "AI Tools",
+    "description": "VPN, proxy and hosting detection API for any IP address. The free plan answers the VPN, Tor and relay flags, country …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "weatherxu",
+    "title": "WeatherXu",
+    "url": "https://weatherxu.com/",
+    "category": "AI Tools",
+    "description": "Global weather data including current conditions, hourly and daily forecasts, and weather alerts via our API. Integra…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webhooker",
+    "title": "Webhooker",
+    "url": "https://webhooker.eu/",
+    "category": "AI Tools",
+    "description": "Webhook gateway hosted in Germany. Signature verification, retries, dead letter queue and replay. Free plan: 10,000 e…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "webscrapingai",
+    "title": "WebScraping.AI",
+    "url": "https://webscraping.ai",
+    "category": "AI Tools",
+    "description": "Simple Web Scraping API with built-in parsing, Chrome rendering, and proxies. Two thousand free API calls per month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "whatismyip",
+    "title": "What Is My IP",
+    "url": "https://whatismyip.help",
+    "category": "AI Tools",
+    "description": "A free service to check your public IPv4 and IPv6 address and related request data through an API with different outp…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "whatthediff",
+    "title": "What The Diff",
+    "url": "https://whatthediff.ai",
+    "category": "AI Tools",
+    "description": "AI-powered code review assistant. The free plan has a limit of 25,000 monthly tokens (~10 PRs).",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "worklittle",
+    "title": "Worklittle",
+    "url": "https://docs.worklittle.com",
+    "category": "AI Tools",
+    "description": "Jobs API and MCP server over 7.5M+ open job listings: search, job details, company search, salary averages and market…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "xflux",
+    "title": "XFlux",
+    "url": "https://www.xfluxapi.com",
+    "category": "AI Tools",
+    "description": "X/Twitter read REST API (profiles, search, timelines) plus account monitors. Free tier: 1,000 API calls/month, 1 moni…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wolframcom",
+    "title": "wolfram.com",
+    "url": "https://wolfram.com/language/",
+    "category": "AI Tools",
+    "description": "Built-in knowledge-based algorithms in the cloud.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "wrapapicom",
+    "title": "wrapapi.com",
+    "url": "https://wrapapi.com/",
+    "category": "AI Tools",
+    "description": "Turn any website into a parameterized API. 30k API calls per month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zipcodebase",
+    "title": "Zipcodebase",
+    "url": "https://zipcodebase.com",
+    "category": "AI Tools",
+    "description": "Free Zip Code API, access to Worldwide Postal Code Data. 5,000 free requests/month.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zuplo",
+    "title": "Zuplo",
+    "url": "https://zuplo.com/",
+    "category": "AI Tools",
+    "description": "Free API Management platform to design, build, and deploy APIs to the Edge. Add API Key authentication, rate limiting…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "tinyfish",
+    "title": "Tinyfish",
+    "url": "https://www.tinyfish.ai",
+    "category": "AI Tools",
+    "description": "Free web search and fetch API with rate limits.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "arizeax",
+    "title": "Arize AX",
+    "url": "https://arize.com/",
+    "category": "AI Tools",
+    "description": "AI observability and evaluation platform that helps teams understand, evaluate, and continuously improve AI agents an…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "braintrust",
+    "title": "Braintrust",
+    "url": "https://www.braintrustdata.com/",
+    "category": "AI Tools",
+    "description": "Evals, prompt playground, and data management for Gen AI. Free plan gives upto 1,000 private eval rows/week.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "clair",
+    "title": "Clair",
+    "url": "https://askclair.ai/",
+    "category": "AI Tools",
+    "description": "Clinical AI Reference. Students have free access to the professional tool suite, which includes Open Search, Clinical…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "claix",
+    "title": "Claix",
+    "url": "https://www.claix.dev/",
+    "category": "AI Tools",
+    "description": "SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB,…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "cometopik",
+    "title": "Comet Opik",
+    "url": "https://www.comet.com/site/products/opik/",
+    "category": "AI Tools",
+    "description": "Evaluate, test, and ship LLM applications across your dev and production lifecycles. #opensource",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "evalship",
+    "title": "evalship",
+    "url": "https://evalship.com",
+    "category": "AI Tools",
+    "description": "Catches issues in your AI prompts and responses: simple monitoring and evals for shipping AI-powered features daily. …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "futureagi",
+    "title": "Future AGI",
+    "url": "https://futureagi.com",
+    "category": "AI Tools",
+    "description": "Open-source platform to evaluate, observe, and improve LLM and AI agent apps, with tracing, evals, simulations, and g…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "gonkabroker",
+    "title": "Gonka Broker",
+    "url": "https://gonkabroker.com/",
+    "category": "AI Tools",
+    "description": "OpenAI-compatible API for open-source models served over the decentralized Gonka.ai GPU network. 1M+ free tokens mont…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "langfuse",
+    "title": "Langfuse",
+    "url": "https://langfuse.com/",
+    "category": "AI Tools",
+    "description": "Open-source LLM engineering platform that helps teams collaboratively debug, analyze, and iterate on their LLM applic…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "langwatch",
+    "title": "LangWatch",
+    "url": "https://langwatch.ai",
+    "category": "AI Tools",
+    "description": "A LLMOps platform helping AI teams measure, monitor, and optimize LLM applications for reliability, cost-efficiency, …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "latitude",
+    "title": "Latitude",
+    "url": "https://latitude.so",
+    "category": "AI Tools",
+    "description": "Open-source (MIT) LLM observability and evaluation platform to trace, monitor, and evaluate AI agents in production. …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "lumenfallai",
+    "title": "Lumenfall.ai",
+    "url": "https://lumenfall.ai/",
+    "category": "AI Tools",
+    "description": "AI media gateway providing unified access to leading image generation models via an OpenAI-compatible API. The platfo…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "maxim",
+    "title": "Maxim",
+    "url": "https://www.getmaxim.ai",
+    "category": "AI Tools",
+    "description": "An LLM evaluation and observability platform with agent simulation and prompt playground. Free tier offers 10k monthl…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "mediaworkbenchai",
+    "title": "Mediaworkbench.ai",
+    "url": "https://mediaworkbench.ai",
+    "category": "AI Tools",
+    "description": "MediaWorkbench.ai offers 100,000 free words for Azure OpenAI, DeepSeek, and Google Gemini models, enabling users to a…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "onomeo",
+    "title": "onomeo",
+    "url": "https://onomeo.com/",
+    "category": "AI Tools",
+    "description": "Onomeo gives you one key for dozens of AI models. Plug it right into tools like Cline, SillyTavern, or Open WebUI usi…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "openrouter",
+    "title": "OpenRouter",
+    "url": "https://openrouter.ai/models?q=free",
+    "category": "AI Tools",
+    "description": "Provides various free AI models including DeepSeek R1, V3, Llama, and Moonshot AI. These models excel in natural lang…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pollinationsai",
+    "title": "Pollinations.AI",
+    "url": "https://pollinations.ai/",
+    "category": "AI Tools",
+    "description": "easy-to-use, free image generation AI with free API available. No signups or API keys required, and several option fo…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "portkey",
+    "title": "Portkey",
+    "url": "https://portkey.ai/",
+    "category": "AI Tools",
+    "description": "Control panel for Gen AI apps featuring an observability suite & an AI gateway. Send & log up to 10,000 requests for …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "reportgpt",
+    "title": "ReportGPT",
+    "url": "https://ReportGPT.app",
+    "category": "AI Tools",
+    "description": "AI Powered Writing Assistant. The entire platform is free as long as you bring your own API key.",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "respan",
+    "title": "Respan",
+    "url": "https://www.respan.ai/",
+    "category": "AI Tools",
+    "description": "LLM observability and gateway with one format for 200+ models. The free plan includes 100,000 logs, 1,000 scores, fiv…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "telemetrydev",
+    "title": "telemetry.dev",
+    "url": "https://telemetry.dev",
+    "category": "AI Tools",
+    "description": "Observability for AI/LLM apps built on OpenTelemetry. Traces model calls and tool steps with tokens, cost, latency an…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "transcriptlol",
+    "title": "Transcript LOL",
+    "url": "https://transcript.lol/",
+    "category": "AI Tools",
+    "description": "Converts audio or video to text using AI. Generates summaries and other insights using LLMs. The free tier includes 2…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "weflayr",
+    "title": "Weflayr",
+    "url": "https://weflayr.com/",
+    "category": "AI Tools",
+    "description": "Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google …",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "zenable",
+    "title": "Zenable",
+    "url": "https://zenable.io",
+    "category": "AI Tools",
+    "description": "Instantly auto-fix outputs from tools like Cursor, Windsurf, and Copilot to meet your company's quality and complianc…",
+    "tags": [
+      "ai-tools"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "taaft",
+    "title": "There's An AI For That",
+    "url": "https://taaft.com",
+    "category": "AI Tools",
+    "description": "Discover AI tools for any use case.",
+    "tags": [
+      "ai-tools",
+      "directory"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "futuretools",
+    "title": "Future Tools",
+    "url": "https://futuretools.io",
+    "category": "AI Tools",
+    "description": "The pulse of AI - latest AI news, expert commentary, top tools, interviews.",
+    "tags": [
+      "ai-tools",
+      "news"
+    ],
+    "price": "Free"
+  },
+  {
+    "id": "boringcashcow",
+    "title": "BoringCashCow",
+    "url": "https://boringcashcow.com",
+    "category": "AI Tools",
+    "description": "Boring businesses run by AI agents - landing pages, SEO, cold email.",
+    "tags": [
+      "ai-tools",
+      "automation"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "pinecone",
+    "title": "Pinecone",
+    "url": "https://pinecone.io",
+    "category": "AI Tools",
+    "description": "Trusted AI knowledge company - vector database, Nexus, Marketplace.",
+    "tags": [
+      "ai-tools",
+      "vector-db"
+    ],
+    "price": "Freemium"
+  },
+  {
+    "id": "llmharbor",
+    "title": "LLM Harbor",
+    "url": "https://llmharbor.vercel.app",
+    "category": "AI Tools",
+    "description": "LLM playground by Zelvior.",
+    "tags": [
+      "ai-tools",
+      "playground"
+    ],
+    "price": "Free"
+  }
+]

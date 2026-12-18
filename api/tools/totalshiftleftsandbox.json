@@ -1,0 +1,12 @@
+{
+  "id": "totalshiftleftsandbox",
+  "title": "TotalShiftLeft Sandbox",
+  "url": "https://demo.totalshiftleft.ai/",
+  "category": "APIs",
+  "description": "Free multi-protocol sandbox: REST, GraphQL & SOAP with OAuth2/JWT auth and OpenAPI 3.0 spec",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

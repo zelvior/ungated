@@ -1,0 +1,12 @@
+{
+  "id": "veridion",
+  "title": "Veridion",
+  "url": "https://www.veridionmarkets.com/data-api/docs",
+  "category": "APIs",
+  "description": "US congressional stock-trade disclosures and the President's OGE reports, linked to each filing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

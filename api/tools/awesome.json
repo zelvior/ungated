@@ -1,0 +1,12 @@
+{
+  "id": "awesome",
+  "title": "awesome",
+  "url": "https://github.com/sindresorhus/awesome",
+  "category": "GitHub Repos",
+  "description": "The most awesome curated lists on GitHub.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

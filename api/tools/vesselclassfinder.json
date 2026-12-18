@@ -1,0 +1,12 @@
+{
+  "id": "vesselclassfinder",
+  "title": "Vessel Class Finder",
+  "url": "https://vesselclassfinder.com/blog/vessel-classification-api.html",
+  "category": "APIs",
+  "description": "IACS class society, class status and survey dates for ships by IMO number",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

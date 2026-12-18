@@ -1,0 +1,11 @@
+{
+  "id": "pdfmonkey",
+  "title": "PDFMonkey",
+  "url": "https://www.pdfmonkey.io/",
+  "category": "Freebies",
+  "description": "Manage PDF templates in a dashboard, call the API with dynamic data, and download your PDF. Offers 20 free documents …",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

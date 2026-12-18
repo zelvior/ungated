@@ -1,0 +1,12 @@
+{
+  "id": "usweather",
+  "title": "US Weather",
+  "url": "https://www.weather.gov/documentation/services-web-api",
+  "category": "APIs",
+  "description": "US National Weather Service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

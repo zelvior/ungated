@@ -1,0 +1,12 @@
+{
+  "id": "spotwave",
+  "title": "SpotWave",
+  "url": "https://spotwave.eu/api-docs",
+  "category": "APIs",
+  "description": "Day-ahead electricity prices for 40+ European market zones, incl. taxes and VAT",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "diseasesh",
+  "title": "Disease.sh",
+  "url": "https://disease.sh/",
+  "category": "AI Tools",
+  "description": "A free API providing accurate data for building the Covid-19 related useful Apps.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

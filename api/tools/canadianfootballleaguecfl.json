@@ -1,0 +1,12 @@
+{
+  "id": "canadianfootballleaguecfl",
+  "title": "Canadian Football League (CFL)",
+  "url": "http://api.cfl.ca/",
+  "category": "APIs",
+  "description": "Official JSON API providing real-time league, team and player statistics about the CFL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

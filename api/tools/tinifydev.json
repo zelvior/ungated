@@ -1,0 +1,12 @@
+{
+  "id": "tinifydev",
+  "title": "Tinify.dev",
+  "url": "https://tinify.dev/developers",
+  "category": "APIs",
+  "description": "Image compression, resize and crop API with usage metadata",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "breakingbad",
+  "title": "Breaking Bad",
+  "url": "https://breakingbadapi.com/documentation",
+  "category": "APIs",
+  "description": "Breaking Bad API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

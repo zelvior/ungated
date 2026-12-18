@@ -1,0 +1,12 @@
+{
+  "id": "materialsplatformfordatascience",
+  "title": "Materials Platform for Data Science",
+  "url": "https://mpds.io",
+  "category": "APIs",
+  "description": "Curated experimental data for materials science",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

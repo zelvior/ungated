@@ -1,0 +1,11 @@
+{
+  "id": "abby",
+  "title": "Abby",
+  "url": "https://www.tryabby.com",
+  "category": "Developer Tools",
+  "description": "Open-Source feature flags & A/B testing. Configuration as Code & Fully Typed Typescript SDKs. Strong integration with…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

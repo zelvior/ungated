@@ -1,0 +1,12 @@
+{
+  "id": "pvwatts",
+  "title": "PVWatts",
+  "url": "https://developer.nrel.gov/docs/solar/pvwatts/v6/",
+  "category": "APIs",
+  "description": "Energy production photovoltaic (PV) energy systems",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gzwdata",
+  "title": "GZW Data",
+  "url": "https://gzw-data.vercel.app/docs/",
+  "category": "APIs",
+  "description": "Gray Zone Warfare weapons, missions, loot, armor and game data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

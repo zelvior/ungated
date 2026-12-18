@@ -1,0 +1,12 @@
+{
+  "id": "cagepixel",
+  "title": "CagePixel",
+  "url": "https://cagepixel.com/api/",
+  "category": "APIs",
+  "description": "Daily and practice puzzle library: Killer Sudoku, Jigsaw Sudoku and Nonogram, with solutions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

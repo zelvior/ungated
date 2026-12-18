@@ -1,0 +1,12 @@
+{
+  "id": "govseer",
+  "title": "Govseer",
+  "url": "https://govseer.com/docs/api",
+  "category": "APIs",
+  "description": "EU CLP hazard label elements from a safety data sheet PDF, in the 24 official EU languages",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

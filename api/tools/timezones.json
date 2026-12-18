@@ -1,0 +1,12 @@
+{
+  "id": "timezones",
+  "title": "Timezones",
+  "url": "https://timezones.in/api",
+  "category": "APIs",
+  "description": "Time now, conversions and DST changes for every IANA time zone, no key needed",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

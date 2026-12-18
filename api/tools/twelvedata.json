@@ -1,0 +1,12 @@
+{
+  "id": "twelvedata",
+  "title": "Twelve Data",
+  "url": "https://twelvedata.com/",
+  "category": "APIs",
+  "description": "Stock market data (real-time & historical)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

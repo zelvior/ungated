@@ -1,0 +1,12 @@
+{
+  "id": "chroniclingamerica",
+  "title": "Chronicling America",
+  "url": "http://chroniclingamerica.loc.gov/about/api/",
+  "category": "APIs",
+  "description": "Provides access to millions of pages of historic US newspapers from the Library of Congress",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

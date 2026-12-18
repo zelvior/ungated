@@ -1,0 +1,12 @@
+{
+  "id": "ksoftsilyrics",
+  "title": "KSoft.Si Lyrics",
+  "url": "https://docs.ksoft.si/api/lyrics-api",
+  "category": "APIs",
+  "description": "API to get lyrics for songs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

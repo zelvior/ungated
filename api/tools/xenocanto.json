@@ -1,0 +1,12 @@
+{
+  "id": "xenocanto",
+  "title": "xeno-canto",
+  "url": "https://xeno-canto.org/explore/api",
+  "category": "APIs",
+  "description": "Bird recordings",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

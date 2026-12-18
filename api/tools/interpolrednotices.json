@@ -1,0 +1,12 @@
+{
+  "id": "interpolrednotices",
+  "title": "Interpol Red Notices",
+  "url": "https://interpol.api.bund.dev/",
+  "category": "APIs",
+  "description": "Access and search Interpol Red Notices",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

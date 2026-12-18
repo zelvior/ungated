@@ -1,0 +1,12 @@
+{
+  "id": "glance",
+  "title": "glance",
+  "url": "https://github.com/glanceapp/glance",
+  "category": "GitHub Repos",
+  "description": "Self-hosted feed-at-a-glance dashboard",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

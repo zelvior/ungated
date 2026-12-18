@@ -1,0 +1,12 @@
+{
+  "id": "nonworkingdays",
+  "title": "Non-Working Days",
+  "url": "https://isdayoff.ru",
+  "category": "APIs",
+  "description": "Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "reqbin",
+  "title": "ReqBin",
+  "url": "https://reqbin.com/",
+  "category": "Freebies",
+  "description": "Post HTTP Requests Online. Popular Request Methods include GET, POST, PUT, DELETE, and HEAD. Supports Headers and Tok…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

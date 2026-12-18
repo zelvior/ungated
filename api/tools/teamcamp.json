@@ -1,0 +1,11 @@
+{
+  "id": "teamcamp",
+  "title": "Teamcamp",
+  "url": "https://www.teamcamp.app",
+  "category": "Productivity",
+  "description": "All-in-one project management application for software development companies.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

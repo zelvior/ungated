@@ -1,0 +1,11 @@
+{
+  "id": "staticallyio",
+  "title": "statically.io",
+  "url": "https://statically.io/",
+  "category": "Cloud & Hosting",
+  "description": "CDN for Git repos (GitHub, GitLab, Bitbucket), WordPress-related assets, and images",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

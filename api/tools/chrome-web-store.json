@@ -1,0 +1,12 @@
+{
+  "id": "chrome-web-store",
+  "title": "Chrome Web Store",
+  "url": "https://chromewebstore.google.com",
+  "category": "Freebies",
+  "description": "Add new features to your browser and personalize your browsing experience.",
+  "tags": [
+    "freebies",
+    "extension"
+  ],
+  "price": "Free"
+}

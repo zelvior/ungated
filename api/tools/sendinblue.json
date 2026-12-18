@@ -1,0 +1,12 @@
+{
+  "id": "sendinblue",
+  "title": "Sendinblue",
+  "url": "https://developers.brevo.com/",
+  "category": "APIs",
+  "description": "A service that provides solutions relating to marketing and/or transactional email and/or SMS",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

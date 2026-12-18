@@ -1,0 +1,12 @@
+{
+  "id": "-net-ai",
+  "title": ".NET AI",
+  "url": "https://agenticskills.io/skills/dotnet-ai",
+  "category": "Agentic Skills",
+  "description": ".NET 8+ AI and ML skills: technology selection (ML.NET, Microsoft.Extensions.AI, Copilot SDK, etc.).",
+  "tags": [
+    "agentic-skills",
+    "ai-ml"
+  ],
+  "price": "Free"
+}

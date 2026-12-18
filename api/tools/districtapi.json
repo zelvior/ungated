@@ -1,0 +1,12 @@
+{
+  "id": "districtapi",
+  "title": "DistrictAPI",
+  "url": "https://districtapi.dev/docs",
+  "category": "APIs",
+  "description": "US school districts and schools by address, with enrollment and boundaries",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

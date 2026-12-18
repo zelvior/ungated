@@ -1,0 +1,12 @@
+{
+  "id": "findlocal",
+  "title": "FindLocal",
+  "url": "https://findlocal.community/docs",
+  "category": "APIs",
+  "description": "Hyper-local US events: concerts, trivia, open mics, readings, storytimes",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

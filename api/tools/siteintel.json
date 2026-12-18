@@ -1,0 +1,12 @@
+{
+  "id": "siteintel",
+  "title": "SiteIntel",
+  "url": "https://siteintel.duckdns.org",
+  "category": "APIs",
+  "description": "Extract metadata, tech stack, emails, and screenshots from any URL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

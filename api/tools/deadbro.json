@@ -1,0 +1,11 @@
+{
+  "id": "deadbro",
+  "title": "DeadBro",
+  "url": "https://www.deadbro.com",
+  "category": "Developer Tools",
+  "description": "Rails APM with request-based pricing: live traces, slow SQL, N+1 detection, and error tracking. Free forever for 50k …",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

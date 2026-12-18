@@ -1,0 +1,12 @@
+{
+  "id": "bluerate",
+  "title": "bluerate",
+  "url": "https://www.bluerate.ai/developers",
+  "category": "APIs",
+  "description": "Licensed US mortgage loan officers by state, city, ZIP, loan type or language, with NMLS IDs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

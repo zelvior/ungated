@@ -1,0 +1,12 @@
+{
+  "id": "fxpeek",
+  "title": "FXpeek",
+  "url": "https://fxpeek.com/en/api",
+  "category": "APIs",
+  "description": "Source-linked historical reference exchange rates with CSV, JSON and an MCP server",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

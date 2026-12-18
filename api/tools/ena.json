@@ -1,0 +1,12 @@
+{
+  "id": "ena",
+  "title": "ENA",
+  "url": "https://www.ebi.ac.uk/ena/browser/api/swagger-ui/index.html",
+  "category": "APIs",
+  "description": "Nucleotide sequences, genomes and raw reads archive",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

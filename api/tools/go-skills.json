@@ -1,0 +1,12 @@
+{
+  "id": "go-skills",
+  "title": "Go Skills",
+  "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=go-skills",
+  "category": "Agentic Skills",
+  "description": "8 skills for Go language development with AI assistance.",
+  "tags": [
+    "agentic-skills",
+    "backend"
+  ],
+  "price": "Free"
+}

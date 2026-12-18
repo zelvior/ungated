@@ -1,0 +1,11 @@
+{
+  "id": "stackblitzcom",
+  "title": "stackblitz.com",
+  "url": "https://stackblitz.com/",
+  "category": "Freebies",
+  "description": "Online/Cloud Code IDE to create, edit, & deploy full-stack apps. Support any popular NodeJs-based frontend & backend …",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

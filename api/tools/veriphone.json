@@ -1,0 +1,11 @@
+{
+  "id": "veriphone",
+  "title": "veriphone",
+  "url": "https://veriphone.io/",
+  "category": "Freebies",
+  "description": "Global phone number verification in a free, fast, reliable JSON API. 1000 requests/month",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

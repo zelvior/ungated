@@ -1,0 +1,12 @@
+{
+  "id": "politicalpolls",
+  "title": "Political Polls",
+  "url": "https://pushbuild.com/apis/political-polls.html",
+  "category": "APIs",
+  "description": "Election vote-intention polls and averages by country, each poll with its release link",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

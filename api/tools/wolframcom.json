@@ -1,0 +1,11 @@
+{
+  "id": "wolframcom",
+  "title": "wolfram.com",
+  "url": "https://wolfram.com/language/",
+  "category": "AI Tools",
+  "description": "Built-in knowledge-based algorithms in the cloud.",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

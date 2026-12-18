@@ -1,0 +1,12 @@
+{
+  "id": "telegrammtproto",
+  "title": "Telegram MTProto",
+  "url": "https://core.telegram.org/api#getting-started",
+  "category": "APIs",
+  "description": "Read and write Telegram data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

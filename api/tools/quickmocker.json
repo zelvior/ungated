@@ -1,0 +1,12 @@
+{
+  "id": "quickmocker",
+  "title": "QuickMocker",
+  "url": "https://quickmocker.com",
+  "category": "APIs",
+  "description": "API mocking tool to generate contextual, fake or random data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

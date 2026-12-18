@@ -1,0 +1,11 @@
+{
+  "id": "flagsmith",
+  "title": "Flagsmith",
+  "url": "https://flagsmith.com",
+  "category": "Developer Tools",
+  "description": "Release features with confidence; manage feature flags across web, mobile, and server-side applications. Use our host…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

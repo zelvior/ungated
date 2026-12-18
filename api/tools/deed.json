@@ -1,0 +1,12 @@
+{
+  "id": "deed",
+  "title": "Deed",
+  "url": "https://deed.page/docs",
+  "category": "APIs",
+  "description": "Publish an HTML file or folder to a permanent public URL with one PUT, no account",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

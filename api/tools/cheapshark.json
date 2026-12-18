@@ -1,0 +1,12 @@
+{
+  "id": "cheapshark",
+  "title": "CheapShark",
+  "url": "https://www.cheapshark.com/api",
+  "category": "APIs",
+  "description": "Steam/PC Game Prices and Deals",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

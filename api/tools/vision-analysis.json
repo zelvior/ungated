@@ -1,0 +1,12 @@
+{
+  "id": "vision-analysis",
+  "title": "vision-analysis",
+  "url": "https://skills.rest/skill/vision-analysis",
+  "category": "Agentic Skills",
+  "description": "Analyze images via MiniMax understand_image to extract subject, context, and details.",
+  "tags": [
+    "agentic-skills",
+    "data---analytics"
+  ],
+  "price": "Free"
+}

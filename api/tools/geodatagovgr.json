@@ -1,0 +1,12 @@
+{
+  "id": "geodatagovgr",
+  "title": "Geodata.gov.gr",
+  "url": "https://geodata.gov.gr/en/",
+  "category": "APIs",
+  "description": "Open geospatial data and API service for Greece",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

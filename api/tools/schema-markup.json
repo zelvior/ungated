@@ -1,0 +1,12 @@
+{
+  "id": "schema-markup",
+  "title": "Schema Markup",
+  "url": "https://agenticskills.io/skills/schema-markup",
+  "category": "Agentic Skills",
+  "description": "Generate structured data (JSON-LD) for rich search results and knowledge panels.",
+  "tags": [
+    "agentic-skills",
+    "seo"
+  ],
+  "price": "Free"
+}

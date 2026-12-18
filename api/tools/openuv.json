@@ -1,0 +1,12 @@
+{
+  "id": "openuv",
+  "title": "OpenUV",
+  "url": "https://www.openuv.io",
+  "category": "APIs",
+  "description": "Real-time UV Index Forecast",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

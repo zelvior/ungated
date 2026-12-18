@@ -1,0 +1,12 @@
+{
+  "id": "zohobooks",
+  "title": "Zoho Books",
+  "url": "https://www.zoho.com/books/api/v3/",
+  "category": "APIs",
+  "description": "Online accounting software, built for your business",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

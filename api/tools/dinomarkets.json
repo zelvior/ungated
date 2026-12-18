@@ -1,0 +1,12 @@
+{
+  "id": "dinomarkets",
+  "title": "Dino.markets",
+  "url": "https://dino.markets/docs",
+  "category": "APIs",
+  "description": "Matched Kalshi and Polymarket prediction-market data, cross-venue spreads",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

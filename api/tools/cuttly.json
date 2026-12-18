@@ -1,0 +1,12 @@
+{
+  "id": "cuttly",
+  "title": "Cutt.ly",
+  "url": "https://cutt.ly/api-documentation/cuttly-links-api",
+  "category": "APIs",
+  "description": "URL shortener service",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hellosalut",
+  "title": "HelloSalut",
+  "url": "https://fourtonfish.com/project/hellosalut-api/",
+  "category": "APIs",
+  "description": "Get hello translation following user language",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

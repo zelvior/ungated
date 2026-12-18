@@ -1,0 +1,11 @@
+{
+  "id": "expensify",
+  "title": "Expensify",
+  "url": "https://www.expensify.com/",
+  "category": "Freebies",
+  "description": "Expense reporting, free personal reporting approval workflow",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

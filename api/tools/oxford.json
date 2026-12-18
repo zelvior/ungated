@@ -1,0 +1,12 @@
+{
+  "id": "oxford",
+  "title": "Oxford",
+  "url": "https://developer.oxforddictionaries.com/",
+  "category": "APIs",
+  "description": "Dictionary Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

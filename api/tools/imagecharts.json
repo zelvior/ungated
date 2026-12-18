@@ -1,0 +1,12 @@
+{
+  "id": "imagecharts",
+  "title": "Image-Charts",
+  "url": "https://documentation.image-charts.com/",
+  "category": "APIs",
+  "description": "Generate charts, QR codes and graph images",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

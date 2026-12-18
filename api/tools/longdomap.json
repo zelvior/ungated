@@ -1,0 +1,12 @@
+{
+  "id": "longdomap",
+  "title": "Longdo Map",
+  "url": "https://map.longdo.com/docs/",
+  "category": "APIs",
+  "description": "Interactive map with detailed places and information portal in Thailand",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

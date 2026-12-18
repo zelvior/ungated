@@ -1,0 +1,11 @@
+{
+  "id": "wraps",
+  "title": "Wraps",
+  "url": "https://wraps.dev",
+  "category": "Productivity",
+  "description": "Email infrastructure deployed to your own AWS account (SES), with a dashboard. Pay AWS directly for sending. Free pla…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

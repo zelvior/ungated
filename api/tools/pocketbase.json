@@ -1,0 +1,12 @@
+{
+  "id": "pocketbase",
+  "title": "PocketBase",
+  "url": "https://pocketbase.io",
+  "category": "Developer Tools",
+  "description": "Open source backend in 1 file: realtime DB, auth, file storage, admin dashboard.",
+  "tags": [
+    "developer-tools",
+    "backend"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "coinstats",
+  "title": "CoinStats",
+  "url": "https://coinstats.app/api-docs",
+  "category": "APIs",
+  "description": "Crypto prices, market data, wallet balances and news",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

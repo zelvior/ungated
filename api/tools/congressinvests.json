@@ -1,0 +1,12 @@
+{
+  "id": "congressinvests",
+  "title": "CongressInvests",
+  "url": "https://congressinvests.com",
+  "category": "APIs",
+  "description": "Real-time U.S. congressional stock trade disclosures from Senate EFD and House Clerk",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

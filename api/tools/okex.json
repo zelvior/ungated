@@ -1,0 +1,12 @@
+{
+  "id": "okex",
+  "title": "OKEx",
+  "url": "https://www.okex.com/docs/",
+  "category": "APIs",
+  "description": "Cryptocurrency exchange based in Seychelles",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "excuser",
+  "title": "Excuser",
+  "url": "https://excuser.herokuapp.com/",
+  "category": "APIs",
+  "description": "Get random excuses for various situations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

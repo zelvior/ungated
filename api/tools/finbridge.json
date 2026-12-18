@@ -1,0 +1,12 @@
+{
+  "id": "finbridge",
+  "title": "FinBridge",
+  "url": "https://www.gronox.kr/docs",
+  "category": "APIs",
+  "description": "Official-source financials, segments, valuation, peers and prices for KR, US, JP, TW companies",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

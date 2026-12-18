@@ -1,0 +1,12 @@
+{
+  "id": "mcp-builder",
+  "title": "MCP Builder",
+  "url": "https://agenticskills.io/skills/mcp-builder",
+  "category": "Agentic Skills",
+  "description": "Guide for creating high-quality MCP servers to integrate external APIs and services with AI agents.",
+  "tags": [
+    "agentic-skills",
+    "agent-architecture"
+  ],
+  "price": "Free"
+}

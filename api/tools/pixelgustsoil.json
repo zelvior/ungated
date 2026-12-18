@@ -1,0 +1,12 @@
+{
+  "id": "pixelgustsoil",
+  "title": "PixelGust Soil",
+  "url": "https://pixelgust.com/docs#soil",
+  "category": "APIs",
+  "description": "Soil properties at 6 depths for any point (SoilGrids 2.0, 250 m), ISRIC-compatible",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

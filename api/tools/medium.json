@@ -1,0 +1,11 @@
+{
+  "id": "medium",
+  "title": "Medium",
+  "url": "https://medium.com/",
+  "category": "Freebies",
+  "description": "Get more thoughtful about what matters to you.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

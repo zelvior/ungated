@@ -1,0 +1,12 @@
+{
+  "id": "test-driven-development",
+  "title": "Test-Driven Development",
+  "url": "https://agenticskills.io/skills/test-driven-development",
+  "category": "Agentic Skills",
+  "description": "RED-GREEN-REFACTOR cycle with testing anti-patterns reference for disciplined TDD.",
+  "tags": [
+    "agentic-skills",
+    "testing"
+  ],
+  "price": "Free"
+}

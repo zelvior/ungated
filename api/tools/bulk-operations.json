@@ -1,0 +1,12 @@
+{
+  "id": "bulk-operations",
+  "title": "bulk-operations",
+  "url": "https://skills.rest/skill/bulk-operations-dotnet",
+  "category": "Agentic Skills",
+  "description": "Automate bulk updates and deletes in EF Core via translated LINQ expressions.",
+  "tags": [
+    "agentic-skills",
+    "software-engineering"
+  ],
+  "price": "Free"
+}

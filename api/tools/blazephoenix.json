@@ -1,0 +1,12 @@
+{
+  "id": "blazephoenix",
+  "title": "BlazePhoenix",
+  "url": "https://blazephoenix.xyz/api",
+  "category": "APIs",
+  "description": "On-chain DEX aggregator quotes and route execution data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

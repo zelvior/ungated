@@ -1,0 +1,12 @@
+{
+  "id": "rcsbpdb",
+  "title": "RCSB PDB",
+  "url": "https://data.rcsb.org/",
+  "category": "APIs",
+  "description": "3D structures of proteins and nucleic acids",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

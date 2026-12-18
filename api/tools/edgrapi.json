@@ -1,0 +1,12 @@
+{
+  "id": "edgrapi",
+  "title": "Edgrapi",
+  "url": "https://edgrapi.com/docs",
+  "category": "APIs",
+  "description": "US government data as JSON: SAM.gov contract opportunities, USAspending awards, Grants.gov grants",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

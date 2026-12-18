@@ -1,0 +1,12 @@
+{
+  "id": "shotstack",
+  "title": "Shotstack",
+  "url": "https://shotstack.io/",
+  "category": "APIs",
+  "description": "Cloud video editing API to create and render videos programmatically",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

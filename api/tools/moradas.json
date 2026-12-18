@@ -1,0 +1,12 @@
+{
+  "id": "moradas",
+  "title": "Moradas",
+  "url": "https://moradas.dev/docs",
+  "category": "APIs",
+  "description": "Portuguese address autocomplete and 7-digit postal codes (CP7)",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

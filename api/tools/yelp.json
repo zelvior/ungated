@@ -1,0 +1,12 @@
+{
+  "id": "yelp",
+  "title": "Yelp",
+  "url": "https://www.yelp.com/developers/documentation/v3",
+  "category": "APIs",
+  "description": "Find Local Business",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "anonlidrop",
+  "title": "anon.li Drop",
+  "url": "https://anon.li/drop",
+  "category": "Freebies",
+  "description": "Zero-knowledge E2EE file sharing with client-side AES-256-GCM encryption and zero server-side data access. Free uploa…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

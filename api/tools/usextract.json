@@ -1,0 +1,12 @@
+{
+  "id": "usextract",
+  "title": "US Extract",
+  "url": "https://www.smarty.com/products/apis/us-extract-api",
+  "category": "APIs",
+  "description": "Extract postal addresses from any text including emails",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

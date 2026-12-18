@@ -1,0 +1,11 @@
+{
+  "id": "rudderstack",
+  "title": "RudderStack",
+  "url": "https://rudderstack.com/",
+  "category": "Freebies",
+  "description": "Event streaming to 200+ destinations and data warehouse, plus reverse ETL. Comes with MCP server and CLI for AI agent…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

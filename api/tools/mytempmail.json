@@ -1,0 +1,12 @@
+{
+  "id": "mytempmail",
+  "title": "MyTempMail",
+  "url": "https://mytempmail.cc/developers/",
+  "category": "APIs",
+  "description": "Disposable receive-only inboxes for testing signup and verification emails",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

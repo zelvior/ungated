@@ -1,0 +1,12 @@
+{
+  "id": "capesandbox",
+  "title": "CAPEsandbox",
+  "url": "https://capev2.readthedocs.io/en/latest/usage/api.html",
+  "category": "APIs",
+  "description": "Malware execution and analysis",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

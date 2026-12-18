@@ -1,0 +1,12 @@
+{
+  "id": "iqair",
+  "title": "IQAir",
+  "url": "https://www.iqair.com/air-pollution-data-api",
+  "category": "APIs",
+  "description": "Air quality and weather data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

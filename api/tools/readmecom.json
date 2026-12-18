@@ -1,0 +1,11 @@
+{
+  "id": "readmecom",
+  "title": "readme.com",
+  "url": "https://readme.com/",
+  "category": "Freebies",
+  "description": "Beautiful documentation made easy, free for Open Source.",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

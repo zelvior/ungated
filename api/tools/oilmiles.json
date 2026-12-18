@@ -1,0 +1,12 @@
+{
+  "id": "oilmiles",
+  "title": "Oil & Miles",
+  "url": "https://oilandmiles.com/developers",
+  "category": "APIs",
+  "description": "US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

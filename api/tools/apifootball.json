@@ -1,0 +1,12 @@
+{
+  "id": "apifootball",
+  "title": "API-FOOTBALL",
+  "url": "https://www.api-football.com/documentation-v3",
+  "category": "APIs",
+  "description": "Get information about Football Leagues & Cups",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

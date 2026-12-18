@@ -1,0 +1,12 @@
+{
+  "id": "marvel",
+  "title": "Marvel",
+  "url": "https://developer.marvel.com",
+  "category": "APIs",
+  "description": "Marvel Comics",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

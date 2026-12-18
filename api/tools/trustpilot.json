@@ -1,0 +1,12 @@
+{
+  "id": "trustpilot",
+  "title": "Trustpilot",
+  "url": "https://www.trustpilot.com",
+  "category": "Freebies",
+  "description": "Verified customer reviews platform for businesses.",
+  "tags": [
+    "freebies",
+    "reviews"
+  ],
+  "price": "Freemium"
+}

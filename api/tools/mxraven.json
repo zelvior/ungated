@@ -1,0 +1,11 @@
+{
+  "id": "mxraven",
+  "title": "mxRaven",
+  "url": "https://mxraven.com/",
+  "category": "Productivity",
+  "description": "Programmable inbound email infrastructure with webhook, forward, and auto-reply routing, plus a durable pull-based ev…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "slopcheck",
+  "title": "SlopCheck",
+  "url": "https://slopcheck.io/developers",
+  "category": "APIs",
+  "description": "Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

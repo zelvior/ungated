@@ -1,0 +1,11 @@
+{
+  "id": "otterwatch",
+  "title": "Otterwatch",
+  "url": "https://otterwatch.dev/",
+  "category": "Developer Tools",
+  "description": "Daily SSL/TLS certificate monitoring: expiry alerts (30/7/1 day), chain and OCSP revocation checks, and certificate t…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

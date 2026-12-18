@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentindia",
+  "title": "Open Government, India",
+  "url": "https://data.gov.in/",
+  "category": "APIs",
+  "description": "Indian Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

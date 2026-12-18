@@ -1,0 +1,12 @@
+{
+  "id": "propraven",
+  "title": "PropRaven",
+  "url": "https://propraven.com/developers",
+  "category": "APIs",
+  "description": "US parcel, owner and permit records for all 50 states, with an OpenAPI 3.1 spec",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

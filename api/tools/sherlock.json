@@ -1,0 +1,12 @@
+{
+  "id": "sherlock",
+  "title": "Sherlock",
+  "url": "https://github.com/sherlock-project/sherlock",
+  "category": "GitHub Repos",
+  "description": "Hunt down social media accounts by username across social networks.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "marketsopen",
+  "title": "Markets Open",
+  "url": "https://marketsopen.today/datasets",
+  "category": "APIs",
+  "description": "Trading days, holidays and half days for 24 markets incl. China futures and Stock Connect",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

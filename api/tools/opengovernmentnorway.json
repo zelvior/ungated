@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentnorway",
+  "title": "Open Government, Norway",
+  "url": "https://data.norge.no/dataservices",
+  "category": "APIs",
+  "description": "Norwegian Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

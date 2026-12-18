@@ -1,0 +1,12 @@
+{
+  "id": "postalpincode",
+  "title": "PostalPinCode",
+  "url": "http://www.postalpincode.in/Api-Details",
+  "category": "APIs",
+  "description": "API for getting Pincode details in India",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

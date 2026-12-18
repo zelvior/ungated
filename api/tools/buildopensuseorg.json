@@ -1,0 +1,11 @@
+{
+  "id": "buildopensuseorg",
+  "title": "build.opensuse.org",
+  "url": "https://build.opensuse.org/",
+  "category": "Freebies",
+  "description": "Package build service for multiple distros (SUSE, EL, Fedora, Debian, etc.).",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

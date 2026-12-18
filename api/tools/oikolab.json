@@ -1,0 +1,12 @@
+{
+  "id": "oikolab",
+  "title": "Oikolab",
+  "url": "https://docs.oikolab.com",
+  "category": "APIs",
+  "description": "70+ years of global, hourly historical and forecast weather data from NOAA and ECMWF",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

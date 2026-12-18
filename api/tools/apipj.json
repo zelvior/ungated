@@ -1,0 +1,12 @@
+{
+  "id": "apipj",
+  "title": "apipj",
+  "url": "https://apipj.com.br/docs",
+  "category": "APIs",
+  "description": "Brazilian company data by CNPJ from Receita Federal open data, incl. alphanumeric CNPJ; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "foodinfo",
+  "title": "Food Info",
+  "url": "https://food-info.org/developer",
+  "category": "APIs",
+  "description": "Nutrition data for millions of foods from six national food composition datasets",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

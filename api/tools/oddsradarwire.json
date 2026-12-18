@@ -1,0 +1,12 @@
+{
+  "id": "oddsradarwire",
+  "title": "OddsRadarWire",
+  "url": "https://oddsradarwire.com/docs.html",
+  "category": "APIs",
+  "description": "Live and prematch Betradar odds with raw no-vig probabilities, REST and SSE",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

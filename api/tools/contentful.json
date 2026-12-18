@@ -1,0 +1,11 @@
+{
+  "id": "contentful",
+  "title": "Contentful",
+  "url": "https://www.contentful.com/",
+  "category": "Productivity",
+  "description": "Headless CMS. Content management and delivery APIs in the cloud. Comes with one free Community space that includes fi…",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

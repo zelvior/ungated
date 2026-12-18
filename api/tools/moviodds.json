@@ -1,0 +1,12 @@
+{
+  "id": "moviodds",
+  "title": "MoviOdds",
+  "url": "https://moviodds.com/doc",
+  "category": "APIs",
+  "description": "Real-time bet365 soccer odds, every market, pre-match and in-play, over REST and WebSocket",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

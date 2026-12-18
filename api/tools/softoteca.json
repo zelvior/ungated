@@ -1,0 +1,12 @@
+{
+  "id": "softoteca",
+  "title": "Softoteca",
+  "url": "https://softoteca.com.br/v1",
+  "category": "APIs",
+  "description": "Catalog of Brazilian software with the source of each data point and prices in BRL",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pushercom2",
+  "title": "pusher.com",
+  "url": "https://pusher.com/beams",
+  "category": "Cloud & Hosting",
+  "description": "Free, unlimited push notifications for 2000 monthly active users. A single API for iOS and Android devices.",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

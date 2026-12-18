@@ -1,0 +1,12 @@
+{
+  "id": "greenscreenmemes",
+  "title": "Green Screen Memes",
+  "url": "https://api.greenscreenmemes.app/docs",
+  "category": "APIs",
+  "description": "Search 2,000+ green screen meme video clips, most with sound, new clips daily",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

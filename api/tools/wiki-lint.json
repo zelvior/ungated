@@ -1,0 +1,12 @@
+{
+  "id": "wiki-lint",
+  "title": "wiki-lint",
+  "url": "https://skills.rest/skill/wiki-lint-agricidaniel",
+  "category": "Agentic Skills",
+  "description": "Detect Obsidian wiki integrity issues across pages, wikilinks, claims, and frontmatter.",
+  "tags": [
+    "agentic-skills",
+    "education---research"
+  ],
+  "price": "Free"
+}

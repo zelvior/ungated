@@ -1,0 +1,12 @@
+{
+  "id": "theaudiodb",
+  "title": "TheAudioDB",
+  "url": "https://www.theaudiodb.com/",
+  "category": "APIs",
+  "description": "Music",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

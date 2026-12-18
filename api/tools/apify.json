@@ -1,0 +1,11 @@
+{
+  "id": "apify",
+  "title": "Apify",
+  "url": "https://www.apify.com/",
+  "category": "AI Tools",
+  "description": "Web scraping and automation platform to create an API for any website and extract data. Ready-made scrapers, integrat…",
+  "tags": [
+    "ai-tools"
+  ],
+  "price": "Freemium"
+}

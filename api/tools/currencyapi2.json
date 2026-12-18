@@ -1,0 +1,11 @@
+{
+  "id": "currencyapi2",
+  "title": "CurrencyApi",
+  "url": "https://currencyapi.net/",
+  "category": "Freebies",
+  "description": "Live Currency Rates for Physical and Cryptocurrencies, delivered in JSON and XML. The free tier offers 1,250 API requ…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "terraform-code-generation",
+  "title": "Terraform Code Generation",
+  "url": "https://agenticskills.io/skills/terraform-code-generation",
+  "category": "Agentic Skills",
+  "description": "Generate and validate Terraform HCL code following HashiCorp best practices.",
+  "tags": [
+    "agentic-skills",
+    "devops"
+  ],
+  "price": "Free"
+}

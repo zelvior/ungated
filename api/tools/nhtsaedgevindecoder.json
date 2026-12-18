@@ -1,0 +1,12 @@
+{
+  "id": "nhtsaedgevindecoder",
+  "title": "NHTSA Edge VIN Decoder",
+  "url": "https://data.ai-kit.net",
+  "category": "APIs",
+  "description": "Decode US VINs offline from the NHTSA vPIC dataset, served from edge locations",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

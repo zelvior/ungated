@@ -1,0 +1,12 @@
+{
+  "id": "opengovernmentcolombia",
+  "title": "Open Government, Colombia",
+  "url": "https://www.dane.gov.co/",
+  "category": "APIs",
+  "description": "Colombia Government Open Data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

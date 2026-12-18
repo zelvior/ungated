@@ -1,0 +1,12 @@
+{
+  "id": "wezwezterm",
+  "title": "wez/wezterm",
+  "url": "https://github.com/wez/wezterm",
+  "category": "GitHub Repos",
+  "description": "A powerful GPU-accelerated terminal emulator and multiplexer written in Rust.",
+  "tags": [
+    "developer-tools",
+    "github"
+  ],
+  "price": "Free"
+}

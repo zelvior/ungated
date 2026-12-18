@@ -1,0 +1,12 @@
+{
+  "id": "freecurrency",
+  "title": "FreeCurrency",
+  "url": "https://freecurrencyapi.com",
+  "category": "APIs",
+  "description": "Real-time and historical foreign exchange rates",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

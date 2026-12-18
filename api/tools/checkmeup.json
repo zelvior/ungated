@@ -1,0 +1,11 @@
+{
+  "id": "checkmeup",
+  "title": "Checkmeup",
+  "url": "https://checkmeup.net",
+  "category": "Developer Tools",
+  "description": "Cron, uptime, SSL, domain, port and DNS monitoring with status pages. Free for 10 monitors with 5-minute checks, no c…",
+  "tags": [
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

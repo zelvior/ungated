@@ -1,0 +1,12 @@
+{
+  "id": "revdoku",
+  "title": "Revdoku",
+  "url": "https://revdoku.com/api.md",
+  "category": "APIs",
+  "description": "Cloud file storage, version history, sharing and incoming email attachments",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "latlng",
+  "title": "LatLng",
+  "url": "https://www.latlng.work",
+  "category": "Freebies",
+  "description": "Geocoding, reverse geocoding, places, static maps, and vector map tiles APIs. Free tier includes 3,000 geocoding requ…",
+  "tags": [
+    "freebies"
+  ],
+  "price": "Freemium"
+}

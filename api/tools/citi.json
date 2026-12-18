@@ -1,0 +1,12 @@
+{
+  "id": "citi",
+  "title": "Citi",
+  "url": "https://sandbox.developerhub.citi.com/api-catalog-list",
+  "category": "APIs",
+  "description": "All Citigroup account and statement data APIs",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

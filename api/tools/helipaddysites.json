@@ -1,0 +1,12 @@
+{
+  "id": "helipaddysites",
+  "title": "Helipaddy sites",
+  "url": "https://helipaddy.com/api/",
+  "category": "APIs",
+  "description": "Helicopter and passenger drone landing site directory, Helipaddy data and much more",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

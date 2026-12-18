@@ -1,0 +1,12 @@
+{
+  "id": "isevenhumor",
+  "title": "isEven (humor)",
+  "url": "https://isevenapi.xyz/",
+  "category": "APIs",
+  "description": "Check if a number is even",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pharos",
+  "title": "Pharos",
+  "url": "https://pharos.email",
+  "category": "Productivity",
+  "description": "Transactional email API and SMTP relay service for developers. 3,000 emails a month free.",
+  "tags": [
+    "productivity"
+  ],
+  "price": "Freemium"
+}

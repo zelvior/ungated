@@ -1,0 +1,12 @@
+{
+  "id": "nowpayments",
+  "title": "NOWPayments",
+  "url": "https://nowpayments.io",
+  "category": "Developer Tools",
+  "description": "Crypto payment gateway for Bitcoin, USDT, Ethereum and more.",
+  "tags": [
+    "developer-tools",
+    "crypto"
+  ],
+  "price": "Free"
+}

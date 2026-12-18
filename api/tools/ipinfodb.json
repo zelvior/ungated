@@ -1,0 +1,12 @@
+{
+  "id": "ipinfodb",
+  "title": "IPInfoDB",
+  "url": "https://www.ipinfodb.com/api",
+  "category": "APIs",
+  "description": "Free Geolocation tools and APIs for country, region, city and time zone lookup by IP address",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

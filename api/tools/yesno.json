@@ -1,0 +1,12 @@
+{
+  "id": "yesno",
+  "title": "Yes No",
+  "url": "https://yesno.wtf/api",
+  "category": "APIs",
+  "description": "Generate yes or no randomly",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "timedoor",
+  "title": "Time Door",
+  "url": "https://timedoor.io",
+  "category": "APIs",
+  "description": "A time series analysis API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

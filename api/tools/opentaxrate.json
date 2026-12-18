@@ -1,0 +1,12 @@
+{
+  "id": "opentaxrate",
+  "title": "OpenTaxRate",
+  "url": "https://opentaxrate.com",
+  "category": "APIs",
+  "description": "US sales tax rates by street address, from the states' own published data",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

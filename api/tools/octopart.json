@@ -1,0 +1,12 @@
+{
+  "id": "octopart",
+  "title": "Octopart",
+  "url": "https://octopart.com/api/v4/reference",
+  "category": "APIs",
+  "description": "Electronic part data for manufacturing, design, and sourcing",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

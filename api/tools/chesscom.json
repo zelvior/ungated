@@ -1,0 +1,12 @@
+{
+  "id": "chesscom",
+  "title": "Chess.com",
+  "url": "https://www.chess.com/news/view/published-data-api",
+  "category": "APIs",
+  "description": "Chess.com read-only REST API",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Free"
+}

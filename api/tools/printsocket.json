@@ -1,0 +1,12 @@
+{
+  "id": "printsocket",
+  "title": "PrintSocket",
+  "url": "https://www.printsocket.com/docs",
+  "category": "APIs",
+  "description": "Send PDFs, ZPL labels and ESC/POS receipts to your own printers from any language; free tier",
+  "tags": [
+    "api",
+    "developer-tools"
+  ],
+  "price": "Freemium"
+}

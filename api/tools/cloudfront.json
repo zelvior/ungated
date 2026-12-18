@@ -1,0 +1,11 @@
+{
+  "id": "cloudfront",
+  "title": "CloudFront",
+  "url": "https://aws.amazon.com/cloudfront/",
+  "category": "Cloud & Hosting",
+  "description": "1TB egress/month, 10M HTTP requests, and 2M Function invocations/month",
+  "tags": [
+    "cloud-hosting"
+  ],
+  "price": "Freemium"
+}

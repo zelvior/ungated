@@ -1,0 +1,12 @@
+{
+  "id": "huggingface-papers",
+  "title": "huggingface-papers",
+  "url": "https://skills.rest/skill/huggingface-papers-huggingface",
+  "category": "Agentic Skills",
+  "description": "Fetch and process AI research papers from the Hugging Face Papers API.",
+  "tags": [
+    "agentic-skills",
+    "education---research"
+  ],
+  "price": "Free"
+}
