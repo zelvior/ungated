@@ -68,7 +68,7 @@ npm test   # node --test — data integrity, API sync, links, placeholders, chat
            # page boot smoke tests, SEO files, and the GitHub automation audit
 ```
 
-Zero dependencies: only the Node built-in test runner (Node 18+).
+Zero dependencies: only the Node built-in test runner (Node 22+ — the page-boot tests use jsdom, whose HTTP layer needs Node's zstd support).
 
 ## Automation
 

@@ -106,6 +106,10 @@ test("CI workflow runs tests, syntax checks, and a build-drift gate", () => {
   assert.ok(ci.includes("npm run build"));
   assert.ok(ci.includes("git diff --exit-code"), "CI must fail when generated files drift");
   assert.ok(ci.includes("node --check"));
+  // jsdom's undici needs zlib zstd (Node ≥22.15) — Node 20 crashes the suite
+  assert.ok(/node-version: 22/.test(ci), "CI must run on Node 22");
+  const audit = read(path.posix.join(".github", "workflows", "audit.yml"));
+  assert.ok(/node-version: 22/.test(audit), "audit must run on Node 22");
 });
 
 test("daily audit workflow exists with a schedule and auto-issue handling", () => {
