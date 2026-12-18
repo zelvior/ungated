@@ -1,5 +1,9 @@
 # Ungated
 
+<p align="center">
+  <img src="logo.svg" alt="Ungated logo — an open padlock" width="72" height="72" />
+</p>
+
 Stop gatekeeping. A free, open-source, **fully static** directory of 5,000+ hidden and gatekept websites — free-tier dev tools, AI platforms, design assets, and un-gated services. No sign-up, no paywall, no backend.
 
 Live: **[freelyungated.vercel.app](https://freelyungated.vercel.app)**

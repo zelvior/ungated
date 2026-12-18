@@ -147,3 +147,48 @@ test("compare page ships with its renderer", () => {
   assert.ok(js.includes("URLSearchParams"), "compare.js must read ?a=/?b=");
   assert.ok(js.includes("replaceState"), "compare.js must keep the URL shareable");
 });
+
+// ----- brand logo wiring ----------------------------------------------------
+
+test("logo.svg is a valid, palette-consistent SVG mark", () => {
+  const svg = read("logo.svg");
+  assert.ok(svg.includes("<svg"), "logo.svg must be an SVG");
+  assert.ok(svg.includes('xmlns="http://www.w3.org/2000/svg"'));
+  assert.ok(svg.includes('viewBox="0 0 64 64"'), "logo should be a 64×64 tile");
+  assert.ok(svg.includes("#cc785c"), "logo should use the brand accent");
+  assert.ok(svg.includes("#faf9f5"), "logo should use the brand background");
+  assert.ok(!/--/.test(svg.replace(/<!--[\s\S]*?-->/g, "")), "no double hyphens outside comments (XML)");
+});
+
+for (const page of ["index.html", "search.html", "about.html", "api.html", "compare.html", "404.html"]) {
+  test(`${page} wires the logo (favicon, nav, footer, manifest)`, () => {
+    const html = read(page);
+    assert.ok(html.includes('<link rel="icon" href="logo.svg" type="image/svg+xml"'), `${page}: SVG favicon missing`);
+    assert.ok(html.includes('href="favicon-32.png"'), `${page}: PNG favicon fallback missing`);
+    assert.ok(html.includes('href="favicon-180.png"'), `${page}: apple-touch-icon missing`);
+    assert.ok(html.includes('href="site.webmanifest"'), `${page}: manifest link missing`);
+    assert.ok((html.match(/class="brand-logo"/g) || []).length >= 2, `${page}: nav + footer logos missing`);
+  });
+}
+
+test("logo raster fallbacks exist and are real PNGs", () => {
+  for (const f of ["favicon-32.png", "favicon-180.png", "logo-512.png"]) {
+    const buf = fs.readFileSync(path.join(ROOT, f));
+    assert.ok(buf.length > 300, `${f} suspiciously small`);
+    assert.deepEqual([...buf.slice(0, 4)], [0x89, 0x50, 0x4e, 0x47], `${f} is not a PNG`);
+  }
+});
+
+test("site.webmanifest parses and references icons that exist", () => {
+  const manifest = JSON.parse(read("site.webmanifest"));
+  assert.ok(manifest.name.includes("Ungated"));
+  assert.ok(manifest.theme_color === "#faf9f5");
+  assert.ok(manifest.icons.length >= 3);
+  for (const icon of manifest.icons) {
+    assert.ok(fs.existsSync(path.join(ROOT, icon.src)), `manifest icon missing: ${icon.src}`);
+  }
+});
+
+test("README shows the logo", () => {
+  assert.ok(read("README.md").includes('src="logo.svg"'), "README should render the logo");
+});

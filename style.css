@@ -89,6 +89,23 @@ input, button, select, textarea { font: inherit; color: inherit; }
 }
 .brand-dot { color: var(--accent); }
 
+/* Logo mark (logo.svg) — open-padlock tile shown next to the wordmark */
+.brand-logo {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  display: inline-block;
+  vertical-align: -5px;
+  margin-right: 7px;
+}
+.footer-brand .brand-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  vertical-align: -7px;
+  margin-right: 8px;
+}
+
 .nav-right { display: flex; align-items: center; gap: 10px; }
 
 /* Saved toggle */

@@ -1,0 +1,10 @@
+# Never ship tooling to the CDN (output directory is the repo root)
+node_modules
+.git
+.github
+tests
+scripts
+package-lock.json
+.vercelignore
+*.log
+.DS_Store
