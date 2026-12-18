@@ -21,10 +21,13 @@
   <meta name="twitter:title" content="Ungated — Stop Gatekeeping." />
   <meta name="twitter:description" content="5,000+ free-tier tools and hidden resources in one open directory." />
   <meta name="twitter:image" content="https://freelyungated.vercel.app/og-image.png" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23faf9f5'/%3E%3Ctext%20x='32'%20y='46'%20font-family='Arial,sans-serif'%20font-size='38'%20font-weight='900'%20fill='%23cc785c'%20text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="logo.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="favicon-180.png" />
+  <link rel="manifest" href="site.webmanifest" />
   <!-- GridLine: used for every text (display + UI/body) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" />
-  <link rel="stylesheet" href="style.css?v=5" />
+  <link rel="stylesheet" href="style.css?v=6" />
   <!-- SEO/GEO: WebSite + SearchAction so AI engines and search can act on the catalog -->
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebSite","name":"Ungated","url":"https://freelyungated.vercel.app/","description":"Free, open-source directory of 5,000+ gatekept tools — no sign-up, no paywall.","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://freelyungated.vercel.app/?q={search_term_string}"},"query-input":"required name=search_term_string"}}
@@ -66,7 +69,7 @@
 <body>
   <!-- ===== NAVBAR ===== -->
   <header class="nav">
-    <a class="brand" href="index.html">ungated<span class="brand-dot">.</span></a>
+    <a class="brand" href="index.html"><img class="brand-logo" src="logo.svg" alt="" width="24" height="24" />ungated<span class="brand-dot">.</span></a>
     <div class="nav-right">
       <a class="nav-link" href="search.html">Search</a>
       <a class="nav-link" href="api.html">API</a>
@@ -133,7 +136,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <span class="brand">ungated<span class="brand-dot">.</span></span>
+        <span class="brand"><img class="brand-logo" src="logo.svg" alt="" width="26" height="26" />ungated<span class="brand-dot">.</span></span>
         <p class="footer-tag">Stop gatekeeping. The Internet's best kept secrets, free for everyone. Open source — no sign-up, no paywall.</p>
       </div>
       <div class="footer-cols">
