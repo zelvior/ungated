@@ -1,12 +1,12 @@
 {
   "id": "ponytail",
-  "title": "Ponytail",
-  "url": "https://www.skills.sh/skills/ponytail",
-  "category": "Agentic Skills",
-  "description": "Minimal change principle for AI agents.",
+  "title": "ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "category": "GitHub Repos",
+  "description": "GitHub repository: DietrichGebert/ponytail",
   "tags": [
-    "agentic-skills",
-    "coding"
+    "developer-tools",
+    "github"
   ],
   "price": "Free"
 }

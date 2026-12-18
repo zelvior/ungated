@@ -1,12 +1,12 @@
 {
   "id": "graphify",
-  "title": "Graphify",
-  "url": "https://www.skills.sh/howell5/willhong-skills/graphify",
-  "category": "Agentic Skills",
-  "description": "Turn codebase into knowledge graph for agent queries.",
+  "title": "graphify",
+  "url": "https://github.com/Graphify-Labs/graphify",
+  "category": "GitHub Repos",
+  "description": "GitHub repository: Graphify-Labs/graphify",
   "tags": [
-    "agentic-skills",
-    "coding"
+    "developer-tools",
+    "github"
   ],
   "price": "Free"
 }

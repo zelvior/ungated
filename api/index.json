@@ -1,11 +1,11 @@
 {
   "name": "Ungated API",
-  "description": "Static JSON directory of 1,400+ free-tier and open websites.",
+  "description": "Static JSON directory of 5054 free-tier and open websites.",
   "base": "/api",
   "endpoints": {
     "GET /api/tools.json": "All tools",
     "GET /api/tools/category/{slug}.json": "Tools by category",
-    "GET /api/tools/category/{slug}/{price}.json": "Tools by category + price (Free | Freemium)",
+    "GET /api/tools/category/{slug}/{price}.json": "Tools by category + price (Free | Freemium | Paid)",
     "GET /api/tools/{id}.json": "Single tool by slug id",
     "GET /api/categories.json": "Category names + counts",
     "GET /api/meta.json": "API metadata"

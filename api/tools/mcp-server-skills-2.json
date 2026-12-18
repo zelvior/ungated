@@ -1,0 +1,12 @@
+{
+  "id": "mcp-server-skills-2",
+  "title": "MCP Server Skills",
+  "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=mcp-server-skills",
+  "category": "Agentic Skills",
+  "description": "14 skills for building and using Model Context Protocol servers.",
+  "tags": [
+    "agentic-skills",
+    "agent-architecture"
+  ],
+  "price": "Free"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "graphify-2",
+  "title": "Graphify",
+  "url": "https://agenticskills.io/skills/graphify",
+  "category": "Agentic Skills",
+  "description": "Turns a codebase, with its docs, into a knowledge graph your agent queries for connections, paths and explanations.",
+  "tags": [
+    "agentic-skills",
+    "coding"
+  ],
+  "price": "Free"
+}

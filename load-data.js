@@ -1,6 +1,7 @@
 // UNGATED — Multi-source data loader
-// Loads multiple data files, merges them, exposes global SITES array.
-// If any file fails, others still load. Errors logged to console.
+// Loads the three split data files in parallel, merges them, exposes window.SITES.
+// If any file fails, the others still load. Callbacks are always notified — even on
+// total failure (empty array) — so the UI can show an error instead of hanging.
 
 (function () {
   const dataFiles = [
@@ -9,27 +10,31 @@
     { src: "data-agentic.min.js", global: "SITES_AGENTIC" },
   ];
 
+  // Deliberately NO cache-busting query string: browsers revalidate via
+  // etag/304 (Vercel sends cache-control: must-revalidate), so repeat visits
+  // don't re-download ~1.2 MB, and data changes still appear on the next load.
+  // Appending Date.now() here used to force a full download on every visit.
+
   let mergedSites = [];
   let loadedCount = 0;
   let failedCount = 0;
-  const callbacks = [];
+
+  window.onSitesLoaded = window.onSitesLoaded || [];
 
   function loadScript(src) {
     return new Promise((resolve) => {
       const script = document.createElement("script");
-      script.src = src + "?v=" + Date.now();
+      script.src = src;
       script.onload = () => resolve({ ok: true, src });
       script.onerror = () => resolve({ ok: false, src });
       document.head.appendChild(script);
     });
   }
 
-  window.onSitesLoaded = [];
-
   function notifyCallbacks(sites) {
-    window.onSitesLoaded.forEach(cb => cb(sites));
+    window.onSitesLoaded.forEach((cb) => cb(sites));
     window.onSitesLoaded = [];
-  };
+  }
 
   async function loadAll() {
     const results = await Promise.all(dataFiles.map((f) => loadScript(f.src)));
@@ -49,7 +54,7 @@
 
     // Deduplicate by URL
     const seen = new Set();
-    const unique = mergedSites.filter(s => {
+    const unique = mergedSites.filter((s) => {
       if (seen.has(s.url)) return false;
       seen.add(s.url);
       return true;
@@ -58,7 +63,8 @@
     window.SITES = unique;
     console.log("[Ungated] Total merged:", unique.length, "(loaded:", loadedCount, "failed:", failedCount + ")");
 
-    // Trigger all waiting callbacks
+    // Trigger all waiting callbacks (even when unique.length === 0 — the UI
+    // renders an error state instead of an infinite skeleton)
     notifyCallbacks(unique);
   }
 

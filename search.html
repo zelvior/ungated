@@ -4,38 +4,54 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Search — Ungated</title>
-  <meta name="description" content="Search 1,400+ free-tier tools, hidden resources, and un-gated services in the Ungated directory." />
+  <meta name="description" content="Search 5,000+ free-tier tools, hidden resources, and un-gated services in the Ungated directory." />
   <meta name="robots" content="noindex, follow" />
   <meta name="theme-color" content="#faf9f5" />
-  <link rel="canonical" href="https://ungated.example.com/search" />
+  <link rel="canonical" href="https://freelyungated.vercel.app/search" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Ungated" />
   <meta property="og:title" content="Search — Ungated" />
-  <meta property="og:description" content="Search 1,400+ free-tier tools and hidden resources." />
-  <meta property="og:url" content="https://ungated.example.com/search" />
+  <meta property="og:description" content="Search 5,000+ free-tier tools and hidden resources." />
+  <meta property="og:url" content="https://freelyungated.vercel.app/search" />
+  <meta property="og:image" content="https://freelyungated.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Search — Ungated" />
+  <meta name="twitter:description" content="Search 5,000+ free-tier tools and hidden resources." />
+  <meta name="twitter:image" content="https://freelyungated.vercel.app/og-image.png" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23faf9f5'/%3E%3Ctext%20x='32'%20y='46'%20font-family='Arial,sans-serif'%20font-size='38'%20font-weight='900'%20fill='%23cc785c'%20text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=4" />
 </head>
 <body>
   <header class="nav">
     <a class="brand" href="index.html">ungated<span class="brand-dot">.</span></a>
     <div class="nav-right">
+      <a class="nav-link" href="search.html">Search</a>
       <a class="nav-link" href="api.html">API</a>
       <a class="nav-link" href="about.html">About</a>
+      <button id="saved-toggle" class="saved-toggle" aria-pressed="false" title="Show only saved sites">
+        <svg class="lucide" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2-2z"/></svg>
+        Saved <span id="saved-count" class="saved-count">0</span>
+      </button>
+      <button id="submit-btn" class="btn btn-primary">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M12 5v14M5 12h14"/>
+        </svg>
+        Submit a Site
+      </button>
     </div>
   </header>
 
   <section class="hero hero-search">
     <h1 class="hero-title">Search the Catalog</h1>
-    <p class="hero-subtitle">1,400+ free-tier tools, hidden resources, and un-gated services — search by name, description, or tag.</p>
+    <p class="hero-subtitle">5,000+ free-tier tools, hidden resources, and un-gated services — search by name, description, or tag.</p>
     <div class="search-wrap">
       <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
       </svg>
       <input id="search" type="search" placeholder="Search tools, descriptions, tags…" aria-label="Search websites" autocomplete="off" />
     </div>
-    <p id="search-hint" class="search-hint" hidden>Press <kbd>/</kbd> or <kbd>⌘K</kbd> to focus search from anywhere.</p>
+    <p id="search-hint" class="search-hint">Press <kbd>/</kbd> or <kbd>⌘K</kbd> to focus search from anywhere.</p>
   </section>
 
   <main class="container container-search">
@@ -56,6 +72,7 @@
           <h3 class="footer-title">Explore</h3>
           <ul class="footer-links">
             <li><a class="footer-link" href="index.html">Catalog</a></li>
+            <li><a class="footer-link" href="search.html">Search</a></li>
             <li><a class="footer-link" href="api.html">API</a></li>
             <li><a class="footer-link" href="about.html">About & Links</a></li>
           </ul>
@@ -128,8 +145,8 @@
       <h2 id="modal-title">Submit a Site</h2>
       <p>Since this site is a fully static repository, new listings are added through <strong>GitHub</strong>:</p>
       <ol class="modal-steps">
-        <li>Open this repo on GitHub and go to the <strong>Issues</strong> tab — create an issue titled <code>[Submit] Site Name</code> with the URL, category, and what makes it hidden or gatekept.</li>
-        <li>…or send a <strong>Pull Request</strong>: copy <code>data.js</code>, add your site to the <code>SITES</code> array (same shape as the existing entries), and open a PR.</li>
+        <li><a href="https://github.com/zelvior/ungated/issues/new?title=%5BSubmit%5D%20Site%20Name" target="_blank" rel="noopener">Open a GitHub issue</a> titled <code>[Submit] Site Name</code> with the URL, category, and what makes it hidden or gatekept.</li>
+        <li>…or send a <strong>Pull Request</strong>: add your site to the <code>SITES</code> array in <code>data.js</code>, run <code>npm run build</code> (regenerates the split data files + API), and open a PR. See <a href="https://github.com/zelvior/ungated/blob/master/CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>.</li>
       </ol>
       <p class="modal-note">After review, it ships to every visitor's browser on the next deploy. No sign-up, no paywall.</p>
     </div>
@@ -194,9 +211,9 @@
     <span class="chat-toggle-label">Ask</span>
   </button>
 
-  <script src="load-data.js?v=5"></script>
+  <script src="load-data.js?v=6"></script>
   <script src="db.js?v=3"></script>
-  <script src="app.js?v=3"></script>
-  <script src="chat.js?v=3"></script>
+  <script src="app.js?v=5"></script>
+  <script src="chat.js?v=5"></script>
 </body>
 </html>

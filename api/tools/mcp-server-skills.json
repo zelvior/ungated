@@ -1,9 +1,9 @@
 {
   "id": "mcp-server-skills",
   "title": "MCP Server Skills",
-  "url": "https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=mcp-server-skills",
+  "url": "https://www.skills.sh/netlify/context-and-tools/skill-creator",
   "category": "Agentic Skills",
-  "description": "14 skills for building and using Model Context Protocol servers.",
+  "description": "Create MCP servers for agent integrations.",
   "tags": [
     "agentic-skills",
     "agent-architecture"

@@ -1,0 +1,315 @@
+// Page boot smoke tests: boot the REAL index.html and search.html with the
+// REAL app.js/chat.js/db.js in jsdom and assert the UI actually renders and
+// reacts. This is the regression suite for the search.html boot crash (null
+// sidebar refs) and the stale "Saved" pill count.
+const { test } = require("node:test");
+const assert = require("node:assert/strict");
+const { JSDOM, VirtualConsole } = require("jsdom");
+const { read } = require("./helpers.js");
+
+// ---- fixtures --------------------------------------------------------------
+function fixtureSites(count = 60) {
+  const cats = [
+    "Cloud & Hosting",
+    "Developer Tools",
+    "APIs",
+    "AI Tools",
+    "Design",
+    "Freebies",
+    "Productivity",
+    "GitHub Repos",
+    "Agentic Skills",
+  ];
+  const sites = [];
+  for (let i = 0; i < count; i++) {
+    sites.push({
+      id: `tool-${i}`,
+      title: `Tool ${i}`,
+      url: `https://tool${i}.example.org/`,
+      category: cats[i % cats.length],
+      description: `Description for tool ${i} — free tier details.`,
+      tags: ["test", "smoke"],
+      price: i % 3 === 0 ? "Free" : i % 3 === 1 ? "Freemium" : "Paid",
+    });
+  }
+  return sites;
+}
+
+const BOOKMARKS = [{ id: "tool-1", url: "https://tool1.example.org/", title: "Tool 1", savedAt: 1 }];
+
+// ---- minimal browser environment ------------------------------------------
+function makeIdbStub(bookmarks) {
+  return {
+    open() {
+      const req = {};
+      queueMicrotask(() => {
+        req.result = {
+          objectStoreNames: { contains: () => true },
+          createObjectStore() {},
+          transaction() {
+            const tx = {
+              oncomplete: null,
+              onerror: null,
+              objectStore() {
+                return {
+                  getAll: () => ({ result: bookmarks.slice() }),
+                  put: () => ({}),
+                  delete: () => ({}),
+                  get: () => ({ result: undefined }),
+                };
+              },
+            };
+            queueMicrotask(() => tx.oncomplete && tx.oncomplete());
+            return tx;
+          },
+        };
+        if (req.onsuccess) req.onsuccess();
+      });
+      return req;
+    },
+  };
+}
+
+async function bootPage(htmlFile, { url = "https://freelyungated.vercel.app/", bookmarks = BOOKMARKS, sites = fixtureSites() } = {}) {
+  const errors = [];
+  const vc = new VirtualConsole();
+  vc.on("jsdomError", (e) => errors.push(String(e && e.message ? e.message : e)));
+  vc.on("error", (...args) => errors.push(args.map(String).join(" ")));
+
+  const dom = new JSDOM(read(htmlFile), {
+    url,
+    runScripts: "outside-only",
+    virtualConsole: vc,
+  });
+  const { window } = dom;
+  window.addEventListener("error", (e) => errors.push(String(e.message)));
+
+  // Stubs for APIs jsdom doesn't implement
+  if (!window.matchMedia) {
+    window.matchMedia = () => ({ matches: false, addListener() {}, removeListener() {}, addEventListener() {}, removeEventListener() {} });
+  }
+  window.IntersectionObserver = class {
+    observe() {}
+    unobserve() {}
+    disconnect() {}
+  };
+  window.scrollTo = () => {};
+  window.fetch = () => Promise.reject(new Error("offline in tests"));
+  window.indexedDB = makeIdbStub(bookmarks);
+
+  // Real scripts, in page order (load-data.js is replaced by the direct SITES
+  // assignment below — its own merge logic has a dedicated test)
+  window.eval(read("db.js"));
+  window.eval(read("app.js"));
+  window.eval(read("chat.js"));
+
+  // Deliver the catalog the way load-data.js would. The registered callbacks
+  // return promises (whenSitesReady), so await their full boot.
+  window.SITES = sites;
+  const waiting = window.onSitesLoaded || [];
+  window.onSitesLoaded = [];
+  await Promise.allSettled(waiting.map((cb) => cb(window.SITES)));
+
+  // Boot is async (awaits IndexedDB) — wait for the first real render
+  const deadline = Date.now() + 3000;
+  while (Date.now() < deadline) {
+    if (window.document.querySelectorAll(".app-row").length > 0) break;
+    await new Promise((r) => setTimeout(r, 20));
+  }
+  return { dom, window, errors };
+}
+
+const rowCount = (window) => window.document.querySelectorAll(".app-row").length;
+
+// ---- tests -----------------------------------------------------------------
+
+test("index.html boots: renders rows, pills, and a correct Saved count on first paint", async () => {
+  const { window, errors } = await bootPage("index.html");
+  const doc = window.document;
+
+  assert.ok(rowCount(window) > 0, "grid rendered no rows");
+
+  // Category pills: All + Saved + 9 categories
+  const pills = doc.querySelectorAll("#pills .pill");
+  assert.equal(pills.length, 11, `expected 11 category pills, got ${pills.length}`);
+
+  // Price pills: All prices + Free + Freemium + Paid
+  assert.equal(doc.querySelectorAll("#price-pills .pill-price").length, 4);
+
+  // THE stale-count regression: bookmark exists before boot → Saved pill and
+  // header badge must show 1 immediately, without any toggle first.
+  const savedPill = doc.querySelector('#pills [data-cat="Saved"] .pill-count');
+  assert.equal(savedPill.textContent, "1", "Saved pill count wrong on first paint");
+  assert.equal(doc.querySelector("#saved-count").textContent, "1");
+
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("index.html: ?q= deep link pre-fills search and filters", async () => {
+  const { window, errors } = await bootPage("index.html", { url: "https://freelyungated.vercel.app/?q=Tool%207" });
+  const doc = window.document;
+  assert.equal(doc.querySelector("#search").value, "Tool 7");
+  assert.ok(rowCount(window) > 0, "filtered grid rendered nothing");
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("index.html: saved toggle filters to bookmarks and back", async () => {
+  const { window, errors } = await bootPage("index.html");
+  const doc = window.document;
+  const before = rowCount(window);
+
+  doc.querySelector("#saved-toggle").click();
+  assert.equal(doc.querySelector("#saved-toggle").getAttribute("aria-pressed"), "true");
+  assert.equal(rowCount(window), 1, "Saved filter should show exactly the 1 bookmark");
+
+  doc.querySelector("#saved-toggle").click();
+  assert.equal(rowCount(window), before, "toggling back should restore all rows");
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("index.html: detail modal, See All, submit modal, and command menu all work", async () => {
+  const { window, errors } = await bootPage("index.html");
+  const doc = window.document;
+
+  // Detail modal via exposed hook (same path chat.js uses)
+  window.openSiteDetail("tool-3");
+  assert.equal(doc.querySelector("#detail-modal").hidden, false);
+  assert.equal(doc.querySelector("#detail-title").textContent, "Tool 3");
+  doc.dispatchEvent(new window.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+  assert.equal(doc.querySelector("#detail-modal").hidden, true);
+
+  // See All drills into one category
+  doc.querySelector(".see-all").click();
+  assert.equal(doc.querySelectorAll(".store-section").length, 1, "See All should leave a single section");
+  doc.querySelector('#pills [data-cat="All"]').click();
+  assert.ok(doc.querySelectorAll(".store-section").length > 1, "All pill should restore grouped sections");
+
+  // Submit modal
+  doc.querySelector("#submit-btn").click();
+  assert.equal(doc.querySelector("#modal").hidden, false);
+  doc.dispatchEvent(new window.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+  assert.equal(doc.querySelector("#modal").hidden, true);
+
+  // Cmd+K opens, searches the WHOLE catalog, and runs the top hit
+  doc.dispatchEvent(new window.KeyboardEvent("keydown", { key: "k", ctrlKey: true, bubbles: true }));
+  assert.equal(doc.querySelector("#cmdk").hidden, false);
+  const input = doc.querySelector("#cmdk-input");
+  input.value = "Tool 5";
+  input.dispatchEvent(new window.Event("input", { bubbles: true }));
+  const first = doc.querySelector("#cmdk-results .cmdk-item");
+  assert.ok(first, "cmdk returned no results for a real tool");
+  first.click();
+  assert.equal(doc.querySelector("#cmdk").hidden, true);
+  assert.equal(doc.querySelector("#detail-modal").hidden, false);
+  assert.ok(doc.querySelector("#detail-title").textContent.startsWith("Tool 5"));
+
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("index.html: load-more button shows when more rows exist and loads them", async () => {
+  const { window, errors } = await bootPage("index.html");
+  const doc = window.document;
+  const btn = doc.querySelector("#load-more");
+  assert.ok(btn, "load-more button missing");
+  assert.equal(btn.hidden, false, "60 sites across 9 sections should offer more than depth-1 shows");
+  const before = rowCount(window);
+  btn.click();
+  assert.ok(rowCount(window) > before, "clicking Load more should add rows");
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("search.html boots without a sidebar (the old null-ref crash) and renders", async () => {
+  const { window, errors } = await bootPage("search.html");
+  const doc = window.document;
+
+  assert.ok(rowCount(window) > 0, "search grid rendered nothing — boot crashed?");
+  assert.equal(doc.querySelector("#pills"), null, "search page shouldn't have a sidebar");
+  assert.equal(doc.querySelector("#empty").hidden, true);
+
+  // Typing filters without crashing (debounced render)
+  const input = doc.querySelector("#search");
+  input.value = "Tool 1";
+  input.dispatchEvent(new window.Event("input", { bubbles: true }));
+  await new Promise((r) => setTimeout(r, 200));
+  assert.ok(rowCount(window) > 0, "search results missing after typing");
+
+  // Saved + Submit buttons now exist on the search page and work
+  doc.querySelector("#saved-toggle").click();
+  assert.equal(rowCount(window), 1, "Saved filter on search page should show the bookmark");
+  doc.querySelector("#submit-btn").click();
+  assert.equal(doc.querySelector("#modal").hidden, false);
+
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("chat assistant opens, answers, links back to the detail modal, and wires the UI", async () => {
+  const { window, errors } = await bootPage("index.html");
+  const doc = window.document;
+
+  window.toggleUngatedChat();
+  const panel = doc.querySelector("#chat-panel");
+  assert.ok(panel.classList.contains("open"), "chat panel did not open");
+  assert.ok(doc.querySelector("#chat-log").textContent.includes("Hi!"), "chat seed message missing");
+  assert.ok(doc.querySelector("#chat-log .chat-chip"), "seed chips missing");
+
+  doc.querySelector("#chat-input").value = "hosting";
+  doc.querySelector("#chat-send").click();
+
+  // ask() has deliberate delays (160ms + streamed words) before the answer lands
+  const deadline = Date.now() + 3000;
+  while (Date.now() < deadline && !doc.querySelector(".chat-site")) {
+    await new Promise((r) => setTimeout(r, 30));
+  }
+  assert.ok(doc.querySelector(".chat-site"), "chat produced no site cards for 'hosting'");
+  assert.ok(doc.querySelector(".chat-research"), "chat should offer research for 3+ results");
+  assert.ok(doc.querySelector(".chat-rank"), "rank badge missing");
+  assert.ok(doc.querySelector(".chat-meta"), "meta line missing");
+
+  // cards render live bookmark state; first hosting pick is tool-0 (unbookmarked)
+  const cards = [...doc.querySelectorAll(".chat-site")];
+  const saveBtn = cards[0].querySelector(".chat-card-save");
+  assert.ok(saveBtn, "card save button missing");
+  assert.equal(saveBtn.textContent, "Save");
+  saveBtn.click();
+  await new Promise((r) => setTimeout(r, 80));
+  assert.equal(saveBtn.textContent, "Saved", "card save button did not flip");
+  assert.equal(doc.querySelector("#saved-count").textContent, "2");
+  assert.equal(doc.querySelector("#detail-modal").hidden, true, "saving must not open the modal");
+
+  // Details → button routes into the shared detail modal
+  cards[0].querySelector(".chat-site-link").click();
+  assert.equal(doc.querySelector("#detail-modal").hidden, false);
+
+  // research action from the answer: walks every card's live row, then completes
+  const research = doc.querySelector(".chat-research");
+  const cardIds = cards.map((c) => c.querySelector(".chat-site-link").dataset.detail).join(",");
+  assert.equal(research.dataset.research, cardIds, "research should carry every card id");
+  research.click();
+  const researchDeadline = Date.now() + 3000;
+  while (Date.now() < researchDeadline && !research.textContent.includes("Researched")) {
+    await new Promise((r) => setTimeout(r, 30));
+  }
+  assert.ok(research.textContent.includes("Researched"), "research did not run to completion");
+  const liveRow = doc.querySelector(".chat-site-live");
+  assert.ok(liveRow, "live detail row missing");
+  assert.ok(liveRow.textContent.length > 0, "live row should report an outcome");
+
+  // suggestion chips: click the LAST chips block (the answer's, not the seed's),
+  // after waiting out the 1.2s rate limit, and verify a follow-up round-trip.
+  await new Promise((r) => setTimeout(r, 1300));
+  const chipBlocks = doc.querySelectorAll(".chat-chips");
+  const answerChips = chipBlocks[chipBlocks.length - 1];
+  assert.ok(answerChips && answerChips.querySelector(".chat-chip"), "answer chips missing");
+  const usersBefore = doc.querySelectorAll(".chat-user").length;
+  const sitesBefore = doc.querySelectorAll(".chat-site").length;
+  answerChips.querySelector(".chat-chip").click(); // "more" → second page of hosting
+  const followDeadline = Date.now() + 3000;
+  while (Date.now() < followDeadline && doc.querySelectorAll(".chat-user").length <= usersBefore) {
+    await new Promise((r) => setTimeout(r, 30));
+  }
+  assert.ok(doc.querySelectorAll(".chat-user").length > usersBefore, "chip click produced no follow-up");
+  await new Promise((r) => setTimeout(r, 900));
+  assert.ok(doc.querySelectorAll(".chat-site").length > sitesBefore, "chip follow-up rendered no new cards");
+
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});

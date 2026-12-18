@@ -1,9 +1,9 @@
 {
   "id": "react-best-practices",
   "title": "React Best Practices",
-  "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+  "url": "https://agenticskills.io/skills/react-best-practices",
   "category": "Agentic Skills",
-  "description": "React best practices from Anthropic.",
+  "description": "React best practices and patterns for AI agents, covering hooks, composition, and performance.",
   "tags": [
     "agentic-skills",
     "web-dev"

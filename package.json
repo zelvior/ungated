@@ -1,0 +1,21 @@
+{
+  "name": "ungated",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stop gatekeeping — a fully static directory of 5,000+ free-tier tools and hidden websites.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zelvior/ungated.git"
+  },
+  "scripts": {
+    "build": "node split-data.js && node api.js",
+    "split": "node split-data.js",
+    "api": "node api.js",
+    "test": "node --test",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
