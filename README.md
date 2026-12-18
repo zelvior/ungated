@@ -6,7 +6,7 @@ Live: **[freelyungated.vercel.app](https://freelyungated.vercel.app)**
 
 - **5,054 curated tools** across 9 categories (Cloud & Hosting, AI Tools, Developer Tools, APIs, Productivity, Design, Freebies, GitHub Repos, Agentic Skills)
 - **Instant search + filters** (category, price, saved) running 100% client-side
-- **Local chat assistant** — asks for tools, does "research" with live-fetch, no API keys, no network calls with your input
+- **Local chat assistant** — IDF-ranked search over the whole catalog with typo tolerance, one-tap chips, context commands (`save 2`, `open 1`, `research it`, `more` / `back`, `X vs Y`, `alternatives to Figma`, `/stats`, `/random`, paste-a-URL), in-chat bookmarking, and whitelisted live-fetch "research" — no API keys, no network calls with your input
 - **Bookmarks** persisted in IndexedDB, no account
 - **Public JSON API** for developers (below)
 - Zero runtime dependencies. One source-of-truth data file. Deploy to any static host.
@@ -25,7 +25,7 @@ Live: **[freelyungated.vercel.app](https://freelyungated.vercel.app)**
 | `split-data.js` | Regenerates the split files from `data.js` |
 | `app.js` | UI: search, filter pills, carousels, bookmarks, Cmd+K command menu |
 | `db.js` | IndexedDB wrapper for local bookmarks |
-| `chat.js` | Offline chat assistant (intent scoring + whitelisted live-fetch) |
+| `chat.js` | Offline chat assistant (IDF ranking, typo correction, context actions, chips, compare tables, whitelisted live-fetch) |
 | `load-data.js` | Async loader that merges the split files into `window.SITES` |
 | `api.js` | Build script that generates the static JSON API |
 | `api/` | Generated static API (regenerate after data changes) |

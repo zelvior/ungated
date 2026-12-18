@@ -467,6 +467,30 @@ whenSitesReady(async () => {
     }
   }
 
+  // Bridges used by chat.js ("save 2", card save buttons, "clear saved").
+  // Optimistic state updates inside toggleBookmark make these safe to fire-and-forget.
+  window.saveSiteFromChat = (id) => {
+    const s = byId.get(id);
+    return s ? toggleBookmark(s, null) : Promise.resolve(false);
+  };
+  window.unsaveSiteFromChat = (id) => {
+    const s = byId.get(id);
+    return s && state.saved.has(id) ? toggleBookmark(s, null) : Promise.resolve(false);
+  };
+  window.clearSavedFromChat = async () => {
+    for (const id of [...state.saved]) {
+      try {
+        await BookmarkDB.remove(id);
+      } catch {
+        /* keep going — best effort */
+      }
+      state.saved.delete(id);
+    }
+    setSavedCount();
+    syncCategoryUI();
+    render();
+  };
+
   // Tap a row → detail modal; the "Open" pill opens the detail directly (stop so the row's own click doesn't double-fire)
   grid.addEventListener("click", (e) => {
     const seeAll = e.target.closest(".see-all");

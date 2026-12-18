@@ -242,7 +242,7 @@ test("search.html boots without a sidebar (the old null-ref crash) and renders",
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
 });
 
-test("chat assistant opens, answers, and links back to the detail modal", async () => {
+test("chat assistant opens, answers, links back to the detail modal, and wires the UI", async () => {
   const { window, errors } = await bootPage("index.html");
   const doc = window.document;
 
@@ -250,21 +250,66 @@ test("chat assistant opens, answers, and links back to the detail modal", async 
   const panel = doc.querySelector("#chat-panel");
   assert.ok(panel.classList.contains("open"), "chat panel did not open");
   assert.ok(doc.querySelector("#chat-log").textContent.includes("Hi!"), "chat seed message missing");
+  assert.ok(doc.querySelector("#chat-log .chat-chip"), "seed chips missing");
 
   doc.querySelector("#chat-input").value = "hosting";
   doc.querySelector("#chat-send").click();
 
-  // ask() has deliberate delays (320ms + 240ms) before the answer lands
+  // ask() has deliberate delays (160ms + streamed words) before the answer lands
   const deadline = Date.now() + 3000;
   while (Date.now() < deadline && !doc.querySelector(".chat-site")) {
     await new Promise((r) => setTimeout(r, 30));
   }
   assert.ok(doc.querySelector(".chat-site"), "chat produced no site cards for 'hosting'");
   assert.ok(doc.querySelector(".chat-research"), "chat should offer research for 3+ results");
+  assert.ok(doc.querySelector(".chat-rank"), "rank badge missing");
+  assert.ok(doc.querySelector(".chat-meta"), "meta line missing");
+
+  // cards render live bookmark state; first hosting pick is tool-0 (unbookmarked)
+  const cards = [...doc.querySelectorAll(".chat-site")];
+  const saveBtn = cards[0].querySelector(".chat-card-save");
+  assert.ok(saveBtn, "card save button missing");
+  assert.equal(saveBtn.textContent, "Save");
+  saveBtn.click();
+  await new Promise((r) => setTimeout(r, 80));
+  assert.equal(saveBtn.textContent, "Saved", "card save button did not flip");
+  assert.equal(doc.querySelector("#saved-count").textContent, "2");
+  assert.equal(doc.querySelector("#detail-modal").hidden, true, "saving must not open the modal");
 
   // Details → button routes into the shared detail modal
-  doc.querySelector(".chat-site-link").click();
+  cards[0].querySelector(".chat-site-link").click();
   assert.equal(doc.querySelector("#detail-modal").hidden, false);
+
+  // research action from the answer: walks every card's live row, then completes
+  const research = doc.querySelector(".chat-research");
+  const cardIds = cards.map((c) => c.querySelector(".chat-site-link").dataset.detail).join(",");
+  assert.equal(research.dataset.research, cardIds, "research should carry every card id");
+  research.click();
+  const researchDeadline = Date.now() + 3000;
+  while (Date.now() < researchDeadline && !research.textContent.includes("Researched")) {
+    await new Promise((r) => setTimeout(r, 30));
+  }
+  assert.ok(research.textContent.includes("Researched"), "research did not run to completion");
+  const liveRow = doc.querySelector(".chat-site-live");
+  assert.ok(liveRow, "live detail row missing");
+  assert.ok(liveRow.textContent.length > 0, "live row should report an outcome");
+
+  // suggestion chips: click the LAST chips block (the answer's, not the seed's),
+  // after waiting out the 1.2s rate limit, and verify a follow-up round-trip.
+  await new Promise((r) => setTimeout(r, 1300));
+  const chipBlocks = doc.querySelectorAll(".chat-chips");
+  const answerChips = chipBlocks[chipBlocks.length - 1];
+  assert.ok(answerChips && answerChips.querySelector(".chat-chip"), "answer chips missing");
+  const usersBefore = doc.querySelectorAll(".chat-user").length;
+  const sitesBefore = doc.querySelectorAll(".chat-site").length;
+  answerChips.querySelector(".chat-chip").click(); // "more" → second page of hosting
+  const followDeadline = Date.now() + 3000;
+  while (Date.now() < followDeadline && doc.querySelectorAll(".chat-user").length <= usersBefore) {
+    await new Promise((r) => setTimeout(r, 30));
+  }
+  assert.ok(doc.querySelectorAll(".chat-user").length > usersBefore, "chip click produced no follow-up");
+  await new Promise((r) => setTimeout(r, 900));
+  assert.ok(doc.querySelectorAll(".chat-site").length > sitesBefore, "chip follow-up rendered no new cards");
 
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
 });
