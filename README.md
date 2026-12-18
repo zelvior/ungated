@@ -88,4 +88,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Data in `data.js` curated from the open-source [free-for.dev](https://free-for.dev) and [it-tools.tech](https://it-tools.tech) catalogs.
+MIT — see [LICENSE](LICENSE).
