@@ -1501,3 +1501,114 @@ input, button, select, textarea { font: inherit; color: inherit; }
   .modal, .modal-backdrop { animation: none !important; }
   .skel, .skel-img, .toast, .cmdk-panel { animation: none !important; }
 }
+/* ===== compare.html — shareable side-by-side matchup ===== */
+.cmp-main {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+.cmp-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 8px;
+}
+.cmp-sub {
+  color: var(--text-muted);
+  margin: 0 0 24px;
+  font-size: 0.95rem;
+}
+.cmp-pickers {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.cmp-select {
+  flex: 1 1 220px;
+  min-width: 180px;
+  font: 500 0.85rem var(--font);
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+}
+.cmp-select:focus-visible { outline: none; box-shadow: var(--focus-ring); border-color: var(--accent); }
+.cmp-error {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  margin-bottom: 18px;
+}
+.cmp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+@media (max-width: 720px) { .cmp-grid { grid-template-columns: 1fr; } }
+.cmp-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+.cmp-empty { color: var(--text-muted); font-size: 0.9rem; }
+.cmp-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); }
+.cmp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  table-layout: fixed;
+}
+.cmp-table th, .cmp-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+  word-break: break-word;
+}
+.cmp-table thead th {
+  background: var(--card);
+  font-weight: 700;
+  color: var(--text);
+  font-size: 0.9rem;
+}
+.cmp-table tbody th {
+  width: 110px;
+  color: var(--text-muted);
+  font-weight: 600;
+  background: color-mix(in srgb, var(--card) 60%, transparent);
+}
+.cmp-table td { color: var(--text-muted); }
+.cmp-table .cmp-win {
+  color: var(--accent);
+  font-weight: 600;
+  background: var(--accent-soft);
+}
+.cmp-table a { color: var(--accent); }
+
+/* ===== about.html FAQ (mirrors FAQPage JSON-LD) ===== */
+.faq-item {
+  border-top: 1px solid var(--border);
+  padding: 14px 0;
+}
+.faq-item:last-child { border-bottom: 1px solid var(--border); }
+.faq-q {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+.faq-a {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+.faq-a a { color: var(--accent); }

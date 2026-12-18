@@ -1,0 +1,101 @@
+name: Daily audit
+
+# Lifetime watchdog: runs the full suite + build-drift check every day and
+# opens (or updates) a GitHub issue automatically if anything is broken —
+# no manual reviewing required.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  audit:
+    name: Full audit (tests + drift + links)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - name: Syntax check
+        run: |
+          for f in *.js scripts/*.js; do
+            [ -f "$f" ] || continue
+            node --check "$f"
+          done
+      - name: Test suite
+        id: test
+        run: npm test
+      - name: Generated files up to date
+        id: drift
+        run: |
+          npm run build
+          git diff --exit-code -- \
+            data-core.min.js data-github.min.js data-agentic.min.js \
+            llms.txt llms-full.txt \
+            ':(exclude)api/meta.json'
+      - name: Open or update the audit issue
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = "🚨 Automated audit failing";
+            const body = [
+              "The scheduled audit workflow found problems on `master`.",
+              "",
+              `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`,
+              "",
+              "Failed steps are listed in the run above (test suite, syntax check, or generated-file drift).",
+              "This issue is opened/updated automatically — close it only after the audit is green again.",
+            ].join("\n");
+            const issues = await github.rest.issues.listForRepo({
+              ...context.repo,
+              state: "open",
+              labels: "automation",
+              per_page: 50,
+            });
+            const existing = issues.data.find((i) => i.title === title);
+            if (existing) {
+              await github.rest.issues.createComment({
+                ...context.repo,
+                issue_number: existing.number,
+                body: `Audit failed again — ${body}`,
+              });
+            } else {
+              await github.rest.issues.create({
+                ...context.repo,
+                title,
+                body,
+                labels: ["automation", "bug"],
+              });
+            }
+      - name: Close stale audit issue when green
+        if: success()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = "🚨 Automated audit failing";
+            const issues = await github.rest.issues.listForRepo({
+              ...context.repo,
+              state: "open",
+              labels: "automation",
+              per_page: 50,
+            });
+            const existing = issues.data.find((i) => i.title === title);
+            if (existing) {
+              await github.rest.issues.createComment({
+                ...context.repo,
+                issue_number: existing.number,
+                body: "Audit is green again — closing automatically. ✅",
+              });
+              await github.rest.issues.update({
+                ...context.repo,
+                issue_number: existing.number,
+                state: "closed",
+              });
+            }

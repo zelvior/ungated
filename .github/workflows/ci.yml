@@ -16,5 +16,20 @@ jobs:
           node-version: 20
       # Only devDependency is jsdom (page boot smoke tests); the site itself has zero deps
       - run: npm ci
+      # Syntax-check every first-party JS file before the suite runs
+      - name: Syntax check
+        run: |
+          for f in *.js scripts/*.js; do
+            [ -f "$f" ] || continue
+            node --check "$f"
+          done
       # Data integrity, API sync, links, placeholders, chat logic, page boot smoke tests
       - run: npm test
+      # Generated files (splits, api/, llms) must never drift from data.js
+      - name: Generated files up to date
+        run: |
+          npm run build
+          git diff --exit-code -- \
+            data-core.min.js data-github.min.js data-agentic.min.js \
+            llms.txt llms-full.txt \
+            ':(exclude)api/meta.json'

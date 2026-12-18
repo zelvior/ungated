@@ -491,6 +491,94 @@ whenSitesReady(async () => {
     render();
   };
 
+  // Clipboard helper shared by chat actions and the detail modal's "Copy link".
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch {
+      /* fall through to the legacy path */
+    }
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand("copy");
+      ta.remove();
+      return Boolean(ok);
+    } catch {
+      return false;
+    }
+  }
+
+  // Chat actions: visit (new tab), copy (clipboard), export (JSON download),
+  // filter (category pill). All guarded so chat degrades gracefully without them.
+  window.visitSiteFromChat = (id) => {
+    const s = byId.get(id);
+    if (!s) return false;
+    try {
+      window.open(s.url, "_blank", "noopener,noreferrer");
+      toast(`Opening ${s.title} in a new tab`);
+      return true;
+    } catch {
+      toast(`Popup blocked — visit ${s.url} manually`);
+      return false;
+    }
+  };
+  window.copySiteFromChat = (id) => {
+    const s = byId.get(id);
+    if (!s) return Promise.resolve(false);
+    return copyText(s.url).then((ok) => {
+      toast(ok ? `Copied ${s.title} — ${s.url}` : `Copy failed — ${s.url}`);
+      return ok;
+    });
+  };
+  window.exportSavedFromChat = () => {
+    const items = [...state.saved]
+      .map((id) => byId.get(id))
+      .filter(Boolean)
+      .map((s) => ({ id: s.id, title: s.title, url: s.url, category: s.category, price: s.price || "Freemium", stars: s.stars || 0 }));
+    if (!items.length) {
+      toast("No bookmarks to export yet");
+      return false;
+    }
+    try {
+      const payload = JSON.stringify({ site: "ungated", exportedAt: new Date().toISOString(), count: items.length, tools: items }, null, 2);
+      const blob = new Blob([payload], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "ungated-bookmarks.json";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(a.href); } catch { /* ignore */ } }, 1000);
+      toast(`Exported ${items.length} bookmark${items.length > 1 ? "s" : ""} — ungated-bookmarks.json`);
+      return true;
+    } catch {
+      toast("Export failed — your browser blocked the download");
+      return false;
+    }
+  };
+  window.applyCategoryFromChat = (cat) => {
+    if (!pillsEl) return false;
+    const pill = Array.from(pillsEl.querySelectorAll(".pill")).find((p) => p.dataset.cat === cat);
+    if (!pill) return false;
+    pill.click();
+    try {
+      if (grid && typeof grid.scrollIntoView === "function") grid.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch {
+      /* jsdom / unsupported */
+    }
+    toast(`Filtered the catalog to ${cat}`);
+    return true;
+  };
+
   // Tap a row → detail modal; the "Open" pill opens the detail directly (stop so the row's own click doesn't double-fire)
   grid.addEventListener("click", (e) => {
     const seeAll = e.target.closest(".see-all");
@@ -549,6 +637,71 @@ whenSitesReady(async () => {
 
   window.openSiteDetail = openDetail; // exposed for chat.js result cards
 
+  // Deep links: index.html#tool-slug opens that entry — every tool gets a
+  // shareable URL (used by "Copy link", chat, and social shares).
+  function pushRecent(id) {
+    try {
+      const arr = JSON.parse(localStorage.getItem("ungated-recent") || "[]").filter((x) => x !== id);
+      arr.unshift(id);
+      localStorage.setItem("ungated-recent", JSON.stringify(arr.slice(0, 8)));
+    } catch {
+      /* storage may be unavailable — recents are a nicety */
+    }
+  }
+  function recentIds() {
+    try {
+      const arr = JSON.parse(localStorage.getItem("ungated-recent") || "[]");
+      return Array.isArray(arr) ? arr : [];
+    } catch {
+      return [];
+    }
+  }
+  function idFromHash() {
+    const m = /^#tool-(.+)$/.exec(location.hash || "");
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+  {
+    const deepId = idFromHash();
+    if (deepId && byId.has(deepId)) setTimeout(() => openDetail(deepId), 0);
+  }
+  window.addEventListener("hashchange", () => {
+    const id = idFromHash();
+    if (id && byId.has(id)) openDetail(id);
+  });
+
+  // SEO/GEO: inject an ItemList JSON-LD of the top-starred entries once the
+  // catalog is live — AI overviews and search engines read this on render.
+  (function injectItemList() {
+    const build = () => {
+      if (!Array.isArray(SITES) || !SITES.length) return false;
+      try {
+        const top = SITES.slice()
+          .sort((a, b) => (b.stars || 0) - (a.stars || 0) || String(a.title).localeCompare(String(b.title)))
+          .slice(0, 30);
+        const ld = document.createElement("script");
+        ld.type = "application/ld+json";
+        ld.dataset.seo = "itemlist";
+        ld.textContent = JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "Ungated — top tools by stars",
+          numberOfItems: top.length,
+          itemListElement: top.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.title, url: s.url })),
+        });
+        document.head.appendChild(ld);
+        return true;
+      } catch {
+        return false;
+      }
+    };
+    if (!build()) {
+      let tries = 0;
+      const t = setInterval(() => {
+        if (build() || ++tries > 200) clearInterval(t);
+      }, 50);
+    }
+  })();
+
   // On-demand live enrichment: fetch the site's own HTML and extract its real
   // <title>/<meta description>. Direct fetch first (works on CORS-friendly
   // sites); if that's blocked, retry through a keyless public proxy.
@@ -602,6 +755,12 @@ whenSitesReady(async () => {
     const site = byId.get(id);
     if (!site) return;
     detailSite = site;
+    pushRecent(id);
+    try {
+      if (location.hash !== `#tool-${site.id}`) history.replaceState(null, "", `#tool-${site.id}`);
+    } catch {
+      /* history may be sandboxed */
+    }
     $("#detail-favicon").src = faviconFor(site.url);
     $("#detail-title").textContent = site.title;
     $("#detail-desc").textContent = site.description;
@@ -634,6 +793,11 @@ whenSitesReady(async () => {
     withVT(() => {
       detailModal.hidden = true;
       detailSite = null;
+      try {
+        if ((location.hash || "").startsWith("#tool-")) history.replaceState(null, "", location.pathname + location.search);
+      } catch {
+        /* history may be sandboxed */
+      }
     });
   }
 
@@ -656,6 +820,12 @@ whenSitesReady(async () => {
   }
 
   $("#detail-close").addEventListener("click", closeDetail);
+  $("#detail-copy")?.addEventListener("click", async () => {
+    if (!detailSite) return;
+    const link = `${location.origin}${location.pathname}#tool-${detailSite.id}`;
+    const ok = await copyText(link);
+    toast(ok ? "Link copied — share it anywhere" : `Copy failed — ${link}`);
+  });
   detailModal.addEventListener("click", (e) => e.target === detailModal && closeDetail());
   document.addEventListener("keydown", (e) => e.key === "Escape" && !detailModal.hidden && closeDetail());
   detailSaveBtn.addEventListener("click", async () => {
@@ -667,6 +837,12 @@ whenSitesReady(async () => {
   function openModal() { withVT(() => { modal.hidden = false; $("#modal-close").focus(); }); }
   function closeModal() { withVT(() => { modal.hidden = true; }); }
   $("#submit-btn")?.addEventListener("click", openModal);
+  // 🎲 random entry — a shareable deep link every time (viral loop)
+  $("#random-btn")?.addEventListener("click", () => {
+    if (!Array.isArray(SITES) || !SITES.length) return;
+    const s = SITES[Math.floor(Math.random() * SITES.length)];
+    if (s) openDetail(s.id);
+  });
   $("#modal-close").addEventListener("click", closeModal);
   modal.addEventListener("click", (e) => e.target === modal && closeModal());
   document.addEventListener("keydown", (e) => e.key === "Escape" && !modal.hidden && closeModal());
@@ -685,6 +861,9 @@ whenSitesReady(async () => {
       { label: "Free only", sub: "filter by price", run: () => { state.price = "Free"; render(); } },
       { label: "Submit a site", sub: "open form", run: openModal },
       { label: "Ask the assistant", sub: "open chat", run: () => { $("#chat-toggle")?.click(); } },
+      { label: "Random tool", sub: "open a random entry", run: () => { const s = SITES[Math.floor(Math.random() * SITES.length)]; if (s) openDetail(s.id); } },
+      { label: "Export bookmarks", sub: "download saved as JSON", run: () => { if (window.exportSavedFromChat) window.exportSavedFromChat(); } },
+      { label: "Copy link to catalog", sub: "share the site", run: () => { copyText(location.origin + location.pathname).then((ok) => toast(ok ? "Link copied" : `Copy failed — ${location.origin}`)); } },
     ];
     // Index the WHOLE catalog (5,000+), not just the first page — cmdk is the
     // fastest way to reach a deep entry.
@@ -695,9 +874,26 @@ whenSitesReady(async () => {
   }
   const CMD_ALL = cmdkCommands();
 
+  // Recently-opened entries surface at the top of the palette (localStorage).
+  function recentCmds() {
+    return recentIds()
+      .map((id) => {
+        const s = byId.get(id);
+        return s ? { label: s.title, sub: "recent · open " + s.category, run: () => openDetail(s.id), site: s } : null;
+      })
+      .filter(Boolean);
+  }
+
   function renderCmdk(query) {
     const q = query.trim().toLowerCase();
-    const list = q ? CMD_ALL.filter((c) => c.label.toLowerCase().includes(q) || c.sub.toLowerCase().includes(q)) : CMD_ALL.slice(0, 12);
+    const base = recentCmds().concat(CMD_ALL);
+    const seen = new Set();
+    const deduped = base.filter((c) => {
+      if (seen.has(c.label)) return false;
+      seen.add(c.label);
+      return true;
+    });
+    const list = q ? deduped.filter((c) => c.label.toLowerCase().includes(q) || c.sub.toLowerCase().includes(q)) : deduped.slice(0, 12);
     cmdkSel = 0;
     if (!list.length) { cmdkResults.innerHTML = `<div class="cmdk-empty">No matches for “${esc(query)}”</div>`; return; }
     cmdkResults.innerHTML = list

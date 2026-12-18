@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# AI engines: human-readable catalog summary + full extract
+# https://freelyungated.vercel.app/llms.txt
+# https://freelyungated.vercel.app/llms-full.txt
+
 Sitemap: https://freelyungated.vercel.app/sitemap.xml

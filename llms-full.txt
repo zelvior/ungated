@@ -1,0 +1,455 @@
+# Ungated — catalog extract
+
+> The complete catalog of 5,054 tools lives at https://freelyungated.vercel.app/api/tools.json.
+> This file carries the 150 most-starred entries with descriptions for offline/AI use.
+
+1. **.NET AI** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet-ai
+   .NET 8+ AI and ML skills: technology selection (ML.NET, Microsoft.Extensions.AI, Copilot SDK, etc.).
+2. **.NET Core Skills** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet
+   Common everyday C#/.NET coding skills useful to all .NET developers.
+3. **.NET Data** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet-data
+   .NET data access and Entity Framework patterns: querying, migrations, performance, and EF Core.
+4. **.NET Diagnostics** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet-diag
+   .NET performance investigations, debugging, and incident analysis: dump analysis, perf profiling.
+5. **.NET MAUI** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet-maui
+   .NET MAUI development: environment setup, diagnostics, troubleshooting, navigation, data binding.
+6. **.NET MSBuild** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet-msbuild
+   Comprehensive MSBuild and .NET build skills: failure diagnosis, performance optimization.
+7. **.NET NuGet** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet-nuget
+   NuGet and .NET package management: dependency management, version pinning, and modernization.
+8. **.NET Template Engine** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet-template-engine
+   .NET Template Engine skills for dotnet new: create projects, discover templates, and publish custom templates.
+9. **.NET Test** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet-test
+   Run .NET tests, write or repair them, review their quality, and check that they catch changes made.
+10. **.NET Upgrade** — Agentic Skills, Free
+   https://agenticskills.io/skills/dotnet-upgrade
+   Migrate and upgrade .NET projects across framework versions, language features, and compatibility targets.
+11. **.tmux** — GitHub Repos, Free
+   https://github.com/gpakosz/.tmux
+   tmux config
+12. **0x** — APIs, Free
+   https://docs.0x.org/
+   API for querying token and pool stats across various liquidity pools
+13. **1.1.1.1** — Cloud & Hosting, Freemium
+   https://developers.cloudflare.com/1.1.1.1/
+   Free public DNS Resolver, which is fast and secure (encrypt your DNS query), provided by Cloudflare. Useful to bypass…
+14. **10minutemail** — Productivity, Freemium
+   https://10minutemail.com
+   Free, temporary email for testing.
+15. **10ML Fragrance Index** — APIs, Free
+   https://mcp.10ml.com/openapi.json
+   Perfume knowledge: notes, accords, families, similar scents, houses, guides. By 10ML
+16. **12happy** — Developer Tools, Freemium
+   https://www.12hpy.com/
+   Free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Sl…
+17. **17NAS** — APIs, Free
+   https://17nas.com
+   Free IP geolocation API with IPv4/IPv6 detection, ASN and country info, no auth required
+18. **1984.is** — Cloud & Hosting, Freemium
+   https://www.1984.is/product/freedns/
+   Free DNS service with API and lots of other free DNS features included.
+19. **1Forge** — APIs, Freemium
+   https://1forge.com/forex-data-api/api-documentation
+   Forex currency market data
+20. **1inch** — APIs, Freemium
+   https://business.1inch.com/portal/documentation
+   API for querying decentralize exchange
+21. **221** — APIs, Free
+   https://221.orvlabs.com/documentation
+   Senegal reference data: public holidays, mobile operators, banks, communes, legal forms
+22. **24 Pull Requests** — APIs, Free
+   https://24pullrequests.com/api
+   Project to promote open source collaboration during December
+23. **30-seconds-of-code** — GitHub Repos, Free
+   https://github.com/30-seconds/30-seconds-of-code
+   Short JavaScript code snippets.
+24. **30-seconds-of-code** — GitHub Repos, Free
+   https://github.com/Chalarangelo/30-seconds-of-code
+   GitHub repository: Chalarangelo/30-seconds-of-code
+25. **360username** — Productivity, Freemium
+   https://360username.com/
+   A free tool to search a username across 90+ social platforms to find matching profiles.
+26. **3Cols** — Productivity, Freemium
+   https://3cols.com/
+   A free cloud-based code snippet manager for personal and collaborative code.
+27. **3DTexel** — APIs, Free
+   https://3dtexel.com/developers/#public-api
+   Search free CC0 PBR materials, HDRIs, decals and 3D models for games
+28. **49 Gallery Historical Data** — APIs, Free
+   https://api.181649.com/docs
+   Normalized historical records and 25 daily-updated reference series
+29. **4EVERLAND** — Cloud & Hosting, Freemium
+   https://www.4everland.org/
+   Compatible with AWS S3 - APIs, interface operations, CLI, and other upload methods, upload and store files from the I…
+30. **5DollarFootball** — APIs, Freemium
+   https://5dollarfootballapi.com/
+   Football fixtures, results, standings and historical odds with corner and card lines
+31. **7digital** — APIs, Freemium
+   https://docs.7digital.com/reference
+   Api of Music store 7digital
+32. **7Timer!** — APIs, Free
+   http://www.7timer.info/doc.php?lang=en
+   Weather, especially for Astroweather
+33. **8base.com** — Cloud & Hosting, Freemium
+   https://www.8base.com/
+   8base is a full-stack low-code development platform built for JavaScript developers built on top of MySQL and GraphQL…
+34. **996.ICU** — GitHub Repos, Free
+   https://github.com/996icu/996.ICU
+   GitHub repository: 996icu/996.ICU
+35. **A Bíblia Digital** — APIs, Freemium
+   https://www.abibliadigital.com.br/en
+   Do not worry about managing the multiple versions of the Bible
+36. **A7s** — Freebies, Freemium
+   https://a7s.ai/
+   Web analytics for the AI agent era with separate human and AI traffic tracking, revenue attribution, GSC SEO radars, …
+37. **abaddon** — GitHub Repos, Free
+   https://github.com/uowuo/abaddon
+   Alternative Discord client using GTK
+38. **Abby** — Developer Tools, Freemium
+   https://www.tryabby.com
+   Open-Source feature flags & A/B testing. Configuration as Code & Fully Typed Typescript SDKs. Strong integration with…
+39. **Ably** — Productivity, Freemium
+   https://www.ably.com/
+   Realtime messaging service with presence, persistence and guaranteed delivery. The free plan includes 3m messages per…
+40. **abp-ddd** — Agentic Skills, Free
+   https://skills.rest/skill/abp-ddd
+   Implement Domain-Driven Design patterns within the ABP Framework.
+41. **Abstract API** — AI Tools, Freemium
+   https://www.abstractapi.com
+   API suite for various use cases, including IP geolocation, phone number validation, or email validation.
+42. **AbuseIPDB** — APIs, Freemium
+   https://docs.abuseipdb.com/
+   IP/domain/URL reputation
+43. **Accesserty Pulse** — Developer Tools, Freemium
+   https://accesserty.com/en/pulse
+   Accesserty Pulse monitors interaction signals and detectable accessibility risks on live websites. Free plans for eve…
+44. **AccuWeather** — APIs, Freemium
+   https://developer.accuweather.com/apis
+   Weather and forecast data
+45. **AcesAPI** — APIs, Freemium
+   https://acesapi.com/docs
+   ATP and WTA tennis since 2007: match results, draws, rankings, head to head, surface Elo and odds
+46. **aconfmgr** — GitHub Repos, Free
+   https://github.com/CyberShadow/aconfmgr
+   Config manager for Arch Linux
+47. **AcreLens** — APIs, Freemium
+   https://www.acrelens.com
+   Land suitability scoring API for any US property: off-grid, rural, recreational, investment
+48. **Actinia Grass GIS** — APIs, Freemium
+   https://actinia.mundialis.de/api_docs/
+   Actinia is an open source REST API for geographical data that uses GRASS GIS
+49. **Active Directory** — Cloud & Hosting, Freemium
+   https://azure.microsoft.com/services/active-directory/
+   500,000 objects
+50. **Active Directory B2C** — Cloud & Hosting, Freemium
+   https://azure.microsoft.com/services/active-directory/external-identities/b2c/
+   50,000 monthly stored users
+51. **Activepieces** — Cloud & Hosting, Freemium
+   https://www.activepieces.com
+   Build automation flows to connect several apps together in your app's backend. For example, send a Slack message or a…
+52. **ActivityForge** — APIs, Freemium
+   https://rapidapi.com/aerolyf-global-holdings-llc-aerolyf-global-holdings-llc-default/api/activityforge
+   Generate kids' activity puzzles (word searches, mazes, dot-to-dots) with verified answer keys
+53. **activitywatch** — GitHub Repos, Free
+   https://github.com/ActivityWatch/activitywatch
+   Automated activity time tracker
+54. **acunote.com** — Freebies, Freemium
+   https://www.acunote.com/
+   Free project management and SCRUM software for up to 5 team members
+55. **AdapterSpot** — APIs, Freemium
+   https://adapterspot.com/en/api/
+   Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON
+56. **Adapty.io** — Freebies, Freemium
+   https://adapty.io/
+   One-stop solution with open-source SDK for mobile in-app subscription integration to iOS, Android, React Native, Flut…
+57. **AddressMock** — APIs, Free
+   https://addressmock.com/api
+   Random US, Hong Kong and Cape Verde addresses with matched city, state and ZIP
+58. **addy.io** — Productivity, Freemium
+   https://addy.io
+   Open-source anonymous email forwarding, create unlimited email aliases for free
+59. **AdminMart** — Freebies, Freemium
+   https://adminmart.com/
+   High-Quality Free and Premium Admin Dashboard and Website Templates created with Angular, Bootstrap, React, VueJs, Ne…
+60. **adresse.data.gouv.fr** — APIs, Free
+   https://adresse.data.gouv.fr
+   Address database of France, geocoding and reverse
+61. **ADS-B Exchange** — APIs, Free
+   https://www.adsbexchange.com/data/
+   Access real-time and historical data of any and all airborne aircraft
+62. **ads-plan** — Agentic Skills, Free
+   https://skills.rest/skill/ads-plan-agricidaniel
+   Generate strategic paid advertising plans from business objectives, audiences, and budgets.
+63. **advanced-alttab-window-switcher** — GitHub Repos, Free
+   https://github.com/G-dH/advanced-alttab-window-switcher
+   GNOME Alt-Tab replacement
+64. **Advice Slip** — APIs, Free
+   http://api.adviceslip.com/
+   Generate random advice slips
+65. **Adwaita-for-Steam** — GitHub Repos, Free
+   https://github.com/tkashkin/Adwaita-for-Steam
+   GNOME-like Steam skin
+66. **Adzuna** — APIs, Freemium
+   https://developer.adzuna.com/overview
+   Job board aggregator
+67. **Aemet** — APIs, Freemium
+   https://opendata.aemet.es/centrodedescargas/inicio
+   Weather and forecast data from Spain
+68. **aerial-sddm-theme** — GitHub Repos, Free
+   https://github.com/3ximus/aerial-sddm-theme
+   SDDM login theme
+69. **Aether Bridge** — APIs, Freemium
+   https://a-to-mind.com
+   Autonomous agent team management and API workflow orchestration
+70. **Aether-X Port Congestion** — APIs, Freemium
+   https://aether-x-oracle-production.up.railway.app/docs
+   Real-time port congestion risk scores, ETA delays and waiting vessels for 15 global ports
+71. **Aether-X Port Congestion Oracle** — APIs, Freemium
+   https://rapidapi.com/belegante/api/aether-x-port-congestion-oracle
+   Predictive port congestion, ETA delay and freight volatility signals for 16 global ports
+72. **AFFiNE** — GitHub Repos, Free
+   https://github.com/toeverything/AFFiNE
+   Notion/Miro alternative
+73. **Africa Compliance Data** — APIs, Freemium
+   https://africacompliancedata.com/docs
+   Public holidays and business days for African countries, with sources and per-country coverage
+74. **Aftership** — APIs, Freemium
+   https://developers.aftership.com/reference/quick-start
+   API to update, manage and track shipment efficiently
+75. **agency-agents** — GitHub Repos, Free
+   https://github.com/msitarzewski/agency-agents
+   GitHub repository: msitarzewski/agency-agents
+76. **Agent Browser** — Agentic Skills, Free
+   https://www.skills.sh/vercel-labs/agent-browser/agent-browser
+   Browse and interact with web content using AI agents.
+77. **Agent Data Hub** — APIs, Free
+   https://api.agentdatahub.de/docs
+   Official statistics, central bank rates and FX, with source and licence in every answer
+78. **Agent Flight Recorder** — APIs, Freemium
+   https://flightrecorder.getingeniousai.com/openapi.json
+   Tamper-evident hash-chained audit logs for AI agent actions
+79. **Agent Memory Skills** — Agentic Skills, Free
+   https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=agent-memory-skills
+   7 skills for implementing memory systems in AI agents.
+80. **Agent Nexus** — APIs, Free
+   https://agentnexus.app/llms.txt
+   Continuously probed registry of APIs, MCP servers and CLIs callable by agents
+81. **Agent Skills** — Agentic Skills, Free
+   https://agenticskills.io/skills/addy-agent-skills
+   Twenty-five production engineering skills — TDD, code review, debugging, security hardening, performance.
+82. **Agent Verifier** — APIs, Free
+   https://packet.guru/agents/reference
+   Self-check for AI agents: verifies Web Bot Auth signatures and shows how a request looks
+83. **agent-ready** — Agentic Skills, Free
+   https://agenticskills.io/skills/agent-ready
+   Sets up a repository for coding agents: writes or updates AGENTS.md, a CLAUDE.md bridge, shared project memory.
+84. **Agentic Loops** — Agentic Skills, Free
+   https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=agentic-loops-skills
+   8 skills for building recursive agent loops and iterative workflows.
+85. **AgentiSend** — APIs, Freemium
+   https://agentisend.com/docs
+   Transactional email API for apps, with per-key send budgets and a kill switch for AI agents
+86. **AgentPay Doc Tools** — APIs, Free
+   https://agentpay-tools.agentpay-apis.workers.dev
+   PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402
+87. **AgentPay Domain Lookup** — APIs, Free
+   https://agentpay-lookup.agentpay-apis.workers.dev
+   DNS records, WHOIS/RDAP, IP ownership and domain reports for AI agents, paid per call via x402
+88. **Agents SDK** — Agentic Skills, Free
+   https://agenticskills.io/skills/agents-sdk
+   Build stateful AI agents with scheduling, RPC, and MCP servers on Cloudflare's platform.
+89. **Agify.io** — APIs, Free
+   https://agify.io
+   Estimates the age from a first name
+90. **AgileHero** — Freebies, Freemium
+   https://agilehero.io/
+   All-in-one project management tool. Free plan includes kanban board, backlog, epics, estimation poker, MCP server, RE…
+91. **AGPC Domain Check** — APIs, Free
+   https://guild.tradeuniquecapital.com/api
+   Check a domain's SPF, DKIM, DMARC and MX with a graded shareable report
+92. **ags** — GitHub Repos, Free
+   https://github.com/Aylur/ags
+   Linux Wayland desktop widgets
+93. **AhaSend** — Productivity, Freemium
+   https://ahasend.com
+   Transactional email service, free for 1000 emails per month, with unlimited domains, team members, webhooks and messa…
+94. **AI Agent Orchestration** — Agentic Skills, Free
+   https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=ai-agent-orchestration-skills
+   13 skills for orchestrating multiple AI agents in complex workflows.
+95. **AI Dev Jobs** — APIs, Free
+   https://aidevboard.com/openapi.yaml
+   AI/ML engineering job aggregator with REST, RSS, and MCP endpoints
+96. **AI Economics Tools** — APIs, Free
+   https://piszczek.pl/tools/api
+   Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek
+97. **AI For Thai** — APIs, Freemium
+   https://aiforthai.in.th/index.php
+   Free Various Thai AI API
+98. **AI Form** — APIs, Freemium
+   https://aiformapi.com/docs/quickstart
+   Create forms, share a link and read responses as JSON or CSV
+99. **AI GIF Maker** — APIs, Freemium
+   https://aigifmaker.readthedocs.io/en/latest/
+   Turn text into animated GIFs with AI GIF Maker
+100. **AI Law Tracker** — APIs, Freemium
+   https://ai-law-tracker.com/developers
+   AI regulation laws by jurisdiction (US, EU, global) as read-only JSON; free tier
+101. **AI Mastering** — APIs, Freemium
+   https://aimastering.com/api_docs/
+   Automated Music Mastering
+102. **AI Rate Card** — APIs, Free
+   https://airatecard.com/docs
+   Daily-checked AI model API prices from 120+ providers, price history and cost estimates
+103. **AI Research Skills** — Agentic Skills, Free
+   https://agenticskills.io/skills/ai-research-skills
+   77 AI research skills across 20 categories covering training, inference, and MLOps workflows.
+104. **AI SENSE** — APIs, Free
+   https://aisense.no/free-public-apis
+   Utility endpoints: time, hashing, encoding, QR, JSON, images, webhooks, temporary storage
+105. **AI Stupid Level** — APIs, Freemium
+   https://aistupidlevel.info/api-docs
+   Benchmark scores, rankings and drift data for major LLM APIs, re-measured on a fixed schedule
+106. **AI Testing & Evals** — Agentic Skills, Free
+   https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=ai-testing-evals-skills
+   9 skills for testing and evaluating AI agent outputs.
+107. **AI Trainer Work** — APIs, Free
+   https://aitrainer.work/open-data#api
+   Open AI training jobs (RLHF, data annotation, expert evaluation) from 20+ platforms, with pay
+108. **AI-Math-Notes** — GitHub Repos, Free
+   https://github.com/ayushpai/AI-Math-Notes
+   Open-source Apple Math Notes
+109. **AI/ML Skills** — Agentic Skills, Free
+   https://skilldb.dev/skills?category=Technology%20%26%20Engineering&pack=ai-ml-skills
+   10 skills for general AI and machine learning development.
+110. **Aider** — GitHub Repos, Free
+   https://github.com/Aider-AI/aider
+   AI pair programming in your terminal.
+111. **aikido.dev** — Developer Tools, Freemium
+   https://www.aikido.dev
+   All-in-one appsec platform covering SCA, SAST, CSPM, DAST, Secrets, IaC, Malware, Container scanning, EOL,... Free pl…
+112. **AIR Stock Discovery** — APIs, Freemium
+   https://www.aistockradars.com/developers
+   AI-scored SEC filing events for small and mid-cap US companies
+113. **Aircrack-ng** — GitHub Repos, Free
+   https://github.com/aircrack-ng/aircrack-ng
+   The standard for auditing wireless networks and cracking WPA/WPA2.
+114. **AirNow** — APIs, Freemium
+   https://docs.airnowapi.org/
+   US EPA air quality data and forecasts
+115. **AirportMiles** — APIs, Free
+   https://airportmiles.com/api
+   Airport codes, distances, routes and passenger numbers as static JSON files
+116. **airportsapi** — APIs, Free
+   https://airport-web.appspot.com/api/docs/
+   Get name and website-URL for airports by ICAO code
+117. **Airtable** — APIs, Freemium
+   https://airtable.com/api
+   Integrate with Airtable
+118. **airtable.com** — Cloud & Hosting, Freemium
+   https://airtable.com/
+   Looks like a spreadsheet, but it's a relational database unlimited bases, 1,200 rows/base, and 1,000 API requests/month
+119. **Airtel IP** — APIs, Free
+   https://sys.airtel.lv/ip2country/1.1.1.1/?full=true
+   IP Geolocation API. Collecting data from multiple sources
+120. **AIS Hub** — APIs, Freemium
+   http://www.aishub.net/api
+   Real-time data of any marine and inland vessel equipped with AIS tracking system
+121. **AIS Trail** — APIs, Freemium
+   https://aistrail.com/docs/
+   Live and historical AIS ship positions, vessel search, port calls and events worldwide
+122. **Aiven** — Cloud & Hosting, Freemium
+   https://aiven.io/
+   Aiven offers free PostgreSQL and Valkey (Redis compatible) plans on its open-source data platform. Single node, 1 CPU…
+123. **ajeetdsouza/zoxide** — GitHub Repos, Free
+   https://github.com/ajeetdsouza/zoxide
+   A smarter <code class="language-plaintext highlighter-rouge">cd</code> command that learns your habits to help you navigate instantly.
+124. **Al Montaka** — APIs, Free
+   https://content.mofeed.org/Api/api-documentation
+   Islamic research content, subject categories, metadata, and filters
+125. **alacritty/alacritty** — GitHub Repos, Free
+   https://github.com/alacritty/alacritty
+   A cross-platform, GPU-accelerated terminal emulator focused on speed.
+126. **Alchemy Ethereum** — APIs, Freemium
+   https://www.alchemy.com/docs/
+   Ethereum Node-as-a-Service Provider
+127. **AlertKick** — Developer Tools, Freemium
+   https://www.alertkick.com
+   server security (eBPF agent for Linux), uptime monitoring, on-call alerting/status pages in one product. Free tier in…
+128. **Aletheia** — APIs, Freemium
+   https://aletheiaapi.com/
+   Insider trading data, earnings call analysis, financial statements, and more
+129. **algolia.com** — Developer Tools, Freemium
+   https://www.algolia.com/
+   Hosted search solution with typo-tolerance, relevance, and UI libraries to easily create search experiences. The free…
+130. **Algorithmic Art** — Agentic Skills, Free
+   https://agenticskills.io/skills/algorithmic-art
+   Create generative art using p5.js with seeded randomness, flow fields, and particles.
+131. **Alias Email** — Productivity, Freemium
+   https://alias.email
+   Free 10 Bump email addresses, one custom domain
+132. **AliasMail** — Productivity, Freemium
+   https://aliasmail.space/
+   Privacy-preserving email forwarding and alias service with HMAC-SHA256 signed webhooks and custom alias handles. Free…
+133. **Alibaba Cloud Developer Docs** — Agentic Skills, Free
+   https://agenticskills.io/skills/alibaba-cloud-developer-docs
+   Alibaba Cloud's official docs skill: answers product, pricing, quota, free-trial and OpenAPI questions.
+134. **AlienVault Open Threat Exchange (OTX)** — APIs, Freemium
+   https://otx.alienvault.com/api
+   IP/domain/URL reputation
+135. **Allowly Hiring Evidence** — APIs, Freemium
+   https://allowly.ai/docs/solutions/hiring/api/
+   Deterministic hiring policy decisions and signed evidence records
+136. **AllRatesToday** — Freebies, Freemium
+   https://allratestoday.com
+   Real-time mid-market exchange rates for 150+ currencies with official JavaScript, Python, and PHP SDKs. Free tier inc…
+137. **Allscreenshots** — APIs, Freemium
+   https://allscreenshots.com
+   Website screenshots and PDFs with full-page capture, dark mode and ad blocking
+138. **Alpaca** — APIs, Freemium
+   https://docs.alpaca.markets/us/docs/about-market-data-api
+   Realtime and historical market data on all US equities and ETFs
+139. **Alpha (Mossland)** — APIs, Free
+   https://alpha.moss.land/developers
+   Korean crypto channel stance + RAG Q&A + canonical entity/topic/event store
+140. **Alpha Vantage** — APIs, Freemium
+   https://www.alphavantage.co/
+   Realtime and historical stock data
+141. **AlphaAI** — AI Tools, Freemium
+   https://alphai.io/developers
+   Financial news API and MCP server. Every article gets per-ticker impact analysis, a category, and a 1-10 relevance sc…
+142. **AlphaGrowth** — APIs, Free
+   https://alphagrowth.io/openapi.json
+   Crypto project metrics, community growth, funding rounds, investors, chains, fees and DAO treasuries
+143. **alt-tab-macos** — GitHub Repos, Free
+   https://github.com/lwouis/alt-tab-macos
+   Alt-Tab window switcher
+144. **alternative-front-ends** — GitHub Repos, Free
+   https://github.com/mendel5/alternative-front-ends
+   List of private frontends
+145. **alternative-frontends** — GitHub Repos, Free
+   https://github.com/digitalblossom/alternative-frontends
+   List of private frontends
+146. **Alternative.me** — Freebies, Free
+   https://alternative.me
+   Find suitable software alternatives, reviews and comments.
+147. **alttab** — GitHub Repos, Free
+   https://github.com/sagb/alttab
+   Window switcher manager for X11
+148. **Alwaysdata** — Cloud & Hosting, Freemium
+   https://www.alwaysdata.com/
+   1 GB free web hosting with support for MySQL, PostgreSQL, RabbitMQ, .NET, Deno, Elixir, Go, Java, Lua, Node.js, PHP, …
+149. **Amadeus for Developers** — APIs, Freemium
+   https://developers.amadeus.com/self-service
+   Travel Search - Limited usage
+150. **Amanah Sunnah** — APIs, Freemium
+   https://sunnah.amanahagent.cloud/developers
+   Semantic search across Quran, Hadith, Tafsir & 18K+ Rijal narrators

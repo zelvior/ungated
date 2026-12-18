@@ -1,0 +1,48 @@
+name: Issue triage
+
+# Automatic first response for every new issue: labels by intent and posts a
+# welcome comment explaining what happens next. No manual triage needed.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const text = `${issue.title}\n${issue.body || ""}`.toLowerCase();
+
+            const labels = new Set(["triage"]);
+            if (/\b(broken|bug|error|crash|fail|404|not working|typo)\b/.test(text)) labels.add("bug");
+            if (/\b(add|request|suggest|missing|feature|tool|website|directory)\b/.test(text)) labels.add("enhancement");
+            if (/\b(spam|crypto|airdrop|casino|seo service)\b/.test(text)) labels.add("invalid");
+
+            await github.rest.issues.addLabels({
+              ...context.repo,
+              issue_number: issue.number,
+              labels: [...labels],
+            });
+
+            const welcome = [
+              "Thanks for the report — this issue was **auto-triaged** (labels applied automatically).",
+              "",
+              "What runs on its own from here:",
+              "- **Every push/PR**: full test suite + syntax checks + generated-file drift check (CI)",
+              "- **Daily**: scheduled audit that opens/updates an issue if anything breaks",
+              "- **This issue**: labeled and monitored until a maintainer or PR resolves it",
+              "",
+              "If it's a tool request, include the tool name + URL and why it belongs in the catalog. 🙌",
+            ].join("\n");
+
+            await github.rest.issues.createComment({
+              ...context.repo,
+              issue_number: issue.number,
+              body: welcome,
+            });

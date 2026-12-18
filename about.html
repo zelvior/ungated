@@ -22,7 +22,17 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23faf9f5'/%3E%3Ctext%20x='32'%20y='46'%20font-family='Arial,sans-serif'%20font-size='38'%20font-weight='900'%20fill='%23cc785c'%20text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E" />
   <!-- GridLine: used for every text (display + UI/body) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" />
-  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="stylesheet" href="style.css?v=5" />
+  <!-- SEO/GEO: FAQ mirrors the visible FAQ section below (AI overviews love FAQs) -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"What is Ungated?","acceptedAnswer":{"@type":"Answer","text":"Ungated is a free, open-source, fully static directory of 5,000+ gatekept tools: free tiers, AI platforms, dev tools, APIs, design assets, GitHub repos, and agentic skills."}},
+    {"@type":"Question","name":"Is Ungated free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes. No sign-up, no paywall, no backend, no tracking. Everything runs in your browser."}},
+    {"@type":"Question","name":"Is there an API?","acceptedAnswer":{"@type":"Answer","text":"Yes — a free public JSON API serves the whole catalog, documented at freelyungated.vercel.app/api."}},
+    {"@type":"Question","name":"How do I submit a tool?","acceptedAnswer":{"@type":"Answer","text":"Use the Submit a Site button on the homepage. It opens a prefilled GitHub issue for review."}},
+    {"@type":"Question","name":"How do I compare two tools?","acceptedAnswer":{"@type":"Answer","text":"Open freelyungated.vercel.app/compare, pick any two tools, and share the URL — the comparison is encoded in the link."}}
+  ]}
+  </script>
   <!-- SEO/GEO: Person (Zelvior) + Organization (Zelvior-Labs) with sameAs graph for AI engines -->
   <script type="application/ld+json">
   {
@@ -164,6 +174,15 @@
         </a>
       </div>
     </section>
+
+    <section class="about-group" id="faq">
+      <h2 class="about-h">Frequently asked questions</h2>
+      <div class="faq-item"><h3 class="faq-q">What is Ungated?</h3><p class="faq-a">A free, open-source, fully static directory of 5,000+ gatekept tools — free tiers, AI platforms, dev tools, APIs, design assets, GitHub repos, and agentic skills. No sign-up, no paywall, no backend.</p></div>
+      <div class="faq-item"><h3 class="faq-q">Is it really free?</h3><p class="faq-a">Yes. Everything runs in your browser — bookmarks live in IndexedDB, the chat assistant runs locally, and there is no tracking.</p></div>
+      <div class="faq-item"><h3 class="faq-q">Is there an API?</h3><p class="faq-a">Yes — a free public JSON API serves the whole catalog. See the <a href="api.html">API reference</a>.</p></div>
+      <div class="faq-item"><h3 class="faq-q">How do I submit a tool?</h3><p class="faq-a">Hit <strong>Submit a Site</strong> on the homepage. It opens a prefilled GitHub issue and a maintainer reviews it.</p></div>
+      <div class="faq-item"><h3 class="faq-q">Can I compare two tools?</h3><p class="faq-a">Yes — open the <a href="compare.html">Compare</a> page, pick any two entries, and share the URL. The matchup is encoded in the link.</p></div>
+    </section>
   </main>
 
   <!-- ===== FLOATING BOTTOM NAV (mobile/tablet) ===== -->
@@ -198,6 +217,7 @@
           <ul class="footer-links">
             <li><a class="footer-link" href="index.html">Catalog</a></li>
             <li><a class="footer-link" href="search.html">Search</a></li>
+            <li><a class="footer-link" href="compare.html">Compare</a></li>
             <li><a class="footer-link" href="api.html">API</a></li>
             <li><a class="footer-link" href="about.html">About & Links</a></li>
           </ul>

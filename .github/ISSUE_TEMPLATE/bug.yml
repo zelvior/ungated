@@ -1,0 +1,35 @@
+name: Bug report
+description: Something is broken on the site or in the catalog
+title: "[bug] "
+labels: [bug]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Page or tool URL
+      placeholder: https://freelyungated.vercel.app/... or a catalog entry
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Expected vs actual behaviour, console errors if any.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for duplicates
+          required: true
