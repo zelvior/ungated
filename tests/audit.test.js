@@ -158,7 +158,7 @@ test("logo.svg is a valid, palette-consistent SVG mark", () => {
   const svg = read("logo.svg");
   assert.ok(svg.includes("<svg"), "logo.svg must be an SVG");
   assert.ok(svg.includes('xmlns="http://www.w3.org/2000/svg"'));
-  assert.ok(svg.includes('viewBox="0 0 64 64"'), "logo should be a 64×64 tile");
+  assert.ok(svg.includes('viewBox="0 0 1254 1254"'), "logo should be the traced 1254×1254 canvas");
   assert.ok(svg.includes("#cc785c"), "logo should use the brand accent");
   assert.ok(svg.includes("#faf9f5"), "logo should use the brand background");
   assert.ok(!/--/.test(svg.replace(/<!--[\s\S]*?-->/g, "")), "no double hyphens outside comments (XML)");
@@ -174,6 +174,58 @@ for (const page of ["index.html", "search.html", "about.html", "api.html", "comp
     assert.ok((html.match(/class="brand-logo"/g) || []).length >= 2, `${page}: nav + footer logos missing`);
   });
 }
+
+// ----- v2 UI: floating pill, search window, live stars, async fonts --------
+
+const ALL_PAGES = ["index.html", "search.html", "about.html", "api.html", "compare.html", "404.html"];
+
+test("every page uses the floating pill header with a GitHub repo star button", () => {
+  for (const page of ALL_PAGES) {
+    const html = read(page);
+    assert.ok(html.includes('class="nav-pill"'), `${page}: floating nav-pill missing`);
+    assert.ok(html.includes('id="gh-star-count"'), `${page}: live star count anchor missing`);
+    assert.ok(html.includes('href="https://github.com/zelvior/ungated"'), `${page}: GitHub repo link missing`);
+    assert.ok(!html.includes("&#127922;"), `${page}: dice emoji replaced by lucide icon`);
+    assert.ok(!html.includes("&#8644;"), `${page}: swap arrow entity replaced by lucide icon`);
+  }
+});
+
+test("index + search open the search input from a header search window", () => {
+  for (const page of ["index.html", "search.html"]) {
+    const html = read(page);
+    assert.ok(html.includes('id="searchwin"'), `${page}: search window missing`);
+    assert.ok(html.includes('id="nav-search-btn"'), `${page}: header search trigger missing`);
+    assert.ok(/id="searchwin"[\s\S]*id="search"/.test(html), `${page}: #search must live inside the search window`);
+    assert.ok(!/class="search-wrap"/.test(html), `${page}: old hero search bar must be gone`);
+  }
+});
+
+test("gridline font CSS loads async — desktop paint must never block on the CDN", () => {
+  for (const page of ALL_PAGES) {
+    const html = read(page);
+    assert.ok(html.includes('media="print" onload="this.media=\'all\'"'), `${page}: font CSS still render-blocking`);
+    assert.ok(html.includes('<link rel="preconnect" href="https://cdn.jsdelivr.net"'), `${page}: preconnect missing`);
+    const blocking = html.match(/(?:^|\n) {2}<link rel="stylesheet" href="https:\/\/cdn\.jsdelivr\.net[^>]*>/g) || [];
+    for (const tag of blocking) assert.ok(tag.includes('media="print"'), `${page}: render-blocking jsdelivr stylesheet`);
+  }
+});
+
+test("app.js ships the icon fallbacks and lucide dices (no dead CDN favicons)", () => {
+  const js = read("app.js");
+  assert.ok(js.includes("app-icon-fallback"), "instant local letter tile under every favicon");
+  assert.ok(js.includes('dices:'), "lucide dices key for the random buttons");
+  assert.ok(js.includes("app-icon-fallback") && js.includes('onerror="this.remove()"'), "failed favicon fetch must fall back to the letter tile");
+  const css = read("style.css");
+  assert.ok(css.includes(".nav-pill"), "floating pill styles");
+  assert.ok(css.includes(".hero-art-frame"), "hero art frame styles");
+  assert.ok(!css.includes("background-clip: text"), "gradient-clip hero text is banned");
+});
+
+test("logo-mark.svg (transparent brand art) exists and matches the palette", () => {
+  const mark = read("logo-mark.svg");
+  assert.ok(mark.includes('viewBox="0 0 1254 1254"'));
+  assert.ok(mark.includes("#141413") && mark.includes("#cc785c"), "mark must use ink + terracotta");
+});
 
 test("logo raster fallbacks exist and are real PNGs", () => {
   for (const f of ["favicon-32.png", "favicon-180.png", "logo-512.png"]) {

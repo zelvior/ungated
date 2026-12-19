@@ -11,7 +11,7 @@ Live: **[freelyungated.vercel.app](https://freelyungated.vercel.app)**
 - **5,054 curated tools** across 9 categories (Cloud & Hosting, AI Tools, Developer Tools, APIs, Productivity, Design, Freebies, GitHub Repos, Agentic Skills)
 - **Instant search + filters** (category, price, saved) running 100% client-side
 - **Local chat assistant** — IDF-ranked search with typo tolerance, one-tap chips, and it *performs actions*: `save 2` / `visit 1` / `copy 2` / `research it`, `export my saved`, `filter grid to APIs`, `trending`, `brief me`, `how many tools in Design`, `what is Figma`, `X vs Y`, `alternatives to Figma`, `more` / `back`, `/stats`, `/random`, paste-a-URL — no API keys, no network calls with your input
-- **Shareable everything** — every tool has a deep link (`#tool-…`), 🎲 random button, "Copy link" on details, and a **[Compare](compare.html) page** whose URL encodes the matchup
+- **Shareable everything** — every tool has a deep link (`#tool-…`), random (dice) button, "Copy link" on details, and a **[Compare](compare.html) page** whose URL encodes the matchup
 - **Bookmarks** persisted in IndexedDB, no account — export them as JSON from the chat
 - **Public JSON API** for developers (below) + **`llms.txt` / `llms-full.txt`** for AI engines
 - **Self-maintaining** — CI on every push, a daily automated audit that files/closes its own issues, auto-triage on new issues, Dependabot PRs (see [Automation](#automation))
@@ -21,7 +21,7 @@ Live: **[freelyungated.vercel.app](https://freelyungated.vercel.app)**
 
 | File | What it does |
 |---|---|
-| `index.html` | The catalog: hero search, filter sidebar, carousels, chat |
+| `index.html` | The catalog: floating pill header, search window, hero, filter sidebar, carousels, chat |
 | `search.html` | Standalone search page (no sidebar) |
 | `compare.html` / `compare.js` | Shareable side-by-side comparison of any two tools (`?a=…&b=…`) |
 | `about.html` / `api.html` | About, FAQ & links / API reference |

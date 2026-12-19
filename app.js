@@ -68,6 +68,11 @@ const LUCIDE = {
   list: '<line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>',
   "chevron-left": '<path d="m15 18-6-6 6-6"/>',
   "chevron-right": '<path d="m9 18 6-6-6-6"/>',
+  dices: '<rect width="18" height="18" x="3" y="3" rx="4"/><circle cx="8" cy="8" r="1.3" fill="currentColor" stroke="none"/><circle cx="16" cy="8" r="1.3" fill="currentColor" stroke="none"/><circle cx="8" cy="16" r="1.3" fill="currentColor" stroke="none"/><circle cx="16" cy="16" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/>',
+  star: '<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/>',
+  github: '<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/>',
+  "arrow-up": '<path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>',
+  "arrow-left-right": '<path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/>',
 };
 const icon = (name, { size = 16, fill = "none" } = {}) =>
   `<svg class="lucide${fill === "currentColor" ? " lucide-filled" : ""}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="${fill}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LUCIDE[name]}</svg>`;
@@ -113,7 +118,7 @@ function rowTemplate(site) {
   const price = site.price || "Freemium";
   return `
     <div class="app-row" data-id="${site.id}" tabindex="0" role="button" aria-label="${esc(site.title)} — ${esc(site.category)}">
-      <img class="app-icon" src="${faviconFor(site.url)}" alt="" loading="lazy" />
+      <span class="app-icon-wrap"><span class="app-icon-fallback" aria-hidden="true">${esc((site.title || "?").trim().charAt(0).toUpperCase())}</span><img class="app-icon" src="${faviconFor(site.url)}" alt="" loading="lazy" decoding="async" onerror="this.remove()" /></span>
       <div class="app-info">
         <div class="app-title">${esc(site.title)}</div>
         <div class="app-sub">${esc(site.description)}</div>
@@ -161,7 +166,7 @@ function storeMarkup(sites, depth) {
       shownTotal += to;
       return `
       <section class="store-section">
-        <header class="store-head"><h2>${esc(title)}</h2>${seeAll ? `<button class="see-all" data-cat="${esc(title)}" type="button">See All ›</button>` : ""}</header>
+        <header class="store-head"><h2>${esc(title)}</h2>${seeAll ? `<button class="see-all" data-cat="${esc(title)}" type="button">See All ${icon("chevron-right", { size: 13 })}</button>` : ""}</header>
         <div class="store-wrap">
           <button class="row-arrow row-arrow-prev" type="button" aria-label="Previous">${icon("chevron-left", { size: 18 })}</button>
           <div class="store-row">${stacksHTML(list, 0, to)}</div>
@@ -304,7 +309,7 @@ function buildPills() {
       const count = cat === "All" ? SITES.length : (cat === "Saved" ? state.saved.size : categoryCounts.get(cat) || 0);
       const text = cat === "Saved" ? "Saved" : label;
       const svg = cat === "Saved" ? icon("bookmark", { size: 14 }) : "";
-      return `<button class="pill${label === "All" ? " active" : ""}" data-cat="${esc(cat)}">${svg}<span>${esc(text)}</span><span class="pill-count">${count}</span></button>`;
+      return `<button class="pill${cat === state.category ? " active" : ""}" data-cat="${esc(cat)}">${svg}<span>${esc(text)}</span><span class="pill-count">${count}</span></button>`;
     })
     .join("");
 }
@@ -358,14 +363,17 @@ whenSitesReady(async () => {
   // Pre-render shimmer placeholders so the grid isn't blank while IndexedDB resolves
   grid.innerHTML = skelRow().repeat(3);
 
-  // SEO: honor ?q= so /?q=... deep links (and the SearchAction schema) open pre-searched
-  const q = new URLSearchParams(location.search).get("q");
+  // SEO: honor ?q= / ?cat= so deep links and footer category links open pre-filtered
+  const params = new URLSearchParams(location.search);
+  const q = params.get("q");
   if (q) {
     state.query = q;
     const searchInput = $("#search");
     if (searchInput) searchInput.value = q;
   }
   computeCounts();
+  const cat = params.get("cat");
+  if (cat && categoryCounts && categoryCounts.has(cat)) state.category = cat;
   buildIndex();
 
   // Load bookmarks BEFORE building pills so the "Saved" count is correct on first paint
@@ -374,8 +382,49 @@ whenSitesReady(async () => {
   state.saved = new Set(bookmarks.map((b) => b.id));
   window.SavedSet = state.saved; // exposed for chat.js result cards
   setSavedCount();
-  if (pillsEl) buildPills();
+  if (pillsEl) { buildPills(); if (cat) syncCategoryUI(); }
   if (pricePillsEl) buildPricePills();
+
+  // ---------- search window (header search icon) ----------
+  const searchwin = $("#searchwin");
+  const searchInputEl = $("#search");
+  function syncSearchClear() {
+    const clear = $("#searchwin-clear");
+    if (clear && searchInputEl) clear.hidden = !searchInputEl.value;
+  }
+  function openSearch() {
+    if (!searchwin) return;
+    searchwin.hidden = false;
+    document.body.classList.add("search-open");
+    syncSearchClear();
+    if (searchInputEl) {
+      searchInputEl.focus();
+      searchInputEl.select();
+    }
+  }
+  function closeSearch() {
+    if (!searchwin || searchwin.hidden) return;
+    searchwin.hidden = true;
+    document.body.classList.remove("search-open");
+  }
+  $("#nav-search-btn")?.addEventListener("click", () => (searchwin && searchwin.hidden ? openSearch() : closeSearch()));
+  $("#searchwin-close")?.addEventListener("click", closeSearch);
+  $("#searchwin-clear")?.addEventListener("click", () => {
+    if (!searchInputEl) return;
+    searchInputEl.value = "";
+    state.query = "";
+    syncSearchClear();
+    render();
+    searchInputEl.focus();
+  });
+  document.addEventListener("click", (e) => {
+    if (!searchwin || searchwin.hidden) return;
+    const inWin = searchwin.contains(e.target);
+    const onTrigger = e.target.closest && e.target.closest("#nav-search-btn, #hero-search-btn");
+    if (!inWin && !onTrigger) closeSearch();
+  });
+  $("#hero-search-btn")?.addEventListener("click", openSearch);
+  $("#hero-random-btn")?.addEventListener("click", () => $("#random-btn")?.click());
   render();
 
   // Sidebar toggle (mobile/desktop collapse) — index.html only
@@ -619,6 +668,7 @@ whenSitesReady(async () => {
   let searchTimer;
   $("#search")?.addEventListener("input", (e) => {
     state.query = e.target.value;
+    syncSearchClear();
     clearTimeout(searchTimer);
     searchTimer = setTimeout(render, 120);
   });
@@ -752,6 +802,7 @@ whenSitesReady(async () => {
   }
 
   function openDetail(id) {
+    closeSearch();
     const site = byId.get(id);
     if (!site) return;
     detailSite = site;
@@ -834,10 +885,10 @@ whenSitesReady(async () => {
 
   // Submit modal (index.html + search.html both have #submit-btn)
   const modal = $("#modal");
-  function openModal() { withVT(() => { modal.hidden = false; $("#modal-close").focus(); }); }
+  function openModal() { closeSearch(); withVT(() => { modal.hidden = false; $("#modal-close").focus(); }); }
   function closeModal() { withVT(() => { modal.hidden = true; }); }
   $("#submit-btn")?.addEventListener("click", openModal);
-  // 🎲 random entry — a shareable deep link every time (viral loop)
+  // random entry — a shareable deep link every time (viral loop)
   $("#random-btn")?.addEventListener("click", () => {
     if (!Array.isArray(SITES) || !SITES.length) return;
     const s = SITES[Math.floor(Math.random() * SITES.length)];
@@ -855,7 +906,7 @@ whenSitesReady(async () => {
 
   function cmdkCommands() {
     const cmds = [
-      { label: "Search", sub: "focus search", run: () => { state.query = ""; const si = $("#search"); if (si) { si.value = ""; si.focus(); } } },
+      { label: "Search", sub: "open search window", run: () => { state.query = ""; const si = $("#search"); if (si) si.value = ""; syncSearchClear(); render(); openSearch(); } },
       { label: "Saved", sub: "filter saved sites", run: () => { state.category = "Saved"; syncCategoryUI(); render(); } },
       { label: "All", sub: "show all sites", run: () => { state.category = "All"; state.price = "All"; syncCategoryUI(); render(); } },
       { label: "Free only", sub: "filter by price", run: () => { state.price = "Free"; render(); } },
@@ -940,9 +991,12 @@ whenSitesReady(async () => {
   document.addEventListener("keydown", (e) => {
     const inField = /INPUT|TEXTAREA/.test(e.target.tagName);
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); cmdk.hidden ? openCmdk() : closeCmdk(); return; }
+    if (e.key === "Escape") {
+      if (!cmdk.hidden) { closeCmdk(); return; }
+      if (searchwin && !searchwin.hidden && detailModal.hidden && modal.hidden) { closeSearch(); return; }
+    }
     if (inField) return;
-    if (e.key === "/") { e.preventDefault(); $("#search")?.focus(); }
-    else if (e.key === "Escape") { if (!cmdk.hidden) closeCmdk(); }
+    if (e.key === "/") { e.preventDefault(); openSearch(); }
   });
 
   // Floating bottom nav (mobile/tablet): Saved filters, Ask opens the chat panel
