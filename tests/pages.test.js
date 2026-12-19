@@ -153,6 +153,45 @@ test("index.html: ?q= deep link pre-fills search and filters", async () => {
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
 });
 
+test("index.html: header search icon opens the search window and filters live", async () => {
+  const { window, errors } = await bootPage("index.html");
+  const doc = window.document;
+
+  const win = doc.querySelector("#searchwin");
+  assert.ok(win, "search window missing");
+  assert.equal(win.hidden, true, "search window starts closed");
+
+  doc.querySelector("#nav-search-btn").click();
+  assert.equal(win.hidden, false, "search icon should open the window");
+
+  // Hero CTA also opens it (via the header trigger)
+  doc.querySelector("#searchwin-close").click();
+  assert.equal(win.hidden, true, "close button should close the window");
+  doc.querySelector("#hero-search-btn").click();
+  assert.equal(win.hidden, false, "hero CTA should open the search window");
+
+  const input = doc.querySelector("#search");
+  input.value = "Tool 3";
+  input.dispatchEvent(new window.Event("input", { bubbles: true }));
+  await new Promise((r) => setTimeout(r, 200));
+  assert.ok(rowCount(window) > 0, "typing in the search window must filter the grid");
+
+  doc.dispatchEvent(new window.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+  assert.equal(win.hidden, true, "Escape should close the search window");
+
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
+test("index.html: ?cat= deep link pre-filters to a footer category", async () => {
+  const { window, errors } = await bootPage("index.html", { url: "https://freelyungated.vercel.app/?cat=Design" });
+  const doc = window.document;
+  const pill = doc.querySelector('#pills .pill[data-cat="Design"]');
+  assert.ok(pill, "Design pill missing");
+  assert.ok(pill.classList.contains("active"), "?cat=Design must activate the Design pill");
+  assert.ok(rowCount(window) > 0, "category filter rendered nothing");
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+});
+
 test("index.html: saved toggle filters to bookmarks and back", async () => {
   const { window, errors } = await bootPage("index.html");
   const doc = window.document;
