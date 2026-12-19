@@ -27,14 +27,14 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zelvior/gridline-font@f95005b0145bad2fcc50cbed71b2d770d3c3ae89/cdn/gridline.css" /></noscript>
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=9" />
   <!-- SEO/GEO: FAQ mirrors the visible FAQ section below (AI overviews love FAQs) -->
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
     {"@type":"Question","name":"What is Ungated?","acceptedAnswer":{"@type":"Answer","text":"Ungated is a free, open-source, fully static directory of 5,000+ gatekept tools: free tiers, AI platforms, dev tools, APIs, design assets, GitHub repos, and agentic skills."}},
     {"@type":"Question","name":"Is Ungated free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes. No sign-up, no paywall, no backend, no tracking. Everything runs in your browser."}},
     {"@type":"Question","name":"Is there an API?","acceptedAnswer":{"@type":"Answer","text":"Yes — a free public JSON API serves the whole catalog, documented at freelyungated.vercel.app/api."}},
-    {"@type":"Question","name":"How do I submit a tool?","acceptedAnswer":{"@type":"Answer","text":"Use the Submit a Site button on the homepage. It opens a prefilled GitHub issue for review."}},
+    {"@type":"Question","name":"How do I submit a tool?","acceptedAnswer":{"@type":"Answer","text":"Use the Submit button in the bottom nav or the Submit a site link in the footer. It opens a prefilled GitHub issue for review."}},
     {"@type":"Question","name":"How do I compare two tools?","acceptedAnswer":{"@type":"Answer","text":"Open freelyungated.vercel.app/compare, pick any two tools, and share the URL — the comparison is encoded in the link."}}
   ]}
   </script>
@@ -191,7 +191,7 @@
       <div class="faq-item"><h3 class="faq-q">What is Ungated?</h3><p class="faq-a">A free, open-source, fully static directory of 5,000+ gatekept tools — free tiers, AI platforms, dev tools, APIs, design assets, GitHub repos, and agentic skills. No sign-up, no paywall, no backend.</p></div>
       <div class="faq-item"><h3 class="faq-q">Is it really free?</h3><p class="faq-a">Yes. Everything runs in your browser — bookmarks live in IndexedDB, the chat assistant runs locally, and there is no tracking.</p></div>
       <div class="faq-item"><h3 class="faq-q">Is there an API?</h3><p class="faq-a">Yes — a free public JSON API serves the whole catalog. See the <a href="api.html">API reference</a>.</p></div>
-      <div class="faq-item"><h3 class="faq-q">How do I submit a tool?</h3><p class="faq-a">Hit <strong>Submit a Site</strong> on the homepage. It opens a prefilled GitHub issue and a maintainer reviews it.</p></div>
+      <div class="faq-item"><h3 class="faq-q">How do I submit a tool?</h3><p class="faq-a">Hit <strong>Submit</strong> in the bottom nav (or the footer’s Submit a site link). It opens a prefilled GitHub issue and a maintainer reviews it.</p></div>
       <div class="faq-item"><h3 class="faq-q">Can I compare two tools?</h3><p class="faq-a">Yes — open the <a href="compare.html">Compare</a> page, pick any two entries, and share the URL. The matchup is encoded in the link.</p></div>
     </section>
   </main>
@@ -214,7 +214,44 @@
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
       <span>About</span>
     </a>
+    <button class="fnav-item" data-fnav="saved" type="button">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+      <span>Saved</span>
+    </button>
+    <a id="submit-btn" class="fnav-item" data-fnav="submit" href="https://github.com/zelvior/ungated/issues/new?title=%5BSubmit%5D%20Site%20Name&body=**URL**%3A%0A%0A**Category**%3A%0A%0A**Why%20it%27s%20hidden%20or%20gatekept**%3A%0A">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      <span>Submit</span>
+    </a>
+    <button class="fnav-item" data-fnav="ask" type="button">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Ask</span>
+    </button>
   </nav>
+
+  <!-- ===== CHAT ASSISTANT ===== -->
+  <div id="chat-panel" class="chat-panel" role="dialog" aria-label="Ungated assistant">
+    <header class="chat-header">
+      <span class="chat-title">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Ungated Assistant
+      </span>
+      <span class="chat-head-right">
+        <span class="chat-sub">local · no API keys</span>
+        <button id="chat-close" class="icon-btn" type="button" aria-label="Close assistant"><svg class="lucide" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </span>
+    </header>
+    <div id="chat-log" class="chat-log"></div>
+    <div class="chat-input">
+      <input id="chat-input" type="text" placeholder="e.g. free AI image generator" aria-label="Ask the assistant" />
+      <button id="chat-send" class="chat-send" aria-label="Send">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+      </button>
+    </div>
+  </div>
+  <button id="chat-toggle" class="chat-toggle" aria-expanded="false" aria-label="Open assistant">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span class="chat-toggle-label">Ask</span>
+  </button>
 
   <footer class="site-footer">
     <div class="footer-inner">
@@ -266,6 +303,7 @@
         <div class="footer-group">
           <h3 class="footer-title">Community</h3>
           <ul class="footer-links">
+            <li><a class="footer-link" href="https://github.com/zelvior/ungated/issues/new?title=%5BSubmit%5D%20Site%20Name&body=**URL**%3A%0A%0A**Category**%3A%0A%0A**Why%20it%27s%20hidden%20or%20gatekept**%3A%0A" target="_blank" rel="noopener">Submit a site</a></li>
             <li><a class="footer-link" href="https://orcid.org/0009-0009-2376-367X" target="_blank" rel="noopener">ORCID</a></li>
             <li><a class="footer-link" href="https://www.wikidata.org/wiki/Q142376942" target="_blank" rel="noopener">Wikidata (Zelvior)</a></li>
             <li><a class="footer-link" href="https://www.wikidata.org/wiki/Q142377014" target="_blank" rel="noopener">Wikidata (Zelvior-Labs)</a></li>
@@ -306,5 +344,9 @@
       if (top) top.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
     })();
   </script>
+  <script src="fnav.js?v=1"></script>
+  <script src="load-data.js?v=6"></script>
+  <script src="db.js?v=3"></script>
+  <script src="chat.js?v=7"></script>
 </body>
 </html>

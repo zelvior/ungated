@@ -373,7 +373,7 @@ whenSitesReady(async () => {
   }
   computeCounts();
   const cat = params.get("cat");
-  if (cat && categoryCounts && categoryCounts.has(cat)) state.category = cat;
+  if (cat && (cat === "Saved" || (categoryCounts && categoryCounts.has(cat)))) state.category = cat;
   buildIndex();
 
   // Load bookmarks BEFORE building pills so the "Saved" count is correct on first paint
@@ -992,23 +992,13 @@ whenSitesReady(async () => {
   });
 
   // Floating bottom nav (mobile/tablet): Saved filters, Ask opens the chat panel
-  const fnav = $("#fnav");
-  if (fnav) {
-    fnav.addEventListener("click", (e) => {
-      const item = e.target.closest(".fnav-item");
-      if (!item) return;
-      if (item.tagName === "A") return; // plain link (about.html/home)
-      e.preventDefault();
-      if (item.dataset.fnav === "saved") {
-        state.category = state.category === "Saved" ? "All" : "Saved";
-        syncCategoryUI();
-        render();
-      } else if (item.dataset.fnav === "ask") {
-        if (window.toggleUngatedChat) window.toggleUngatedChat();
-        else $("#chat-toggle")?.click();
-      }
-    });
-  }
+  // The floating bottom nav lives in fnav.js (loaded on every page); catalog
+  // pages export their handlers so the shared nav can drive in-page filters.
+  window.toggleUngatedSaved = () => {
+    state.category = state.category === "Saved" ? "All" : "Saved";
+    syncCategoryUI();
+    render();
+  };
 
   // Drag-to-scroll for horizontal carousels
   function enableDragScroll(container) {
