@@ -410,17 +410,6 @@ body { padding-top: calc(var(--nav-h) + env(safe-area-inset-top)); }
   background: var(--bg-elev);
 }
 .hero-art-frame img { width: 100%; height: auto; display: block; }
-.art-chip {
-  position: absolute;
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  padding: 6px 13px;
-  border-radius: 999px;
-  box-shadow: var(--shadow-sm);
-}
-.chip-tl { top: 16px; left: 16px; background: var(--bg); color: var(--text); border: 1px solid var(--border); }
-.chip-br { bottom: 16px; right: 16px; background: var(--accent); color: #fff; }
 @media (max-width: 900px) {
   .hero-home { grid-template-columns: 1fr; padding-top: 32px; }
   .hero-home .hero-subtitle { max-width: none; }
@@ -431,6 +420,9 @@ body { padding-top: calc(var(--nav-h) + env(safe-area-inset-top)); }
   .hero-stat { padding-right: 14px; margin-right: 14px; font-size: 0.8rem; }
   .hero-stat strong { font-size: 0.95rem; }
   .hero-actions .btn { width: 100%; justify-content: center; }
+}
+@media (max-width: 560px) {
+  .hero-art { display: none; } /* phones get a copy-only hero */
 }
 .search-hint {
   margin-top: 16px;
@@ -1693,8 +1685,6 @@ body { padding-top: calc(var(--nav-h) + env(safe-area-inset-top)); }
   .nav-pill { padding: 5px 6px 5px 12px; gap: 6px; }
   .icon-btn { height: 34px; min-width: 34px; padding: 0 8px; }
   .gh-stars .gh-count { font-size: 0.72rem; }
-  #submit-btn .btn-label { display: none; }
-  #submit-btn { padding: 0 11px; }
   .saved-count { min-width: 17px; height: 17px; font-size: 0.62rem; padding: 0 4px; }
 }
 @media (max-width: 440px) {

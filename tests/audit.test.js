@@ -227,6 +227,30 @@ test("hero shows the generated art (not the logo) with no eyebrow pill", () => {
   assert.ok(fs.existsSync(path.join(ROOT, "hero-art.webp")), "hero-art.webp missing");
   assert.ok(!html.includes("hero-eyebrow"), "pill over the h1 is banned");
   assert.ok(!html.includes('src="logo-mark.svg"'), "hero must not reuse the logo mark");
+  assert.ok(!html.includes("art-chip"), "no pill chips on the hero image");
+  const css = read("style.css");
+  assert.ok(/@media \(max-width: 560px\) \{\s*\.hero-art \{ display: none; \}/.test(css),
+    "hero art must be hidden on mobile");
+});
+
+test("bottom nav is identical across every page and includes Submit", () => {
+  const pages = ["index.html", "search.html", "about.html", "api.html", "compare.html", "404.html"];
+  const navs = pages.map((p) => {
+    const m = read(p).match(/<nav id="fnav"[\s\S]*?<\/nav>/);
+    assert.ok(m, `${p} is missing the bottom nav`);
+    return m[0].replace("fnav-item active", "fnav-item");
+  });
+  for (let i = 1; i < pages.length; i++) {
+    assert.equal(navs[i], navs[0], `${pages[i]} bottom nav differs from index.html`);
+  }
+  assert.ok(navs[0].includes('data-fnav="submit"'), "bottom nav must include Submit");
+  assert.ok(navs[0].includes("github.com/zelvior/ungated/issues/new"), "Submit must link to GitHub issues");
+  for (const p of pages) {
+    const html = read(p);
+    assert.ok(html.includes('src="fnav.js?v=1"'), `${p} must load the shared fnav behavior`);
+    assert.ok(html.includes('src="chat.js?v=7"'), `${p} must load the chat assistant`);
+    assert.ok(html.includes('id="chat-panel"'), `${p} must ship the chat panel markup`);
+  }
 });
 
 test("logo-mark.svg (transparent brand art) exists and matches the palette", () => {

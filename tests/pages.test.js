@@ -99,6 +99,7 @@ async function bootPage(htmlFile, { url = "https://freelyungated.vercel.app/", b
 
   // Real scripts, in page order (load-data.js is replaced by the direct SITES
   // assignment below — its own merge logic has a dedicated test)
+  window.eval(read("fnav.js"));
   window.eval(read("db.js"));
   window.eval(read("app.js"));
   window.eval(read("chat.js"));
@@ -182,6 +183,13 @@ test("index.html: header search icon opens the search window and filters live", 
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
 });
 
+test("index.html: ?cat=Saved deep link opens the saved filter", async () => {
+  const { window } = await bootPage("index.html", { url: "https://freelyungated.vercel.app/?cat=Saved" });
+  const doc = window.document;
+  assert.equal(rowCount(window), 1, "only the bookmarked tool should show under Saved");
+  assert.ok(doc.querySelector('#pills [data-cat="Saved"]').classList.contains("active"), "Saved pill active");
+});
+
 test("index.html: ?cat= deep link pre-filters to a footer category", async () => {
   const { window, errors } = await bootPage("index.html", { url: "https://freelyungated.vercel.app/?cat=Design" });
   const doc = window.document;
@@ -227,7 +235,17 @@ test("index.html: detail modal, See All, submit link, and command menu all work"
   const submit = doc.querySelector("#submit-btn");
   assert.equal(submit.tagName, "A", "submit must be an anchor");
   assert.ok(submit.getAttribute("href").includes("github.com/zelvior/ungated/issues/new"), "submit must link to GitHub issues");
+  assert.ok(submit.closest("#fnav"), "submit must live in the bottom nav");
+  assert.equal(doc.querySelector(".nav-actions #submit-btn"), null, "submit must be out of the header");
   assert.equal(doc.querySelector("#modal"), null, "the old submit modal should be gone");
+
+  // Bottom-nav Saved drives the catalog filter through the shared fnav.js
+  doc.querySelector('#fnav [data-fnav="saved"]').click();
+  assert.ok(doc.querySelector('#pills [data-cat="Saved"]').classList.contains("active"),
+    "fnav Saved must activate the saved filter");
+  doc.querySelector('#fnav [data-fnav="saved"]').click();
+  assert.ok(doc.querySelector('#pills [data-cat="All"]').classList.contains("active"),
+    "fnav Saved must toggle back to All");
 
   // Cmd+K opens, searches the WHOLE catalog, and runs the top hit
   doc.dispatchEvent(new window.KeyboardEvent("keydown", { key: "k", ctrlKey: true, bubbles: true }));
@@ -278,6 +296,8 @@ test("search.html boots without a sidebar (the old null-ref crash) and renders",
   const submit = doc.querySelector("#submit-btn");
   assert.equal(submit.tagName, "A", "search page submit must be an anchor");
   assert.ok(submit.getAttribute("href").includes("github.com/zelvior/ungated/issues/new"));
+  assert.ok(submit.closest("#fnav"), "search page submit must live in the bottom nav");
+  assert.equal(doc.querySelector(".nav-actions #submit-btn"), null, "search header must not carry submit");
   assert.ok(doc.querySelector("#load-more"), "search page needs a load-more button");
 
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);

@@ -46,6 +46,7 @@ test("required pages and assets exist", () => {
     "style.css",
     "app.js",
     "chat.js",
+    "fnav.js",
     "db.js",
     "load-data.js",
     "data.js",
