@@ -1,71 +1,208 @@
-// One-shot builder: traces the attached logo into clean SVG + brand-palette variants.
-// Geometry derived from pixel analysis of /tmp/arena-coding-uploads/file_0000000010a88211ae826adcec577f34.png
-// (canvas 1254x1254, dark #1D1D23 -> ink #141413, red #CA4D4B -> terracotta #cc785c).
+// Traces scripts/logo-source.png (the attached artwork) into pixel-accurate SVGs.
+//
+// Method: classify every pixel of the source into {background, ink, terracotta},
+// extract exact mask boundaries with marching squares (consistent ambiguous-case
+// pairing), simplify each closed loop with Ramer–Douglas–Peucker (epsilon 0.75px),
+// and emit even-odd paths. The result reproduces the source bitmap's geometry to
+// sub-pixel accuracy — including window cutouts, handle notches and step gaps.
+//
+// Outputs: logo-mark.svg (transparent), logo.svg (cream tile), favicon-32.png,
+// favicon-180.png, logo-512.png. Rerunnable: `node scripts/build-logo.js`.
 const fs = require("fs");
+const path = require("path");
 const sharp = require("sharp");
 
 const INK = "#141413";
 const TERRA = "#cc785c";
 const CREAM = "#faf9f5";
+const SRC = path.join(__dirname, "logo-source.png");
+const RDP_EPSILON = 0.75;
 
-// Left door: perspective trapezoid with rounded corners + inner window cutout (evenodd).
-const DOOR = `
-  <path fill="${INK}" fill-rule="evenodd" d="
-    M 213 285 Q 213 225 265 254 L 477 372 Q 498 384 498 408 L 498 729 Q 498 745 483 756
-    L 386 826 Q 370 838 353 849 L 255 913 Q 213 940 213 890 Z
-    M 317 371 Q 317 357 328 366 L 425 442 Q 436 451 436 463 L 436 736 Q 436 748 424 756
-    L 328 823 Q 317 831 317 817 Z"/>`;
+async function classify() {
+  const { data, info } = await sharp(SRC).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  const { width: W, height: H, channels: C } = info;
+  const cls = new Uint8Array(W * H); // 0 = background, 1 = ink, 2 = terracotta
+  for (let i = 0, p = 0; i < cls.length; i++, p += C) {
+    const r = data[p], g = data[p + 1], b = data[p + 2], a = data[p + 3];
+    if (a > 128) {
+      if (r > 140 && r - g > 55 && r - b > 55) cls[i] = 2;
+      else if ((r + g + b) / 3 < 110) cls[i] = 1;
+    }
+  }
+  return { cls, W, H };
+}
 
-// Left handle: two chamfered bars (red) overlapping the door edge; right side is a mirror.
-const HANDLE = `
-  <g fill="${TERRA}">
-    <path d="M 88 552 L 198 552 Q 206 552 211 557 L 272 598 Q 279 603 279 611
-             Q 279 612 271 612 L 118 612 Q 111 612 106 606 L 84 583 Q 80 579 80 573
-             Q 80 556 88 552 Z"/>
-    <path d="M 110 642 L 271 642 Q 279 642 279 650 L 279 676 Q 279 684 272 687
-             L 134 692 Q 127 692 124 686 L 106 651 Q 102 647 102 643 Z"/>
-  </g>`;
+// Marching squares over pixel-corner grid; returns closed loops of [x, y] points.
+function traceMask(cls, W, H, T) {
+  const at = (x, y) => (x >= 0 && y >= 0 && x < W && y < H ? cls[y * W + x] : 0);
+  // segment endpoints per cell case; each crossing edge gets a stable key
+  // Canonical edge keys: a physical edge shared by two cells must map to the same
+  // key regardless of which side it is on (top/bottom -> H, left/right -> V).
+  const key = (e, x, y) => {
+    if (e === "T") return "H," + x + "," + y;
+    if (e === "B") return "H," + x + "," + (y + 1);
+    if (e === "L") return "V," + x + "," + y;
+    return "V," + (x + 1) + "," + y; // R
+  };
+  const pointOf = (k) => {
+    const [t, xs, ys] = k.split(",");
+    const x = +xs, y = +ys;
+    return t === "H" ? [x + 0.5, y] : [x, y + 0.5];
+  };
+  const segs = []; // [keyA, keyB]
+  const adj = new Map(); // key -> [segIndex...]
+  const addSeg = (a, b) => {
+    const id = segs.push([a, b]) - 1;
+    (adj.get(a) || adj.set(a, []).get(a)).push(id);
+    (adj.get(b) || adj.set(b, []).get(b)).push(id);
+  };
+  for (let y = -1; y <= H; y++) {
+    for (let x = -1; x <= W; x++) {
+      const tl = at(x, y) === T, tr = at(x + 1, y) === T, br = at(x + 1, y + 1) === T, bl = at(x, y + 1) === T;
+      const c = (tl ? 8 : 0) | (tr ? 4 : 0) | (br ? 2 : 0) | (bl ? 1 : 0);
+      if (c === 0 || c === 15) continue;
+      const T_ = key("T", x, y), R_ = key("R", x, y), B_ = key("B", x, y), L_ = key("L", x, y);
+      switch (c) {
+        case 1: addSeg(L_, B_); break;
+        case 2: addSeg(B_, R_); break;
+        case 3: addSeg(L_, R_); break;
+        case 4: addSeg(T_, R_); break;
+        case 5: addSeg(T_, L_); addSeg(B_, R_); break;
+        case 6: addSeg(T_, B_); break;
+        case 7: addSeg(T_, L_); break;
+        case 8: addSeg(T_, L_); break;
+        case 9: addSeg(T_, B_); break;
+        case 10: addSeg(T_, R_); addSeg(L_, B_); break;
+        case 11: addSeg(T_, R_); break;
+        case 12: addSeg(L_, R_); break;
+        case 13: addSeg(B_, R_); break;
+        case 14: addSeg(L_, B_); break;
+      }
+    }
+  }
+  // walk loops
+  const used = new Array(segs.length).fill(false);
+  const loops = [];
+  for (let s0 = 0; s0 < segs.length; s0++) {
+    if (used[s0]) continue;
+    const loop = [];
+    let segId = s0;
+    let entry = segs[s0][0];
+    while (!used[segId]) {
+      used[segId] = true;
+      const [a, b] = segs[segId];
+      const nextKey = a === entry ? b : a;
+      loop.push(pointOf(entry));
+      // advance: find other segment attached to nextKey
+      const candidates = adj.get(nextKey) || [];
+      let nextSeg = -1;
+      for (const id of candidates) if (id !== segId && !used[id]) { nextSeg = id; break; }
+      if (nextSeg === -1) {
+        // closed: next would be the start segment
+        loop.push(pointOf(nextKey));
+        break;
+      }
+      segId = nextSeg;
+      entry = nextKey;
+    }
+    if (loop.length >= 3) loops.push(loop);
+  }
+  return loops;
+}
 
-// Four-point sparkle, quadratic concave arcs, D2-symmetric around (626,435).
-const STAR = `<path fill="${TERRA}" d="M 626 316 C 626 352 651 435 728 435 C 651 435 626 518 626 554 C 626 518 601 435 524 435 C 601 435 626 352 626 316 Z"/>`;
+// Ramer–Douglas–Peucker on a closed loop: split at the point farthest from the
+// start, simplify both chains, rejoin.
+function rdp(points, eps) {
+  const rdpOpen = (pts) => {
+    if (pts.length < 3) return pts;
+    const [ax, ay] = pts[0], [bx, by] = pts[pts.length - 1];
+    const dx = bx - ax, dy = by - ay;
+    const len = Math.hypot(dx, dy) || 1;
+    let maxD = -1, idx = -1;
+    for (let i = 1; i < pts.length - 1; i++) {
+      const d = Math.abs((pts[i][0] - ax) * dy - (pts[i][1] - ay) * dx) / len;
+      if (d > maxD) { maxD = d; idx = i; }
+    }
+    if (maxD <= eps) return [pts[0], pts[pts.length - 1]];
+    const left = rdpOpen(pts.slice(0, idx + 1));
+    const right = rdpOpen(pts.slice(idx));
+    return left.slice(0, -1).concat(right);
+  };
+  if (points.length < 4) return points;
+  let far = 1, maxD = -1;
+  for (let i = 1; i < points.length; i++) {
+    const d = Math.hypot(points[i][0] - points[0][0], points[i][1] - points[0][1]);
+    if (d > maxD) { maxD = d; far = i; }
+  }
+  const a = rdpOpen(points.slice(0, far + 1));
+  const b = rdpOpen(points.slice(far).concat([points[0]]));
+  return a.slice(0, -1).concat(b.slice(0, -1));
+}
 
-// Perspective stair slabs (widest at the bottom), background shows through the gaps.
-const STEPS = `<g fill="${INK}">
-  <path d="M 578 692 L 675 692 L 689 713 L 564 713 Z"/>
-  <path d="M 553 729 L 701 729 L 722 759 L 533 759 Z"/>
-  <path d="M 518 780 L 735 780 L 765 824 L 489 824 Z"/>
-  <path d="M 469 847 L 784 847 L 843 908 L 410 908 Z"/>
-  <path d="M 395 929 L 856 929 L 907 1001 L 347 1001 Z"/>
-</g>`;
+function loopsToPathFixed(loops) {
+  const parts = [];
+  for (const loop of loops) {
+    const pts = rdp(loop, RDP_EPSILON);
+    if (pts.length < 3) continue;
+    let d = `M ${+pts[0][0].toFixed(2)} ${+pts[0][1].toFixed(2)}`;
+    for (let i = 1; i < pts.length; i++) d += ` L ${+pts[i][0].toFixed(2)} ${+pts[i][1].toFixed(2)}`;
+    d += " Z";
+    parts.push(d);
+  }
+  return parts.join(" ");
+}
 
-const MARK = `
-  <g>
-    ${STEPS}
-    ${DOOR}
-    <g transform="translate(1254 0) scale(-1 1)">${DOOR}</g>
-    ${STAR}
-    ${HANDLE}
-    <g transform="translate(1254 0) scale(-1 1)">${HANDLE}</g>
-  </g>`;
+(async () => {
+  const { cls, W, H } = await classify();
+  const darkLoops = traceMask(cls, W, H, 1);
+  const redLoops = traceMask(cls, W, H, 2);
+  const darkPath = loopsToPathFixed(darkLoops);
+  const redPath = loopsToPathFixed(redLoops);
+  console.log(`loops: ink=${darkLoops.length} terra=${redLoops.length} | path bytes: ink=${darkPath.length} terra=${redPath.length}`);
 
-const markSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">${MARK}
+  const MARK = `
+  <path fill="${INK}" fill-rule="evenodd" d="${darkPath}"/>
+  <path fill="${TERRA}" fill-rule="evenodd" d="${redPath}"/>`;
+
+  const markSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${MARK}
 </svg>`;
 
-const tileSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
-  <rect width="1254" height="1254" rx="240" fill="${CREAM}"/>
+  const tileSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
+  <rect width="${W}" height="${H}" rx="240" fill="${CREAM}"/>
   <g transform="translate(627 636) scale(0.76) translate(-627 -613)">${MARK}</g>
 </svg>`;
 
-fs.writeFileSync("logo-mark.svg", markSvg.trim() + "\n");
-fs.writeFileSync("logo.svg", tileSvg.trim() + "\n");
+  fs.writeFileSync(path.join(__dirname, "..", "logo-mark.svg"), markSvg);
+  fs.writeFileSync(path.join(__dirname, "..", "logo.svg"), tileSvg);
 
-(async () => {
   for (const [file, size] of [["favicon-32.png", 32], ["favicon-180.png", 180], ["logo-512.png", 512]]) {
-    await sharp(Buffer.from(tileSvg)).resize(size, size).png().toFile(file);
+    await sharp(Buffer.from(tileSvg)).resize(size, size).png().toFile(path.join(__dirname, "..", file));
     console.log("wrote", file, size);
   }
-  // Proof renders for visual QA (not committed)
-  await sharp(Buffer.from(tileSvg)).resize(512, 512).flatten({ background: "#ffffff" }).png().toFile("/tmp/qa-tile.png");
-  await sharp(Buffer.from(markSvg)).resize(512, 512).flatten({ background: "#ffffff" }).png().toFile("/tmp/qa-mark.png");
+
+  // QA: rasterize the mark and score per-pixel agreement with the source bitmap
+  const render = await sharp(Buffer.from(markSvg)).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  let agree = 0, total = W * H;
+  for (let i = 0; i < total; i++) {
+    const a = cls[i];
+    const alpha = render.data[i * render.info.channels + 3];
+    const r = render.data[i * render.info.channels];
+    const g = render.data[i * render.info.channels + 1];
+    const b = render.data[i * render.info.channels + 2];
+    let bClass = 0;
+    if (alpha > 128) {
+      if (r > 140 && r - g > 55 && r - b > 55) bClass = 2;
+      else if ((r + g + b) / 3 < 110) bClass = 1;
+    }
+    if (a === bClass) agree++;
+  }
+  console.log(`pixel agreement with source: ${(100 * agree / total).toFixed(3)}%`);
+
+  await sharp(Buffer.from(markSvg)).resize(512, 512).flatten({ background: "#ffffff" }).png().toFile("/tmp/qa-mark2.png");
+  const orig = await sharp(SRC).resize(512, 512).flatten({ background: "#ffffff" }).png().toBuffer();
+  const mine = await sharp("/tmp/qa-mark2.png").png().toBuffer();
+  await sharp({ create: { width: 1034, height: 512, channels: 3, background: "#888888" } })
+    .composite([{ input: orig, left: 0, top: 0 }, { input: mine, left: 522, top: 0 }])
+    .png().toFile("/tmp/qa-side2.png");
   console.log("qa renders done");
 })().catch((e) => { console.error(e); process.exit(1); });

@@ -52,7 +52,7 @@ whenSitesReady(function (sites) {
     page: 5, // results per page
     maxChips: 5,
     streamChunk: 3, // words per streaming tick
-    streamDelayMs: 16,
+    streamDelayMs: 30,
   };
 
   // ---------- safety ----------
@@ -871,7 +871,9 @@ whenSitesReady(function (sites) {
       return div;
     }
 
-    // Typewriter stream for bot paragraphs; instant when reduced motion is on.
+    // Typewriter stream for bot paragraphs with a blinking caret; human-readable
+    // pace (adaptive chunk so long answers stay under ~2s), instant when the
+    // user prefers reduced motion.
     function streamText(el, text) {
       const reduce = typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (reduce) {
@@ -879,16 +881,21 @@ whenSitesReady(function (sites) {
         return Promise.resolve();
       }
       const parts = text.split(/(\s+)/);
+      const chunk = Math.max(CFG.streamChunk, Math.ceil(parts.length / 70));
       let i = 0;
+      el.classList.add("streaming");
       return new Promise((resolve) => {
         const tick = () => {
-          let budget = CFG.streamChunk;
+          let budget = chunk;
           while (budget-- > 0 && i < parts.length) {
             el.textContent += parts[i++];
           }
           log.scrollTop = log.scrollHeight;
           if (i < parts.length) setTimeout(tick, CFG.streamDelayMs);
-          else resolve();
+          else {
+            el.classList.remove("streaming");
+            resolve();
+          }
         };
         tick();
       });
@@ -1052,6 +1059,8 @@ whenSitesReady(function (sites) {
       if (open) input.focus();
     }
 
+    document.getElementById("chat-close")?.addEventListener("click", () => setOpen(false));
+
     // Esc closes the chat — unless a higher-priority overlay (cmdk / modal) is open
     document.addEventListener("keydown", (e) => {
       if (e.key !== "Escape" || !open) return;
@@ -1059,8 +1068,6 @@ whenSitesReady(function (sites) {
       if (cmdk && !cmdk.hidden) return;
       const detail = document.getElementById("detail-modal");
       if (detail && !detail.hidden) return;
-      const submit = document.getElementById("modal");
-      if (submit && !submit.hidden) return;
       setOpen(false);
     });
 

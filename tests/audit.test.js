@@ -221,6 +221,14 @@ test("app.js ships the icon fallbacks and lucide dices (no dead CDN favicons)", 
   assert.ok(!css.includes("background-clip: text"), "gradient-clip hero text is banned");
 });
 
+test("hero shows the generated art (not the logo) with no eyebrow pill", () => {
+  const html = read("index.html");
+  assert.ok(html.includes('src="hero-art.webp"'), "hero must show the generated image");
+  assert.ok(fs.existsSync(path.join(ROOT, "hero-art.webp")), "hero-art.webp missing");
+  assert.ok(!html.includes("hero-eyebrow"), "pill over the h1 is banned");
+  assert.ok(!html.includes('src="logo-mark.svg"'), "hero must not reuse the logo mark");
+});
+
 test("logo-mark.svg (transparent brand art) exists and matches the palette", () => {
   const mark = read("logo-mark.svg");
   assert.ok(mark.includes('viewBox="0 0 1254 1254"'));

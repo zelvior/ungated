@@ -206,7 +206,7 @@ test("index.html: saved toggle filters to bookmarks and back", async () => {
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
 });
 
-test("index.html: detail modal, See All, submit modal, and command menu all work", async () => {
+test("index.html: detail modal, See All, submit link, and command menu all work", async () => {
   const { window, errors } = await bootPage("index.html");
   const doc = window.document;
 
@@ -223,11 +223,11 @@ test("index.html: detail modal, See All, submit modal, and command menu all work
   doc.querySelector('#pills [data-cat="All"]').click();
   assert.ok(doc.querySelectorAll(".store-section").length > 1, "All pill should restore grouped sections");
 
-  // Submit modal
-  doc.querySelector("#submit-btn").click();
-  assert.equal(doc.querySelector("#modal").hidden, false);
-  doc.dispatchEvent(new window.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
-  assert.equal(doc.querySelector("#modal").hidden, true);
+  // Submit is a direct link to GitHub issues (no modal anymore)
+  const submit = doc.querySelector("#submit-btn");
+  assert.equal(submit.tagName, "A", "submit must be an anchor");
+  assert.ok(submit.getAttribute("href").includes("github.com/zelvior/ungated/issues/new"), "submit must link to GitHub issues");
+  assert.equal(doc.querySelector("#modal"), null, "the old submit modal should be gone");
 
   // Cmd+K opens, searches the WHOLE catalog, and runs the top hit
   doc.dispatchEvent(new window.KeyboardEvent("keydown", { key: "k", ctrlKey: true, bubbles: true }));
@@ -246,11 +246,11 @@ test("index.html: detail modal, See All, submit modal, and command menu all work
 });
 
 test("index.html: load-more button shows when more rows exist and loads them", async () => {
-  const { window, errors } = await bootPage("index.html");
+  const { window, errors } = await bootPage("index.html", { sites: fixtureSites(150) });
   const doc = window.document;
   const btn = doc.querySelector("#load-more");
   assert.ok(btn, "load-more button missing");
-  assert.equal(btn.hidden, false, "60 sites across 9 sections should offer more than depth-1 shows");
+  assert.equal(btn.hidden, false, "150 sites at depth-2 should still offer more rows");
   const before = rowCount(window);
   btn.click();
   assert.ok(rowCount(window) > before, "clicking Load more should add rows");
@@ -275,8 +275,10 @@ test("search.html boots without a sidebar (the old null-ref crash) and renders",
   // Saved + Submit buttons now exist on the search page and work
   doc.querySelector("#saved-toggle").click();
   assert.equal(rowCount(window), 1, "Saved filter on search page should show the bookmark");
-  doc.querySelector("#submit-btn").click();
-  assert.equal(doc.querySelector("#modal").hidden, false);
+  const submit = doc.querySelector("#submit-btn");
+  assert.equal(submit.tagName, "A", "search page submit must be an anchor");
+  assert.ok(submit.getAttribute("href").includes("github.com/zelvior/ungated/issues/new"));
+  assert.ok(doc.querySelector("#load-more"), "search page needs a load-more button");
 
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
 });
@@ -294,8 +296,8 @@ test("chat assistant opens, answers, links back to the detail modal, and wires t
   doc.querySelector("#chat-input").value = "hosting";
   doc.querySelector("#chat-send").click();
 
-  // ask() has deliberate delays (160ms + streamed words) before the answer lands
-  const deadline = Date.now() + 3000;
+  // ask() has deliberate delays (working steps + streamed words) before the answer lands
+  const deadline = Date.now() + 5000;
   while (Date.now() < deadline && !doc.querySelector(".chat-site")) {
     await new Promise((r) => setTimeout(r, 30));
   }
@@ -347,7 +349,7 @@ test("chat assistant opens, answers, links back to the detail modal, and wires t
     await new Promise((r) => setTimeout(r, 30));
   }
   assert.ok(doc.querySelectorAll(".chat-user").length > usersBefore, "chip click produced no follow-up");
-  await new Promise((r) => setTimeout(r, 900));
+  await new Promise((r) => setTimeout(r, 3000));
   assert.ok(doc.querySelectorAll(".chat-site").length > sitesBefore, "chip follow-up rendered no new cards");
 
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);

@@ -131,7 +131,7 @@ function rowTemplate(site) {
 // ---------- App Store-style sections: swipable carousels of stacked app rows ----------
 const STACK = 3; // rows per column (classic "Top Charts" stack)
 const ROWS_PER_SECTION = 6; // per load-more depth
-let rowDepth = 1;
+let rowDepth = 2;
 
 // Section plan: [title, sites, showSeeAll] — grouped when "All", single section otherwise
 function storeSections(sites) {
@@ -211,10 +211,10 @@ function markScrollable() {
 }
 
 // Render: full rebuild (first paint, category/price/search change).
-// We start each section at depth=1 (6 stacks) and lazy-load more as the user scrolls right.
+// We start each section at depth=2 (12 rows preloaded) and lazy-load more as the user scrolls.
 function render() {
   visible = computeVisible();
-  rowDepth = 1;
+  rowDepth = 2;
   const doRender = () => {
     const { html, shownTotal } = storeMarkup(visible, rowDepth);
     grid.innerHTML = html;
@@ -883,20 +883,12 @@ whenSitesReady(async () => {
     if (detailSite) await toggleBookmark(detailSite, null);
   });
 
-  // Submit modal (index.html + search.html both have #submit-btn)
-  const modal = $("#modal");
-  function openModal() { closeSearch(); withVT(() => { modal.hidden = false; $("#modal-close").focus(); }); }
-  function closeModal() { withVT(() => { modal.hidden = true; }); }
-  $("#submit-btn")?.addEventListener("click", openModal);
   // random entry — a shareable deep link every time (viral loop)
   $("#random-btn")?.addEventListener("click", () => {
     if (!Array.isArray(SITES) || !SITES.length) return;
     const s = SITES[Math.floor(Math.random() * SITES.length)];
     if (s) openDetail(s.id);
   });
-  $("#modal-close").addEventListener("click", closeModal);
-  modal.addEventListener("click", (e) => e.target === modal && closeModal());
-  document.addEventListener("keydown", (e) => e.key === "Escape" && !modal.hidden && closeModal());
 
   // ---------- command menu (Ctrl/Cmd+K) + global shortcuts ----------
   const cmdk = $("#cmdk");
@@ -910,7 +902,7 @@ whenSitesReady(async () => {
       { label: "Saved", sub: "filter saved sites", run: () => { state.category = "Saved"; syncCategoryUI(); render(); } },
       { label: "All", sub: "show all sites", run: () => { state.category = "All"; state.price = "All"; syncCategoryUI(); render(); } },
       { label: "Free only", sub: "filter by price", run: () => { state.price = "Free"; render(); } },
-      { label: "Submit a site", sub: "open form", run: openModal },
+      { label: "Submit a site", sub: "open GitHub issues", run: () => $("#submit-btn")?.click() },
       { label: "Ask the assistant", sub: "open chat", run: () => { $("#chat-toggle")?.click(); } },
       { label: "Random tool", sub: "open a random entry", run: () => { const s = SITES[Math.floor(Math.random() * SITES.length)]; if (s) openDetail(s.id); } },
       { label: "Export bookmarks", sub: "download saved as JSON", run: () => { if (window.exportSavedFromChat) window.exportSavedFromChat(); } },
@@ -993,7 +985,7 @@ whenSitesReady(async () => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); cmdk.hidden ? openCmdk() : closeCmdk(); return; }
     if (e.key === "Escape") {
       if (!cmdk.hidden) { closeCmdk(); return; }
-      if (searchwin && !searchwin.hidden && detailModal.hidden && modal.hidden) { closeSearch(); return; }
+      if (searchwin && !searchwin.hidden && detailModal.hidden) { closeSearch(); return; }
     }
     if (inField) return;
     if (e.key === "/") { e.preventDefault(); openSearch(); }
@@ -1076,7 +1068,25 @@ whenSitesReady(async () => {
   // the viewport (the button is unhidden by render() only when more rows exist).
   if (loadMoreBtn) {
     loadMoreBtn.addEventListener("click", loadMore);
-    new IntersectionObserver((entries) => entries[0].isIntersecting && loadMore(), { rootMargin: "600px" }).observe(loadMoreBtn);
+    // Load well before the absolute page edge — hitting the very bottom before
+    // anything new appeared felt broken on tall desktop viewports.
+    new IntersectionObserver((entries) => entries[0].isIntersecting && loadMore(), { rootMargin: "1600px" }).observe(loadMoreBtn);
+    // Scroll fallback: keep loading while the bottom stays within ~1.5 screens
+    let loadTick = false;
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (loadTick || !loadMoreBtn || loadMoreBtn.hidden) return;
+        loadTick = true;
+        requestAnimationFrame(() => {
+          loadTick = false;
+          if (loadMoreBtn && !loadMoreBtn.hidden && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1600) {
+            loadMore();
+          }
+        });
+      },
+      { passive: true },
+    );
   }
 
   console.log("[Ungated] first render done");
